@@ -6,7 +6,7 @@
   {
    "file": "公开榜单",
    "role": "一手材料",
-   "text": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules",
+   "text": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/sample-0097.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/sample-0098.txt) | not a new record, just re-timing #21 with updated rules",
    "location": "T6 @ README.md L92,93",
    "backing": [
     {
@@ -17,11 +17,11 @@
      "lines": [
       {
        "row": 92,
-       "raw": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+       "raw": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/sample-0097.txt) | [handle]"
       },
       {
        "row": 93,
-       "raw": "22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules"
+       "raw": "22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/sample-0098.txt) | not a new record, just re-timing #21 with updated rules"
       }
      ]
     }
@@ -119,12 +119,12 @@
    "file": "复测原日志",
    "role": "一手材料",
    "text": "#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms",
-   "location": "T6 @ records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt L20,540,543,544,545,551,552,553,554,557,560,561,2466",
+   "location": "T6 @ records/020125_RuleTweak/sample-0098.txt L20,540,543,544,545,551,552,553,554,557,560,561,2466",
    "backing": [
     {
      "window": "T6",
      "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
-     "path": "records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt",
+     "path": "records/020125_RuleTweak/sample-0098.txt",
      "blob": "23b2895a8820c655aac32cc0bed35061693955eb",
      "lines": [
       {

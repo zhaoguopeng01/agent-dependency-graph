@@ -1,14 +1,18 @@
 # 开放的六项研究问题
 
-[研究报告](research.md) · [运行准备](reproduce.md) · [贡献与署名](../CONTRIBUTING.md) · [讨论区](https://github.com/zhaoguopeng01/agent-dependency-graph/issues)
+[研究报告](research.md) · [运行准备](reproduce.md) · [贡献与署名](../CONTRIBUTING.md) · [GitHub 议题](https://github.com/zhaoguopeng01/agent-dependency-graph/issues)
+
+**先看[本次复核与勘误](audit.md)。** 五组共同对齐 0 题。已见题只作开发诊断，实验前给出的主观胜算已撤回。新方法或计分变动请保留原始结果、另立版本。
 
 优先解决评价对象和执行中断，确保各方法有共同可比的样本。建边与对照复核可以并行。任务设计宜先测自然材料中是否存在可区分的关系，再开展新实验。这里的验收材料是协作建议，原实验的指标和失败记录不随之改变。
 
 ## 1　旧状态如何一一对齐？ / Align old states without answer leakage
 
+[参与 #1](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/1) · [返回预测的 447 个节点](../evidence/predictions.tsv) · [复盘中的 019 语义错配](../logic/06_证据与结论/分析与复核/G60-SCB-FIVE-001-归因复核/诊断与改进方案_待审.md)
+
 Define what is being scored before choosing a matching rule. Test both ambiguous matches and plausible but wrong ones.
 
-**现有证据**　88 份预测中有 48 份未对齐，其中 43 份同源多节点、5 份来源不完整。来源唯一也可能把一般规则错配给一次具体行动。SCB_019 的提醒规则和某次旧提醒是两个对象。
+**现有证据**　88 份预测中有 48 份未对齐，其中 43 份同源多节点、5 份来源集合不符。来源唯一也可能把一般规则错配给一次具体行动。SCB_019 的提醒规则和某次旧提醒是两个对象。
 
 **想请你验证**　为历史状态定义稳定、与答案无关的外部标识。覆盖同源多个状态、跨条合并、历史内更正、同值不同用途和确实不可判定的情况。把主来源、对象、属性、时段、用途的一致性分开报告。
 
@@ -21,6 +25,8 @@ python3 -IB tools/trace.py 9
 ```
 
 ## 2　减少合法更新被中止的情况 / Separate graph validation from edit permissions
+
+[参与 #2](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/2) · [核对 24 次历史中止和 14 次后续中止](../logic/05_实验记录/G60-SCB-FIVE-001/记录.md)
 
 Make malformed or inapplicable edits diagnosable without granting permission to change unrelated history.
 
@@ -38,9 +44,11 @@ python3 -IB tools/trace.py 6
 
 ## 3　如何从旧用途恢复缺失的依赖？ / Recover causal prerequisites beyond the first hop
 
+[参与 #3](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/3) · [四项漏改的执行归因](audit.md)
+
 Distinguish evidence that an old statement was true from evidence that its original use still applies.
 
-**现有证据**　25 个可检查的下游目标中，反查新增 6 个来源候选，全部在第一跳。12 份完整预测共 9 项撤销，传播新增 0。019、035 各有两项下游漏改，动作分歧已先阻止旧文改边。
+**现有证据**　25 个可检查的下游目标中，反查新增 6 个来源候选，全部在第一跳。12 份完整预测共 9 项撤销，传播新增 0。019、035 各有两项下游漏改，这四项有前向动作、无反查直接动作，仲裁先转为未决并跳过改边。
 
 **想请你验证**　分别记录旧事实、旧用途成立的必要条件、替代路径与新观察。为候选记录提名、验证、准入、写回、下游重算和最终行动。区分找到了来源、建成了正确的边、改对了结果。
 
@@ -54,6 +62,8 @@ python3 -IB tools/trace.py 35
 ```
 
 ## 4　复核两种论文对照的实际接入 / Audit StateGraph and CUPMem + Cascade adapters
+
+[参与 #4](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/4) · [本地重建的适用范围](../logic/04_方法与代码/G6.0/公平性约定.md)
 
 Identify which differences come from the adapter, validation or projection. Reproduction gaps must remain explicit.
 
@@ -71,6 +81,8 @@ python3 -IB tools/trace.py 4
 
 ## 5　设计能区分联合替代路径的任务 / Test joint support and alternative paths
 
+[参与 #5](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/5) · 请先[安装示例依赖](reproduce.md)。独立任务用于区分机制，当前 50 道已见题缺少该结构的增益证据。
+
 Separate a solver's behavior on a known graph from a model's ability to discover that graph in new documents.
 
 **现有证据**　26 份完成历史建图的样本里，没有一个目标同时由两条多条件路径支持。G 与逐边对照的 245 对请求及解码相同，12 份完整输出相同。仅凭这批样本无法识别路径合并的贡献。
@@ -82,10 +94,12 @@ Separate a solver's behavior on a known graph from a model's ability to discover
 [最小示例](../examples/alternatives.py) · [机制测试](../logic/04_方法与代码/G6.0/tests/test_g60.py) · [结构诊断](../logic/05_实验记录/G60-SCB-FIVE-001/diagnostics.json)
 
 ```sh
-python3 -IB examples/alternatives.py
+.venv/bin/python -IB examples/alternatives.py
 ```
 
 ## 6　持久图能否提高整单质量或降低全程成本？ / Test end-to-end value against equal-budget controls
+
+[参与 #6](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/6) · [分开核算整单用量与复核回放](audit.md)
 
 Find a public multi-stage project where decisions depend on older evidence. Count all work, including failures.
 

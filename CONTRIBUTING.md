@@ -2,6 +2,13 @@
 
 [开放问题](docs/questions.md) · [公开讨论](https://github.com/zhaoguopeng01/agent-dependency-graph/issues) · [复算说明](docs/reproduce.md) · [English brief](docs/english.md)
 
+## 反馈入口
+
+- 对已有问题提出补充，请直接回复[对应议题](https://github.com/zhaoguopeng01/agent-dependency-graph/issues)。想核对结果或指出勘误，可[提交勘误](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/new?template=correction.md)。新实验、反例和改进建议可[发起研究协作](https://github.com/zhaoguopeng01/agent-dependency-graph/issues/new?template=research.md)。
+- 建议给出提交版本、实验编号、题号或表格行、实际读数和预期读数。一处具体问题即可。若是实验比较，请说明分母、对照和失败处理。可先讨论再提 PR。
+- 反馈公开可见。请勿粘贴私密资料、登录信息、敏感日志或受限题面。发现疑似敏感信息时仅说明位置，不要重复其内容。
+- 处理勘误时先比对原记录，再区分公开转换错误、解释错误和方法缺陷。影响判断的修正列入[复核记录](docs/audit.md)，并保留原始实验与修订依据。提议和未复核的结果不计入已验证结论。
+
 ## 如何参与
 
 欢迎中文或英文的 Issue 和 PR。可以只做一个可复核的反例、指出一处错误归因、独立复算一张表，或参与算法设计、实验、数据集建设和写作。支持原假设、推翻原假设和复现失败都值得记录。

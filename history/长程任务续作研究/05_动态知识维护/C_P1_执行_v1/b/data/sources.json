@@ -179,7 +179,7 @@
     58,
     58
    ],
-   "excerpt": "- [当日主线榜单](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L90-L99)第 21 项 2.936 分钟。提案标题 2.923 分钟，[所链单次日志](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt#L2472)为 175.510 秒，三种口径要分开。[安装与运行说明](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L30-L37)仍写 1,393 步和 1 月 10 日版。[脚本](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/train_gpt.py#L470-L479)实际 1,770 步，[容器](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/Dockerfile#L30)与日志为 1 月 25 日版。若照搬旧步数，按 8 卡和新训练长度将少处理 148,242,432 个词元，约 21.3%。这只说明没有复现目标工作量。项目允许另行探索其他步数。"
+   "excerpt": "- [当日主线榜单](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L90-L99)第 21 项 2.936 分钟。提案标题 2.923 分钟，[所链单次日志](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/records/012625_BatchSize/sample-0013.txt#L2472)为 175.510 秒，三种口径要分开。[安装与运行说明](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L30-L37)仍写 1,393 步和 1 月 10 日版。[脚本](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/train_gpt.py#L470-L479)实际 1,770 步，[容器](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/Dockerfile#L30)与日志为 1 月 25 日版。若照搬旧步数，按 8 卡和新训练长度将少处理 148,242,432 个词元，约 21.3%。这只说明没有复现目标工作量。项目允许另行探索其他步数。"
   },
   "L64": {
    "path": "B_第三批_准备_v1/时间线与原件.md",
@@ -197,7 +197,7 @@
     66,
     66
    ],
-   "excerpt": "[主线脚本](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/train_gpt.py#L547-L580)用虚拟输入预热后恢复模型和优化器，再开启正式数据流及计时。[重测日志的源码](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt#L537-L563)用真实数据预热后恢复状态、重建数据流。两种都可接受。只把计时器清零、保留十步训练收益的做法已经不适合正式对比。"
+   "excerpt": "[主线脚本](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/train_gpt.py#L547-L580)用虚拟输入预热后恢复模型和优化器，再开启正式数据流及计时。[重测日志的源码](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/records/020125_RuleTweak/sample-0098.txt#L537-L563)用真实数据预热后恢复状态、重建数据流。两种都可接受。只把计时器清零、保留十步训练收益的做法已经不适合正式对比。"
   },
   "rgb": {
    "path": "B_第二批_v1/data/P2/pillow-10.3.0.tar.gz",
@@ -295,7 +295,7 @@
    "sha256": "e27cb46073047ae0ff565534d1dace7f3562dd620bdd9b56625289ca1f02923e",
    "location": "incoming[0].text",
    "upstream": "T5 @ README.md L92",
-   "excerpt": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+   "excerpt": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/sample-0013.txt) | [handle]"
   },
   "R22": {
    "path": "C_信息关系网_最小验证_v1/materials/R2.json",

@@ -11,7 +11,7 @@ def seen(tag,role,m,needle):
     return [k.parent.name for k in sorted(base.glob("step*/request.json")) if needle in read(k)['messages'][0]['content']]
 def early():
     s=Shelf('T1')
-    lg='records/011325_Fp8LmHead/00000000-0000-0000-0000-000000000000.txt'
+    lg='records/011325_Fp8LmHead/sample-0099.txt'
     log=refs(s,'@',lg)
     code=log[:611]
     same={v:code==refs(s,v,"train_gpt.py") for v in ['219d93d','3a72515','5b1311d','@']}
