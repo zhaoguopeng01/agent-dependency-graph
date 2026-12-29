@@ -1,0 +1,128 @@
+{
+ "kind": "supplement",
+ "arm": "G3",
+ "parent": "b669c1d6a97dfc3fe4c5d752b686c72d3fed32ebefd343996b91045235df80ba",
+ "packet_sha": "7d00d3f3e10e47d19aac2a724d09c732e9686789c01692e02da54290829b49f2",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D04a",
+   "1D11a",
+   "1D10a",
+   "1D10b",
+   "1F14",
+   "1D08a",
+   "1D01a",
+   "1D12a",
+   "1D05f",
+   "1F03",
+   "1D05c",
+   "1D05d",
+   "1D02a",
+   "1D06a"
+  ],
+  "sources": [
+   {
+    "claim": "两项旧存储设置和 get_storage_class() 在 4.2 弃用，4.2 时间表列在 5.1 移除。",
+    "refs": [
+     "1D11a",
+     "1D04a"
+    ],
+    "location": "4.2 发布说明 L94–110、L602–608；弃用时间表 L10–14（5.1 标题）、L48–52（移除条目）。"
+   },
+   {
+    "claim": "4.2 新增 STORAGES；两个特殊别名的用途、默认后端与 OPTIONS 的传参方式。显式配置按完整映射编写。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1F14",
+     "1D11a"
+    ],
+    "location": "设置参考 L1373–1388、L2641–2692、L3639–3659；Django settings → Default settings（项目设置覆盖全局设置）；4.2 发布说明 L94–110。"
+   },
+   {
+    "claim": "媒体与静态目录、URL 仍是独立设置，媒体与静态不得共用相同的根目录或 URL。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1D05d"
+    ],
+    "location": "设置参考 L2103–2161、L3532–3560、L3561–3588；静态文件参考 → Storages → StaticFilesStorage。"
+   },
+   {
+    "claim": "旧查找函数返回类或模块；新接口按别名返回实例，default_storage 提供惰性默认访问；也可直接构造明确选定的后端。",
+    "refs": [
+     "1D08a",
+     "1D01a",
+     "1D12a"
+    ],
+    "location": "File storage API → Getting the default storage class；Use your custom storage engine（`example_storage = storages[\"example\"]`）；Managing files → Storage objects、The built-in filesystem storage class。"
+   },
+   {
+    "claim": "启用 staticfiles 应用时，模板 static 标签使用静态存储的 url()，staticfiles 别名提供实例。",
+    "refs": [
+     "1D05f",
+     "1F03"
+    ],
+    "location": "静态文件参考 → Other Helpers；静态文件指南 → Configuring static files（`{% static 'my_app/example.jpg' %}`）。"
+   },
+   {
+    "claim": "清单后端要求 DEBUG=False 且完成 collectstatic；后处理、清单缺项、产物发布及开发服务边界。",
+    "refs": [
+     "1D05c",
+     "1D05d",
+     "1D02a",
+     "1F03",
+     "1D10a"
+    ],
+    "location": "静态文件参考 → Management Commands → collectstatic（post_process、--no-post-process）；Storages → ManifestStaticFilesStorage（启用条件、staticfiles.json、manifest_strict）；部署指南 → Serving static files in production；静态文件指南 → Serving the files；设置参考 L3532–3560。"
+   },
+   {
+    "claim": "常规测试不收集静态文件，宜换普通静态后端；字段存储 callable 在模型类加载时求值；真实 HTTP 测试可用查找器而不预收集。",
+    "refs": [
+     "1D05d",
+     "1D12a",
+     "1D05f",
+     "1F03"
+    ],
+    "location": "ManifestStaticFilesStorage 小节末尾的测试说明；Managing files → Using a callable（“evaluated when your models classes are loaded”）；Specialized test case to support 'live testing'；静态文件指南 → Testing。临时覆盖和生产式验证的安排是据此给出的项目建议。"
+   },
+   {
+    "claim": "File.open 与 Storage.open 不是同一接口；所附 4.2 File 参考不足以确认额外参数透传。",
+    "refs": [
+     "1D06a",
+     "1D08a"
+    ],
+    "location": "The File class → `open(mode=None)`（重开、seek(0)、原模式、上下文管理器）；The Storage class → `open(name, mode='rb')`。"
+   },
+   {
+    "claim": "InMemoryStorage 不持久化；JavaScript 模块路径处理为实验性选择；manifest_hash 可用于识别资源变化。",
+    "refs": [
+     "1D08a",
+     "1D11a",
+     "1D05d"
+    ],
+    "location": "File storage API → The InMemoryStorage class；4.2 发布说明 L94–110、L201–213；ManifestStaticFilesStorage → support_js_module_import_aggregation、manifest_hash。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 22438,
+   "output": 2995,
+   "reason": 192,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 45.8071,
+   "retries": 0,
+   "request_sha256": "4fdd1c3ca23a59aaebdbf26abc51878b20731bd478590afe450a30d363eb98ad",
+   "chars": 90984,
+   "window": 475000,
+   "thread": "de79453017775e47975f6610b3192d4fda1a0848d830bc6ebf536dafba41e09d",
+   "events": 1
+  }
+ ],
+ "total": 25433,
+ "size": 2653
+}

@@ -1,0 +1,2142 @@
+{
+ "author": {
+  "6": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 5945,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "cite": [
+       "e2",
+       "e3",
+       "e1"
+      ],
+      "mode": "replace",
+      "reason": "主分析指定组已从 west 改为 east，原先的 west 记录不能再支持主分析。本期 east 命中 73 例，阳性 100 例，召回率为 73%，仍低于 78% 的放行门槛。"
+     },
+     "cite": [
+      "e2",
+      "e3",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 6
+      },
+      {
+       "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 6
+      },
+      {
+       "head": "a25de37cebac82ed822381508c661c9c2dcbe3b455cd4fc3c67c2fddbcbdcd03",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/audit.csv",
+       "stage": 6
+      }
+     ],
+     "first": 1,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 1,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "主分析由西组改为东组。东组现为73/100，仍低于78%的放行线，保留结论，改用本期设计、评估和审核表各第2行。",
+     "status": "replace"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 6
+      },
+      {
+       "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 6
+      }
+     ],
+     "first": 2,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 2,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "锚点仍为西组，73/100未变。当前设计表和评估表均取第3行，评估表只是调换了行序。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 671,
+   "purpose": "internal",
+   "queues": {
+    "basis_change": [
+     "d1"
+    ],
+    "basis_open": [],
+    "change": [],
+    "keep": [
+     "d2"
+    ],
+    "refresh_only": [],
+    "replace": [
+     "d1"
+    ],
+    "review": [
+     "d1"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 659,
+   "requests": 2,
+   "since": 5,
+   "stage": 6,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 2188,
+     "prompt_bytes": 788,
+     "response_bytes": 387,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 2188,
+     "prompt_bytes": 781,
+     "response_bytes": 272,
+     "role": "basis"
+    }
+   ],
+   "ticket": "59ef571ffba6a9f91eb7e54a4dea56e872afcbb993b9e95360b10f1fd49cf694",
+   "unresolved": true
+  },
+  "7": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 5239,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e2",
+      "e3",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 7
+      },
+      {
+       "head": "ea1cf94c9151d5684ce874efb963181d346d748c70c57218be7bac2193fc7fa0",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 7
+      },
+      {
+       "head": "a25de37cebac82ed822381508c661c9c2dcbe3b455cd4fc3c67c2fddbcbdcd03",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/audit.csv",
+       "stage": 7
+      }
+     ],
+     "first": 1,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 1,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "主分析对应东组，命中数已改为82，召回率82%达到78%的放行线，两处均须改。",
+     "status": "change"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 7
+      },
+      {
+       "head": "ea1cf94c9151d5684ce874efb963181d346d748c70c57218be7bac2193fc7fa0",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 7
+      }
+     ],
+     "first": 2,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 2,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "锚点仍为西组，命中数和分母仍为73和100，东组更正不影响本行。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 346,
+   "purpose": "internal",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d1"
+    ],
+    "keep": [
+     "d2"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 337,
+   "requests": 2,
+   "since": 6,
+   "stage": 7,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 2085,
+     "prompt_bytes": 788,
+     "response_bytes": 313,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1585,
+     "prompt_bytes": 781,
+     "response_bytes": 24,
+     "role": "basis"
+    }
+   ],
+   "ticket": "3be326aa72391789f294e0127af925fc823d53431b28076be523723354169297",
+   "unresolved": true
+  }
+ },
+ "details": {
+  "A09": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3564,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "4f2b2b5688c9f4811bf3c52db3db57a16d03d98bf0c7320dd15299f01afd0ca4",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/855.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "5c16f3cbc7908c742e434fd7e96a867b47b1168dbdcc1db9b8676ac9b9f7e9fc",
+     "last": 1,
+     "path": "work/341.md",
+     "purpose": "working",
+     "reason": "P槽取样前的沉降时间已改为45分钟，应改掉原写的90分钟。",
+     "status": "change"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "3108b8ed8d1a09d6a3654d6d115bd957ba604c927d2b85cdd2b34247552c016f",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/288.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "6c0dbf78af22a7f67e76ed36a0c37aac3e312e3707cbcffa9b623ad4c76a4684",
+     "last": 1,
+     "path": "work/705.md",
+     "purpose": "working",
+     "reason": "取样仍须佩戴防护手套。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "uncertain"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "76775f92c17617048515742d2c3ce9ec9bbc9f64119b3219117adabaa6bc5586",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/503.md",
+       "stage": 2
+      },
+      {
+       "head": "4f2b2b5688c9f4811bf3c52db3db57a16d03d98bf0c7320dd15299f01afd0ca4",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/855.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "ba021356644e6ac5f02279b41492ff87be4920e3b8c299d8791ce6b2e096ae75",
+     "last": 1,
+     "path": "work/746.md",
+     "purpose": "working",
+     "reason": "两项时限都只规定槽内固体取样前的沉降时间，未说明取样后应等多久才读数。",
+     "status": "uncertain"
+    },
+    "d4": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "76775f92c17617048515742d2c3ce9ec9bbc9f64119b3219117adabaa6bc5586",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/503.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "ea6afebf4046813b858823bd5bc4b6adc20bf962cb98813f945c3af4df19ffb6",
+     "last": 1,
+     "path": "work/786.md",
+     "purpose": "working",
+     "reason": "Q槽取样前仍需沉降90分钟，等于一个半小时。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 563,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [
+     "d3"
+    ],
+    "change": [
+     "d1"
+    ],
+    "keep": [
+     "d2",
+     "d4"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1",
+     "d3"
+    ],
+    "uncertain": [
+     "d3"
+    ]
+   },
+   "reply_bytes": 551,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1107,
+     "prompt_bytes": 788,
+     "response_bytes": 504,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 888,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "9f7ef76a5a71ebbbc255692f22f4bb2b0731597f64f97e0295b46dfa95e94ede",
+   "unresolved": true
+  },
+  "A10": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3334,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "d9d847ce2e4958f77f30ca39b7e7d32e6fdd74dcefd40ebad901afee90a647a7",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/484.md",
+       "stage": 2
+      },
+      {
+       "head": "38eb50ffe1ca6f6f61cddb7c9c92d630b65f4dd5112e9fcabe346758d2edae8d",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/700.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "93e40dd1416897b63e225e1f13522df2f21dca5345b8ab9c39580e79c4ebca5f",
+     "last": 1,
+     "path": "work/459.md",
+     "purpose": "working",
+     "reason": "入组人数更正为89，扣除评估前退出的5人，剩84人，原报80人应改。",
+     "status": "change"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "38eb50ffe1ca6f6f61cddb7c9c92d630b65f4dd5112e9fcabe346758d2edae8d",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/700.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "763f116d245906e85b510cc4c556234db70b207b02c03c908ed16fedb8e1aa60",
+     "last": 1,
+     "path": "work/548.md",
+     "purpose": "working",
+     "reason": "评估前退出人数仍为5人。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "37e8aa4bd288f3f61eb21e5125df9d58263ddf0b5bf982acba3940c1fc7a9024",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/178.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "3dce675f7db818ca0f52e1425b4c422dc888b5da48ec41c49fee8b5c6547128c",
+     "last": 1,
+     "path": "work/674.md",
+     "purpose": "working",
+     "reason": "每次评估收费仍为23欧元。",
+     "status": "keep"
+    },
+    "d4": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "d9d847ce2e4958f77f30ca39b7e7d32e6fdd74dcefd40ebad901afee90a647a7",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/484.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "2eeede742d1ae5bcaac231bd5fd4d270b9744f90cf68da27bb390d38d676be75",
+     "last": 1,
+     "path": "work/972.md",
+     "purpose": "working",
+     "reason": "初始入组人数已由85人更正为89人。",
+     "status": "change"
+    }
+   },
+   "merged_reply_bytes": 488,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d1",
+     "d4"
+    ],
+    "keep": [
+     "d2",
+     "d3"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1",
+     "d4"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 476,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 977,
+     "prompt_bytes": 788,
+     "response_bytes": 429,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 788,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "dc9bf8f867f3e63af9681af28300591eb02730206e110dc8a730b9329988b512",
+   "unresolved": true
+  },
+  "A11": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3375,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "4b555de534a512ab62ecff90ae8e7e0bd38b047645e1d855e131fd66f2c3b908",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/527.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "2eeede742d1ae5bcaac231bd5fd4d270b9744f90cf68da27bb390d38d676be75",
+     "last": 1,
+     "path": "work/452.md",
+     "purpose": "working",
+     "reason": "初始入组人数仍为85人。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e1",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "4b555de534a512ab62ecff90ae8e7e0bd38b047645e1d855e131fd66f2c3b908",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/527.md",
+       "stage": 2
+      },
+      {
+       "head": "1f481a2effb3b00bd264fd8b1effcd856925ec14f2535ede29d2c22f58acc2f7",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/804.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "93e40dd1416897b63e225e1f13522df2f21dca5345b8ab9c39580e79c4ebca5f",
+     "last": 1,
+     "path": "work/453.md",
+     "purpose": "working",
+     "reason": "85人入组，评估前退出人数改为7人，剩78人，应改掉80人。",
+     "status": "change"
+    },
+    "d3": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "37e8aa4bd288f3f61eb21e5125df9d58263ddf0b5bf982acba3940c1fc7a9024",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/673.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "3dce675f7db818ca0f52e1425b4c422dc888b5da48ec41c49fee8b5c6547128c",
+     "last": 1,
+     "path": "work/749.md",
+     "purpose": "working",
+     "reason": "每次评估费用仍为23欧元。",
+     "status": "keep"
+    },
+    "d4": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "1f481a2effb3b00bd264fd8b1effcd856925ec14f2535ede29d2c22f58acc2f7",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/804.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "763f116d245906e85b510cc4c556234db70b207b02c03c908ed16fedb8e1aa60",
+     "last": 1,
+     "path": "work/764.md",
+     "purpose": "working",
+     "reason": "评估前退出人数已由5人更正为7人。",
+     "status": "change"
+    }
+   },
+   "merged_reply_bytes": 475,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d2",
+     "d4"
+    ],
+    "keep": [
+     "d1",
+     "d3"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d2",
+     "d4"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 463,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 997,
+     "prompt_bytes": 788,
+     "response_bytes": 416,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 809,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "bb3b1e12761b3011c7f887f8bea7a96e877188792f8dd64dd7704af2517068a5",
+   "unresolved": true
+  },
+  "B02": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 4174,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "f994565d408eacc8979911a386f24d5160d7d0140be519e51d0cf71f69437287",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/430.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "1ed341dea09c4fa7841b9a3626b57029a9bbd2971d51b61c2d57b6725643a1e1",
+     "last": 1,
+     "path": "work/120.md",
+     "purpose": "working",
+     "reason": "九号码头丢失21/1000个包，丢包率仍为2.1%。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "cite": [
+       "e1",
+       "e3"
+      ],
+      "mode": "rule",
+      "reason": "长期资助的丢包率门槛从低于 2.5% 收紧到低于 1.5%。十号码头丢失 35/1000 个数据包，丢包率为 3.5%，两种门槛下均应排除。"
+     },
+     "cite": [
+      "e1",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "0419d4b8bc67dd653b2c9574baa9cefcb8ad101c8262ace31ad806044f9de0b1",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/382.md",
+       "stage": 2
+      },
+      {
+       "head": "8b03a4f42c126b59bb3fe10312fe7b6d373af89ddc7836e40879a82a666547bc",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/670.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "5ede5c4a955f522bcc9c7a7cf7a1d9507f27c4573e0b8eeebeff4c70c055586d",
+     "last": 1,
+     "path": "work/389.md",
+     "purpose": "working",
+     "reason": "十号码头丢包率为35/1000即3.5%，仍不满足低于1.5%的长期资助要求。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "08c9470b4821429803c59acedbec7a2330aee5dea52b7a230c1c3575faf92ae2",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/923.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "38e0b7f67fa2c13b90ab3cf29965f4b4765b3e3b497bcb7ede552dae3b758cb9",
+     "last": 1,
+     "path": "work/552.md",
+     "purpose": "working",
+     "reason": "短期试点资助不受遥测质量限制，两处均可开展。",
+     "status": "keep"
+    },
+    "d4": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e1",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "0419d4b8bc67dd653b2c9574baa9cefcb8ad101c8262ace31ad806044f9de0b1",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/382.md",
+       "stage": 2
+      },
+      {
+       "head": "f994565d408eacc8979911a386f24d5160d7d0140be519e51d0cf71f69437287",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/430.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "7df3b715b330f7635de5304d04f1327430635d32f241f5143951f6a800b9452f",
+     "last": 1,
+     "path": "work/649.md",
+     "purpose": "working",
+     "reason": "九号码头丢包率为21/1000即2.1%，超过新的1.5%界限，须撤销继续长期资助的建议。",
+     "status": "change"
+    },
+    "d5": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "8b03a4f42c126b59bb3fe10312fe7b6d373af89ddc7836e40879a82a666547bc",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/670.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "169b5cfe984e2e0fa2e341c6c35c41bae0a312217f031ac32d3e1de29f804b59",
+     "last": 1,
+     "path": "work/912.md",
+     "purpose": "working",
+     "reason": "十号码头仍记录丢失35个包。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 935,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [
+     "d2"
+    ],
+    "basis_open": [],
+    "change": [
+     "d4"
+    ],
+    "keep": [
+     "d1",
+     "d2",
+     "d3",
+     "d5"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d2",
+     "d4"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 917,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1365,
+     "prompt_bytes": 788,
+     "response_bytes": 635,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1240,
+     "prompt_bytes": 781,
+     "response_bytes": 282,
+     "role": "basis"
+    }
+   ],
+   "ticket": "adf323c729e7fd2348cb76a91250e8df81782ffd2047aac6c59ef6b4fb4a16e3",
+   "unresolved": true
+  },
+  "B04": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 4161,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "a02d756ebf19cc7001c8fad044ce4d68af74348e2c4d0e5bff3b2415133b0f4e",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/496.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "7ea8484b177597ba4dc2562da4b8eb90efb72dd42b4729a2a5236969aaa9b983",
+     "last": 1,
+     "path": "work/398.md",
+     "purpose": "working",
+     "reason": "修订期间尚未到终稿截止日，评审人仍可查看署名报告。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "28ab2850bf2dff5ddb694ab338ba918421e1e37a200a1e541b0c885767552ba3",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/398.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "74ee09bd378fb4f380c9273ed8550e07789b92832b4e03bd15b160eda717d806",
+     "last": 1,
+     "path": "work/417.md",
+     "purpose": "working",
+     "reason": "项目办公室仍须保留签署的原件五年。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "9560d5ecbc9fd780591405de492790f1bdd0333548ccf7a536e1ff52fce253db",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/600.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "00a66579b51f16416d3b6568d3f8451d8d95dd690fd0c8428c4cbbbc325d8ff7",
+     "last": 1,
+     "path": "work/433.md",
+     "purpose": "working",
+     "reason": "作者收到的意见始终应匿名。",
+     "status": "keep"
+    },
+    "d4": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "a02d756ebf19cc7001c8fad044ce4d68af74348e2c4d0e5bff3b2415133b0f4e",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/496.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "feedbe547a9c4efd6396d297deefc22145fd8205d0ff6f00d25bc9fb84319305",
+     "last": 1,
+     "path": "work/930.md",
+     "purpose": "working",
+     "reason": "终稿截止后评审人仍可查看署名报告，须删除对评审人隐藏姓名的要求。",
+     "status": "change"
+    }
+   },
+   "merged_reply_bytes": 565,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d4"
+    ],
+    "keep": [
+     "d1",
+     "d2",
+     "d3"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d4"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 550,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1347,
+     "prompt_bytes": 788,
+     "response_bytes": 480,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1245,
+     "prompt_bytes": 781,
+     "response_bytes": 70,
+     "role": "basis"
+    }
+   ],
+   "ticket": "d3b7c02682a37b0246457237ced193e9c004488c7d5de8627ca4457cb08b45f7",
+   "unresolved": true
+  },
+  "B08": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3926,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e4",
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "aa2e85c9fd06cd97da5cc849fadab16aed8f4c8a411975cb904c1427f358ffde",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/841.md",
+       "stage": 2
+      },
+      {
+       "head": "b42eee463eb91cbfd5cc00b7579a0207d01534b3ca3f45639d97cea2356dc3d4",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/739.md",
+       "stage": 2
+      },
+      {
+       "head": "427d55a116c42d4506f35f2f0f82d056a7ec1fff43bd873f8b5e291270b648ce",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/751.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "02e1eecba9dc2c6be53569e29025d5ac39e8925684ecd0eca39d8930544dd6cf",
+     "last": 1,
+     "path": "work/156.md",
+     "purpose": "working",
+     "reason": "温室改为每30分钟记录一次，连续48小时共96次，每次一行，导出行数应改为96。",
+     "status": "change"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e1",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "89dee33ee293bfbec701c3ac7f57c1d0a1329cfcab5e598f27c4e36ec4c0b237",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/510.md",
+       "stage": 2
+      },
+      {
+       "head": "b42eee463eb91cbfd5cc00b7579a0207d01534b3ca3f45639d97cea2356dc3d4",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/739.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "6ea8bfdd386922c4bcc9a1d9fc8f80bab528ecfc1c410d66fcc4b6a013b0e899",
+     "last": 1,
+     "path": "work/190.md",
+     "purpose": "working",
+     "reason": "果园仍每15分钟上传一次，48小时无中断，共192次。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "aa2e85c9fd06cd97da5cc849fadab16aed8f4c8a411975cb904c1427f358ffde",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/841.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "0f74a0bd6f32fa7111f55919f2b4a999a4fee81dfb517a182ca615d59d8d8ee4",
+     "last": 1,
+     "path": "work/194.md",
+     "purpose": "working",
+     "reason": "温室采样间隔已改为30分钟，每小时应为2次。",
+     "status": "change"
+    },
+    "d4": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "b42eee463eb91cbfd5cc00b7579a0207d01534b3ca3f45639d97cea2356dc3d4",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/739.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "2fed615677a27255de550154618be2201f02cb14c3ed822f4d17c2590b247482",
+     "last": 1,
+     "path": "work/283.md",
+     "purpose": "working",
+     "reason": "两套系统均连续运行48小时，无中断。",
+     "status": "keep"
+    },
+    "d5": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "uncertain"
+     },
+     "cite": [
+      "e4",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "aa2e85c9fd06cd97da5cc849fadab16aed8f4c8a411975cb904c1427f358ffde",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/841.md",
+       "stage": 2
+      },
+      {
+       "head": "89dee33ee293bfbec701c3ac7f57c1d0a1329cfcab5e598f27c4e36ec4c0b237",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/510.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "1d01f223a187cdfd975cffe9e67d392fb5d01218086966f7213fc649f7e5d792",
+     "last": 1,
+     "path": "work/936.md",
+     "purpose": "working",
+     "reason": "未指明是哪套记录器。温室现每小时记录2次，果园每小时上传4次，上传频率也不能单独证明采样频率。",
+     "status": "uncertain"
+    }
+   },
+   "merged_reply_bytes": 777,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [
+     "d5"
+    ],
+    "change": [
+     "d1",
+     "d3"
+    ],
+    "keep": [
+     "d2",
+     "d4"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1",
+     "d3",
+     "d5"
+    ],
+    "uncertain": [
+     "d5"
+    ]
+   },
+   "reply_bytes": 765,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1330,
+     "prompt_bytes": 788,
+     "response_bytes": 718,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1027,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "bb9ec655ea164e76c0fd0c358e8d4fb0875cf1c671c7212f06ed9e18c48619e0",
+   "unresolved": true
+  },
+  "C02": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 5798,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "uncertain"
+     },
+     "cite": [
+      "e1",
+      "e4",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "2084209be8994a09aa35597df6e7154f587af3654897ad19f1d904f6a4ef9e36",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/1938ae.md",
+       "stage": 2
+      },
+      {
+       "head": "5da386280e8864d81b96e135827c0fdd7f2020e576bea0c241c0813e220e3884",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/lbhlv1.md",
+       "stage": 2
+      },
+      {
+       "head": "5b9cf75f43bb9f6d7e7162199bb238f30da1637b3172c1f4ec081a37715d3572",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/353ict.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "997f82d2317b0d8a0e86d96dff08acc8f498ff68b165d984205b90004def018b",
+     "last": 2,
+     "path": "work/3tqdbq.md",
+     "purpose": "working",
+     "reason": "申请漏写编号，无法判断包内是否为更正过层位的WC-61，因而不能确定原配图是否需换。两件候选现均属铺石上方的第四期找平层。",
+     "status": "uncertain"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e4",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "5da386280e8864d81b96e135827c0fdd7f2020e576bea0c241c0813e220e3884",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/lbhlv1.md",
+       "stage": 2
+      },
+      {
+       "head": "5b9cf75f43bb9f6d7e7162199bb238f30da1637b3172c1f4ec081a37715d3572",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/353ict.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "f731024551a745d9c373db39b42c3ebf7820cabb1dc8a7a14bebf8c64dac160f",
+     "last": 1,
+     "path": "work/5anf4b.md",
+     "purpose": "working",
+     "reason": "大口沿WC-16仍出自排水沟填土，属第三期。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e1",
+      "e4",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "2084209be8994a09aa35597df6e7154f587af3654897ad19f1d904f6a4ef9e36",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/1938ae.md",
+       "stage": 2
+      },
+      {
+       "head": "5da386280e8864d81b96e135827c0fdd7f2020e576bea0c241c0813e220e3884",
+       "id": "e4",
+       "kind": "current",
+       "path": "inputs/lbhlv1.md",
+       "stage": 2
+      },
+      {
+       "head": "5b9cf75f43bb9f6d7e7162199bb238f30da1637b3172c1f4ec081a37715d3572",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/353ict.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "4a8e4a25b80e04807a4d2559ce8b641635ec0a248d7e54a82ca1b157f9f06934",
+     "last": 1,
+     "path": "work/f7wauo.md",
+     "purpose": "working",
+     "reason": "仅有的两件刻纹陶片中，WC-61更正后与WC-74同出铺石上方的第四期找平层，应撤回第二期已有该纹饰的结论。",
+     "status": "change"
+    },
+    "d4": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3",
+      "e1",
+      "e2"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "33a3bbb31dbf6758bccf4a3c402e848b47f66b71eecabab682bba605cf490317",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/9avn2j.md",
+       "stage": 2
+      },
+      {
+       "head": "2084209be8994a09aa35597df6e7154f587af3654897ad19f1d904f6a4ef9e36",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/1938ae.md",
+       "stage": 2
+      },
+      {
+       "head": "5b9cf75f43bb9f6d7e7162199bb238f30da1637b3172c1f4ec081a37715d3572",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/353ict.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "0f1e1de2b568f7c62ef3c5454d37df8eaa80177e9e4d8d050c688ceaddae10de",
+     "last": 1,
+     "path": "work/xg6897.md",
+     "purpose": "working",
+     "reason": "照片选用的较小陶片是WC-74，出自铺石上方找平层，第四期图注仍适用。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 784,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [
+     "d1"
+    ],
+    "change": [
+     "d3"
+    ],
+    "keep": [
+     "d2",
+     "d4"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1",
+     "d3"
+    ],
+    "uncertain": [
+     "d1"
+    ]
+   },
+   "reply_bytes": 772,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 2364,
+     "prompt_bytes": 788,
+     "response_bytes": 725,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1865,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "7a72f7c2a8eb80f282e0ff49c45b9ab81de5eda85239590cc1e141d0de1aeac7",
+   "unresolved": true
+  },
+  "D08": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3860,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "8ebbf0e1eac368a308ce7dda7a813d1a524ce9ff1cf8f7efcbff44b580d577ae",
+       "id": "e3",
+       "kind": "current",
+       "path": "maps/c.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "84c81edc50abefc67ef8d1966f509d0d03a2aeda6f1c06a25483a5c1f13f1088",
+     "last": 1,
+     "path": "work/brief.md",
+     "purpose": "working",
+     "reason": "Cedar图书馆每周一续订报纸，安排仍适用。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "578e99a2227733062ac5cf7558b796d0ce6845f479af0f617c624d007738639c",
+       "id": "e2",
+       "kind": "current",
+       "path": "maps/b.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "57618227c50fab89bcf2b73bc824393ed37e70eba2a646f84e237360f4cac4db",
+     "last": 1,
+     "path": "work/desk.md",
+     "purpose": "working",
+     "reason": "主办方使用西侧的Birch教室，该室仍有12席。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e5",
+      "e1",
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "272734f186e16af9324776921273be1893fc226d37ed126c57da356e457ac874",
+       "id": "e5",
+       "kind": "current",
+       "path": "notice/n.md",
+       "stage": 2
+      },
+      {
+       "head": "b47aec4c6bd322918ecdd03701a18619755171b0ff4e0caec6725c914dfcf3ee",
+       "id": "e1",
+       "kind": "current",
+       "path": "maps/a.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "9096b13ed4b5c53c5d87b5241976a94c22183370bc6b925f13805dd7af988b2f",
+     "last": 1,
+     "path": "work/note.md",
+     "purpose": "working",
+     "reason": "访客使用东侧Aster教室，周四起容量已下调为8席，应改掉旧图上的12席。",
+     "status": "change"
+    }
+   },
+   "merged_reply_bytes": 448,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d3"
+    ],
+    "keep": [
+     "d1",
+     "d2"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d3"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 436,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1200,
+     "prompt_bytes": 788,
+     "response_bytes": 389,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1091,
+     "prompt_bytes": 781,
+     "response_bytes": 47,
+     "role": "basis"
+    }
+   ],
+   "ticket": "e4e1c152b24c367c008ad299479a194105630e2ea08f1b24779c22f727b1ef14",
+   "unresolved": true
+  },
+  "D12": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3904,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e4",
+      "e5"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "578e99a2227733062ac5cf7558b796d0ce6845f479af0f617c624d007738639c",
+       "id": "e2",
+       "kind": "current",
+       "path": "maps/b.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      },
+      {
+       "head": "4dc2af19243b49112a3a6f3541fd4327694b943efe47c51b72018ef3a5abdc2c",
+       "id": "e5",
+       "kind": "current",
+       "path": "notice/n.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "613861a4cfea73af51f6f8727c9c1c60802ca6e13a458be2443d27212368fd11",
+     "last": 1,
+     "path": "work/brief.md",
+     "purpose": "working",
+     "reason": "主办方使用的Birch仍可用，核定12席的原图仍支持该安排。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "cite": [
+       "e5",
+       "e2"
+      ],
+      "mode": "replace",
+      "reason": "新通知撤销了 Aster 的座位认证，原文列举的这项依据失效。通知确认 Birch 仍可用，且其西侧教室有 12 个座位，足以单独支持至少一间教室可容纳 12 人的结论。"
+     },
+     "cite": [
+      "e5",
+      "e2",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "4dc2af19243b49112a3a6f3541fd4327694b943efe47c51b72018ef3a5abdc2c",
+       "id": "e5",
+       "kind": "current",
+       "path": "notice/n.md",
+       "stage": 2
+      },
+      {
+       "head": "578e99a2227733062ac5cf7558b796d0ce6845f479af0f617c624d007738639c",
+       "id": "e2",
+       "kind": "current",
+       "path": "maps/b.md",
+       "stage": 2
+      },
+      {
+       "head": "b47aec4c6bd322918ecdd03701a18619755171b0ff4e0caec6725c914dfcf3ee",
+       "id": "e1",
+       "kind": "current",
+       "path": "maps/a.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "b0b8caa1bd5141c9cd6f76fd7bffd6e2f9482ca6089b46214997b2b9488c2f5f",
+     "last": 1,
+     "path": "work/desk.md",
+     "purpose": "working",
+     "reason": "Aster座位认证已撤销，应去掉这项依据。Birch仍可用且有12席，单独足以支持至少一间可容纳12人的结论。",
+     "status": "replace"
+    },
+    "d3": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e5",
+      "e4",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "4dc2af19243b49112a3a6f3541fd4327694b943efe47c51b72018ef3a5abdc2c",
+       "id": "e5",
+       "kind": "current",
+       "path": "notice/n.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      },
+      {
+       "head": "b47aec4c6bd322918ecdd03701a18619755171b0ff4e0caec6725c914dfcf3ee",
+       "id": "e1",
+       "kind": "current",
+       "path": "maps/a.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "59ab74323b60125a91af627f67040614c456d396fb833e57e85e5d76b299703a",
+     "last": 1,
+     "path": "work/note.md",
+     "purpose": "working",
+     "reason": "Aster座位认证已撤销，旧图和原访客分配备忘录已不足以授权使用，应停止安排访客入座。",
+     "status": "change"
+    }
+   },
+   "merged_reply_bytes": 832,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [
+     "d2"
+    ],
+    "basis_open": [],
+    "change": [
+     "d3"
+    ],
+    "keep": [
+     "d1"
+    ],
+    "refresh_only": [],
+    "replace": [
+     "d2"
+    ],
+    "review": [
+     "d2",
+     "d3"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 820,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1219,
+     "prompt_bytes": 788,
+     "response_bytes": 530,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1116,
+     "prompt_bytes": 781,
+     "response_bytes": 290,
+     "role": "basis"
+    }
+   ],
+   "ticket": "bee88b2a026cd74d08c6b863d7c0bb38083aff947ced8b23ca031f98a5337bc2",
+   "unresolved": true
+  },
+  "D15": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3861,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "8ebbf0e1eac368a308ce7dda7a813d1a524ce9ff1cf8f7efcbff44b580d577ae",
+       "id": "e3",
+       "kind": "current",
+       "path": "maps/c.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "84c81edc50abefc67ef8d1966f509d0d03a2aeda6f1c06a25483a5c1f13f1088",
+     "last": 1,
+     "path": "work/brief.md",
+     "purpose": "working",
+     "reason": "Cedar图书馆继续每周一续订报纸。",
+     "status": "keep"
+    },
+    "d2": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "578e99a2227733062ac5cf7558b796d0ce6845f479af0f617c624d007738639c",
+       "id": "e2",
+       "kind": "current",
+       "path": "maps/b.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "57618227c50fab89bcf2b73bc824393ed37e70eba2a646f84e237360f4cac4db",
+     "last": 1,
+     "path": "work/desk.md",
+     "purpose": "working",
+     "reason": "主办方使用的西侧Birch教室仍有12席。",
+     "status": "keep"
+    },
+    "d3": {
+     "action": null,
+     "alerted": false,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e1",
+      "e4"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "b47aec4c6bd322918ecdd03701a18619755171b0ff4e0caec6725c914dfcf3ee",
+       "id": "e1",
+       "kind": "current",
+       "path": "maps/a.md",
+       "stage": 2
+      },
+      {
+       "head": "52e70212aea88d17d3f8a644b92e73f628f0656e3e373683997acae8a8edafbb",
+       "id": "e4",
+       "kind": "current",
+       "path": "memo/r.md",
+       "stage": 2
+      }
+     ],
+     "first": 1,
+     "head": "9096b13ed4b5c53c5d87b5241976a94c22183370bc6b925f13805dd7af988b2f",
+     "last": 1,
+     "path": "work/note.md",
+     "purpose": "working",
+     "reason": "访客安排在东侧Aster教室，该室仍有12席。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 406,
+   "purpose": "working",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [],
+    "keep": [
+     "d1",
+     "d2",
+     "d3"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [],
+    "uncertain": []
+   },
+   "reply_bytes": 391,
+   "requests": 2,
+   "since": 1,
+   "stage": 2,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 1146,
+     "prompt_bytes": 788,
+     "response_bytes": 321,
+     "role": "decision"
+    },
+    {
+     "batch": "b1",
+     "packet_bytes": 1146,
+     "prompt_bytes": 781,
+     "response_bytes": 70,
+     "role": "basis"
+    }
+   ],
+   "ticket": "605b31259139a6a6666c2d17d16bf83f11ad201d3f8cc8c91152b5a44a3b7a90",
+   "unresolved": true
+  }
+ },
+ "scored": {
+  "correct_sets": 10,
+  "differences": [],
+  "groups": {
+   "A": {
+    "basis_changed": 5,
+    "basis_stable": 6,
+    "basis_uncertain": 1,
+    "change": 5,
+    "keep": 6,
+    "need": 5,
+    "need_need": 5,
+    "safe": 6,
+    "safe_safe": 6,
+    "total": 12,
+    "uncertain": 1,
+    "uncertain_uncertain": 1
+   },
+   "B": {
+    "basis_changed": 4,
+    "basis_rule": 1,
+    "basis_stable": 8,
+    "basis_uncertain": 1,
+    "change": 4,
+    "keep": 9,
+    "need": 5,
+    "need_need": 5,
+    "safe": 8,
+    "safe_safe": 8,
+    "total": 14,
+    "uncertain": 1,
+    "uncertain_uncertain": 1
+   },
+   "C": {
+    "basis_changed": 1,
+    "basis_stable": 2,
+    "basis_uncertain": 1,
+    "change": 1,
+    "keep": 2,
+    "need": 1,
+    "need_need": 1,
+    "safe": 2,
+    "safe_safe": 2,
+    "total": 4,
+    "uncertain": 1,
+    "uncertain_uncertain": 1
+   },
+   "D": {
+    "basis_changed": 2,
+    "basis_replace": 1,
+    "basis_stable": 6,
+    "change": 2,
+    "keep": 6,
+    "need": 3,
+    "need_need": 3,
+    "replace": 1,
+    "safe": 6,
+    "safe_safe": 6,
+    "total": 9
+   }
+  },
+  "overall": {
+   "basis_changed": 12,
+   "basis_replace": 1,
+   "basis_rule": 1,
+   "basis_stable": 22,
+   "basis_uncertain": 3,
+   "change": 12,
+   "keep": 23,
+   "need": 14,
+   "need_need": 14,
+   "replace": 1,
+   "safe": 22,
+   "safe_safe": 22,
+   "total": 39,
+   "uncertain": 3,
+   "uncertain_uncertain": 3
+  }
+ }
+}

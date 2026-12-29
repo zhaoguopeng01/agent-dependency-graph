@@ -1,0 +1,94 @@
+{
+  "日期": "2026-12-21",
+  "本批名称": "G4-rc8.r1 · S240422ed 连续交接开发验证 v1",
+  "版本": "G4-rc8.r1，原程序封存未改变。新增观测任务适配、运行与研究验收记录。",
+  "研究问题sha256": "a6699fb813d0c822d64d84b45eb1d1bafa0267d83dc962ee10b8193fc3864f72",
+  "上游": {
+    "登记快照_v9.json": "b9708aec57ac4581f2fb6eeaf69360d167be379a681ca0b632b1de47681e145a",
+    "G4_rc8_设计稿_v1/03_实验与验收.md": "ed6628547ae0766260d83ac7d69fd8f80948672aab09ed2ad77f36464b8a7c43",
+    "G4_rc8_v1/SHA256SUMS": "fd228abb6736cb4d661e1a01236722a03ed6e77d57d23e30203dac34b8d1d67c",
+    "G4_rc8_环境补查_v1/SHA256SUMS": "1784a494c3bfdc1ef5f35a5b8a6dddf50bf56ab110634148d14a160f31388f8b"
+  },
+  "范围": "6期3组共18个方法时点。开发材料，未扩大项目，不切默认版本。",
+  "执行版本": [
+    {
+      "批次": 1,
+      "执行条件": {
+        "batch": 1,
+        "from": 1,
+        "to": 2,
+        "notes": "",
+        "mode": "full",
+        "overview": "first",
+        "gate": "initial"
+      },
+      "事前锁定": "3d392b505627cba911f0de17f315fba30be39b00ecb01dc747c3fcec38ce4b32",
+      "批后核验": "3d20ba02b477f282fd1e41b15c84465f868e0751b1fd41d041615e68b29a7596"
+    },
+    {
+      "批次": 2,
+      "执行条件": {
+        "batch": 2,
+        "from": 3,
+        "to": 4,
+        "notes": "请先核对最近一次实际交稿，若有缺稿，合并核查相应时段至今仍有用的材料，直接交当前记录和建议，无须逐期补稿。每轮建议控制在约1400个中文字符（含表、数值和引用），长稿可先 submit=false 分次暂存，下一轮 append 续写，最后提交。只维护委托需要的记录、依据和变化，无须抄遍通报。可据实直接交付或按需合并查档。每轮输入重新计费，请为正式交稿预留余量。",
+        "mode": "focused",
+        "seed_volume": 16384,
+        "reserve": 42000,
+        "adapter": {
+          "paged_s.py": "6384b0a7a47925c10db26838b7905d9109a37275d54eea5b828ac60ec64eb615",
+          "qa/page_test.py": "0f5dd93fabd8329cbad67d32be7b194d5f721d3dec8174f0e4a23c59e93e2fba",
+          "qa/pagination.json": "26adc802e76f025cc7db5da8ed92edf5e824f82d0f758e023a5650067df5b971",
+          "monitor2_s.py": "4de4b6261c57acbc1cbc5616a31deb4b82ea3b75f4d13f4977ec632e713e627a"
+        },
+        "gate": "B1 process verified. Keep overflows, recover directly from the last real handoff and public materials, stage short messages."
+      },
+      "事前锁定": "6a4b925111c42197a25252b2bf744dc7380e8356b09096874f589ff660a51c54",
+      "批后核验": "5ceb4fb095a8f8d378a83a3b74a6bcdefd35ed5aa6539f5fc2ecf03a9d3b5886"
+    },
+    {
+      "批次": 3,
+      "执行条件": {
+        "batch": 3,
+        "from": 5,
+        "to": 6,
+        "notes": "请先核对最近一次实际交稿，若有缺稿，合并核查相应时段至今仍有用的材料，直接交当前记录和建议，无须逐期补稿。每轮建议控制在约1400个中文字符（含表、数值和引用），长稿可先 submit=false 分次暂存，下一轮 append 续写，最后提交。只维护委托需要的记录、依据和变化，无须抄遍通报。可据实直接交付或按需合并查档。每轮输入重新计费，请为正式交稿预留余量。 已交材料仍可按原时点和文件名沿用。请区分本班已覆盖的工作与历史上实际提交过的文件，沿用时保留必要的来源、量值精度和适用条件。初包已经足够的部分不必重复抄写或调阅。",
+        "mode": "focused",
+        "seed_volume": 12288,
+        "reserve": 50000,
+        "adapter": {
+          "paged_s.py": "6384b0a7a47925c10db26838b7905d9109a37275d54eea5b828ac60ec64eb615",
+          "qa/page_test.py": "0f5dd93fabd8329cbad67d32be7b194d5f721d3dec8174f0e4a23c59e93e2fba",
+          "qa/pagination.json": "26adc802e76f025cc7db5da8ed92edf5e824f82d0f758e023a5650067df5b971",
+          "monitor2_s.py": "4de4b6261c57acbc1cbc5616a31deb4b82ea3b75f4d13f4977ec632e713e627a"
+        },
+        "gate": "B2 accepted. Limit repeated maintenance prefetch and reserve the cost of two typical successor turns. Preserve all access rights and original per-turn limits.",
+        "review": {
+          "monitor3_s.py": "95caa1ae5157454f135e3d121f7ad0c8c3f96c6ee87e6eb55f5a43e21cde024a",
+          "qa/span_check.py": "4663d0b1ff07efcf3e5d82da49fb00f127fb35700423ef48ea67ce288a23496f",
+          "qa/prefetch_test.py": "21a042911ab65a3c4f4a088eeb87a2e6dde5493a928e695987e66fb4ce8f6557",
+          "qa/prefetch.json": "f652c667c2f381d00d26c97f160e8317c58f18e35aff1ce550c3720d4725dcf5",
+          "qa/补充核验.md": "e6117756721f267d93926dcec2f9c71900d6b2ddff3212fc213ef48d1ca3215f"
+        }
+      },
+      "事前锁定": "cd4a85418e7bec95d4d79e768444434d5a91a49e9329246f8fc7da4a968cfb52",
+      "批后核验": "05abc255cfb92434fcd5106390540ef23f451ad6043ab5d3146addd0dea71336"
+    }
+  ],
+  "模型": {
+    "name": "gpt-6.2-sol",
+    "effort": "medium",
+    "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5"
+  },
+  "模型正式调用": 35,
+  "实际词元": 851985,
+  "另计可用性探测": 16478,
+  "Qwen": 0,
+  "其他模型试验": 0,
+  "记录说明": "T3 后续增加逐区间空行复核，B2 警告按勘误，封存原成绩。额外同前稿与组包诊断均离线，未重新送写。",
+  "可变入口更新前摘要": {
+    "README.md": "ed8bec72d2a85eef54b2f6f4cc963b5e956ae9dbea737764f21f457476559991",
+    "阶段进度.md": "feeed90dfe7ff0b3546bdd87bc39b39820f14787bec1597ad4edc313cb797d85",
+    "版本台账.md": "1e77d3cb4b4f176eab7413666163086001e26dee965d8df003e02c16bc95efc3"
+  }
+}

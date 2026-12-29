@@ -1,0 +1,101 @@
+{
+ "kind": "supplement",
+ "arm": "G0",
+ "parent": "5af12cb7ea54405ce1e9023c1f5b5f8c08aaad9940f4c3f668bb572233ad8d80",
+ "packet_sha": "81d2d6083008e622086dfdd641a0a7e5126b34947fee90cf903647e1f3dd9859",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D11a",
+   "1D04a",
+   "1D10a",
+   "1D08a",
+   "1D05f",
+   "1D05d",
+   "1D05c",
+   "1D02a",
+   "1D12a",
+   "1D06a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 新增 STORAGES，并弃用两个旧设置与 get_storage_class()；4.2 弃用时间表将三者列入 5.1 移除。",
+    "refs": [
+     "1D11a",
+     "1D04a"
+    ],
+    "location": "1D11a L94–110、L602–608；1D04a「5.1」标题 L10–14 及条目 L48–52。"
+   },
+   {
+    "claim": "两个保留别名的用途和默认后端，BACKEND 与 OPTIONS 的结构，以及媒体与静态路径、URL 必须分别配置。",
+    "refs": [
+     "1D10a"
+    ],
+    "location": "L2641–2692「STORAGES」，含原文“OPTIONS are passed to the BACKEND on initialization in **kwargs”；L2103–2161「MEDIA_ROOT」「MEDIA_URL」的警告。"
+   },
+   {
+    "claim": "新接口按别名取得实例；default_storage 惰性访问默认后端，旧函数返回类或模块。启用 staticfiles 后，static 模板标签调用静态后端的 url()。",
+    "refs": [
+     "1D08a",
+     "1D10a",
+     "1D05f"
+    ],
+    "location": "1D08a「Getting the default storage class」；1D10a L2641–2692 末段“ A ready-to-use instance ”；1D05f L440–567 开头「Other Helpers」。"
+   },
+   {
+    "claim": "生产清单后端需要 DEBUG=False 和 collectstatic；后处理生成哈希映射，缺项默认报错。静态产物须分发到实际服务位置。",
+    "refs": [
+     "1D05d",
+     "1D05c",
+     "1D02a"
+    ],
+    "location": "1D05d L252–428「ManifestStaticFilesStorage」启用条件、staticfiles.json、manifest_strict；1D05c L33–251「collectstatic」及 --no-post-process；1D02a L1–118「Serving static files in production」及同机、独立服务器和云端部署小节。"
+   },
+   {
+    "claim": "普通测试不自动运行 collectstatic，文档建议用非清单静态后端；字段 storage 的可调用对象在模型类加载时求值。完整映射覆盖和实际存取验收是迁移建议，不是对设置覆盖缓存机制的承诺。",
+    "refs": [
+     "1D05d",
+     "1D12a",
+     "1D10a"
+    ],
+    "location": "1D05d L252–428「ManifestStaticFilesStorage」中“collectstatic isn't run as part of the normal test setup”；1D12a「Using a callable」中“evaluated when your models classes are loaded”；1D10a L2641–2692 的别名映射定义。"
+   },
+   {
+    "claim": "所附 4.2 文件参考仅记载 File.open(mode=None) 及其行为；Storage.open(name, mode='rb') 是另一接口。",
+    "refs": [
+     "1D06a",
+     "1D08a"
+    ],
+    "location": "1D06a L1–159「The File class」的 open(mode=None) 条目；1D08a L1–257「The Storage class」的 open(name, mode='rb') 条目。"
+   },
+   {
+    "claim": "InMemoryStorage 非持久化；manifest_hash 与实验性 JavaScript 模块路径改写属于 4.2 可选功能。",
+    "refs": [
+     "1D11a",
+     "1D08a",
+     "1D05d"
+    ],
+    "location": "1D11a L94–110、L201–213；1D08a「The InMemoryStorage class」；1D05d L252–428 的 manifest_hash 条目及 support_js_module_import_aggregation 说明。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 22120,
+   "output": 2515,
+   "reason": 160,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 39.0775,
+   "retries": 0,
+   "request_sha256": "fa83415b27bf23f5be45cc4af9209c13983b6450d4919de60721631b74f2526f",
+   "chars": 88204,
+   "window": 475000,
+   "thread": "45ecf729464def56c34559133428c59b52bf427e8fcc92e6cdba277b4dfdac36",
+   "events": 1
+  }
+ ],
+ "total": 24635,
+ "size": 2227
+}

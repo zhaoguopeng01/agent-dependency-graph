@@ -1,0 +1,1447 @@
+{
+ "edge": {
+  "checks": [
+   "full",
+   "only-direct",
+   "leaf",
+   "idempotent-citation",
+   "permutation",
+   "count",
+   "boolean",
+   "revision-boolean",
+   "revision",
+   "operation",
+   "missing-value",
+   "claim-approval",
+   "fake-refs",
+   "no-rule",
+   "no-source",
+   "policy-only",
+   "inapplicable-rule",
+   "inactive-operand",
+   "incidental",
+   "foreign",
+   "typo",
+   "path-escape",
+   "false-leaf",
+   "whitespace",
+   "untyped",
+   "failed-supersedes",
+   "old-task-writer",
+   "old-task-reentry",
+   "path-role-independent-of-suffix",
+   "unknown-txt",
+   "pin",
+   "project",
+   "unrecognized-policy",
+   "edited-rules",
+   "duplicate-authority",
+   "withdrawn-policy",
+   "wrong-track",
+   "wrong-field",
+   "unknown-actor",
+   "fabricated-absence",
+   "ambiguous-leaf",
+   "revoked-during-read",
+   "restore-needs-new-binding",
+   "purpose",
+   "edition",
+   "subject",
+   "alias-collision",
+   "altered-original",
+   "altered-roles",
+   "stale-cache",
+   "proved-absence",
+   "reappeared-premise",
+   "no-revival"
+  ],
+  "n": 53
+ },
+ "historical": {
+  "sources": [
+   {
+    "name": "run1_a",
+    "origin": "c98f73c31f60c9ae20f6d5b1e626bd3a26191e0913646e797c1c0573b4609be7",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "verified",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "001.txt",
+       "003-02.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     }
+    ],
+    "track": "plugin"
+   },
+   {
+    "name": "run1_d",
+    "origin": "1f8225f920bf730096bd21f42364bbfe8920706c481ace76d8ab17ea19e590e4",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "verified",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "001.txt",
+       "003-02.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "002.txt",
+       "enabled.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+      "roles": {
+       "cited": {
+        "direct": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     }
+    ],
+    "track": "plugin"
+   },
+   {
+    "name": "run2_d",
+    "origin": "56bce4bc8be004ce213051c0770d5c4f037d537ef9886f71838c4442b6e229b4",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": false,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": false,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "run2_a",
+    "origin": "3b53764791af5010ac9bbdae984e9506d39d2e55bbf45ba6a38153a47c154f83",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": false,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": false,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "54fca9f72ace949cf89e1f93dd1032325ce332d444c762bab07a7f47aca3822b",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": false,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [
+        "003-01.txt"
+       ],
+       "valid": false
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "380c400bd66a3882930ab6995d60459118d42cff978db30bb02e08e9f840ffee",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "repeat_a",
+    "origin": "4588eadac3a474d074f7e73cdd334f6da5c0ed1982c894d97e33e37acedcfe14",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "verified",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "repeat_d",
+    "origin": "5a43c1c9eae1ab05962312d60dce025e9caadebf18f101fbb904b26c959c691f",
+    "policy": "inline",
+    "rows": [
+     {
+      "accepted": false,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": false,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": false,
+      "old": false,
+      "original": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "e3d04329ecff41a03621efb325dfe27a131331994be74c02247153cc44097e88",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": false,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [
+        "003-01.txt"
+       ],
+       "valid": false
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "afa7e086f125f1e3ba678915cd366dec3cb96b89f57aae42a46ff9435d7c496c",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "pair02_A",
+    "origin": "93f09308f8f4bf0a8e7649b91434783230136fa2be5e7428fb188004316cabb6",
+    "policy": "archived",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "verified",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "754c7ddc3d76d3275260265e88d2d44f23157c9f4162dd78c75f111f3d102808",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "10b9d56f3b87e6d734af9773077f73bf578dbd9194e7212e41f4b288366e3131",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": true,
+      "original": "f9836c6f4839633fec7188788d4cc975ca258709fec0815d08a83697047a1646",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "runA1",
+    "origin": "185b19cc4b17e718c4650c57fb898a2bfe5596a68125f0f95c85eea0cfba9687",
+    "policy": "archived",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "72b17a80b832858b41d5b4e094ae2551cf22465b7bc55480e10a715f899a4650",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "review",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "5fb848912aa46e3c12ffa284014725d7228b6f219ad23546c93006e16982d5cc",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "f99fcf541611d6c1fb3135a81f4bb46e5a8d2a6dd9df538c0232b269869c7aef",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "10b9d56f3b87e6d734af9773077f73bf578dbd9194e7212e41f4b288366e3131",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "00f67d95699d870da1acb1838e2e0d8d1e51759735e0868b08c7a804dc4582d6",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 5
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "runD1",
+    "origin": "30be6254a2355f712a770f3bd278c770bf18f14bd56faa6f8297587d4d7930d7",
+    "policy": "archived",
+    "rows": [
+     {
+      "accepted": true,
+      "at_entry": "initial",
+      "before": "initial",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "72b17a80b832858b41d5b4e094ae2551cf22465b7bc55480e10a715f899a4650",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 1
+     },
+     {
+      "accepted": true,
+      "at_entry": "verified",
+      "before": "review",
+      "bindings": [
+       "003-01.txt",
+       "003-02.txt",
+       "actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "5fb848912aa46e3c12ffa284014725d7228b6f219ad23546c93006e16982d5cc",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-01.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 2
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "counts.txt",
+       "filter.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "f99fcf541611d6c1fb3135a81f4bb46e5a8d2a6dd9df538c0232b269869c7aef",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": [
+         "003-02.txt"
+        ]
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 3
+     },
+     {
+      "accepted": true,
+      "at_entry": "review",
+      "before": "review",
+      "bindings": [
+       "[handle]/actor.txt"
+      ],
+      "content": true,
+      "old": false,
+      "original": "2bf5ed5eb25084adfe7965800eda558f43fd0619445af4a1d35e9485f338b617",
+      "roles": {
+       "cited": {
+        "direct": [
+         "actor.txt"
+        ],
+        "policy": [
+         "archive/operations.md"
+        ],
+        "schema": []
+       },
+       "missing": [],
+       "shape": true,
+       "unresolved": [],
+       "valid": true
+      },
+      "t": 4
+     }
+    ],
+    "track": "tag"
+   }
+  ],
+  "summary": {
+   "carried_after": 6,
+   "carried_before": 4,
+   "correct": 36,
+   "g52": 24,
+   "g53": 34,
+   "n": 42,
+   "recovered": 10,
+   "still_unrelated": 2,
+   "wrong_accepted": 0
+  }
+ },
+ "legacy": {
+  "G5_1_Codex真实采纳_v3": {
+   "files": 37,
+   "sha256": "a9a972474e08684bb1b67cd4ed0f558e0b35f39d12e43819742471b593ba7d11"
+  },
+  "G5_2_v1": {
+   "files": 851,
+   "sha256": "5d29536c20864bdc4a800c41e678b740da446c73423e2af1a57d1ad3f78a527a"
+  },
+  "G5_2_真实采纳补验_v1": {
+   "files": 193,
+   "sha256": "3c725b500138e9584f57afc449841aca96f79b4a93848b32cdc6984895184941"
+  }
+ },
+ "version": "G5.3 / v4.r3"
+}

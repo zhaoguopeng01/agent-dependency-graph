@@ -1,0 +1,162 @@
+[
+ {
+  "directory": ".",
+  "cmd": "python3 -B restore_sources.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B agent.py verify",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B grade.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B recheck.py --close",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B tc_structure.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B tc_diagnostics.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B tc_steps.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B inspect_topics.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B robustness.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B t03_probe.py audit",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B revision_sources.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B revision_run.py status",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B revision_score.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B revision_recheck.py --close",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B casebook.py",
+  "exit": 0
+ },
+ {
+  "directory": ".",
+  "cmd": "python3 -B offline_verify.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B validate.py --rows",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B run.py status",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B audit.py --seal",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B judge.py status",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B score.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B independent.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B timing.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B nudge.py status",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B nudge.py report",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B reminder_check.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B mechanism.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B source_check.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B design_limits.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B casebook.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B evidence_view.py",
+  "exit": 0
+ },
+ {
+  "directory": "enterprise",
+  "cmd": "python3 -B verify_view.py",
+  "exit": 0
+ }
+]

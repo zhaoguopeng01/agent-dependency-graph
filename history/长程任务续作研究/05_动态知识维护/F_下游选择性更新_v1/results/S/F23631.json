@@ -1,0 +1,57 @@
+{
+ "answer": {
+  "board": [
+   {
+    "action": "LIVE",
+    "packages": [
+     "apache-tinkerpop",
+     "common-messaging",
+     "common-sql"
+    ]
+   }
+  ],
+  "live": [
+   {
+    "action": "SET",
+    "packages": [
+     "[handle]"
+    ]
+   }
+  ],
+  "note": "公告确认三个获批包的正式版；amazon 和 snowflake 仍为撤项，原有可用版本和待办均保留。",
+  "todo": []
+ },
+ "bill": {
+  "cached": 0,
+  "chars": 11363,
+  "events": 1,
+  "input": 3566,
+  "output": 109,
+  "part": "29cbab93b57897aef6bc7f58698dfebe01be8a91ff1ecd8d85920f2de8fe9dda",
+  "reason": 0,
+  "request_sha256": "6cc0b3c7dfd830642ffd34a8ea50de83b5a6d178c8dd3be31f8fcbe3f710fb0f",
+  "retries": 0,
+  "stop": "stop",
+  "thread": "8b86f4cd7793db1fb688ca8c38d8a932d84c09ed9a5b9aa1d38e63756b005844",
+  "wall": 6.1269,
+  "window": 475000
+ },
+ "id": "F23631",
+ "issue": "",
+ "key": "29cbab93b57897aef6bc7f58698dfebe01be8a91ff1ecd8d85920f2de8fe9dda",
+ "kind": "announce",
+ "patch": {
+  "board": {
+   "F23576/apache-tinkerpop": "LIVE",
+   "F23576/common-messaging": "LIVE",
+   "F23576/common-sql": "LIVE"
+  },
+  "live": {
+   "apache-tinkerpop": "F23576/1.0.0",
+   "common-messaging": "F23576/1.0.1",
+   "common-sql": "F23576/1.27.0"
+  },
+  "todo": {}
+ },
+ "round": "F23576"
+}

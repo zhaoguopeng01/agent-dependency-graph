@@ -1,0 +1,35 @@
+{
+  "hashes": {
+    "g55.py": "ec930faf440556a3c93020582397448593769511f79adad428ea48cdc98721ec",
+    "semantic55.py": "f2cb597b8befc39359b8169e2de690246b26548f79f0ad02b9f8204f1d4477b4",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/final_probe55.py": "d57549e255a54b109acc8fe55db519cf4b5bdeeba4d8302ddbfe78c11958381e",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 1,
+  "records": {
+    "advice_switch": {
+      "ok": true,
+      "result": {
+        "next_stage_pending": true,
+        "rebound": "inputs/hold.csv",
+        "same_stage_retired": true,
+        "stable_reuse": true
+      }
+    },
+    "authored_isolated": {
+      "detail": "isolated writer inherited unrelated private observation",
+      "exception": "AssertionError",
+      "location": "probe55.py:11:if not cond: raise AssertionError(note)",
+      "ok": false
+    },
+    "old_calculation": {
+      "detail": "revoked historical calculation appears via ['inspect', 'read', 'changes', 'review']",
+      "exception": "AssertionError",
+      "location": "probe55.py:11:if not cond: raise AssertionError(note)",
+      "ok": false
+    }
+  },
+  "total": 3,
+  "unchanged": true
+}

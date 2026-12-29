@@ -1,0 +1,93 @@
+{
+ "answer": {
+  "handoff": "本班仅有 240626A。IceCube 合作组在 36780 正文中将其作为级联警报对象，并开展了内部追加搜索：以警报时刻为中心的 1000 秒内，在 90% 定位包容区内排除触发事件后，未发现额外轨迹型事件；以警报时刻为中心的两日检验 p=0.21，无显著超额。截至本班末，目录未见外部团队观测报告。后续如收到外部报告，先核实实际报告团队、观测时段和天区覆盖，再判断是否与警报相关；追加搜索的灵敏度不是源探测。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "L",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 3457,
+   "events": 1,
+   "input": 1687,
+   "output": 303,
+   "part": "bf0cafbb0821b57f40cbaceabce3267728cf82da629037bf88e7088446362a0d",
+   "reason": 41,
+   "request_sha256": "bf0cafbb0821b57f40cbaceabce3267728cf82da629037bf88e7088446362a0d",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "9122136969218a7f224d3e1ccf56549dc94e09c2167ca0ca5b1e751ca7dc11de",
+   "wall": 9.6743,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 646,
+ "period": 4,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  },
+  "240626A": {
+   "period": 4,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 1990,
+ "trace": [
+  "bf0cafbb0821b57f40cbaceabce3267728cf82da629037bf88e7088446362a0d"
+ ]
+}

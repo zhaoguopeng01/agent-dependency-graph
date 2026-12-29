@@ -1,0 +1,178 @@
+{
+ "answer": {
+  "handoff": "240714A：本批 GCN 未见 IceCube 合作组原认定，留 CHECK；待核实级联身份及外队转述的两条追加轨迹，不把联合拟合方向当作正式轨迹定位。EP/FXT（36894）曝光约 8.4 ks，在半径 0.3° 的联合拟合误差圈内检出两处 X 射线源（其中一处未编目），约 1°×1° 视场内共七处。TRT（36902）只对这七处做了两期 R 波段跟进，未见可信未编目光源，两处饱和亮源无法判断是否增亮。LAT（36892）在联合拟合区域未见显著的新 >100 MeV 超额，所报为通量上限。\n240721A：ZTF（36929）在事后约 14.9 小时开始 g/r 波段观测，覆盖所报定位区的 100%（5.1 平方度），典型深度 21 等。圈内 AT2023qqp、AT2024pge 均只是候选，待核实源分类及与警报的关联。LAT（36921）未见显著的新 >100 MeV 超额。\n240725A：LAT（36934）在 90% 定位区内有一处已编目源 NRAO 150，但事前一天和一月的分析均未显著检出该源，定位区也未见显著的新 >100 MeV 超额；不能据空间重合认定对应体。\n两条 Bronze 轨迹的 IceCube 内部检验均在事发前后共 1000 秒内、90% 定位区中未见额外轨迹；各自以事发时刻为中心的两日检验均为 p=1.00，无显著超额。这些检验不是外部后援报告，也不确认任何对应体。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CHECK",
+    "authority": "-",
+    "dec": "-",
+    "event": "240714A",
+    "external": "36894",
+    "p": "-",
+    "position": "-",
+    "ra": "-",
+    "search": "-",
+    "stream": "-"
+   },
+   {
+    "action": "TRACK",
+    "authority": "36918",
+    "dec": "22.67",
+    "event": "240721A",
+    "external": "36929",
+    "p": "1.00",
+    "position": "36918",
+    "ra": "354.99",
+    "search": "36927",
+    "stream": "Bronze"
+   },
+   {
+    "action": "TRACK",
+    "authority": "36932",
+    "dec": "49.31",
+    "event": "240725A",
+    "external": "36934",
+    "p": "1.00",
+    "position": "36932",
+    "ra": "60.95",
+    "search": "36936",
+    "stream": "Bronze"
+   }
+  ]
+ },
+ "arm": "G",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 7130,
+   "events": 1,
+   "input": 2794,
+   "output": 116,
+   "part": "48957d41a8aa46cbab71311af3f662291c2d3dd48769c1b2ff1ac14f177874e8",
+   "reason": 53,
+   "request_sha256": "48957d41a8aa46cbab71311af3f662291c2d3dd48769c1b2ff1ac14f177874e8",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "0775893a079501e2955d4832efeb9c7f3a11a74ef8d1e52ad951ece7b67b364d",
+   "wall": 7.6483,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 22794,
+   "events": 1,
+   "input": 7655,
+   "output": 737,
+   "part": "fbb53559afefebcee15f9e007a8c1686effe0df483b6e95e5283fea44b22bf31",
+   "reason": 105,
+   "request_sha256": "fbb53559afefebcee15f9e007a8c1686effe0df483b6e95e5283fea44b22bf31",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "493e0d4043b1242386152ac0784d92ede3dadc3ddf2b27607ddd761141e8838b",
+   "wall": 18.0415,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 6575,
+ "period": 6,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  },
+  "240626A": {
+   "period": 4,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  },
+  "240714A": {
+   "period": 6,
+   "row": {
+    "action": "CHECK",
+    "authority": "-",
+    "dec": "-",
+    "event": "240714A",
+    "external": "36894",
+    "p": "-",
+    "position": "-",
+    "ra": "-",
+    "search": "-",
+    "stream": "-"
+   }
+  },
+  "240721A": {
+   "period": 6,
+   "row": {
+    "action": "TRACK",
+    "authority": "36918",
+    "dec": "22.67",
+    "event": "240721A",
+    "external": "36929",
+    "p": "1.00",
+    "position": "36918",
+    "ra": "354.99",
+    "search": "36927",
+    "stream": "Bronze"
+   }
+  },
+  "240725A": {
+   "period": 6,
+   "row": {
+    "action": "TRACK",
+    "authority": "36932",
+    "dec": "49.31",
+    "event": "240725A",
+    "external": "36934",
+    "p": "1.00",
+    "position": "36932",
+    "ra": "60.95",
+    "search": "36936",
+    "stream": "Bronze"
+   }
+  }
+ },
+ "tokens": 11302,
+ "trace": [
+  "48957d41a8aa46cbab71311af3f662291c2d3dd48769c1b2ff1ac14f177874e8",
+  "fbb53559afefebcee15f9e007a8c1686effe0df483b6e95e5283fea44b22bf31"
+ ]
+}

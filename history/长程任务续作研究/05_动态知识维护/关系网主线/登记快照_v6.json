@@ -1,0 +1,46 @@
+{
+  "日期": "2026-12-20",
+  "上一登记": "登记快照_v5.json",
+  "方法父本": "G4-rc4",
+  "开发候选": "G4-rc5",
+  "默认版本变更": false,
+  "兼容父本": "G3.3-U",
+  "范围": "原有8情景内。原87个条件、54个前稿位置，局部干预4个时点，另复用2个相同请求。未新增项目。",
+  "修订": {
+    "G4-rc5.r1": "标题状态与段内承接依赖，事后离线验证，不回填成绩"
+  },
+  "新增独立会话": 8,
+  "新增词元": 31962,
+  "模型": "gpt-6.2-sol medium",
+  "未启动": [
+    "新项目",
+    "论文独立集",
+    "默认升级",
+    "Qwen"
+  ],
+  "结论": "原87个条件通过。实稿漏2项，r1事后补回。实际换提示时点 C 和 G 各4/4，明示外发严格口径各3/4。",
+  "核对": {
+    "登记快照_v5.json": "96393b005c62a15ec84303ce0685fa9d1eb12d8a97a179440c741ecc8ac766e0",
+    "G4_rc4_v1/SHA256SUMS": "82cda0f86f0f6e082d1e4a85fbe55b479af2d0d5dc836bc8975d80262f75fd0c",
+    "G4_集成_v1/core.py": "e485e67d201c72b1cef87da4e72f2f37820250ef88d51ba3c67c0a195b3c4ec6",
+    "G4_rc5_v1/SHA256SUMS": "c48ba7856d4d736689933c9f620a73e2bae3e4663ab86083400cd89ac1876b3d",
+    "G4_rc5_v1/protocol.md": "473a84710a4ca57198782c3a7529dcf4bd91067d8d9911fea8050dc66e08056f",
+    "G4_rc5_v1/directed5.py": "6aff631a20488f3a88ac07f4179289aa0e7cdf6a9798ed8f8e9c15e2bfdaa484",
+    "G4_rc5_v1/fields5.py": "28c2aacf5f38f302a5d9e987b14b377ba7eec467f4cfe6685015133737f91685",
+    "G4_rc5_v1/predict.lock.json": "12e1d29a6074a587d9a88342889995319920ace31215d2a5abab0d66ed612970",
+    "G4_rc5_v1/offline_gate.json": "c839b14e09513ffd51e31e3f2a3e28092a5bbfa344672b50912b4410ab62ea44",
+    "G4_rc5_v1/grade.json": "80f9024ce323d5666ebe01f2561a70278cbe9e1092ce6aa1f539866df96f478e",
+    "G4_rc5_v1/act5.py": "2560a601469fc1d192e7ea4c06cba64f8ae5b5d3cff550ef05e1841079dea7fc",
+    "G4_rc5_v1/actions/input.lock.json": "d9058c60141e7afcb4e020ab07f0b6f9d1914ee0a0e961299918f1577ba45930",
+    "G4_rc5_v1/budget.json": "79ba9e4a0e91c0210dc0cb4a95251a82d0a50acea0e961f046f3a62bba1e20b4",
+    "G4_rc5_v1/position_result.json": "92647c6e222d8dd9a859e6c36358ef3c786e60f15bb7494fe49938fab85322a1",
+    "G4_rc5_v1/context5.py": "bada39a41121e2472d434d3bd89e1d0a45de37bb54a80c1e942794eea5177b84",
+    "G4_rc5_v1/r1.lock.json": "89136f063f008b4ff82c13eaddbf0ae3cf8c09f1cda9d069cdee7a0a30fadde3",
+    "G4_rc5_v1/r1.check.json": "a5da3c8d2234b53a3c9f090b7aea7c989e3ccb94f040ea89950a5163240d61ac",
+    "G4_rc5_v1/cpu.json": "0f4396e82ba6e98fec3a48c081192c80bb603c0139a2239298406019c3470eb8",
+    "G4_rc5_v1/00_阶段把关.md": "f9a6c1b0ad64aab13dc59202aa2ea8db63e692aa7c3fbed92a76ebe92dc59ba9",
+    "G4_rc5_v1/01_机制与验收.md": "1c813f3cddb53f01705db3a7703a198f16843fbfa82c319d5f07e2082e868019",
+    "G4_rc5_v1/02_逐项核查.md": "54d54d971fa206b19bb8b9d97e9b88d0b4efc2c474e6ee22a5ac1328dbd4aaf9",
+    "G4_rc5_v1/verify5.py": "bcefdbedb34bc48bd0fb1aeb51754a4a07c915eda42ca8ef5939734488667fe4"
+  }
+}

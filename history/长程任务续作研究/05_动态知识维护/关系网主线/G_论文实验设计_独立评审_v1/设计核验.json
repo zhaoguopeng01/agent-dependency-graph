@@ -1,0 +1,277 @@
+{
+  "status": "design only, no treatment or benchmark executed",
+  "identifiability": {
+    "rows_are_active_permit_columns_are_revocations": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "number_correct_out_of_four": {
+      "current_only_four_rules": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "history_only_four_rules": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "lookup_active_permit_then_compare": 4
+    },
+    "max_current_only_pair_success_given_identical_deterministic_outputs": 0,
+    "min_sign_p_all_four_independent_blocks_won": 0.0625
+  },
+  "pilot": {
+    "header": "design slots only, NOT observed responses or permissions",
+    "stage_decisions": [
+      12,
+      36
+    ],
+    "all_decisions": 48,
+    "if_l_added_before_start": 64,
+    "max_front_calls_at_two_per_decision": 96,
+    "order_totals": {
+      "JSG": 3,
+      "SJG": 3,
+      "GSJ": 2,
+      "SGJ": 3,
+      "GJS": 3,
+      "JGS": 2
+    },
+    "position_counts": {
+      "G": [
+        5,
+        5,
+        6
+      ],
+      "J": [
+        5,
+        6,
+        5
+      ],
+      "S": [
+        6,
+        5,
+        5
+      ]
+    },
+    "illustrative_assignment": [
+      {
+        "block": 1,
+        "history": 0,
+        "event": 0,
+        "arm_order": [
+          "J",
+          "S",
+          "G"
+        ]
+      },
+      {
+        "block": 1,
+        "history": 0,
+        "event": 1,
+        "arm_order": [
+          "S",
+          "J",
+          "G"
+        ]
+      },
+      {
+        "block": 1,
+        "history": 1,
+        "event": 1,
+        "arm_order": [
+          "S",
+          "J",
+          "G"
+        ]
+      },
+      {
+        "block": 1,
+        "history": 1,
+        "event": 0,
+        "arm_order": [
+          "G",
+          "S",
+          "J"
+        ]
+      },
+      {
+        "block": 2,
+        "history": 0,
+        "event": 1,
+        "arm_order": [
+          "S",
+          "G",
+          "J"
+        ]
+      },
+      {
+        "block": 2,
+        "history": 1,
+        "event": 1,
+        "arm_order": [
+          "S",
+          "J",
+          "G"
+        ]
+      },
+      {
+        "block": 2,
+        "history": 1,
+        "event": 0,
+        "arm_order": [
+          "S",
+          "G",
+          "J"
+        ]
+      },
+      {
+        "block": 2,
+        "history": 0,
+        "event": 0,
+        "arm_order": [
+          "G",
+          "J",
+          "S"
+        ]
+      },
+      {
+        "block": 3,
+        "history": 1,
+        "event": 1,
+        "arm_order": [
+          "J",
+          "G",
+          "S"
+        ]
+      },
+      {
+        "block": 3,
+        "history": 0,
+        "event": 1,
+        "arm_order": [
+          "S",
+          "G",
+          "J"
+        ]
+      },
+      {
+        "block": 3,
+        "history": 1,
+        "event": 0,
+        "arm_order": [
+          "J",
+          "S",
+          "G"
+        ]
+      },
+      {
+        "block": 3,
+        "history": 0,
+        "event": 0,
+        "arm_order": [
+          "G",
+          "S",
+          "J"
+        ]
+      },
+      {
+        "block": 4,
+        "history": 1,
+        "event": 0,
+        "arm_order": [
+          "G",
+          "J",
+          "S"
+        ]
+      },
+      {
+        "block": 4,
+        "history": 1,
+        "event": 1,
+        "arm_order": [
+          "J",
+          "G",
+          "S"
+        ]
+      },
+      {
+        "block": 4,
+        "history": 0,
+        "event": 1,
+        "arm_order": [
+          "G",
+          "J",
+          "S"
+        ]
+      },
+      {
+        "block": 4,
+        "history": 0,
+        "event": 0,
+        "arm_order": [
+          "J",
+          "S",
+          "G"
+        ]
+      }
+    ]
+  },
+  "power": {
+    "test": "paired binary exact one-sided 0.025, first N at 80 percent. Not a multi-cell result",
+    "assumed_discordance": 0.3,
+    "power_sensitivity": [
+      {
+        "net_delta": 0.1,
+        "first_n80": 249,
+        "power": {
+          "12": 0.00919895,
+          "24": 0.06463682,
+          "59": 0.21677656,
+          "80": 0.29482323,
+          "248": 0.79980696,
+          "249": 0.80144663
+        }
+      },
+      {
+        "net_delta": 0.15,
+        "first_n80": 112,
+        "power": {
+          "12": 0.01926681,
+          "24": 0.14388457,
+          "59": 0.48730169,
+          "80": 0.63417804,
+          "111": 0.79753151,
+          "112": 0.80177895
+        }
+      },
+      {
+        "net_delta": 0.2,
+        "first_n80": 61,
+        "power": {
+          "12": 0.03738323,
+          "24": 0.28346362,
+          "59": 0.78910118,
+          "60": 0.79729562,
+          "61": 0.80515975,
+          "80": 0.90828502
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "dc_task_texts_seen_more_than_once": 239,
+    "dc_pairs_from_repeated_task_text": 676,
+    "chain_issue_positions_minus_issue_ids": 295,
+    "confirmed_eligible_projects": null
+  }
+}

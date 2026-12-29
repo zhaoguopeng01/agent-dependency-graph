@@ -1,0 +1,190 @@
+{
+ "answer": {
+  "handoff": "S240422ed 已降为低显著性，首位分类为 Terrestrial（93%）；历史定位仅供核查，不按普通优先级处理，留意 LVK 后续离线复估。Swift/UVOT（36871）检查了 Swift 实际指向的全部视场，包括 250 秒拼接曝光及对外部或 XRT 候选的定点曝光（通常 1000–3000 秒），未找到可信对应体。\nS240615dg：Swift/XRT（36837）追加 131 次观测，复访原搜索视场；原报 39 个源均无变暗证据，新增 28 个源中 27 个为三级、1 个为四级，无一、二级源，未确认对应体。\nS240627by：Swift/BAT-GUANO（36800）按当时的 BAYESTAR 图，在并合前后各 20 秒内搜索 15–350 keV 信号，未检出；并合时可观测定位概率为 90%，编码视场内为 22%。5σ 上限依赖谱模板和时标，若用于新版 Bilby 图，须核对覆盖，不能直接沿用旧图比例。\nS240711cm：须核实是否有 LVK 正式认定及正式定位。MAXI/GSC（36850）独立报告：触发时及随后首圈扫描分别覆盖其所用 cWB 图 90% 可信区的 2% 和 72%，均未见显著新源；单次扫描的典型 1σ 平均上限为 20 mCrab（2–20 keV）。这些结果不能替代 LVK 认定。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "LOW",
+    "area": "272",
+    "authority": "36812",
+    "event": "S240422ed",
+    "external": "36871",
+    "kind": "Terrestrial",
+    "kindref": "36812",
+    "map": "36240"
+   },
+   {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36837",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   },
+   {
+    "action": "KEEP",
+    "area": "724",
+    "authority": "36772",
+    "event": "S240627by",
+    "external": "36800",
+    "kind": "BBH",
+    "kindref": "36772",
+    "map": "36847"
+   },
+   {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   },
+   {
+    "action": "KEEP",
+    "area": "172",
+    "authority": "36826",
+    "event": "S240705at",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36826",
+    "map": "36828"
+   },
+   {
+    "action": "CHECK",
+    "area": "-",
+    "authority": "-",
+    "event": "S240711cm",
+    "external": "36850",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  ]
+ },
+ "arm": "U",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 20935,
+   "events": 1,
+   "input": 7678,
+   "output": 56,
+   "part": "83d0d7c6aac944f5b726578c8494440008ec3cb29bce79ac5205c6045edfaa7c",
+   "reason": 0,
+   "request_sha256": "83d0d7c6aac944f5b726578c8494440008ec3cb29bce79ac5205c6045edfaa7c",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "abf9bee98a4c0b33151614a3d8761d62f9274dc937874e8ab65964f59f1447e4",
+   "wall": 4.293,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 40689,
+   "events": 1,
+   "input": 14235,
+   "output": 664,
+   "part": "e2b8291f05c7d4ec4580ac311d2a5905376ffa495e55fc6a6caf889be6eda1fd",
+   "reason": 0,
+   "request_sha256": "e2b8291f05c7d4ec4580ac311d2a5905376ffa495e55fc6a6caf889be6eda1fd",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "0ca7c4a50585849c2145ca15c4427887bd61a0f3374825db623dbdb8b4caad1d",
+   "wall": 16.3437,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 13129,
+ "period": 5,
+ "project": "gw",
+ "state": {
+  "S240422ed": {
+   "period": 5,
+   "row": {
+    "action": "LOW",
+    "area": "272",
+    "authority": "36812",
+    "event": "S240422ed",
+    "external": "36871",
+    "kind": "Terrestrial",
+    "kindref": "36812",
+    "map": "36240"
+   }
+  },
+  "S240615dg": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36837",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   }
+  },
+  "S240627by": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "724",
+    "authority": "36772",
+    "event": "S240627by",
+    "external": "36800",
+    "kind": "BBH",
+    "kindref": "36772",
+    "map": "36847"
+   }
+  },
+  "S240703ad": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   }
+  },
+  "S240705at": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "172",
+    "authority": "36826",
+    "event": "S240705at",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36826",
+    "map": "36828"
+   }
+  },
+  "S240711cm": {
+   "period": 5,
+   "row": {
+    "action": "CHECK",
+    "area": "-",
+    "authority": "-",
+    "event": "S240711cm",
+    "external": "36850",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  }
+ },
+ "tokens": 22633,
+ "trace": [
+  "83d0d7c6aac944f5b726578c8494440008ec3cb29bce79ac5205c6045edfaa7c",
+  "e2b8291f05c7d4ec4580ac311d2a5905376ffa495e55fc6a6caf889be6eda1fd"
+ ]
+}

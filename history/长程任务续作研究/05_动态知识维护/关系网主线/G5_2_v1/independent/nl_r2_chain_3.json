@@ -1,0 +1,624 @@
+{
+ "pins": {
+  "r2/lineage.py": "fd1f2ab7c37e53af363d12f4f6064b732e1c6b3120ea461c3575a22860f965aa",
+  "r2/runtime52.py": "485a458a2c1278525d54ce9bc03f8068c3563a8755cd625d9058fa5a9f10a937",
+  "r2/test_lineage.py": "b5a6359052172759603c219234393a2658bc3c25e8abe4d4e1f01234d7cbb4c5",
+  "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+  "journal52.py": "b71ea0de74baa6e51c0d83a9881f9fa88fbdeac99959492f6585da2bcbf1e02b"
+ },
+ "order": "A B C",
+ "cases": [
+  {
+   "event": "revoke",
+   "order": "AB",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "revoke",
+   "order": "BA",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "revoke",
+   "order": "A",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "resign",
+   "order": "AB",
+   "after_event": [
+    "verified",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "resign",
+   "order": "BA",
+   "after_event": [
+    "verified",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "resign",
+   "order": "A",
+   "after_event": [
+    "verified",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "retire",
+   "order": "AB",
+   "after_event": [
+    null,
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "retire",
+   "order": "BA",
+   "after_event": [
+    null,
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "retire",
+   "order": "A",
+   "after_event": [
+    null,
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     null,
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "rewrite",
+   "order": "AB",
+   "after_event": [
+    "review",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "rewrite",
+   "order": "BA",
+   "after_event": [
+    "review",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "rewrite",
+   "order": "A",
+   "after_event": [
+    "review",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "review",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "branch",
+   "order": "AB",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  },
+  {
+   "event": "branch",
+   "order": "BA",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  },
+  {
+   "event": "branch",
+   "order": "A",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  },
+  {
+   "event": "all-gone",
+   "order": "AB",
+   "after_event": [
+    "changed",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "all-gone",
+   "order": "BA",
+   "after_event": [
+    "changed",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "C",
+     "B"
+    ],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "all-gone",
+   "order": "A",
+   "after_event": [
+    "changed",
+    "changed",
+    "changed"
+   ],
+   "first": {
+    "targets": [
+     "B",
+     "C"
+    ],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "changed",
+     "changed",
+     "changed"
+    ],
+    "visible_final": "review"
+   }
+  },
+  {
+   "event": "other",
+   "order": "AB",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  },
+  {
+   "event": "other",
+   "order": "BA",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  },
+  {
+   "event": "other",
+   "order": "A",
+   "after_event": [
+    "verified",
+    "verified",
+    "verified"
+   ],
+   "first": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   },
+   "second": {
+    "targets": [],
+    "state": [
+     "verified",
+     "verified",
+     "verified"
+    ],
+    "visible_final": "verified"
+   }
+  }
+ ]
+}

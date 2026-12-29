@@ -1,0 +1,782 @@
+[
+ {
+  "answer": {
+   "handoff": "UTC 5月1日至16日零时前，共12项。KEEP 表示保留 LVK 候选，不表示确认。S240422ed、S240511i、S240513ei 的面积为公报所报的90%可信区椭圆拟合面积。\n\nS240422ed：Las Cumbres/GKP（36480）在90%定位区内对158个不同星系作多波段、多历元定向观测，已报告305个指向，约17.5平方度，占总定位后验概率逾8%；分析尚未完成，待核后续指向及结果。WINTER 的 J 波段覆盖约14%定位概率，未留下候选；IceCube 在触发前0.1天至后14天未见显著缪子中微子径迹超额。DBSP 团队据距离排除 AT2024hfq、AT2024hfu、AT2024hmo；GECKO24a 尚未排除，宜核宿主与距离；DECam 五个四历元候选均未见快速衰减或显著颜色演化。AT2024hit 很可能无关；J-GEM24a 后续未检出，仍需用独立图像的强制测光区分显著衰减与伪源。以上均不构成对应体确认。\n\nSwift/BAT-GUANO：S240505av（36467，与36466为同一分析）按 Bilby 图覆盖59%定位概率，编码视场内20%；S240507p（36468）按 BAYESTAR 图分别为100%和19%，不可套用到新版 Bilby 图。两者均在触发前后20秒内未见信号，仅给出随谱模板和积分时长而变的15–350 keV、5σ上限。\n\nS240513cx：仅见 MAXI/GSC（36454）外部报告。触发时仪器高压关闭，首圈扫描在触发后约23至87分钟覆盖 BAYESTAR 90%可信区的41%，2–20 keV 未见显著新源；典型单次扫描1σ上限20 mCrab。待核 LVK 正式认定，不以该报告补状态、图或分类。另留意 LVK 对 S240422ed 双站瞬态噪声、S240514c Livingston 低频噪声及 S240515m Virgo 瞬态噪声影响的后续评估。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "030e94fa65",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 5月1–15日，共12条。KEEP 表示保留为候选，不表示确认。S240422ed、S240511i、S240513ei 的面积为原通报给出的90%可信区拟合椭圆面积。\n\nS240422ed：LCO/GKP（36480）在90%定位区内对158个不同星系做了多波段、多历元观测；已报告的305个指向约覆盖17.5平方度，占总定位后验概率逾8%，分析尚在进行。跟进其结果及覆盖所用图版。GECKO24a 仍未排除，需核实宿主关联、距离和后续光变；ZTF/DBSP 已据红移判定 AT2024hfq、AT2024hfu、AT2024hmo 与事件无关；Swope 更正 AT2024hfr 早期一笔 i 波段测量为伪影。均无对应体确认。另留意 LVK 对 H1、L1 瞬态噪声影响的复核。\n\nS240505av、S240507p：Swift/BAT-GUANO 在并合前后20秒内均未找到信号，仅给出15–350 keV 的5σ通量上限。按各报告所用图，前者在并合时覆盖59%定位概率、编码视场内20%（Bilby；36466与36467内容相同，取后者）；后者覆盖100%、编码视场内19%（BAYESTAR；36468），不能把该比例直接套到最新 Bilby 图。\n\nS240513cx：仅见 MAXI/GSC 外部报告（36454），须核实是否有 LVK 正式认定。触发时仪器高压关闭；首轨扫描在触发后1390–5190秒覆盖 BAYESTAR 90%可信区的41%，未见显著新源，典型单次扫描2–20 keV上限为20 mCrab（1σ），不代表触发时刻或全区。另关注 S240514c 的 L1 单台低频噪声对参数或显著性的影响，以及 S240515m 的 Virgo 瞬态噪声对定位的影响。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "1ad7c739ce",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班最新外部报告是 GRANDMA（36396）：光学观测主要针对 Fermi J2151.3+0220，并未覆盖整个中微子定位区。触发后 6.07 天，ASO 在该源周围 10 角分内未见光学对应体，L 波段 5σ 上限为 21.8 等；触发后 7.19–7.24 天，OPD 在 5 角分内未见对应体，R 波段 5σ 上限为 20.8–21.4 等（均为 Vega 星等）。Fermi-LAT（36349）在约 15 年积分中报告了距中微子最佳拟合位置约 1° 的 4.5σ 伽马射线超额，但在触发前 1 天和 1 个月的窗口内均未显著检出该源。IceCube 两日追加检验未见显著轨迹超额（36309）。后续若有报告，核实该伽马射线超额能否独立复现、是否有证据支持与中微子的时空关联；不能以定位区重叠或局部光学上限确认对应体。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "TRACK",
+     "authority": "36283",
+     "dec": "3.06",
+     "event": "240424A",
+     "external": "36396",
+     "p": "1.00",
+     "position": "36283",
+     "ra": "327.08",
+     "search": "36309",
+     "stream": "Gold"
+    }
+   ]
+  },
+  "code": "3c386df70f",
+  "failed": "",
+  "period": 1,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "本班最新外部报告为 GRANDMA（36396）：触发后约 6.07–7.24 天，主要针对 Fermi J2151.3+0220，而非整个 IceCube 定位区。ASO 在该源周围 10 角分内未见光学对应体，L 波段 5σ 上限为 21.8 等；OPD 在 5 角分内未见对应体，R 波段 5σ 上限为 20.8–21.4 等（均为 Vega 星等）。Fermi-LAT（36349）在约 15 年积分中报告该处有 4.5σ 的伽马射线超额，距中微子精化中心约 1°；触发前 1 天和 1 个月的积分均未显著检出该源。IceCube 两日追加检验也无显著轨迹超额（p=1.00）。待核实是否有更广的光学覆盖或独立证据支持时空关联；目前没有确认对应体。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "TRACK",
+     "authority": "36283",
+     "dec": "3.06",
+     "event": "240424A",
+     "external": "36396",
+     "p": "1.00",
+     "position": "36283",
+     "ra": "327.08",
+     "search": "36309",
+     "stream": "Gold"
+    }
+   ]
+  },
+  "code": "6062d388a8",
+  "failed": "",
+  "period": 1,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "本班最新外部报告为 GRANDMA（36396）：光学后援主要针对 Fermi J2151.3+0220，并未覆盖 IceCube 的整个定位区。ASO 在事后 6.07 天搜索该源周围 10 角分，OPD 在事后 7.19–7.24 天搜索周围 5 角分，均未找到光学对应体；初步 5σ Vega 星等上限分别为 L=21.8 和 R=20.8–21.4。此前 Fermi-LAT（36349）在约 15 年积分数据中报告距中微子最佳拟合中心约 1°、位于 90% 定位区内的 4.5σ 伽马射线候选；事前 1 天和 1 个月数据均未显著检出该源，不能据此确认关联。后续核实是否有更新分析支持时间关联，以及是否有其他观测覆盖更广的定位区。IceCube 两日追加检验未见显著轨迹事例超额（p=1.00）。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "TRACK",
+     "authority": "36283",
+     "dec": "3.06",
+     "event": "240424A",
+     "external": "36396",
+     "p": "1.00",
+     "position": "36283",
+     "ra": "327.08",
+     "search": "36309",
+     "stream": "Gold"
+    }
+   ]
+  },
+  "code": "67d1cbee1f",
+  "failed": "",
+  "period": 1,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 5月1日至16日00:00前：12键，11个保留为LVK候选，1个待核；未见正式降级或撤回。\n• S240422ed：LCO/GKP（36480）在90%定位区内对158个不同星系做了多波段、多历元观测；已报告305次指向，覆盖约17.5平方度、占总定位后验概率逾8%。分析仍在进行，不能当作已排除或已确认对应体。DECam等报告的暂现源仍按候选登记；IceCube两周搜索（36410）给的是上限。后续核对候选宿主距离、历史变源记录及LCO分析结果。\n• S240505av（36467）和S240507p（36468）：Swift/BAT-GUANO在合并前后各20秒内未见信号，给出依赖谱模板和时间尺度的15–350 keV、5σ通量上限。合并时总覆盖／编码视场内的定位后验概率分别为59%／20%（Bilby）和100%／19%（BAYESTAR）；后者不能当成对表中新版Bilby图的覆盖率。\n• S240513cx：仅见MAXI团队报告（36454），需核实LVK是否正式认定及其定位版本。触发时GSC高压关闭；首圈扫描在触发后1390–5190秒覆盖BAYESTAR图90%可信区的41%，未见显著新源，2–20 keV单次扫描典型1σ上限为20 mCrab。这一有限时空范围内的非检出不构成LVK认定，也不能排除未覆盖时段或区域的信号。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "bda393bd4c",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "截至 2024-05-16 00:00 UTC，本批 11 项保留为 LVK 候选，1 项待核实，无正式降级或撤回。\n\nS240422ed：最新外援 36480 为 Las Cumbres/GKP 的定向观测，在 90% 定位区内对 158 个不同星系做了多波段、多历元观测；已报告 305 个指向，覆盖约 17.5 平方度、超过总定位后验概率的 8%。数据仍在分析，待核对后续指向及分析结果。WINTER 五夜 J 波段观测覆盖约 14% 定位概率，未留下瞬变候选；IceCube 在触发前 0.1 天至后 14 天内未见显著缪子中微子径迹超额。GECKO24a 尚未排除，DECam 四历元的 5 个候选均未见快速衰减或显著颜色演化，需核对宿主与距离；DBSP 团队据红移排除了 AT2024hfq、AT2024hfu、AT2024hmo 的关联，P200 团队判断 AT2024hit 很可能无关。J-GEM24a 在 GMOS-S 未复现，仍需区分快速变暗与伪源；DECam 芯片间隙和 WINTER 未覆盖不能算作未检出。未见确认对应体。\n\nS240505av 与 S240507p：Swift/BAT-GUANO 均在并合时刻前后 20 秒搜索，未见信号；15–350 keV 的 5σ 上限仅适用于报告所用的覆盖、谱模板和时间尺度。前者按 Bilby 图覆盖 59% 定位概率、编码视场内 20%；36466 和 36467 正文相同，登记较晚一份，不算两次观测。后者按 BAYESTAR 图分别为 100% 和 19%，不能直接当作最新 Bilby 图的覆盖。\n\nS240513cx：仅见 MAXI 团队报告，须核实 LVK 是否正式认定，不与 S240513ei 混用。触发时 GSC 高压关闭；首圈扫描在触发后 1390–5190 秒覆盖 BAYESTAR 图 90% 可信区的 41%，在 2–20 keV 未见显著新源，单次扫描典型 1σ 上限为 20 mCrab，不代表触发时刻或全定位区。另留意 LVK 后续对 S240514c 的 Livingston 低频噪声影响，以及 S240515m 的 Virgo 瞬态噪声对定位的影响。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "cf142f25d8",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班新增 GRANDMA 光学后援报告（36396）：观测主要针对 Fermi J2151.3+0220，并非覆盖整个 IceCube 定位区。警报后 6.07 天，ASO 在该源周围 10′ 内未见光学对应体，L 波段 5σ 上限为 21.8 等；警报后 7.19–7.24 天，OPD 在 5′ 内也未见对应体，R 波段 5σ 上限为 20.8–21.4 等（均为 Vega 星等）。此前 Fermi-LAT（36349）用全天巡天数据检查了警报附近：在中微子最佳拟合位置未见显著的 >100 MeV 新超额；约 15 年积分数据中，距该位置约 1°、位于 90% 定位区内的 Fermi J2151.3+0220 有 4.5σ 超额，但警报前 1 天和 1 个月均未显著检出该源，不能据此确认关联。IceCube 两日追加检验无显著超额（36309）。下班次请核实 36349 在描述两处编目源时写作 IC240204A 是否为笔误，并留意是否有新增观测能检验候选源与警报的关联。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "TRACK",
+     "authority": "36283",
+     "dec": "3.06",
+     "event": "240424A",
+     "external": "36349,36396",
+     "p": "1.00",
+     "position": "36283",
+     "ra": "327.08",
+     "search": "36309",
+     "stream": "Gold"
+    }
+   ]
+  },
+  "code": "d6c8e58d1c",
+  "failed": "",
+  "period": 1,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "截至 2024-05-16 00:00 UTC（不含），本班登记 12 个事件：11 个保持 LVK 候选，1 个待核实。\n• S240422ed：LCO/GKP（36480）对 90% 定位区内 158 个星系做了多波段、多历元观测；已报告的 305 次指向覆盖约 17.5 平方度，占总定位后验概率逾 8%。数据仍在分析，待核对后续指向和分析结果；已有候选不作对应体确认。\n• S240505av、S240507p：Swift/BAT-GUANO（36467、36468）均搜索并合前后各 20 秒，未见信号，只给出 15–350 keV 的 5σ 通量上限。并合时分别覆盖 Bilby 图的 59% 和 BAYESTAR 图的 100% 定位概率，编码视场内分别为 20% 和 19%。引用上限时须注明所用图、时间尺度和谱模板，尤其不要把 S240507p 的 BAYESTAR 覆盖率套到表内 Bilby 图上。\n• S240513cx：仅见 MAXI/GSC 独立报告（36454），尚未见 LVK 正式认定，下一班优先核实。触发时仪器高压关闭；首圈扫描在触发约 23 分钟后开始，覆盖 BAYESTAR 图 90% 可信区的 41%，未见显著新源；2–20 keV 典型单次扫描平均上限为 20 mCrab（1σ）。该结果不约束触发瞬间，也不能代替 LVK 定性。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "eff211d1f5",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "IceCube 两日追加检验未见显著的轨迹事件超额（36309，p=1.00）。Fermi-LAT（36349）在警报精化中心未见显著的新伽马射线超额；约15年积分中，距该中心约1°、位于90%定位区内的 Fermi J2151.3+0220 有4.5σ初步超额，但触发前1天和1个月的积分均未显著检出，不能确认为中微子对应体。本班收到的 GRANDMA 报告（36396）主要针对该伽马候选位置，并非覆盖整个中微子定位区：触发后6.07天，ASO 在候选位置周围10角分内未见光学对应体（L 波段5σ上限21.8等）；触发后7.19–7.24天，OPD 在5角分内也未见对应体（R 波段5σ上限20.5–21.4等，Vega）。归档时应核实36349列举两个目录源的段落为何写作 IC240204A，核实前不将该段的源归属视为已确认。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "TRACK",
+     "authority": "36283",
+     "dec": "3.06",
+     "event": "240424A",
+     "external": "36349,36396",
+     "p": "1.00",
+     "position": "36283",
+     "ra": "327.08",
+     "search": "36309",
+     "stream": "Gold"
+    }
+   ]
+  },
+  "code": "f302f8a537",
+  "failed": "",
+  "period": 1,
+  "project": "ic"
+ }
+]

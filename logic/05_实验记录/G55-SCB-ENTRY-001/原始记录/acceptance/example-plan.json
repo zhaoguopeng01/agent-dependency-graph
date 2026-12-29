@@ -1,0 +1,31 @@
+{
+  "model": {
+    "automatic_retries": 0,
+    "endpoint": "/v1/responses",
+    "input_nusd_per_token": 1750,
+    "max_output_tokens": 8192,
+    "max_transport_attempts": 3,
+    "output": "json_object",
+    "output_nusd_per_token": 14000,
+    "reasoning_effort": "none",
+    "repair_attempts": 0,
+    "service_tier": "default",
+    "snapshot": "gpt-5.2-2025-12-11",
+    "store": false,
+    "temperature": "default",
+    "transport": "OpenAI"
+  },
+  "plan_sha256": "609a2db6f55af9d18f0f33fee057e50129fae06e34e3ecf795a2adca6b81b728",
+  "real_requests": 0,
+  "resources": {
+    "cutoff": "after_update_before_query",
+    "failure": "retain_and_stop_both",
+    "logical_calls_per_method_case_run": 64,
+    "ordering": "alternate_by_case_and_run",
+    "per_method_case_run_nusd": 500000000,
+    "synthetic": false,
+    "total_limit_cents": 5000
+  },
+  "rounds": 1,
+  "scope": "SCB-v5-RQ3-independent"
+}

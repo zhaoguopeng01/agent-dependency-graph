@@ -1,0 +1,3792 @@
+{
+ "code": "P1",
+ "coarse": false,
+ "n": 10,
+ "methods": {
+  "direct": {
+   "totals": {
+    "total_jobs": 29,
+    "writes_bytes": 317763,
+    "due": 19,
+    "stable": 71,
+    "miss": 3,
+    "miss_untouched": 3,
+    "extra": 3,
+    "extra_correct": 3,
+    "harm": 0,
+    "stable_wrong": 5,
+    "old_wrong_again": 7,
+    "old_wrong_carried": 7,
+    "new_wrong": 1,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 19,
+    "changes": 9,
+    "correct_periods": 1,
+    "wrong": 8,
+    "jobs": 19,
+    "potential": 90,
+    "last_bytes": 32017
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pandas-2.1.0.tar.gz",
+     "changed": [
+      "README.md",
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/readme",
+      "project/requires-python",
+      "project/urls"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "05fbb092c597f11bc4d1980b6cce73bd0f0d2c5ba109bb9d9de01d4581dc79a1",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "dc7d18fc1ac8d9096ec5d90ed4855de78b63700c123b8745b279c19efdeee2ba",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31604
+    },
+    {
+     "t": 1,
+     "label": "pandas-2.1.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f527cc9194d9a6bddf68978f14dabf22faf47dcbfdfad0b6bc1ac98923f606d0",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "7e84e1c225c08aa7b758fba444334f1fe485d80c5250ffc6411d29c82b58c5a7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31613,
+     "due": [
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pandas-2.1.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras",
+      "requires"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f365150ad234f06a26b792b484badba8923764b6f11d24c063a36ec71444625e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31631,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "install"
+     ],
+     "miss_untouched": [
+      "install"
+     ],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [
+      "install"
+     ],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pandas-2.1.3.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "d53c8586dba974bc2859b682fa4dfa159a276164532ef7ce4bec65e8087dbb9a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31581,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pandas-2.1.4.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "dff9cb6c21e4eeae2be03d12b7c3f8b0b363fddb5db312248e4c544d725b84f6",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31581,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pandas-2.2.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "classifiers",
+      "extras",
+      "requires"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "577d5c7fac7338f60a20c6934da04f6b446391b9b58f775ee24b2bca79143aed",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31913,
+     "due": [
+      "classifiers",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "install"
+     ],
+     "miss_untouched": [
+      "install"
+     ],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "extras",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pandas-2.2.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "ba568f36f3e1af00b143657ea89132e74bba3347f93b8bbdcf25a7068f3f906a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31953,
+     "due": [
+      "extras",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pandas-2.2.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "853095623b8e06bdb6b290b02f95800582f8e8cb4eef2cdc2bab679e8a6c6a2e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31935,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "install"
+     ],
+     "miss_untouched": [
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pandas-2.2.3.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "a674acd4956519c09e7e7ddaf1d1ca7e684ffed784f940b40a248253d511e52d",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31935,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pandas-2.3.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/classifiers"
+     ],
+     "ran": [
+      "version",
+      "classifiers"
+     ],
+     "bad": [
+      "install"
+     ],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "2688eae03d4a4693a1573b66cb6cf79b7748759912f64dfb614733d190269995",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "38b7da66e06caa96a664934de94fc70c022f62fd52ade8d0d1ae1ac2aaf58c5f",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 32017,
+     "due": [
+      "classifiers",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "install"
+     ],
+     "old_wrong_carried": [
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "version"
+     ]
+    }
+   ]
+  },
+  "full": {
+   "totals": {
+    "total_jobs": 100,
+    "writes_bytes": 314048,
+    "due": 19,
+    "stable": 71,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 71,
+    "extra_correct": 71,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 90,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 90,
+    "potential": 90,
+    "last_bytes": 31644
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pandas-2.1.0.tar.gz",
+     "changed": [
+      "README.md",
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/readme",
+      "project/requires-python",
+      "project/urls"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "05fbb092c597f11bc4d1980b6cce73bd0f0d2c5ba109bb9d9de01d4581dc79a1",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "dc7d18fc1ac8d9096ec5d90ed4855de78b63700c123b8745b279c19efdeee2ba",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31231
+    },
+    {
+     "t": 1,
+     "label": "pandas-2.1.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f527cc9194d9a6bddf68978f14dabf22faf47dcbfdfad0b6bc1ac98923f606d0",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "7e84e1c225c08aa7b758fba444334f1fe485d80c5250ffc6411d29c82b58c5a7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31240,
+     "due": [
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pandas-2.1.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f365150ad234f06a26b792b484badba8923764b6f11d24c063a36ec71444625e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31261,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pandas-2.1.3.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "d53c8586dba974bc2859b682fa4dfa159a276164532ef7ce4bec65e8087dbb9a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31211,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pandas-2.1.4.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "dff9cb6c21e4eeae2be03d12b7c3f8b0b363fddb5db312248e4c544d725b84f6",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31211,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pandas-2.2.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "577d5c7fac7338f60a20c6934da04f6b446391b9b58f775ee24b2bca79143aed",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 31543,
+     "due": [
+      "classifiers",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pandas-2.2.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "ba568f36f3e1af00b143657ea89132e74bba3347f93b8bbdcf25a7068f3f906a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 31583,
+     "due": [
+      "extras",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pandas-2.2.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "853095623b8e06bdb6b290b02f95800582f8e8cb4eef2cdc2bab679e8a6c6a2e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 31562,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pandas-2.2.3.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "a674acd4956519c09e7e7ddaf1d1ca7e684ffed784f940b40a248253d511e52d",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 31562,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pandas-2.3.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/classifiers"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "2688eae03d4a4693a1573b66cb6cf79b7748759912f64dfb614733d190269995",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "38b7da66e06caa96a664934de94fc70c022f62fd52ade8d0d1ae1ac2aaf58c5f",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 31644,
+     "due": [
+      "classifiers",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    }
+   ]
+  },
+  "journal": {
+   "totals": {
+    "total_jobs": 33,
+    "writes_bytes": 444633,
+    "due": 19,
+    "stable": 71,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 4,
+    "extra_correct": 4,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 23,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 23,
+    "potential": 90,
+    "last_bytes": 53383
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pandas-2.1.0.tar.gz",
+     "changed": [
+      "README.md",
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/readme",
+      "project/requires-python",
+      "project/urls"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "05fbb092c597f11bc4d1980b6cce73bd0f0d2c5ba109bb9d9de01d4581dc79a1",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "dc7d18fc1ac8d9096ec5d90ed4855de78b63700c123b8745b279c19efdeee2ba",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31606
+    },
+    {
+     "t": 1,
+     "label": "pandas-2.1.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f527cc9194d9a6bddf68978f14dabf22faf47dcbfdfad0b6bc1ac98923f606d0",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "7e84e1c225c08aa7b758fba444334f1fe485d80c5250ffc6411d29c82b58c5a7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 35930,
+     "due": [
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "install"
+     ],
+     "extra_correct": [
+      "install"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pandas-2.1.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f365150ad234f06a26b792b484badba8923764b6f11d24c063a36ec71444625e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 38695,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pandas-2.1.3.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "d53c8586dba974bc2859b682fa4dfa159a276164532ef7ce4bec65e8087dbb9a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 40781,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pandas-2.1.4.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "dff9cb6c21e4eeae2be03d12b7c3f8b0b363fddb5db312248e4c544d725b84f6",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 40981,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pandas-2.2.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "classifiers",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "577d5c7fac7338f60a20c6934da04f6b446391b9b58f775ee24b2bca79143aed",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 48612,
+     "due": [
+      "classifiers",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pandas-2.2.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "ba568f36f3e1af00b143657ea89132e74bba3347f93b8bbdcf25a7068f3f906a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 50943,
+     "due": [
+      "extras",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pandas-2.2.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "853095623b8e06bdb6b290b02f95800582f8e8cb4eef2cdc2bab679e8a6c6a2e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 51751,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pandas-2.2.3.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "a674acd4956519c09e7e7ddaf1d1ca7e684ffed784f940b40a248253d511e52d",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 51951,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pandas-2.3.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/classifiers"
+     ],
+     "ran": [
+      "version",
+      "classifiers"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "2688eae03d4a4693a1573b66cb6cf79b7748759912f64dfb614733d190269995",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "38b7da66e06caa96a664934de94fc70c022f62fd52ade8d0d1ae1ac2aaf58c5f",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 53383,
+     "due": [
+      "classifiers",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "version"
+     ]
+    }
+   ]
+  },
+  "content": {
+   "totals": {
+    "total_jobs": 33,
+    "writes_bytes": 317778,
+    "due": 19,
+    "stable": 71,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 4,
+    "extra_correct": 4,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 23,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 23,
+    "potential": 90,
+    "last_bytes": 32017
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pandas-2.1.0.tar.gz",
+     "changed": [
+      "README.md",
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/readme",
+      "project/requires-python",
+      "project/urls"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "05fbb092c597f11bc4d1980b6cce73bd0f0d2c5ba109bb9d9de01d4581dc79a1",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "dc7d18fc1ac8d9096ec5d90ed4855de78b63700c123b8745b279c19efdeee2ba",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31604
+    },
+    {
+     "t": 1,
+     "label": "pandas-2.1.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f527cc9194d9a6bddf68978f14dabf22faf47dcbfdfad0b6bc1ac98923f606d0",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "7e84e1c225c08aa7b758fba444334f1fe485d80c5250ffc6411d29c82b58c5a7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 31613,
+     "due": [
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "install"
+     ],
+     "extra_correct": [
+      "install"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pandas-2.1.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f365150ad234f06a26b792b484badba8923764b6f11d24c063a36ec71444625e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31634,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pandas-2.1.3.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "d53c8586dba974bc2859b682fa4dfa159a276164532ef7ce4bec65e8087dbb9a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31584,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pandas-2.1.4.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "dff9cb6c21e4eeae2be03d12b7c3f8b0b363fddb5db312248e4c544d725b84f6",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 31584,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pandas-2.2.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "classifiers",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "577d5c7fac7338f60a20c6934da04f6b446391b9b58f775ee24b2bca79143aed",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 31916,
+     "due": [
+      "classifiers",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pandas-2.2.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "ba568f36f3e1af00b143657ea89132e74bba3347f93b8bbdcf25a7068f3f906a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 31956,
+     "due": [
+      "extras",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pandas-2.2.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "853095623b8e06bdb6b290b02f95800582f8e8cb4eef2cdc2bab679e8a6c6a2e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 31935,
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pandas-2.2.3.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "a674acd4956519c09e7e7ddaf1d1ca7e684ffed784f940b40a248253d511e52d",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 31935,
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pandas-2.3.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/classifiers"
+     ],
+     "ran": [
+      "version",
+      "classifiers"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "2688eae03d4a4693a1573b66cb6cf79b7748759912f64dfb614733d190269995",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "38b7da66e06caa96a664934de94fc70c022f62fd52ade8d0d1ae1ac2aaf58c5f",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 32017,
+     "due": [
+      "classifiers",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "version"
+     ]
+    }
+   ]
+  },
+  "G5": {
+   "totals": {
+    "total_jobs": 33,
+    "writes_bytes": 541569,
+    "due": 19,
+    "stable": 71,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 4,
+    "extra_correct": 4,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 23,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 23,
+    "potential": 90,
+    "last_bytes": 73031
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pandas-2.1.0.tar.gz",
+     "changed": [
+      "README.md",
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/readme",
+      "project/requires-python",
+      "project/urls"
+     ],
+     "ran": [
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "05fbb092c597f11bc4d1980b6cce73bd0f0d2c5ba109bb9d9de01d4581dc79a1",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "dc7d18fc1ac8d9096ec5d90ed4855de78b63700c123b8745b279c19efdeee2ba",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 29523,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     }
+    },
+    {
+     "t": 1,
+     "label": "pandas-2.1.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f527cc9194d9a6bddf68978f14dabf22faf47dcbfdfad0b6bc1ac98923f606d0",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "7e84e1c225c08aa7b758fba444334f1fe485d80c5250ffc6411d29c82b58c5a7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "d76be8b69f40ea57c2d87bc34c51787fbf0aec48f58e7aaa550edd7b676b0b19"
+     },
+     "snapshot_bytes": 37045,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "install"
+     ],
+     "extra_correct": [
+      "install"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pandas-2.1.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "f365150ad234f06a26b792b484badba8923764b6f11d24c063a36ec71444625e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 42976,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pandas-2.1.3.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "d53c8586dba974bc2859b682fa4dfa159a276164532ef7ce4bec65e8087dbb9a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 46844,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pandas-2.1.4.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "dff9cb6c21e4eeae2be03d12b7c3f8b0b363fddb5db312248e4c544d725b84f6",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "9981b710279b7a174ac87b9b01068099d489fb943642d5f8080fc51d2d44d5a7",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "26b7d40a179f3db49f8da8859c62df45723dc2ec18c8632f4166e2d74b396a26",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "3bde8429525988c0e86d0886df9a329e4bb970ea3c33fe691a11ab43c2531999"
+     },
+     "snapshot_bytes": 48071,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pandas-2.2.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "generate_version.py",
+      "meson.build",
+      "project/classifiers",
+      "project/dependencies",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "classifiers",
+      "extras",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "577d5c7fac7338f60a20c6934da04f6b446391b9b58f775ee24b2bca79143aed",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "2973a256d6b49ae055cae581ada226b5fbfb1d82cf1d0687a28ef85b62e1fede",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 60753,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "classifiers",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras"
+     ],
+     "extra_correct": [
+      "extras"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "extras",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pandas-2.2.1.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/optional-dependencies"
+     ],
+     "ran": [
+      "version",
+      "extras"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "ba568f36f3e1af00b143657ea89132e74bba3347f93b8bbdcf25a7068f3f906a",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "19d2f28738c262cb68948bedd99cbf1fcadbc8e8036f967351459c6cf915ed9b",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "c4ec046f96a4f5870fbb542cbc2168bbc679fba0b29d90feb0e607977327e902"
+     },
+     "snapshot_bytes": 65223,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "extras",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "extras",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pandas-2.2.2.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/dependencies"
+     ],
+     "ran": [
+      "version",
+      "requires",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "853095623b8e06bdb6b290b02f95800582f8e8cb4eef2cdc2bab679e8a6c6a2e",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 68438,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pandas-2.2.3.tar.gz",
+     "changed": [
+      "_version_meson.py"
+     ],
+     "ran": [
+      "version"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "a674acd4956519c09e7e7ddaf1d1ca7e684ffed784f940b40a248253d511e52d",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "5bd01fd0039789814ac5d3ed51ee0925dcdb3c2a12870b5f43a2058b65b14580",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 69665,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "version"
+     ],
+     "stable": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pandas-2.3.0.tar.gz",
+     "changed": [
+      "_version_meson.py",
+      "project/classifiers"
+     ],
+     "ran": [
+      "version",
+      "classifiers"
+     ],
+     "bad": [],
+     "values": {
+      "name": "0a6934e28a6bb591c4542051ac4f02f7ba3ea2ac86e9de22c68b4e0e08409e81",
+      "summary": "f05937a9f952f6206b8c55364f8b9b1d771af621fafa31eed5f93bd3426950c5",
+      "version": "2688eae03d4a4693a1573b66cb6cf79b7748759912f64dfb614733d190269995",
+      "requires-python": "f01e22892c2887c650fdefff493fd6edc646110b6227005bb387ed64b11d9d96",
+      "classifiers": "38b7da66e06caa96a664934de94fc70c022f62fd52ade8d0d1ae1ac2aaf58c5f",
+      "urls": "639057b7e33b53089befaf05b78ef73a9ba96af3aa9132b4264f2ff21591bcda",
+      "extras": "fef43f2bfbc0682d6316ef6038f39431eabd8e30b23bf482e19f33e1e00a8481",
+      "requires": "aa85f31d03c8347727c0a6ace74340609d477bbc2601b696b164dfe5d9e1eff7",
+      "body": "8406fca199f77bd8df1bf58a9b448ca508e610e9e51540da7e63b23430fcb0b6",
+      "install": "7eb2b5cbb666dd5301216d5575d98086d62540077bff764c37066952a809577a"
+     },
+     "snapshot_bytes": 73031,
+     "edges": {
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "_version_meson.py",
+       "generate_version.py",
+       "meson.build"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "README.md",
+       "project/readme"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "classifiers",
+      "version"
+     ],
+     "stable": [
+      "body",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "version"
+     ]
+    }
+   ]
+  }
+ },
+ "edges": {
+  "totals": {
+   "block_probes": 1650,
+   "read": 130,
+   "absent": 1520,
+   "swaps": 314,
+   "tn": 287,
+   "tp": 19,
+   "fp": 8
+  },
+  "exceptions": [
+   [
+    1,
+    "generate_version.py",
+    "version",
+    "fp"
+   ],
+   [
+    1,
+    "meson.build",
+    "version",
+    "fp"
+   ],
+   [
+    1,
+    "requires",
+    "install",
+    "fp"
+   ],
+   [
+    2,
+    "project/optional-dependencies",
+    "extras",
+    "fp"
+   ],
+   [
+    3,
+    "project/optional-dependencies",
+    "extras",
+    "fp"
+   ],
+   [
+    5,
+    "generate_version.py",
+    "version",
+    "fp"
+   ],
+   [
+    5,
+    "meson.build",
+    "version",
+    "fp"
+   ],
+   [
+    5,
+    "project/optional-dependencies",
+    "extras",
+    "fp"
+   ]
+  ]
+ }
+}

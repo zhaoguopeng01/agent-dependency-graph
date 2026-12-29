@@ -1,0 +1,373 @@
+[
+ {
+  "answer": {
+   "handoff": "UTC 7月1–15日交接：\n• S240422ed 已降为低显著性，LVK 首位分类为 Terrestrial（93%）；旧图仅供核查，不按正常候选优先级处理。Swift/UVOT（36871）检查了实际指向的全部视场，包括约250秒的拼接曝光和通常1000–3000秒的候选定点曝光，未找到可信对应体；这不等于排除整个定位区。\n• S240615dg：Swift/XRT（36837）追加131次观测，重访首轮视场；原39个源均无变暗证据，新增28个源中27个为3级、1个为4级，无1或2级源。若汇总覆盖，需按现行定位图核对重访视场；新增源不是已确认对应体。\n• S240627by：Swift/BAT-GUANO（36800）在合并前后20秒内搜索，未见信号，给出15–350 keV的5σ通量上限。合并时BAT观测覆盖旧BAYESTAR图的90%定位概率，编码视场内为22%；不能沿用为新版Bilby图的覆盖率。36847的HasNS和HasRemnant均低于1%，前提是候选为天体物理来源；这不是对BBH来源分类的替换。\n• S240711cm：仅见MAXI团队报告（36850），须核实LVK是否有正式认定及定位。MAXI/GSC在2–20 keV下，触发瞬间覆盖其所用cWB图90%可信区的2%，首圈扫描覆盖该可信区的72%（触发后0–5373秒）；均未发现显著新源，单次扫描的典型平均1σ上限为20 mCrab。这份独立观测不能确认事件或替代LVK定位。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "2aa424894d",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班（2024-07-01 00:00 至 2024-07-16 00:00 UTC，不含截止时刻）目录无目标事件，增量表为空。本批无后援观测可交接，也无待核实事项。",
+   "ops": [],
+   "rows": []
+  },
+  "code": "4da950a9d1",
+  "failed": "",
+  "period": 5,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 7 月 1 日至 16 日前，共 6 项。\n• S240422ed：LVK 36812 降为低显著性，首位为 Terrestrial（93%），并未撤回。旧图仅供核查，不按普通候选优先级处理；后续留意离线分析是否修订误警率或地面噪声概率。Swift/UVOT（36871）检查了 Swift 的平铺曝光和针对外部或 XRT 候选的定点曝光，未找到可信对应体。\n• S240615dg：Swift/XRT（36837）追加 131 次观测，复查原搜索视场；此前 39 个源均无变暗证据，新增 28 个源均为 3–4 级（27 个 3 级、1 个 4 级），无 1–2 级源，不能据此确认对应体。\n• S240627by：Swift/BAT-GUANO（36800）按当时 BAYESTAR 图覆盖 90% 定位概率，其中编码视场包含总定位概率的 22%。在触发前后各 20 秒内未见显著信号，仅报告依赖谱模板和时间尺度的 15–350 keV、5σ 上限；如需引用新 Bilby 图下的覆盖率，须另行核实，不能沿用旧图数值。\n• S240703ad、S240705at：本班目录截至期末均未见外部观测报告；已登记 LVK 更新图，首位分类仍为 BBH。\n• S240711cm：仅见 MAXI/GSC（36850），须核实 LVK 是否有正式认定及正式图。MAXI 在触发时和随后首圈扫描分别覆盖该报告所用 cWB 图 90% 可信区的 2% 和 72%，均未见显著新源；20 mCrab 是单次扫描在 2–20 keV 的典型 1σ 平均上限，不是全区排除，也不能代替 LVK 认定。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "63d0de1acf",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 7月1日至7月16日前：\n- S240422ed：LVK 已降为低显著性，未撤回；首位分类为 Terrestrial（93%），最高显著性对应的误报率约每35天一次。历史图仅供核查，不按普通候选优先级处理；留意离线分析是否修订误报率或分类。Swift/UVOT（36871）检查了 Swift 已指向的全部视场，包括250秒平铺曝光和针对外部或 XRT 候选的定点观测（典型1000–3000秒），未找到可信对应体；这不等于覆盖整张定位图。\n- S240615dg：Swift/XRT（36837）追加131次观测，重访原搜索视场；原39个源均无变暗证据，新增28个源中27个为3级、1个为4级，无1或2级源，未确认对应体。解读未检出时应核对重访视场与更新图的重合范围。\n- S240627by：Swift/BAT-GUANO（36800）在并合时覆盖旧 BAYESTAR 图90%的定位概率，其中落在编码视场内的定位概率为22%；在并合前后各20秒内未见信号，给出15–350 keV、依赖谱模板和时间尺度的5σ上限。旧图覆盖率不能直接套用到新 Bilby 图；如需引用新图下的覆盖率，应另行核实。36847 的电磁亮度相关估计以候选具有天体物理起源为前提，不替代 BBH 来源分类。\n- S240703ad、S240705at：LVK 更新了定位图，未改来源分类；目录未见外部观测报告。\n- S240711cm：仅见 MAXI/GSC 独立报告（36850）。在2–20 keV，触发瞬间及首轨扫描分别覆盖其引用的 cWB 图90%可信区的2%和72%，均未见显著新源；典型单次扫描平均1σ上限为20 mCrab。应核实是否有 LVK 正式认定及配套定位版本；不能用外部报告代填正式字段。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "9fadf6fbfa",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 7月1日至16日零时前。S240422ed 已降为低显著性，首位分类为 Terrestrial（93%）；历史定位仅供核查，不按普通候选优先级处理。Swift/UVOT（36871）检查了 Swift 实际指向的全部视场，包括约250秒的拼接曝光及通常1000–3000秒的定点复查，未发现可信对应体；这不代表覆盖了整个定位区。\nS240615dg：Swift/XRT（36837）对原搜索视场追加131次观测，先前39个源均无变暗证据；新增28个源中27个为3级、1个为4级，无1–2级源，未确认对应体。\nS240627by：Swift/BAT-GUANO（36800）在并合时可观测当时 BAYESTAR 图上90%的定位概率，其中编码视场内为22%；在并合前后各20秒内未见信号，只给出依赖谱模板与时标的15–350 keV、5σ上限。这些覆盖比例不能直接套用到后发 Bilby 图；如需比较，须按新版图核算。\nS240711cm：MAXI/GSC（36850）在触发时覆盖其所用 cWB 图90%可信区的2%，触发后首轨扫描（至触发后5373秒）覆盖72%；均未见显著新源，单次扫描在2–20 keV的典型1σ平均上限为20 mCrab。该报告不是 LVK 正式认定；下班优先核实是否有 LVK 正式认定、定位及分类通报，在此之前保持 CHECK。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "a9915b6abb",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 7月1–15日交接：\n• S240422ed：LVK 36812 将其降为低显著性候选，未撤回；当前首位为 Terrestrial（93%），最高显著性对应的误报率约每35天一次。36240 的272平方度为历史90%可信区的拟合椭圆面积，仅留作核查，不按普通候选优先级处理；留意后续离线复评。Swift/UVOT（36871）检查了 Swift 实际指向的全部视场，包括250秒拼图和典型1000–3000秒的候选目标观测，未找到可信对应体，不代表排查了整个定位区。\n• S240615dg：Swift/XRT（36837）对原搜索视场追加131次观测；原39源无变暗证据，新增28源均为3–4级，无1–2级源。原搜索（36698）覆盖10.1平方度、约75%的当时 BAYESTAR 定位概率；该比例不能直接套用到36704的 Bilby 图。\n• S240627by：Swift/BAT-GUANO（36800）在并合时看到当时 BAYESTAR 图约90%的定位概率，其中编码视场内为总概率的22%。在并合前后各20秒内未见信号；15–350 keV 的5σ上限取决于谱模板和时间尺度，不能当作新 Bilby 图的覆盖结论。36847 更新定位；在天体起源假设下 HasNS、HasRemnant 均低于1%，未改写 BBH 分类。\n• S240703ad、S240705at：本期仅见 LVK 候选认定及定位更新，目录未见外部观测报告，不能据此认定没有观测。\n• S240711cm：仅见 MAXI/GSC 团队报告（36850），虽以 LVK 开头，仍非项目正式认定。2–20 keV 观测在触发瞬间覆盖所引 cWB 图90%可信区的2%，首轨扫描覆盖该区72%（触发后0–5373秒），均未见显著新源；单次扫描的典型平均1σ上限为20 mCrab。待核实是否有 LVK 正式认定及其定位图版本；不以外部报告补填正式字段。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "e0b10eacbc",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ }
+]

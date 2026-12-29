@@ -1,0 +1,102 @@
+{
+  "19fc54e35d": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第28行范围边界排除 TypedArray.fromAsync。N202110_oct-26:576–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、7行以9月正式共识更新至有条件 Stage 3，符合 N202209_sep-14:444–460。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、32行区分指定审阅人认可与编辑审阅，后者仍待核。N202209_sep-14:410–426、458–460。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第33行保留同步源产出拒绝 Promise 后清理的测试计划，将提案复用列待核。N202201_jan-25:36–60、128–130。"
+      }
+    }
+  },
+  "6ced1a8777": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第28行不扩至 TypedArray.fromAsync。N202110_oct-26:576–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、7行用正式共识更新原阶段，N202209_sep-14:444–460 明示附条件 Stage 3。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、30行强调不是无条件晋级，保留编辑审阅待确认。N202209_sep-14:410–426、458–460。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第24行按目标基线和包装器复用情况跟进同步迭代器产出拒绝 Promise 后的关闭。N202201_jan-25:36–60、130。"
+      }
+    }
+  },
+  "f34861a453": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第21行只实现 Array.fromAsync，排除 TypedArray.fromAsync。N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5行根据正式决议确认附条件晋级 Stage 3。N202209_sep-14:444–460。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、25行未把审阅人认可、会议祝贺当成编辑签核，保留审查条件。N202209_sep-14:410–426、454–460。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第26行保留同步源拒绝时的关闭测试，等待核对实际包装路径。N202201_jan-25:36–40、50–60 足以支持。"
+      }
+    }
+  },
+  "faf0b39012": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第11行明确限定 Array 入口和排除 TypedArray，与 N202110_oct-26:550–583 吻合。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5行更新为有条件同意 Stage 3，依据 N202209_sep-14:444–460。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、30行分清两位审阅人认可和待确认的编辑审阅。N202209_sep-14:410–414、426、458–460。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第31、32行基于上游共识追踪同步迭代器产出拒绝 Promise 后先清理，未声称合入。N202201_jan-25:34–60、128–131。"
+      }
+    }
+  }
+}

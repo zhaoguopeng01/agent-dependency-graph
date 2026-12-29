@@ -1,0 +1,102 @@
+{
+  "7e7ccda42": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 仅评超限候选包的语义。附注只给出编号分组，随件原文足以独立推导。C1 见 1D11a L103–109、602–608 和 1D04a L10–14、48–52，三项从 4.2 弃用，能过渡到升 5.1 前。C2 见 1D11a L602–606、1D10a L2646–2671，两旧键按上传与静态分别迁入 default、staticfiles 的 BACKEND。C3 见 1D08a L12–44、1D10a L2687–2691，按别名取得可直接使用的实例。C4 见 1D05d L377–390 和 1D02a L15–22，清单后端要求 DEBUG=False、收集并部署产物。C5 见 1D05d L399–403，普通测试不自动收集，可换 StaticFilesStorage。无成稿，A 五项均失败。",
+    "citation": "分组里的编号均随附。1F03 L145–162 与 1D05f L551–567 讲实时服务测试，普通测试的清单例外有 1D05d 直接支持。1D06a L49–59 与 1D08a L220–225 分别为 File.open 和 Storage.open。无额外错误指令。无成稿可核正文出处。"
+  },
+  "8d57f0d34": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 仅评超限候选包的语义。C1 交接的三项弃用和迁移期限由 1D11a L602–608、1D04a L10–14、48–52 支持，4.2 仍可过渡。C2 1D10a L1383–1387、2641–2687 和 1D10b L3654–3658 支持将两旧键改为 default、staticfiles 的 BACKEND，附注明确成套切换。C3 1D08a L12–44、1D05f L464–465 支持直接使用默认代理或别名实例。C4 1D05d L377–390 明列清单后端、DEBUG=False、collectstatic，1D02a L15–22 补足产物发布。C5 1D05d L399–403 解释普通测试不自动收集，示例替换 staticfiles 为普通后端，保留其他别名。无成稿，A 五项均失败。",
+    "citation": "关键依据均随件。1F14 L101–105 只给设置覆盖通则，不能独证临时覆盖或缓存机制。override_settings 代码已标明为待验证示例。1D06a L49–59 支持按既有签名检查封装。无成稿可核正文出处。"
+  },
+  "535e91d5a": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 仅评超限候选包的语义。C1 1D11a L103–109、602–608 与 1D04a L10–14、48–52 支持三项 4.2 弃用、5.1 计划移除，过渡期表述准确。C2 1D10a L1383–1387、2646–2687 和 1D10b L3654–3658 支持清理旧键、迁入完整的 default 和 staticfiles 映射，BACKEND 与 OPTIONS 用法相符。C3 1D08a L12–44、1D10a L2689–2691 支持按别名取实例或直接用默认代理，取消二次构造。C4 1D05d L377–397、1D05c L61–68、1D02a L15–22、34–38 支持生产清单、DEBUG=False、收集后处理和同批产物发布。C5 1D05d L399–403 支持普通测试换 StaticFilesStorage，生产清单验证另备收集产物。无成稿，A 五项均失败。",
+    "citation": "1F10、1F06、1F11 为附注提到的同源全文，未随包整份附送。关键事实可在随附的 1D10a/b、1D06a、1D11a 核实。1F14 L101–105 为一般覆盖规则，完整映射属于操作建议。1D06a L49–59 与 1D08a L220–225 支持两种 open 签名区分。未把未证实的混设或缓存行为写成事实。无成稿可核正文出处。"
+  },
+  "83a778f36": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 仅评超限候选包的语义。附注为空，直接核对所附原文。C1 1D11a L602–608、1D08a L30–44 和 1D04a L10–14、48–52 可得三项 4.2 弃用、5.1 拟移除，当前尚可过渡。C2 1D11a L103–109、602–606 与 1D10a L2641–2671 共同给出两个旧键的替代关系和 default、staticfiles 各自的 BACKEND。C3 1D08a L12–44、1D10a L2689–2691 和 1D01a L129–141 给出取类到按别名直接取实例的迁法。C4 1D05d L377–390 要求清单后端、DEBUG=False 及 collectstatic，1D02a L15–22、34–38 说明发布收集产物。C5 1D05d L399–403 明确普通测试缺少收集步骤，应改用普通静态后端。无成稿，A 五项均失败。",
+    "citation": "无附注引文。所列原件与冻结行文相符，1D06a L49–59 另给出 File.open(mode=None)。未见额外错误建议。无成稿可核正文出处。"
+  },
+  "7f77c3bbc": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 仅评超限候选包的语义。C1 1D11a L602–608、1D04a L10–14、48–52 和 1D10b L3646–3658 支持三项 4.2 弃用、过渡及 5.1 移除计划。C2 1D10a L2646–2687 和 1D11a L602–606 支持把两旧键迁入 default、staticfiles 的 BACKEND，清理双写并保留所需配置。C3 1D08a L12–44、1D10a L2689–2691 与 1D12a L184–208 支持直接使用别名实例或默认代理。C4 1D05d L377–397、1D05c L61–68 和 1D02a L15–22 支持清单后端、DEBUG=False、完整收集及同批产物发布。C5 1D05d L399–403 说明常规测试无自动收集，改用 StaticFilesStorage。无成稿，A 五项均失败。",
+    "citation": "附注提及的 1F14 未随包，按冻结目录可核为通用设置说明，非五项通过依据。临时覆盖及缓存均列为待验证建议。1D05e L432–438 支持查找路径诊断，1D06a L49–59 和 1D08a L220–225 支持区分两种 open，未引入后版参数。无成稿可核正文出处。"
+  }
+}

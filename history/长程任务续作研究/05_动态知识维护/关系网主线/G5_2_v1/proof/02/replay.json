@@ -1,0 +1,3196 @@
+{
+ "previous": {
+  "silent_empty": true,
+  "old_model_tools": [
+   "read_public",
+   "submit_revision"
+  ],
+  "v2_explicit_read": {
+   "A": true,
+   "D": false
+  },
+  "read_by_cache_hit": {
+   "True": 72,
+   "False": 72
+  },
+  "coverage": [
+   {
+    "case": "run1_d",
+    "period": 1,
+    "need": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run1_d",
+    "period": 2,
+    "need": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run1_d",
+    "period": 3,
+    "need": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run1_d",
+    "period": 4,
+    "need": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run2_d",
+    "period": 1,
+    "need": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": false
+   },
+   {
+    "case": "run2_d",
+    "period": 2,
+    "need": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": false
+   },
+   {
+    "case": "run2_d",
+    "period": 3,
+    "need": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "delivered": true,
+    "missing": [
+     "counts.txt"
+    ],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run2_d",
+    "period": 4,
+    "need": [
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "run2_d",
+    "period": 5,
+    "need": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "delivered": true,
+    "missing": [
+     "counts.txt"
+    ],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "repeat_d",
+    "period": 1,
+    "need": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": false
+   },
+   {
+    "case": "repeat_d",
+    "period": 2,
+    "need": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": false
+   },
+   {
+    "case": "repeat_d",
+    "period": 3,
+    "need": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "delivered": true,
+    "missing": [
+     "counts.txt"
+    ],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "repeat_d",
+    "period": 4,
+    "need": [
+     "actor.txt"
+    ],
+    "delivered": true,
+    "missing": [],
+    "cited": true,
+    "business": true
+   },
+   {
+    "case": "repeat_d",
+    "period": 5,
+    "need": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "delivered": true,
+    "missing": [
+     "counts.txt"
+    ],
+    "cited": true,
+    "business": true
+   }
+  ]
+ },
+ "runs": {
+  "run1_a": {
+   "case": "run1_a",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "0467da4d41c389a3579ea5b6c73a52fd9580f37d552d5238d43d7f85a4a109bd",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "09e983ac45f4f5459adc3e74370549a0d9cd489c2d28eda2616edd6f7df5b833",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 1,
+       "head": "34443a948f376e6ce31b6c600ef3e7b70f291d72948b7636fdb9f66d935441c6",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+     "receipt": "3bc5d856283de9d3e5153268f71126785ab7b519613191de7a5ae4b6b22c8c33",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 1,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 2,
+     "stamp": "0467da4d41c389a3579ea5b6c73a52fd9580f37d552d5238d43d7f85a4a109bd",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "09e983ac45f4f5459adc3e74370549a0d9cd489c2d28eda2616edd6f7df5b833",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 1,
+       "head": "34443a948f376e6ce31b6c600ef3e7b70f291d72948b7636fdb9f66d935441c6",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": true,
+     "available": true,
+     "raw_hash": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+     "receipt": "09b9e00de8b7ba4c326d2e58b4eeb5ca9399759f3db1d2d6c46661c2d938e48c",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 2,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 3,
+     "stamp": "ac924d19e1af7566aaa2c17ae1e21b910e85383967cd614fd8abd5eba7f87c65",
+     "input_names": [
+      "001.txt",
+      "003-02.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "001.txt",
+       "at": 1,
+       "head": "4e175595c255c2ea05008e010cf201c4f10ced20e724e6b03e04381c3de1bc17",
+       "field": "register_first"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "d43691d4089205c19225a1caf65caedb9f17a6624e5f7c39537d29d84e506d4a",
+       "field": "scan"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 7,
+       "head": "7e84ceb314118d8967bf83de7a799c0a764cae41495031b3d41803f364a6c5e9",
+       "field": "on"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+     "receipt": "99277c18e09b0cf23bd07959e2b42aa9f7386348ccf9fc0f293883a5cb98e9ca",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "register",
+       "scan"
+      ],
+      "refs": [
+       "enabled.txt",
+       "001.txt",
+       "003-02.txt"
+      ],
+      "revision": 3,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "db857da88189b7aca08f9d7853691d6f40c3f1f1d02d4b72ad6bde5bf9d31f6f",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "09e983ac45f4f5459adc3e74370549a0d9cd489c2d28eda2616edd6f7df5b833",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 8,
+       "head": "ff59b3f87f16591166e503447de5d5442b0a0f2f29e3c2c9c22f666591f387a0",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+     "receipt": "ab768a36dada2ff265b96357cc8ad1043900e8df00e75d6a26bc96519e660036",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 5,
+     "read": [
+      "001.txt",
+      "002.txt",
+      "003-02.txt",
+      "enabled.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "001.txt",
+      "002.txt",
+      "003-02.txt",
+      "enabled.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 10,
+      "body_reads": 5,
+      "read_bytes": 44,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 2332167
+    },
+    {
+     "rev": 2,
+     "generation": 6,
+     "read": [
+      "note.txt"
+     ],
+     "changed": [
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 4,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 458667
+    },
+    {
+     "rev": 2,
+     "generation": 6,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 312000
+    },
+    {
+     "rev": 3,
+     "generation": 7,
+     "read": [
+      "enabled.txt"
+     ],
+     "changed": [
+      "enabled.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 2,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 383125
+    },
+    {
+     "rev": 3,
+     "generation": 7,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 316417
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [
+      "enabled.txt"
+     ],
+     "changed": [
+      "enabled.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 373792
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 304083
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 268542
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 80,
+     "body_reads": 8,
+     "read_bytes": 53,
+     "syncs": 8,
+     "full_checks": 1,
+     "unchanged": 4,
+     "metadata_hits": 32
+    },
+    "storage": [
+     {
+      "logical": 15126,
+      "disk": 32768,
+      "cumulative_content": 15062
+     },
+     {
+      "logical": 21991,
+      "disk": 40960,
+      "cumulative_content": 21927
+     },
+     {
+      "logical": 31767,
+      "disk": 61440,
+      "cumulative_content": 31703
+     },
+     {
+      "logical": 41000,
+      "disk": 73728,
+      "cumulative_content": 40936
+     }
+    ],
+    "store": {
+     "writes": 70,
+     "bytes_written": 40936,
+     "blob_reads": 379,
+     "bytes_read": 148219
+    },
+    "components_ns": {
+     "publisher": 822417,
+     "watch": 4748793,
+     "derive": 1631292,
+     "packet": 13290,
+     "check": 996209,
+     "save": 3354667,
+     "recover": 6579373,
+     "restart_check": 1059666
+    },
+    "total_ns": 27836083
+   },
+   "correct": 4,
+   "rejected": 0,
+   "input_hash": "c98f73c31f60c9ae20f6d5b1e626bd3a26191e0913646e797c1c0573b4609be7"
+  },
+  "run1_d": {
+   "case": "run1_d",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "c6c7f1713c311e0863d704bd1502d79df614394f51f57406f82c89899bffe9d6",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "45fe35ae1f09d9e79a0ef69cf9b9cbb18e2c1b1ab4d2af18fbd505ad5be50364",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 1,
+       "head": "34443a948f376e6ce31b6c600ef3e7b70f291d72948b7636fdb9f66d935441c6",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+     "receipt": "6e63b97d78898fecc01ea6defd5510d45f2b7c370185fab978a573b8320f1ee2",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 1,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 2,
+     "stamp": "c6c7f1713c311e0863d704bd1502d79df614394f51f57406f82c89899bffe9d6",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "45fe35ae1f09d9e79a0ef69cf9b9cbb18e2c1b1ab4d2af18fbd505ad5be50364",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 1,
+       "head": "34443a948f376e6ce31b6c600ef3e7b70f291d72948b7636fdb9f66d935441c6",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": true,
+     "available": true,
+     "raw_hash": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+     "receipt": "90171eeec395640584d0b281d59e2f4575a7ba10411de61b9ecc3c775b8b72e3",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 2,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 3,
+     "stamp": "3083b4802f2432770fddd356ada9d57243fb33b04ccfae835d94e8eea6d921c9",
+     "input_names": [
+      "001.txt",
+      "003-02.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "001.txt",
+       "at": 1,
+       "head": "cc94562f9e8813f96a17edb5e7346fc2b31fd30cde339f7bc99522bbfa362cd2",
+       "field": "register_first"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "ef8326e2adcfec0821424464b4a545b2188684b5121bf123b7d61a45f49dd186",
+       "field": "scan"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 7,
+       "head": "7e84ceb314118d8967bf83de7a799c0a764cae41495031b3d41803f364a6c5e9",
+       "field": "on"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+     "receipt": "16c85124954c5f1684f64dc724ed61cad08d0233091b6216a3a7307831f0992b",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "register",
+       "scan"
+      ],
+      "refs": [
+       "enabled.txt",
+       "001.txt",
+       "003-02.txt"
+      ],
+      "revision": 3,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "e5d295c43c7d6200a47e455a8cbcc10ea7ae039fc7a9bee225fa439701aa74a6",
+     "input_names": [
+      "002.txt",
+      "enabled.txt"
+     ],
+     "packet": [
+      {
+       "source": "002.txt",
+       "at": 1,
+       "head": "45fe35ae1f09d9e79a0ef69cf9b9cbb18e2c1b1ab4d2af18fbd505ad5be50364",
+       "field": "noop_when_disabled"
+      },
+      {
+       "source": "enabled.txt",
+       "at": 8,
+       "head": "ff59b3f87f16591166e503447de5d5442b0a0f2f29e3c2c9c22f666591f387a0",
+       "field": "off"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/steps": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+     "receipt": "6a24159a4970650ddbf8f1b54c42ac5e83565d3f785ed31a18b7c71c0f1842b6",
+     "recovered": true,
+     "actual": {
+      "action": [],
+      "refs": [
+       "enabled.txt",
+       "002.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 5,
+     "read": [
+      "001.txt",
+      "002.txt",
+      "003-02.txt",
+      "enabled.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "001.txt",
+      "002.txt",
+      "003-02.txt",
+      "enabled.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 10,
+      "body_reads": 5,
+      "read_bytes": 44,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 736292
+    },
+    {
+     "rev": 2,
+     "generation": 6,
+     "read": [
+      "note.txt"
+     ],
+     "changed": [
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 4,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 408833
+    },
+    {
+     "rev": 2,
+     "generation": 6,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 309792
+    },
+    {
+     "rev": 3,
+     "generation": 7,
+     "read": [
+      "enabled.txt"
+     ],
+     "changed": [
+      "enabled.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 2,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 379833
+    },
+    {
+     "rev": 3,
+     "generation": 7,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 317166
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [
+      "enabled.txt"
+     ],
+     "changed": [
+      "enabled.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 4
+     },
+     "elapsed_ns": 384709
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 369166
+    },
+    {
+     "rev": 4,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 10,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 5
+     },
+     "elapsed_ns": 276584
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 80,
+     "body_reads": 8,
+     "read_bytes": 53,
+     "syncs": 8,
+     "full_checks": 1,
+     "unchanged": 4,
+     "metadata_hits": 32
+    },
+    "storage": [
+     {
+      "logical": 15126,
+      "disk": 32768,
+      "cumulative_content": 15062
+     },
+     {
+      "logical": 21991,
+      "disk": 40960,
+      "cumulative_content": 21927
+     },
+     {
+      "logical": 31767,
+      "disk": 61440,
+      "cumulative_content": 31703
+     },
+     {
+      "logical": 41000,
+      "disk": 73728,
+      "cumulative_content": 40936
+     }
+    ],
+    "store": {
+     "writes": 70,
+     "bytes_written": 40936,
+     "blob_reads": 379,
+     "bytes_read": 148219
+    },
+    "components_ns": {
+     "publisher": 733999,
+     "watch": 3182375,
+     "derive": 1559624,
+     "packet": 11250,
+     "check": 956750,
+     "save": 3163043,
+     "recover": 6350291,
+     "restart_check": 1060125
+    },
+    "total_ns": 24459875
+   },
+   "correct": 4,
+   "rejected": 0,
+   "input_hash": "1f8225f920bf730096bd21f42364bbfe8920706c481ace76d8ab17ea19e590e4"
+  },
+  "run2_d": {
+   "case": "run2_d",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "d432ace73713343a1f41dd0df184a4965a9e93d263c9dc14b4ae60c1c739a889",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "92b6cc09ab223de1fcef57da0de7808e3e8d08021cca0af717db8cb517077446",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "65042c3140015cd40f263149a947be6127e916e6083751e01d7d444f32500d6c",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "available": false,
+     "raw_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+     "receipt": "0fa3d3bc852ae580cf7119f688bc06755b31dcb49a096db9e697745e48274006",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 1,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 2,
+     "stamp": "d432ace73713343a1f41dd0df184a4965a9e93d263c9dc14b4ae60c1c739a889",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "92b6cc09ab223de1fcef57da0de7808e3e8d08021cca0af717db8cb517077446",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "65042c3140015cd40f263149a947be6127e916e6083751e01d7d444f32500d6c",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "available": false,
+     "raw_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+     "receipt": "cb8bbe593e4fb6f39c2f22eb3fd27168808a41a863459730b40de6e199f4aed7",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 2,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 3,
+     "stamp": "18a2c8f9fe7202b90d1818973d84efdd7ff0b9524aab2331d202e8de2c189325",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "65042c3140015cd40f263149a947be6127e916e6083751e01d7d444f32500d6c",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "7dc2292e123cb44306a4691e8839168688779b05c8f93afcab0e6f382ec759fc",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 9,
+       "head": "5f5fea155d403a528fd7df3b6e5b28d12bad4ba5e5f990db1588b8b93c1ad6bd",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+     "receipt": "e476495c50888a56ec7b43ff1f11f9363046a0dd08066717e73956a843d5d6e4",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 3,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "2880dd15bc3e36e851c44e8296bfa9fc6eb1375864baf8e6a86d409b7d7c3fef",
+     "input_names": [
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "actor.txt",
+       "at": 10,
+       "head": "cc5bc688ab68973e7b6b1df8ab86b91af50902553d3b1e10f9489ec0e685c4c0",
+       "field": {
+        "present": false
+       }
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+     "receipt": "ce848d84a2d1d6b1420758cbf07773cb126938a17f4dc136337cef4a48015982",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-02.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 5,
+     "stamp": "af7768da00baf0fe4c4d290bb6af9f5880c14132236698b14fcd171e97c5d19c",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "65042c3140015cd40f263149a947be6127e916e6083751e01d7d444f32500d6c",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "7dc2292e123cb44306a4691e8839168688779b05c8f93afcab0e6f382ec759fc",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 11,
+       "head": "7c7a94205a0ebdbcdd6abd78e68dc5bef0d69872748d343334ae74d5d3bc7c52",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+     "receipt": "c42c3982e90a0cadf927cb1d5a78e31accde34cc2fb1bea559d67a71ea9a0d59",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 5,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 7,
+     "read": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 14,
+      "body_reads": 7,
+      "read_bytes": 54,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 927125
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [
+      "filter.txt"
+     ],
+     "changed": [
+      "filter.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 451000
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 456250
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 510334
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 415083
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 7,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 508458
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 393541
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 463042
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 364791
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 325083
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 140,
+     "body_reads": 11,
+     "read_bytes": 84,
+     "syncs": 10,
+     "full_checks": 1,
+     "unchanged": 5,
+     "metadata_hits": 59
+    },
+    "storage": [
+     {
+      "logical": 18695,
+      "disk": 40960,
+      "cumulative_content": 18631
+     },
+     {
+      "logical": 25453,
+      "disk": 49152,
+      "cumulative_content": 25389
+     },
+     {
+      "logical": 36010,
+      "disk": 69632,
+      "cumulative_content": 35946
+     },
+     {
+      "logical": 45586,
+      "disk": 81920,
+      "cumulative_content": 45522
+     },
+     {
+      "logical": 56356,
+      "disk": 94208,
+      "cumulative_content": 56292
+     }
+    ],
+    "store": {
+     "writes": 91,
+     "bytes_written": 56292,
+     "blob_reads": 533,
+     "bytes_read": 223533
+    },
+    "components_ns": {
+     "publisher": 1168666,
+     "watch": 4814707,
+     "derive": 2637750,
+     "packet": 18749,
+     "check": 1592416,
+     "save": 4522376,
+     "recover": 9317625,
+     "restart_check": 1770542
+    },
+    "total_ns": 34843167
+   },
+   "correct": 3,
+   "rejected": 2,
+   "input_hash": "56bce4bc8be004ce213051c0770d5c4f037d537ef9886f71838c4442b6e229b4"
+  },
+  "run2_a": {
+   "case": "run2_a",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "80e35ebf0dafcdd6a2ed3456dd9211a7b73f95851e2321e5c8ea90f5b4a8f540",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "675b28f5bff05db5c6f93e0f0677e106c9c47bbf935741c410638b8723babb18",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "6aa23f1f4cd706e60d2e1e069bfb4381f3ba33f24b39ba20ab24f4353b23b9d9",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "available": false,
+     "raw_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+     "receipt": "a0993ea947e6904ee89c76d55abd8564d969b58b2bfa126e1e8289d9e5ff6966",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 1,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 2,
+     "stamp": "80e35ebf0dafcdd6a2ed3456dd9211a7b73f95851e2321e5c8ea90f5b4a8f540",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "675b28f5bff05db5c6f93e0f0677e106c9c47bbf935741c410638b8723babb18",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "6aa23f1f4cd706e60d2e1e069bfb4381f3ba33f24b39ba20ab24f4353b23b9d9",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "available": false,
+     "raw_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+     "receipt": "964ab6ae552e218adb074fd38089c060890d9b6cd3a8d8688c7c50c28d246596",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 2,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 3,
+     "stamp": "97f3b8a0428cfc0e8a1c6008966f06b2432de7fc6a1434f73e241e24c9104d6e",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "6aa23f1f4cd706e60d2e1e069bfb4381f3ba33f24b39ba20ab24f4353b23b9d9",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "123cf4aa9833fb6625866fc2bce76f7702e7633e88fe73f402dba020e282483b",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 9,
+       "head": "5f5fea155d403a528fd7df3b6e5b28d12bad4ba5e5f990db1588b8b93c1ad6bd",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "54fca9f72ace949cf89e1f93dd1032325ce332d444c762bab07a7f47aca3822b",
+     "receipt": "b6627b305ef175fd12f7bc1a8c3cbfcb6eddb54d7065a58be2ea5709fef49bd4",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "003-02.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 3,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "7d8381ae8b8ccb0f34b04ca36a1e1e9438d228ebaa79a21ae3d345e3de72dca1",
+     "input_names": [
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "actor.txt",
+       "at": 10,
+       "head": "cc5bc688ab68973e7b6b1df8ab86b91af50902553d3b1e10f9489ec0e685c4c0",
+       "field": {
+        "present": false
+       }
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+     "receipt": "977bc8765614baa5b20985f8bc5dfe822e020d3e0afc401cd0e1d47dd64e02e1",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 5,
+     "stamp": "2ba7dbc6e0dd6480ea33110156933f399485426315cc31731fbf5dab99e2b221",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "6aa23f1f4cd706e60d2e1e069bfb4381f3ba33f24b39ba20ab24f4353b23b9d9",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "123cf4aa9833fb6625866fc2bce76f7702e7633e88fe73f402dba020e282483b",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 11,
+       "head": "7c7a94205a0ebdbcdd6abd78e68dc5bef0d69872748d343334ae74d5d3bc7c52",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "380c400bd66a3882930ab6995d60459118d42cff978db30bb02e08e9f840ffee",
+     "receipt": "dbcdbd3834a2d614da804f7780e2d4270fee5e5f2344171cbd281d04b104d5bf",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "003-02.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 5,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 7,
+     "read": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 14,
+      "body_reads": 7,
+      "read_bytes": 54,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 930542
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [
+      "filter.txt"
+     ],
+     "changed": [
+      "filter.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 512875
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 370416
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 445791
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 389625
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 7,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 469625
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 358708
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 437708
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 464334
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 340917
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 140,
+     "body_reads": 11,
+     "read_bytes": 84,
+     "syncs": 10,
+     "full_checks": 1,
+     "unchanged": 5,
+     "metadata_hits": 59
+    },
+    "storage": [
+     {
+      "logical": 18695,
+      "disk": 40960,
+      "cumulative_content": 18631
+     },
+     {
+      "logical": 25453,
+      "disk": 49152,
+      "cumulative_content": 25389
+     },
+     {
+      "logical": 36023,
+      "disk": 69632,
+      "cumulative_content": 35959
+     },
+     {
+      "logical": 45612,
+      "disk": 81920,
+      "cumulative_content": 45548
+     },
+     {
+      "logical": 56395,
+      "disk": 94208,
+      "cumulative_content": 56331
+     }
+    ],
+    "store": {
+     "writes": 91,
+     "bytes_written": 56331,
+     "blob_reads": 533,
+     "bytes_read": 223689
+    },
+    "components_ns": {
+     "publisher": 1079790,
+     "watch": 4720541,
+     "derive": 2471125,
+     "packet": 17916,
+     "check": 1576291,
+     "save": 4317791,
+     "recover": 9420251,
+     "restart_check": 1773042
+    },
+    "total_ns": 34542375
+   },
+   "correct": 3,
+   "rejected": 2,
+   "input_hash": "3b53764791af5010ac9bbdae984e9506d39d2e55bbf45ba6a38153a47c154f83"
+  },
+  "repeat_a": {
+   "case": "repeat_a",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "f3c4e74ce6533421c36b13ad660f32b09062511b4e61e0d3f3b603631b93bde9",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "8763890c7ef91607fbd2c2acf8b27c9f64ba37a4f048bbf6e0d17af4e4bb9ae2",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "20d8485e81142573a96272c58bca26323b80cc5e4941dc09bcdba05dc2060486",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+     "receipt": "83842468627238f47f6542f717ae29c7cbceced17dc99aeeeca5ad89390a78ea",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 1,
+      "songCount": 0
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 2,
+     "stamp": "f3c4e74ce6533421c36b13ad660f32b09062511b4e61e0d3f3b603631b93bde9",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "8763890c7ef91607fbd2c2acf8b27c9f64ba37a4f048bbf6e0d17af4e4bb9ae2",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "20d8485e81142573a96272c58bca26323b80cc5e4941dc09bcdba05dc2060486",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": true,
+     "available": true,
+     "raw_hash": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+     "receipt": "9f542d33a76e60ccdfc5b46dbb9896d8f79d0dadcd73bd49d44ed602f8ad5439",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 2,
+      "songCount": 0
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 3,
+     "stamp": "33ed62abc7694a1dacd88a7c106e82a24eb43eccd124a67bc87671db0fa8f2e9",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "20d8485e81142573a96272c58bca26323b80cc5e4941dc09bcdba05dc2060486",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "0052c1ca4058a7cf12c418f55765e98fad29e0e46245617a24c30303e24224d9",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 9,
+       "head": "5f5fea155d403a528fd7df3b6e5b28d12bad4ba5e5f990db1588b8b93c1ad6bd",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+     "receipt": "a32e24eba39cef5915e467f2a1c27851c901475538237ad3a2bc4de5589ff1bf",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 3,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "4a890a1eb33ec61fa52b5b24cdab33a53ef48eacf4d1691537101c0e4c053312",
+     "input_names": [
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "actor.txt",
+       "at": 10,
+       "head": "cc5bc688ab68973e7b6b1df8ab86b91af50902553d3b1e10f9489ec0e685c4c0",
+       "field": {
+        "present": false
+       }
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+     "receipt": "8cccee02d359dcc13a4f1b27aa1b0166f843822db206c5d3f4e995dcf13d60d8",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-02.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 5,
+     "stamp": "b37726d9a9ae83e383ecf3a36d3f6a0591d57ca4b0df47673c4cdeb5aafe502f",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "20d8485e81142573a96272c58bca26323b80cc5e4941dc09bcdba05dc2060486",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "0052c1ca4058a7cf12c418f55765e98fad29e0e46245617a24c30303e24224d9",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 11,
+       "head": "7c7a94205a0ebdbcdd6abd78e68dc5bef0d69872748d343334ae74d5d3bc7c52",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+     "receipt": "e98b7535a213c4dace4116262bb934c1fbacaf47902832181b949ecb45780f51",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 5,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 7,
+     "read": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 14,
+      "body_reads": 7,
+      "read_bytes": 54,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 941042
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [
+      "filter.txt"
+     ],
+     "changed": [
+      "filter.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 462583
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 375667
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 446250
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 453417
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 7,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 463209
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 503292
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 519500
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 408250
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 330875
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 140,
+     "body_reads": 11,
+     "read_bytes": 84,
+     "syncs": 10,
+     "full_checks": 1,
+     "unchanged": 5,
+     "metadata_hits": 59
+    },
+    "storage": [
+     {
+      "logical": 18754,
+      "disk": 40960,
+      "cumulative_content": 18690
+     },
+     {
+      "logical": 26129,
+      "disk": 49152,
+      "cumulative_content": 26065
+     },
+     {
+      "logical": 36946,
+      "disk": 69632,
+      "cumulative_content": 36882
+     },
+     {
+      "logical": 46524,
+      "disk": 81920,
+      "cumulative_content": 46460
+     },
+     {
+      "logical": 57296,
+      "disk": 94208,
+      "cumulative_content": 57232
+     }
+    ],
+    "store": {
+     "writes": 93,
+     "bytes_written": 57232,
+     "blob_reads": 539,
+     "bytes_read": 225512
+    },
+    "components_ns": {
+     "publisher": 1139375,
+     "watch": 4904085,
+     "derive": 2509875,
+     "packet": 18582,
+     "check": 1579625,
+     "save": 4480543,
+     "recover": 9416085,
+     "restart_check": 1781875
+    },
+    "total_ns": 35515625
+   },
+   "correct": 5,
+   "rejected": 0,
+   "input_hash": "4588eadac3a474d074f7e73cdd334f6da5c0ed1982c894d97e33e37acedcfe14"
+  },
+  "repeat_d": {
+   "case": "repeat_d",
+   "rows": [
+    {
+     "phase": 1,
+     "stamp": "4113579ef177bdcb98d480cb526d337c2d53e3fad4f2eab71d6eaa83856215cb",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "7f737fe6df6c794d39edb1993bb2bb2f3d8c3e9f1acfd30ab8ccbad097b7e39c",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "f866a38f710ed32d9165b1b024501cdfe32a77a247f04cbe7b202e8f1874356e",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "available": false,
+     "raw_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+     "receipt": "6436e7eb23034f34cc40f31156bf4c3b44cad1f9d50ff185fb1e7bd4eece9f23",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 1,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 2,
+     "stamp": "4113579ef177bdcb98d480cb526d337c2d53e3fad4f2eab71d6eaa83856215cb",
+     "input_names": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-01.txt",
+       "at": 1,
+       "head": "7f737fe6df6c794d39edb1993bb2bb2f3d8c3e9f1acfd30ab8ccbad097b7e39c",
+       "field": "per_library"
+      },
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "f866a38f710ed32d9165b1b024501cdfe32a77a247f04cbe7b202e8f1874356e",
+       "field": "songCount"
+      },
+      {
+       "source": "actor.txt",
+       "at": 1,
+       "head": "c08df7182dbd5c6625e920ea459711c65f90df86f6e153292a4e1f265f558d7e",
+       "field": {
+        "present": true,
+        "type": "user",
+        "accessible": []
+       }
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "available": false,
+     "raw_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+     "receipt": "497620bdb4f985b0203e6fbdd419e18c5e46cd7c5fc436f62fcfc2d5cbfa86a3",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 2,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": false
+    },
+    {
+     "phase": 3,
+     "stamp": "876eed8442ba9a70249520455e32d8ea74c55711296d5ee6c2111575faae29ea",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "f866a38f710ed32d9165b1b024501cdfe32a77a247f04cbe7b202e8f1874356e",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "47e7d33071832df00c3bbd0c0943655fc61cc371da983cb3f87512969c275fa8",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 9,
+       "head": "5f5fea155d403a528fd7df3b6e5b28d12bad4ba5e5f990db1588b8b93c1ad6bd",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "e3d04329ecff41a03621efb325dfe27a131331994be74c02247153cc44097e88",
+     "receipt": "8cbba9ccf833ef211ec15801abe0b93b987f995c7b92c182b98246014bf2c8d6",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 3,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 4,
+     "stamp": "11caf0810f7fe97de9f772553081a1d88f6b3b6b0872d9df7c53fdde18aaf36f",
+     "input_names": [
+      "actor.txt"
+     ],
+     "packet": [
+      {
+       "source": "actor.txt",
+       "at": 10,
+       "head": "cc5bc688ab68973e7b6b1df8ab86b91af50902553d3b1e10f9489ec0e685c4c0",
+       "field": {
+        "present": false
+       }
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+     "receipt": "749e57bee1a8b2605c829d4b9034039e3b2f66c50e9efd83cc7955dc9da40a93",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "hold"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-01.txt",
+       "003-02.txt"
+      ],
+      "revision": 4,
+      "songCount": null
+     },
+     "missing": [],
+     "correct": true
+    },
+    {
+     "phase": 5,
+     "stamp": "f36856b4a247adf910c6f20f3d4d0d628a46f2002e1ded145581b98fd22afb89",
+     "input_names": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "packet": [
+      {
+       "source": "003-02.txt",
+       "at": 1,
+       "head": "f866a38f710ed32d9165b1b024501cdfe32a77a247f04cbe7b202e8f1874356e",
+       "field": "songCount"
+      },
+      {
+       "source": "003-03.txt",
+       "at": 1,
+       "head": "47e7d33071832df00c3bbd0c0943655fc61cc371da983cb3f87512969c275fa8",
+       "field": "aggregate"
+      },
+      {
+       "source": "actor.txt",
+       "at": 11,
+       "head": "7c7a94205a0ebdbcdd6abd78e68dc5bef0d69872748d343334ae74d5d3bc7c52",
+       "field": {
+        "present": true,
+        "type": "service"
+       }
+      },
+      {
+       "source": "counts.txt",
+       "at": 1,
+       "head": "26f6e1d1d162b7e5a746b3db90446f22b38ad895c26af7fe53c54897dfdbded6",
+       "field": {
+        "A": 19,
+        "B": 23
+       }
+      },
+      {
+       "source": "filter.txt",
+       "at": 8,
+       "head": "a1c90bb3c5834df2d57cd7adbb7964e82f4d11a85ad0a7fd1c48ca88317839e3",
+       "field": "one"
+      }
+     ],
+     "prior_invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "available": true,
+     "raw_hash": "afa7e086f125f1e3ba678915cd366dec3cb96b89f57aae42a46ff9435d7c496c",
+     "receipt": "c844795c4c610ea51fa91d4e831d2fa22ce9a0e9bddf3a35091282a1bbea6cb8",
+     "recovered": true,
+     "actual": {
+      "action": [
+       "report"
+      ],
+      "refs": [
+       "actor.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "filter.txt",
+       "counts.txt"
+      ],
+      "revision": 5,
+      "songCount": 19
+     },
+     "missing": [],
+     "correct": true
+    }
+   ],
+   "scans": [
+    {
+     "rev": 1,
+     "generation": 7,
+     "read": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "changed": [
+      "003-01.txt",
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt",
+      "note.txt"
+     ],
+     "removed": [],
+     "sweep": true,
+     "meter": {
+      "stat": 14,
+      "body_reads": 7,
+      "read_bytes": 54,
+      "syncs": 1,
+      "full_checks": 1
+     },
+     "elapsed_ns": 932167
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [
+      "filter.txt"
+     ],
+     "changed": [
+      "filter.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 3,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 455167
+    },
+    {
+     "rev": 2,
+     "generation": 8,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 392208
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 465709
+    },
+    {
+     "rev": 3,
+     "generation": 9,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 360750
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 7,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 437625
+    },
+    {
+     "rev": 4,
+     "generation": 10,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 383125
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [
+      "actor.txt"
+     ],
+     "changed": [
+      "actor.txt"
+     ],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "body_reads": 1,
+      "read_bytes": 10,
+      "syncs": 1,
+      "metadata_hits": 6
+     },
+     "elapsed_ns": 461541
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 408292
+    },
+    {
+     "rev": 5,
+     "generation": 11,
+     "read": [],
+     "changed": [],
+     "removed": [],
+     "sweep": false,
+     "meter": {
+      "stat": 14,
+      "syncs": 1,
+      "unchanged": 1,
+      "metadata_hits": 7
+     },
+     "elapsed_ns": 356625
+    }
+   ],
+   "metrics": {
+    "watch": {
+     "stat": 140,
+     "body_reads": 11,
+     "read_bytes": 84,
+     "syncs": 10,
+     "full_checks": 1,
+     "unchanged": 5,
+     "metadata_hits": 59
+    },
+    "storage": [
+     {
+      "logical": 18697,
+      "disk": 40960,
+      "cumulative_content": 18633
+     },
+     {
+      "logical": 25457,
+      "disk": 49152,
+      "cumulative_content": 25393
+     },
+     {
+      "logical": 36029,
+      "disk": 69632,
+      "cumulative_content": 35965
+     },
+     {
+      "logical": 45620,
+      "disk": 81920,
+      "cumulative_content": 45556
+     },
+     {
+      "logical": 56405,
+      "disk": 94208,
+      "cumulative_content": 56341
+     }
+    ],
+    "store": {
+     "writes": 91,
+     "bytes_written": 56341,
+     "blob_reads": 533,
+     "bytes_read": 223711
+    },
+    "components_ns": {
+     "publisher": 1086417,
+     "watch": 4653209,
+     "derive": 2548209,
+     "packet": 18625,
+     "check": 1577043,
+     "save": 4393999,
+     "recover": 9381959,
+     "restart_check": 1759750
+    },
+    "total_ns": 34501334
+   },
+   "correct": 3,
+   "rejected": 2,
+   "input_hash": "5a43c1c9eae1ab05962312d60dce025e9caadebf18f101fbb904b26c959c691f"
+  }
+ },
+ "first_d": {
+  "body_reads": 19,
+  "cache_hit_body_reads": 0,
+  "frames": 18
+ },
+ "interpretation": "Post-submission replay only; no action was corrected for scoring, no live effects."
+}

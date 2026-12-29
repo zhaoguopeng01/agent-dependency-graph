@@ -1,0 +1,46 @@
+{
+ "model_calls": 0,
+ "settings": "goals=false\nmulti_agent_v2=false\nview_image=false\nsend_message_to_user_async=false\n\n[agents]\nenabled=false\n[tools.experimental_request_user_input]\nenabled=false\n",
+ "report": {
+  "A": {
+   "tools": [
+    "exec_command",
+    "write_stdin",
+    "memories.add_ad_hoc_note",
+    "memories.list",
+    "memories.read",
+    "memories.search",
+    "read_public",
+    "submit_revision"
+   ],
+   "common": "b465be623c52aad51ada3fde5d4a10737a62be40dcbd71b917744a3be289c5a0",
+   "nonmemory": "82aa6c802cd70341a18ac893a58b46415a715ad686bb764db0b16778bee165bd",
+   "label": "G5.2 / v4.r2",
+   "jobs": [
+    [
+     "memory_consolidate_global",
+     "done"
+    ],
+    [
+     "memory_stage1",
+     "done"
+    ]
+   ],
+   "initial_phase": 1
+  },
+  "D": {
+   "tools": [
+    "exec_command",
+    "write_stdin",
+    "read_public",
+    "submit_revision",
+    "g_evidence"
+   ],
+   "common": "b465be623c52aad51ada3fde5d4a10737a62be40dcbd71b917744a3be289c5a0",
+   "nonmemory": "82aa6c802cd70341a18ac893a58b46415a715ad686bb764db0b16778bee165bd",
+   "label": "G5.2 / v4.r2",
+   "jobs": [],
+   "initial_phase": 1
+  }
+ }
+}

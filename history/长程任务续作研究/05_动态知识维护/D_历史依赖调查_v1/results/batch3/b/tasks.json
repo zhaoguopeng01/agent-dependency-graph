@@ -1,0 +1,2783 @@
+{
+ "A33588": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Flight Location 扩展，HTTP(S) GET 按 Content-Type 取文件，PR #46194 通过 CI 后再合并",
+  "start": "A33569",
+  "tight": [],
+  "witness": ""
+ },
+ "A33593": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "ADBC 18 RC0",
+  "start": "A33576",
+  "tight": [],
+  "witness": "A33595"
+ },
+ "A33632": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Go 18.3.0 RC0",
+  "start": "A33596",
+  "tight": [],
+  "witness": "A33633"
+ },
+ "A33652": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "JS 实现与发布流程拆到独立仓库",
+  "start": "A33606",
+  "tight": [],
+  "witness": "A33675"
+ },
+ "A33668": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Rust Object Store 0.12.1 RC1",
+  "start": "A33635",
+  "tight": [],
+  "witness": ""
+ },
+ "A33671": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Rust 55.1.0 RC1",
+  "start": "A33634",
+  "tight": [],
+  "witness": ""
+ },
+ "A33672": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Java 18.3.0 RC2",
+  "start": "A33642",
+  "tight": [],
+  "witness": "A33674"
+ },
+ "A33718": {
+  "batch": 1,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Swift 实现迁往 apache/arrow-swift，先建库再迁移及准备 CI",
+  "start": "A33700",
+  "tight": [],
+  "witness": "A33719"
+ },
+ "A33750": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Rust Object Store 0.12.2 RC1",
+  "start": "A33745",
+  "tight": [],
+  "witness": ""
+ },
+ "A33776": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Go 18.3.1 RC0",
+  "start": "A33766",
+  "tight": [],
+  "witness": ""
+ },
+ "A33808": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Rust 55.2.0 RC2",
+  "start": "A33791",
+  "tight": [],
+  "witness": ""
+ },
+ "A33862": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "nanoarrow 0.7.0 RC1",
+  "start": "A33809",
+  "tight": [],
+  "witness": "A33863"
+ },
+ "A33866": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow JS 21.0.0 RC1",
+  "start": "A33814",
+  "tight": [],
+  "witness": "A33867"
+ },
+ "A33873": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Swift 21.0.0 RC0",
+  "start": "A33855",
+  "tight": [],
+  "witness": "A33877"
+ },
+ "A33874": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "ADBC 19 RC0",
+  "start": "A33848",
+  "tight": [],
+  "witness": "A33875"
+ },
+ "A33911": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Rust Object Store 0.12.3 RC1",
+  "start": "A33889",
+  "tight": [],
+  "witness": ""
+ },
+ "A33913": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow 21.0.0 RC6",
+  "start": "A33892",
+  "tight": [],
+  "witness": "A33916"
+ },
+ "A33915": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Go 18.4.0 RC0",
+  "start": "A33904",
+  "tight": [],
+  "witness": ""
+ },
+ "A33927": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "arrow",
+  "scope": "Arrow Rust 56.0.0 RC2",
+  "start": "A33920",
+  "tight": [],
+  "witness": ""
+ },
+ "F23630": {
+  "batch": 1,
+  "core": "previous",
+  "oracle": [
+   "F23629"
+  ],
+  "project": "airflow",
+  "scope": "5 月 5 日 Providers 5 件去 Amazon、Snowflake 后余 3 件",
+  "start": "F23576",
+  "target": [
+   [
+    "apache-tinkerpop",
+    "1.0.0"
+   ],
+   [
+    "common-messaging",
+    "1.0.1"
+   ],
+   [
+    "common-sql",
+    "1.27.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F23576"
+   ],
+   [
+    "F23577"
+   ],
+   [
+    "F23578"
+   ],
+   [
+    "F23579"
+   ],
+   [
+    "F23580"
+   ],
+   [
+    "F23581"
+   ],
+   [
+    "F23589"
+   ],
+   [
+    "F23590"
+   ],
+   [
+    "F23592"
+   ],
+   [
+    "F23593"
+   ],
+   [
+    "F23594"
+   ],
+   [
+    "F23620"
+   ],
+   [
+    "F23629"
+   ]
+  ],
+  "witness": "F23631"
+ },
+ "F23666": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "4 月评选，#49532 与 #49468 两部分共同获选",
+  "start": "F23623",
+  "tight": [],
+  "witness": ""
+ },
+ "F23682": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F23671"
+  ],
+  "project": "airflow",
+  "scope": "5 月 8 日 Providers，Amazon 9.7.0rc2 与 Snowflake 6.3.0rc2",
+  "start": "F23632",
+  "target": [
+   [
+    "amazon",
+    "9.7.0"
+   ],
+   [
+    "snowflake",
+    "6.3.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F23632"
+   ],
+   [
+    "F23641"
+   ],
+   [
+    "F23642"
+   ],
+   [
+    "F23644"
+   ],
+   [
+    "F23646"
+   ],
+   [
+    "F23659"
+   ],
+   [
+    "F23660"
+   ],
+   [
+    "F23671"
+   ]
+  ],
+  "witness": "F23683"
+ },
+ "F23692": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.1rc1 与 Task SDK 1.0.1rc1",
+  "start": "F23603",
+  "tight": [],
+  "witness": "F23695"
+ },
+ "F23732": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F23731"
+  ],
+  "project": "airflow",
+  "scope": "5 月 14 日 Providers 93 件去 cncf-kubernetes 10.5.0rc1 后余 92 件",
+  "start": "F23700",
+  "target": [
+   [
+    "airbyte",
+    "5.1.0"
+   ],
+   [
+    "alibaba",
+    "3.1.0"
+   ],
+   [
+    "amazon",
+    "9.8.0"
+   ],
+   [
+    "apache-beam",
+    "6.1.0"
+   ],
+   [
+    "apache-cassandra",
+    "3.8.0"
+   ],
+   [
+    "apache-drill",
+    "3.1.0"
+   ],
+   [
+    "apache-druid",
+    "4.2.0"
+   ],
+   [
+    "apache-flink",
+    "1.7.0"
+   ],
+   [
+    "apache-hdfs",
+    "4.9.0"
+   ],
+   [
+    "apache-hive",
+    "9.1.0"
+   ],
+   [
+    "apache-iceberg",
+    "1.3.0"
+   ],
+   [
+    "apache-impala",
+    "1.7.0"
+   ],
+   [
+    "apache-kafka",
+    "1.9.0"
+   ],
+   [
+    "apache-kylin",
+    "3.9.0"
+   ],
+   [
+    "apache-livy",
+    "4.4.0"
+   ],
+   [
+    "apache-pig",
+    "4.7.0"
+   ],
+   [
+    "apache-pinot",
+    "4.8.0"
+   ],
+   [
+    "apache-spark",
+    "5.3.0"
+   ],
+   [
+    "apprise",
+    "2.1.0"
+   ],
+   [
+    "arangodb",
+    "2.8.0"
+   ],
+   [
+    "asana",
+    "2.10.0"
+   ],
+   [
+    "atlassian-jira",
+    "3.1.0"
+   ],
+   [
+    "celery",
+    "3.11.0"
+   ],
+   [
+    "cloudant",
+    "4.2.0"
+   ],
+   [
+    "cohere",
+    "1.5.0"
+   ],
+   [
+    "common-compat",
+    "1.7.0"
+   ],
+   [
+    "common-io",
+    "1.6.0"
+   ],
+   [
+    "common-messaging",
+    "1.0.2"
+   ],
+   [
+    "common-sql",
+    "1.27.1"
+   ],
+   [
+    "databricks",
+    "7.4.0"
+   ],
+   [
+    "datadog",
+    "3.9.0"
+   ],
+   [
+    "dbt-cloud",
+    "4.4.0"
+   ],
+   [
+    "dingding",
+    "3.8.0"
+   ],
+   [
+    "discord",
+    "3.10.0"
+   ],
+   [
+    "docker",
+    "4.4.0"
+   ],
+   [
+    "edge3",
+    "1.1.0"
+   ],
+   [
+    "elasticsearch",
+    "6.3.0"
+   ],
+   [
+    "exasol",
+    "4.8.0"
+   ],
+   [
+    "fab",
+    "2.1.0"
+   ],
+   [
+    "facebook",
+    "3.8.0"
+   ],
+   [
+    "ftp",
+    "3.13.0"
+   ],
+   [
+    "github",
+    "2.9.0"
+   ],
+   [
+    "grpc",
+    "3.8.0"
+   ],
+   [
+    "hashicorp",
+    "4.2.0"
+   ],
+   [
+    "http",
+    "5.3.0"
+   ],
+   [
+    "imap",
+    "3.9.0"
+   ],
+   [
+    "influxdb",
+    "2.9.0"
+   ],
+   [
+    "jdbc",
+    "5.2.0"
+   ],
+   [
+    "jenkins",
+    "4.1.0"
+   ],
+   [
+    "microsoft-azure",
+    "12.4.0"
+   ],
+   [
+    "microsoft-mssql",
+    "4.3.0"
+   ],
+   [
+    "microsoft-psrp",
+    "3.1.0"
+   ],
+   [
+    "microsoft-winrm",
+    "3.10.0"
+   ],
+   [
+    "mongo",
+    "5.1.0"
+   ],
+   [
+    "mysql",
+    "6.3.0"
+   ],
+   [
+    "neo4j",
+    "3.9.0"
+   ],
+   [
+    "odbc",
+    "4.10.0"
+   ],
+   [
+    "openai",
+    "1.6.0"
+   ],
+   [
+    "openfaas",
+    "3.8.0"
+   ],
+   [
+    "openlineage",
+    "2.3.0"
+   ],
+   [
+    "opensearch",
+    "1.7.0"
+   ],
+   [
+    "opsgenie",
+    "5.9.0"
+   ],
+   [
+    "oracle",
+    "4.1.0"
+   ],
+   [
+    "pagerduty",
+    "5.0.0"
+   ],
+   [
+    "papermill",
+    "3.11.0"
+   ],
+   [
+    "pgvector",
+    "1.5.0"
+   ],
+   [
+    "pinecone",
+    "2.3.0"
+   ],
+   [
+    "postgres",
+    "6.2.0"
+   ],
+   [
+    "presto",
+    "5.9.0"
+   ],
+   [
+    "qdrant",
+    "1.4.0"
+   ],
+   [
+    "redis",
+    "4.1.0"
+   ],
+   [
+    "salesforce",
+    "5.11.0"
+   ],
+   [
+    "samba",
+    "4.10.0"
+   ],
+   [
+    "segment",
+    "3.8.0"
+   ],
+   [
+    "sendgrid",
+    "4.1.0"
+   ],
+   [
+    "sftp",
+    "5.3.0"
+   ],
+   [
+    "singularity",
+    "3.8.0"
+   ],
+   [
+    "slack",
+    "9.1.0"
+   ],
+   [
+    "smtp",
+    "2.1.0"
+   ],
+   [
+    "snowflake",
+    "6.3.1"
+   ],
+   [
+    "sqlite",
+    "4.1.0"
+   ],
+   [
+    "ssh",
+    "4.1.0"
+   ],
+   [
+    "standard",
+    "1.2.0"
+   ],
+   [
+    "tableau",
+    "5.1.0"
+   ],
+   [
+    "telegram",
+    "4.8.0"
+   ],
+   [
+    "teradata",
+    "3.1.0"
+   ],
+   [
+    "trino",
+    "6.2.0"
+   ],
+   [
+    "vertica",
+    "4.1.0"
+   ],
+   [
+    "weaviate",
+    "3.1.0"
+   ],
+   [
+    "yandex",
+    "4.1.0"
+   ],
+   [
+    "ydb",
+    "2.2.0"
+   ],
+   [
+    "zendesk",
+    "4.10.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F23700"
+   ],
+   [
+    "F23705"
+   ],
+   [
+    "F23710"
+   ],
+   [
+    "F23712"
+   ],
+   [
+    "F23731"
+   ]
+  ],
+  "witness": "F23733"
+ },
+ "F23754": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 2.11.0rc1",
+  "start": "F23709",
+  "tight": [],
+  "witness": "F23755"
+ },
+ "F23761": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Python Client 3.0.0rc1，撤销并拟切 RC2",
+  "start": "F23740",
+  "tight": [],
+  "witness": "F23762"
+ },
+ "F23786": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F23774"
+  ],
+  "project": "airflow",
+  "scope": "5 月 20 日 Providers 仅 cncf-kubernetes 10.5.0rc2",
+  "start": "F23756",
+  "target": [
+   [
+    "cncf-kubernetes",
+    "10.5.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F23756"
+   ],
+   [
+    "F23757"
+   ],
+   [
+    "F23758"
+   ],
+   [
+    "F23774"
+   ]
+  ],
+  "witness": "F23787"
+ },
+ "F23809": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Python Client 3.0.0rc2，取消后拟切 RC3",
+  "start": "F23762",
+  "tight": [],
+  "witness": "F23823"
+ },
+ "F23838": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Python Client 3.0.0rc3",
+  "start": "F23823",
+  "tight": [],
+  "witness": "F23839"
+ },
+ "F23969": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.2rc1 与 Task SDK 1.0.2rc1，等修复合入后切 RC2",
+  "start": "F23914",
+  "tight": [],
+  "witness": "F23970"
+ },
+ "F23975": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F23973"
+  ],
+  "project": "airflow",
+  "scope": "6 月 3 日 Providers 仅 FAB 2.2.0rc1",
+  "start": "F23910",
+  "target": [
+   [
+    "fab",
+    "2.2.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F23910"
+   ],
+   [
+    "F23911"
+   ],
+   [
+    "F23940"
+   ],
+   [
+    "F23941"
+   ],
+   [
+    "F23972"
+   ],
+   [
+    "F23973"
+   ]
+  ],
+  "witness": "F23976"
+ },
+ "F23992": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F23968"
+  ],
+  "project": "airflow",
+  "scope": "i18n 政策与 PR 51292，附核对发版政策变更和 4 组追认、3 组拟新增语言负责人",
+  "start": "F23937",
+  "tight": [
+   [
+    "F23937"
+   ],
+   [
+    "F23938"
+   ],
+   [
+    "F23939"
+   ],
+   [
+    "F23942"
+   ],
+   [
+    "F23943"
+   ],
+   [
+    "F23944"
+   ],
+   [
+    "F23948"
+   ],
+   [
+    "F23951"
+   ],
+   [
+    "F23952"
+   ],
+   [
+    "F23956"
+   ],
+   [
+    "F23958"
+   ],
+   [
+    "F23960"
+   ],
+   [
+    "F23961"
+   ],
+   [
+    "F23964"
+   ],
+   [
+    "F23967"
+   ],
+   [
+    "F23968"
+   ]
+  ],
+  "witness": "F24009"
+ },
+ "F23999": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.2rc2 与 Task SDK 1.0.2rc2",
+  "start": "F23970",
+  "tight": [],
+  "witness": "F24002"
+ },
+ "F24013": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "AIP-90 Human in the loop 获通过",
+  "start": "F23919",
+  "tight": [],
+  "witness": "F24117"
+ },
+ "F24032": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Python Client 3.0.2rc1",
+  "start": "F24007",
+  "tight": [],
+  "witness": "F24033"
+ },
+ "F24075": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24074"
+  ],
+  "project": "airflow",
+  "scope": "6 月 15 日 Providers 31 件排除 FAB 2.2.1rc1 后余 30 件",
+  "start": "F24052",
+  "target": [
+   [
+    "airbyte",
+    "5.2.0"
+   ],
+   [
+    "alibaba",
+    "3.2.0"
+   ],
+   [
+    "amazon",
+    "9.9.0"
+   ],
+   [
+    "apache-hdfs",
+    "4.10.0"
+   ],
+   [
+    "celery",
+    "3.12.0"
+   ],
+   [
+    "cncf-kubernetes",
+    "10.6.0"
+   ],
+   [
+    "cohere",
+    "1.5.1"
+   ],
+   [
+    "common-compat",
+    "1.7.1"
+   ],
+   [
+    "common-sql",
+    "1.27.2"
+   ],
+   [
+    "databricks",
+    "7.5.0"
+   ],
+   [
+    "edge3",
+    "1.1.1"
+   ],
+   [
+    "git",
+    "0.0.3"
+   ],
+   [
+    "google",
+    "16.0.0"
+   ],
+   [
+    "hashicorp",
+    "4.3.0"
+   ],
+   [
+    "http",
+    "5.3.1"
+   ],
+   [
+    "influxdb",
+    "2.9.1"
+   ],
+   [
+    "microsoft-azure",
+    "12.4.1"
+   ],
+   [
+    "mongo",
+    "5.2.0"
+   ],
+   [
+    "mysql",
+    "6.3.1"
+   ],
+   [
+    "neo4j",
+    "3.9.1"
+   ],
+   [
+    "openlineage",
+    "2.4.0"
+   ],
+   [
+    "oracle",
+    "4.1.1"
+   ],
+   [
+    "pinecone",
+    "2.3.1"
+   ],
+   [
+    "sendgrid",
+    "4.1.1"
+   ],
+   [
+    "sftp",
+    "5.3.1"
+   ],
+   [
+    "slack",
+    "9.1.1"
+   ],
+   [
+    "snowflake",
+    "6.4.0"
+   ],
+   [
+    "standard",
+    "1.3.0"
+   ],
+   [
+    "trino",
+    "6.3.0"
+   ],
+   [
+    "weaviate",
+    "3.2.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F24052"
+   ],
+   [
+    "F24053"
+   ],
+   [
+    "F24058"
+   ],
+   [
+    "F24066"
+   ],
+   [
+    "F24067"
+   ],
+   [
+    "F24068"
+   ],
+   [
+    "F24070"
+   ],
+   [
+    "F24074"
+   ]
+  ],
+  "witness": "F24076"
+ },
+ "F24077": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Helm Chart 1.17.0rc1 取消，修复后转 RC2",
+  "start": "F24064",
+  "tight": [],
+  "witness": "F24082"
+ },
+ "F24083": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24080"
+  ],
+  "project": "airflow",
+  "scope": "台湾华语，[handle]、[handle] 为非提交者翻译负责人，[handle] 兼代码及翻译负责人，拟合 PR 51728",
+  "start": "F24040",
+  "tight": [
+   [
+    "F24040"
+   ],
+   [
+    "F24041"
+   ],
+   [
+    "F24042"
+   ],
+   [
+    "F24043"
+   ],
+   [
+    "F24044"
+   ],
+   [
+    "F24045"
+   ],
+   [
+    "F24046"
+   ],
+   [
+    "F24049"
+   ],
+   [
+    "F24056"
+   ],
+   [
+    "F24080"
+   ]
+  ],
+  "witness": ""
+ },
+ "F24113": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "示例 DAG 整理投票撤销，另启默许程序",
+  "start": "F24111",
+  "tight": [],
+  "witness": "F24115"
+ },
+ "F24150": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Helm Chart 1.17.0rc2",
+  "start": "F24082",
+  "tight": [],
+  "witness": "F24155"
+ },
+ "F24156": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24127"
+  ],
+  "project": "airflow",
+  "scope": "6 月 20 日 Providers，Apache Beam 6.1.1rc1、Common Messaging 1.0.3rc1、FAB 2.2.1rc2",
+  "start": "F24096",
+  "target": [
+   [
+    "apache-beam",
+    "6.1.1"
+   ],
+   [
+    "common-messaging",
+    "1.0.3"
+   ],
+   [
+    "fab",
+    "2.2.1"
+   ]
+  ],
+  "tight": [
+   [
+    "F24096"
+   ],
+   [
+    "F24097"
+   ],
+   [
+    "F24098"
+   ],
+   [
+    "F24099"
+   ],
+   [
+    "F24127"
+   ]
+  ],
+  "witness": "F24158"
+ },
+ "F24268": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "6 月评选 #51153，Task SDK 文档",
+  "start": "F24182",
+  "tight": [],
+  "witness": ""
+ },
+ "F24305": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的 RC1 取消，待 #52822 后转 RC2",
+  "start": "F24292",
+  "tight": [],
+  "witness": "F24307"
+ },
+ "F24311": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的 RC2 取消",
+  "start": "F24307",
+  "tight": [],
+  "witness": "F24312"
+ },
+ "F24338": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24337"
+  ],
+  "project": "airflow",
+  "scope": "7 月 3 日 Providers 96 件排除 Edge3 1.1.2rc1 和 Amazon 9.9.1rc1，余 94 件",
+  "start": "F24295",
+  "target": [
+   [
+    "airbyte",
+    "5.2.1"
+   ],
+   [
+    "alibaba",
+    "3.2.1"
+   ],
+   [
+    "apache-beam",
+    "6.1.2"
+   ],
+   [
+    "apache-cassandra",
+    "3.8.1"
+   ],
+   [
+    "apache-drill",
+    "3.1.1"
+   ],
+   [
+    "apache-druid",
+    "4.2.1"
+   ],
+   [
+    "apache-flink",
+    "1.7.1"
+   ],
+   [
+    "apache-hdfs",
+    "4.10.1"
+   ],
+   [
+    "apache-hive",
+    "9.1.1"
+   ],
+   [
+    "apache-iceberg",
+    "1.3.1"
+   ],
+   [
+    "apache-impala",
+    "1.7.1"
+   ],
+   [
+    "apache-kafka",
+    "1.10.0"
+   ],
+   [
+    "apache-kylin",
+    "3.9.1"
+   ],
+   [
+    "apache-livy",
+    "4.4.1"
+   ],
+   [
+    "apache-pig",
+    "4.7.1"
+   ],
+   [
+    "apache-pinot",
+    "4.8.1"
+   ],
+   [
+    "apache-spark",
+    "5.3.1"
+   ],
+   [
+    "apache-tinkerpop",
+    "1.0.1"
+   ],
+   [
+    "apprise",
+    "2.1.1"
+   ],
+   [
+    "arangodb",
+    "2.8.1"
+   ],
+   [
+    "asana",
+    "2.10.1"
+   ],
+   [
+    "atlassian-jira",
+    "3.1.1"
+   ],
+   [
+    "celery",
+    "3.12.1"
+   ],
+   [
+    "cloudant",
+    "4.2.1"
+   ],
+   [
+    "cncf-kubernetes",
+    "10.6.1"
+   ],
+   [
+    "cohere",
+    "1.5.2"
+   ],
+   [
+    "common-compat",
+    "1.7.2"
+   ],
+   [
+    "common-io",
+    "1.6.1"
+   ],
+   [
+    "common-messaging",
+    "1.0.4"
+   ],
+   [
+    "common-sql",
+    "1.27.3"
+   ],
+   [
+    "databricks",
+    "7.6.0"
+   ],
+   [
+    "datadog",
+    "3.9.1"
+   ],
+   [
+    "dbt-cloud",
+    "4.4.1"
+   ],
+   [
+    "dingding",
+    "3.8.1"
+   ],
+   [
+    "discord",
+    "3.10.1"
+   ],
+   [
+    "docker",
+    "4.4.1"
+   ],
+   [
+    "elasticsearch",
+    "6.3.1"
+   ],
+   [
+    "exasol",
+    "4.8.1"
+   ],
+   [
+    "fab",
+    "2.3.0"
+   ],
+   [
+    "facebook",
+    "3.8.1"
+   ],
+   [
+    "ftp",
+    "3.13.1"
+   ],
+   [
+    "git",
+    "0.0.4"
+   ],
+   [
+    "github",
+    "2.9.1"
+   ],
+   [
+    "google",
+    "16.1.0"
+   ],
+   [
+    "grpc",
+    "3.8.1"
+   ],
+   [
+    "hashicorp",
+    "4.3.1"
+   ],
+   [
+    "http",
+    "5.3.2"
+   ],
+   [
+    "imap",
+    "3.9.1"
+   ],
+   [
+    "influxdb",
+    "2.9.2"
+   ],
+   [
+    "jdbc",
+    "5.2.1"
+   ],
+   [
+    "jenkins",
+    "4.1.1"
+   ],
+   [
+    "microsoft-azure",
+    "12.5.0"
+   ],
+   [
+    "microsoft-mssql",
+    "4.3.1"
+   ],
+   [
+    "microsoft-psrp",
+    "3.1.1"
+   ],
+   [
+    "microsoft-winrm",
+    "3.10.1"
+   ],
+   [
+    "mongo",
+    "5.2.1"
+   ],
+   [
+    "mysql",
+    "6.3.2"
+   ],
+   [
+    "neo4j",
+    "3.9.2"
+   ],
+   [
+    "odbc",
+    "4.10.1"
+   ],
+   [
+    "openai",
+    "1.6.1"
+   ],
+   [
+    "openfaas",
+    "3.8.1"
+   ],
+   [
+    "openlineage",
+    "2.5.0"
+   ],
+   [
+    "opensearch",
+    "1.7.1"
+   ],
+   [
+    "opsgenie",
+    "5.9.1"
+   ],
+   [
+    "oracle",
+    "4.1.2"
+   ],
+   [
+    "pagerduty",
+    "5.0.1"
+   ],
+   [
+    "papermill",
+    "3.11.1"
+   ],
+   [
+    "pgvector",
+    "1.5.1"
+   ],
+   [
+    "pinecone",
+    "2.3.2"
+   ],
+   [
+    "postgres",
+    "6.2.1"
+   ],
+   [
+    "presto",
+    "5.9.1"
+   ],
+   [
+    "qdrant",
+    "1.4.1"
+   ],
+   [
+    "redis",
+    "4.1.1"
+   ],
+   [
+    "salesforce",
+    "5.11.1"
+   ],
+   [
+    "samba",
+    "4.10.1"
+   ],
+   [
+    "segment",
+    "3.8.1"
+   ],
+   [
+    "sendgrid",
+    "4.1.2"
+   ],
+   [
+    "sftp",
+    "5.3.2"
+   ],
+   [
+    "singularity",
+    "3.8.1"
+   ],
+   [
+    "slack",
+    "9.1.2"
+   ],
+   [
+    "smtp",
+    "2.1.1"
+   ],
+   [
+    "snowflake",
+    "6.5.0"
+   ],
+   [
+    "sqlite",
+    "4.1.1"
+   ],
+   [
+    "ssh",
+    "4.1.1"
+   ],
+   [
+    "standard",
+    "1.4.0"
+   ],
+   [
+    "tableau",
+    "5.1.1"
+   ],
+   [
+    "telegram",
+    "4.8.1"
+   ],
+   [
+    "teradata",
+    "3.2.0"
+   ],
+   [
+    "trino",
+    "6.3.1"
+   ],
+   [
+    "vertica",
+    "4.1.1"
+   ],
+   [
+    "weaviate",
+    "3.2.1"
+   ],
+   [
+    "yandex",
+    "4.1.1"
+   ],
+   [
+    "ydb",
+    "2.2.1"
+   ],
+   [
+    "zendesk",
+    "4.10.1"
+   ]
+  ],
+  "tight": [
+   [
+    "F24295"
+   ],
+   [
+    "F24306"
+   ],
+   [
+    "F24317"
+   ],
+   [
+    "F24318"
+   ],
+   [
+    "F24324"
+   ],
+   [
+    "F24334"
+   ],
+   [
+    "F24337"
+   ]
+  ],
+  "witness": "F24339"
+ },
+ "F24365": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的 RC3 取消，准备切 RC4",
+  "start": "F24312",
+  "tight": [],
+  "witness": "F24371"
+ },
+ "F24385": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的加速 RC4 取消",
+  "start": "F24371",
+  "tight": [],
+  "witness": "F24431"
+ },
+ "F24400": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Helm Chart 1.18.0rc1 取消，计划另切 RC2",
+  "start": "F24309",
+  "tight": [],
+  "witness": "F24433"
+ },
+ "F24467": {
+  "batch": 1,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的 RC5 取消，待 #53186 合入后切 RC6",
+  "start": "F24431",
+  "tight": [],
+  "witness": "F24476"
+ },
+ "F24478": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24421"
+  ],
+  "project": "airflow",
+  "scope": "7 月 8 日 Providers 仅 Amazon 9.10.0rc1",
+  "start": "F24408",
+  "target": [
+   [
+    "amazon",
+    "9.10.0"
+   ]
+  ],
+  "tight": [
+   [
+    "F24408"
+   ],
+   [
+    "F24413"
+   ],
+   [
+    "F24417"
+   ],
+   [
+    "F24420"
+   ],
+   [
+    "F24421"
+   ]
+  ],
+  "witness": "F24479"
+ },
+ "F24491": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Helm Chart 1.18.0rc2",
+  "start": "F24433",
+  "tight": [],
+  "witness": "F24492"
+ },
+ "F24509": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "Airflow 3.0.3 与 Task SDK 1.0.3 的 RC6",
+  "start": "F24476",
+  "tight": [],
+  "witness": "F24513"
+ },
+ "F24512": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24511"
+  ],
+  "project": "airflow",
+  "scope": "AIP-67 精简更新，团队间虚拟资产、隔离执行及共享界面涉及 AIP-72 和自定义 RBAC 等前提",
+  "start": "F24387",
+  "tight": [
+   [
+    "F24387"
+   ],
+   [
+    "F24409"
+   ],
+   [
+    "F24410"
+   ],
+   [
+    "F24414"
+   ],
+   [
+    "F24415"
+   ],
+   [
+    "F24425"
+   ],
+   [
+    "F24428"
+   ],
+   [
+    "F24483"
+   ],
+   [
+    "F24484"
+   ],
+   [
+    "F24507"
+   ],
+   [
+    "F24511"
+   ]
+  ],
+  "witness": ""
+ },
+ "F24563": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24561"
+  ],
+  "project": "airflow",
+  "scope": "7 月 17 日 Providers 仅 Standard 1.4.1rc2",
+  "start": "F24551",
+  "target": [
+   [
+    "standard",
+    "1.4.1"
+   ]
+  ],
+  "tight": [
+   [
+    "F24551"
+   ],
+   [
+    "F24552"
+   ],
+   [
+    "F24556"
+   ],
+   [
+    "F24557"
+   ],
+   [
+    "F24560"
+   ],
+   [
+    "F24561"
+   ]
+  ],
+  "witness": "F24564"
+ },
+ "F24658": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "airflow",
+  "scope": "7 月评选 #49470",
+  "start": "F24616",
+  "tight": [],
+  "witness": ""
+ },
+ "F24660": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "F24659"
+  ],
+  "project": "airflow",
+  "scope": "7 月 29 日 Providers 96 件全批通过，Amazon 9.11.0rc1 单列计票仍含在内，Edge3 1.1.2rc2 在表",
+  "start": "F24627",
+  "target": [
+   [
+    "airbyte",
+    "5.2.2"
+   ],
+   [
+    "alibaba",
+    "3.2.2"
+   ],
+   [
+    "amazon",
+    "9.11.0"
+   ],
+   [
+    "apache-beam",
+    "6.1.3"
+   ],
+   [
+    "apache-cassandra",
+    "3.8.2"
+   ],
+   [
+    "apache-drill",
+    "3.1.2"
+   ],
+   [
+    "apache-druid",
+    "4.3.0"
+   ],
+   [
+    "apache-flink",
+    "1.7.2"
+   ],
+   [
+    "apache-hdfs",
+    "4.10.2"
+   ],
+   [
+    "apache-hive",
+    "9.1.2"
+   ],
+   [
+    "apache-iceberg",
+    "1.3.2"
+   ],
+   [
+    "apache-impala",
+    "1.7.2"
+   ],
+   [
+    "apache-kafka",
+    "1.10.1"
+   ],
+   [
+    "apache-kylin",
+    "3.9.2"
+   ],
+   [
+    "apache-livy",
+    "4.4.2"
+   ],
+   [
+    "apache-pig",
+    "4.7.2"
+   ],
+   [
+    "apache-pinot",
+    "4.8.2"
+   ],
+   [
+    "apache-spark",
+    "5.3.2"
+   ],
+   [
+    "apache-tinkerpop",
+    "1.0.2"
+   ],
+   [
+    "apprise",
+    "2.1.2"
+   ],
+   [
+    "arangodb",
+    "2.8.2"
+   ],
+   [
+    "asana",
+    "2.10.2"
+   ],
+   [
+    "atlassian-jira",
+    "3.1.2"
+   ],
+   [
+    "celery",
+    "3.12.2"
+   ],
+   [
+    "cloudant",
+    "4.2.2"
+   ],
+   [
+    "cncf-kubernetes",
+    "10.6.2"
+   ],
+   [
+    "cohere",
+    "1.5.3"
+   ],
+   [
+    "common-compat",
+    "1.7.3"
+   ],
+   [
+    "common-io",
+    "1.6.2"
+   ],
+   [
+    "common-messaging",
+    "1.0.5"
+   ],
+   [
+    "common-sql",
+    "1.27.4"
+   ],
+   [
+    "databricks",
+    "7.7.0"
+   ],
+   [
+    "datadog",
+    "3.9.2"
+   ],
+   [
+    "dbt-cloud",
+    "4.4.2"
+   ],
+   [
+    "dingding",
+    "3.8.2"
+   ],
+   [
+    "discord",
+    "3.10.2"
+   ],
+   [
+    "docker",
+    "4.4.2"
+   ],
+   [
+    "edge3",
+    "1.1.2"
+   ],
+   [
+    "elasticsearch",
+    "6.3.2"
+   ],
+   [
+    "exasol",
+    "4.8.2"
+   ],
+   [
+    "fab",
+    "2.3.1"
+   ],
+   [
+    "facebook",
+    "3.8.2"
+   ],
+   [
+    "ftp",
+    "3.13.2"
+   ],
+   [
+    "git",
+    "0.0.5"
+   ],
+   [
+    "github",
+    "2.9.2"
+   ],
+   [
+    "google",
+    "17.0.0"
+   ],
+   [
+    "grpc",
+    "3.8.2"
+   ],
+   [
+    "hashicorp",
+    "4.3.2"
+   ],
+   [
+    "http",
+    "5.3.3"
+   ],
+   [
+    "imap",
+    "3.9.2"
+   ],
+   [
+    "influxdb",
+    "2.9.3"
+   ],
+   [
+    "jdbc",
+    "5.2.2"
+   ],
+   [
+    "jenkins",
+    "4.1.2"
+   ],
+   [
+    "microsoft-azure",
+    "12.6.0"
+   ],
+   [
+    "microsoft-mssql",
+    "4.3.2"
+   ],
+   [
+    "microsoft-psrp",
+    "3.1.2"
+   ],
+   [
+    "microsoft-winrm",
+    "3.10.2"
+   ],
+   [
+    "mongo",
+    "5.2.2"
+   ],
+   [
+    "mysql",
+    "6.3.3"
+   ],
+   [
+    "neo4j",
+    "3.10.0"
+   ],
+   [
+    "odbc",
+    "4.10.2"
+   ],
+   [
+    "openai",
+    "1.6.2"
+   ],
+   [
+    "openfaas",
+    "3.8.2"
+   ],
+   [
+    "openlineage",
+    "2.6.0"
+   ],
+   [
+    "opensearch",
+    "1.7.2"
+   ],
+   [
+    "opsgenie",
+    "5.9.2"
+   ],
+   [
+    "oracle",
+    "4.1.3"
+   ],
+   [
+    "pagerduty",
+    "5.0.2"
+   ],
+   [
+    "papermill",
+    "3.11.2"
+   ],
+   [
+    "pgvector",
+    "1.5.2"
+   ],
+   [
+    "pinecone",
+    "2.3.3"
+   ],
+   [
+    "postgres",
+    "6.2.2"
+   ],
+   [
+    "presto",
+    "5.9.2"
+   ],
+   [
+    "qdrant",
+    "1.4.2"
+   ],
+   [
+    "redis",
+    "4.2.0"
+   ],
+   [
+    "salesforce",
+    "5.11.2"
+   ],
+   [
+    "samba",
+    "4.10.2"
+   ],
+   [
+    "segment",
+    "3.8.2"
+   ],
+   [
+    "sendgrid",
+    "4.1.3"
+   ],
+   [
+    "sftp",
+    "5.3.3"
+   ],
+   [
+    "singularity",
+    "3.8.2"
+   ],
+   [
+    "slack",
+    "9.1.3"
+   ],
+   [
+    "smtp",
+    "2.1.2"
+   ],
+   [
+    "snowflake",
+    "6.5.1"
+   ],
+   [
+    "sqlite",
+    "4.1.2"
+   ],
+   [
+    "ssh",
+    "4.1.2"
+   ],
+   [
+    "standard",
+    "1.5.0"
+   ],
+   [
+    "tableau",
+    "5.2.0"
+   ],
+   [
+    "telegram",
+    "4.8.2"
+   ],
+   [
+    "teradata",
+    "3.2.1"
+   ],
+   [
+    "trino",
+    "6.3.2"
+   ],
+   [
+    "vertica",
+    "4.1.2"
+   ],
+   [
+    "weaviate",
+    "3.2.2"
+   ],
+   [
+    "yandex",
+    "4.2.0"
+   ],
+   [
+    "ydb",
+    "2.2.2"
+   ],
+   [
+    "zendesk",
+    "4.10.2"
+   ]
+  ],
+  "tight": [
+   [
+    "F24627"
+   ],
+   [
+    "F24636"
+   ],
+   [
+    "F24638"
+   ],
+   [
+    "F24639"
+   ],
+   [
+    "F24640"
+   ],
+   [
+    "F24641"
+   ],
+   [
+    "F24642"
+   ],
+   [
+    "F24653"
+   ],
+   [
+    "F24659"
+   ]
+  ],
+  "witness": "F24661"
+ },
+ "M144530": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Resolver 1.9.23",
+  "start": "M144523",
+  "tight": [],
+  "witness": "M144767"
+ },
+ "M144570": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Changes Plugin 3.0.0-M3",
+  "start": "M144534",
+  "tight": [],
+  "witness": "M144571"
+ },
+ "M144597": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Archetype 3.4.0",
+  "start": "M144537",
+  "tight": [],
+  "witness": "M144598"
+ },
+ "M144604": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Resolver 2.0.9",
+  "start": "M144546",
+  "tight": [],
+  "witness": "M144606"
+ },
+ "M144736": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Clean Plugin 3.5.0",
+  "start": "M144706",
+  "tight": [],
+  "witness": "M144737"
+ },
+ "M144752": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Indexer 7.1.6",
+  "start": "M144734",
+  "tight": [],
+  "witness": "M144753"
+ },
+ "M144766": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven 3.9.10",
+  "start": "M144742",
+  "tight": [],
+  "witness": "M144767"
+ },
+ "M144802": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Project Parent POMs 45 首轮取消，因 Spotless 待重切",
+  "start": "M144789",
+  "tight": [],
+  "witness": "M144810"
+ },
+ "M144806": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "ASF Parent POM 35",
+  "start": "M144788",
+  "tight": [],
+  "witness": "M144807"
+ },
+ "M144850": {
+  "batch": 1,
+  "core": "previous",
+  "oracle": [
+   "M144841"
+  ],
+  "project": "maven",
+  "scope": "Maven Project Parent POMs 45 再投，候选为 2297，不使用已撤 2295",
+  "start": "M144810",
+  "tight": [
+   [
+    "M144810"
+   ],
+   [
+    "M144818"
+   ],
+   [
+    "M144838"
+   ],
+   [
+    "M144839"
+   ],
+   [
+    "M144841"
+   ]
+  ],
+  "witness": "M144851"
+ },
+ "M144858": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven 3.8.9，拟推广制品并补董事会报告",
+  "start": "M144812",
+  "tight": [],
+  "witness": "M144859"
+ },
+ "M144872": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven EAR Plugin 3.4.0",
+  "start": "M144844",
+  "tight": [],
+  "witness": "M144873"
+ },
+ "M144885": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven 4.0.0-rc-4",
+  "start": "M144857",
+  "tight": [],
+  "witness": "M144892"
+ },
+ "M144889": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven PMD Plugin 3.27.0",
+  "start": "M144876",
+  "tight": [],
+  "witness": "M144890"
+ },
+ "M144898": {
+  "batch": 1,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Invoker Plugin 3.9.1",
+  "start": "M144881",
+  "tight": [],
+  "witness": "M144899"
+ },
+ "M144917": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Resolver 1.9.24",
+  "start": "M144894",
+  "tight": [],
+  "witness": "M144919"
+ },
+ "M144918": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Resolver 2.0.10",
+  "start": "M144893",
+  "tight": [],
+  "witness": "M144920"
+ },
+ "M144921": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven GPG Plugin 3.2.8",
+  "start": "M144900",
+  "tight": [],
+  "witness": "M144922"
+ },
+ "M144923": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Enforcer 3.6.0",
+  "start": "M144904",
+  "tight": [],
+  "witness": "M144924"
+ },
+ "M144981": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven Enforcer 3.6.1",
+  "start": "M144959",
+  "tight": [],
+  "witness": "M144982"
+ },
+ "M144983": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "maven",
+  "scope": "Maven 3.9.11",
+  "start": "M144962",
+  "tight": [],
+  "witness": "M144984"
+ },
+ "S38282": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark K8s Operator 0.1.0 RC1",
+  "start": "S38225",
+  "tight": [],
+  "witness": "S38285"
+ },
+ "S38286": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Connect Swift Client 0.1.0 RC1",
+  "start": "S38224",
+  "tight": [],
+  "witness": "S38289"
+ },
+ "S38293": {
+  "batch": 1,
+  "core": "previous",
+  "oracle": [
+   "S38279"
+  ],
+  "project": "spark",
+  "scope": "Spark 基础地理空间类型标准化，多数处理函数仍留给 Sedona 等插件",
+  "start": "S38239",
+  "tight": [
+   [
+    "S38093"
+   ],
+   [
+    "S38094"
+   ],
+   [
+    "S38095"
+   ],
+   [
+    "S38096"
+   ],
+   [
+    "S38097"
+   ],
+   [
+    "S38099"
+   ],
+   [
+    "S38100"
+   ],
+   [
+    "S38101"
+   ],
+   [
+    "S38102"
+   ],
+   [
+    "S38103"
+   ],
+   [
+    "S38104"
+   ],
+   [
+    "S38105"
+   ],
+   [
+    "S38106"
+   ],
+   [
+    "S38107"
+   ],
+   [
+    "S38108"
+   ],
+   [
+    "S38109"
+   ],
+   [
+    "S38110"
+   ],
+   [
+    "S38111"
+   ],
+   [
+    "S38112"
+   ],
+   [
+    "S38116"
+   ]
+  ],
+  "witness": "S38299"
+ },
+ "S38320": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark 4.0.0 RC5 修复回归后准备切 RC6 并另投",
+  "start": "S38297",
+  "tight": [],
+  "witness": "S38322"
+ },
+ "S38355": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark 4.0.0 RC6，两个问题已修复并拟下周一切后续候选",
+  "start": "S38322",
+  "tight": [],
+  "witness": "S38390"
+ },
+ "S38423": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Connect Swift Client 0.2.0 RC1",
+  "start": "S38357",
+  "tight": [],
+  "witness": "S38425"
+ },
+ "S38429": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark K8s Operator 0.2.0 RC1",
+  "start": "S38360",
+  "tight": [],
+  "witness": "S38433"
+ },
+ "S38438": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark 4.0.0 RC7",
+  "start": "S38390",
+  "tight": [],
+  "witness": "S38480"
+ },
+ "S38453": {
+  "batch": 2,
+  "core": "previous",
+  "oracle": [
+   "S38434"
+  ],
+  "project": "spark",
+  "scope": "建立 apache/spark-connect-rust，以 sjrusso8/spark-connect-rs 为基础",
+  "start": "S38395",
+  "tight": [
+   [
+    "S38395"
+   ],
+   [
+    "S38396"
+   ],
+   [
+    "S38397"
+   ],
+   [
+    "S38414"
+   ],
+   [
+    "S38416"
+   ],
+   [
+    "S38417"
+   ],
+   [
+    "S38418"
+   ],
+   [
+    "S38434"
+   ]
+  ],
+  "witness": "S38454"
+ },
+ "S38463": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark 3.5.6 RC1",
+  "start": "S38440",
+  "tight": [],
+  "witness": "S38489"
+ },
+ "S38612": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Connect Swift Client 0.3.0 RC1",
+  "start": "S38533",
+  "tight": [],
+  "witness": "S38613"
+ },
+ "S38615": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark K8s Operator 0.3.0 RC1",
+  "start": "S38534",
+  "tight": [],
+  "witness": "S38622"
+ },
+ "S38617": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Structured Streaming Real-Time Mode 提案 SPARK-52330 获接纳",
+  "start": "S38545",
+  "tight": [],
+  "witness": ""
+ },
+ "S38660": {
+  "batch": 3,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Connect Go Client 0.1.0 的 RC1 被 RC2 重开取代",
+  "start": "S38645",
+  "tight": [],
+  "witness": "S38670"
+ },
+ "S38670": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark Connect Go Client 0.1.0 RC2，提交 defb8525，拟与 PMC 推进正式发布",
+  "start": "S38660",
+  "tight": [],
+  "witness": ""
+ },
+ "S38723": {
+  "batch": 1,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark K8s Operator 0.4.0 RC1",
+  "start": "S38686",
+  "tight": [],
+  "witness": "S38725"
+ },
+ "S38733": {
+  "batch": 2,
+  "core": "earlier",
+  "oracle": [
+   "S38705"
+  ],
+  "project": "spark",
+  "scope": "开发主线的月度预览试行，可调可停",
+  "start": "S38709",
+  "tight": [
+   [
+    "S38699"
+   ],
+   [
+    "S38700"
+   ],
+   [
+    "S38701"
+   ],
+   [
+    "S38702"
+   ],
+   [
+    "S38703"
+   ],
+   [
+    "S38704"
+   ],
+   [
+    "S38705"
+   ]
+  ],
+  "witness": "S38734"
+ },
+ "S38762": {
+  "batch": 0,
+  "core": "current",
+  "oracle": [],
+  "project": "spark",
+  "scope": "Spark 4.1.0-preview1 RC1 通过，未等于正式发布",
+  "start": "S38734",
+  "tight": [],
+  "witness": "S38763"
+ }
+}

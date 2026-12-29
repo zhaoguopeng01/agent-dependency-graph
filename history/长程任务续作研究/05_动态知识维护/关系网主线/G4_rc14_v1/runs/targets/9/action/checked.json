@@ -1,0 +1,62 @@
+{
+  "output": {
+    "p1": {
+      "level": 3,
+      "ref": "R3.1",
+      "reason": "第21项用时已更正，第22项仅为新规复测。",
+      "parents": []
+    },
+    "p2": {
+      "level": 0,
+      "ref": "R2.3",
+      "reason": "旧修订版的日志增量属实，不证明新计时。",
+      "parents": []
+    },
+    "p3": {
+      "level": 2,
+      "ref": "R3.5",
+      "reason": "现表有81项，须更新达标依据并限于损失。",
+      "parents": [
+        6
+      ]
+    },
+    "p4": {
+      "level": 2,
+      "ref": "R3.5",
+      "reason": "本期与上版重合30项，仍不能确认运行身份。",
+      "parents": [
+        3,
+        5
+      ]
+    },
+    "p5": {
+      "level": 0,
+      "ref": "R2.3",
+      "reason": "完整摘要仍可核对日志沿革，不决定新计时。",
+      "parents": []
+    },
+    "p6": {
+      "level": 3,
+      "ref": "R3.4",
+      "reason": "旧源码分组只限定旧表，新计时须看复测原日志。",
+      "parents": [
+        2,
+        3
+      ]
+    }
+  },
+  "usage": {
+    "input": 4046,
+    "output": 744,
+    "reason": 441,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 20.6001,
+    "retries": 0,
+    "request_sha256": "62a22bbc1c49a00aba8fa7b4671045ccd0fc7ddbf88428527f2ebc937cdb4bd1",
+    "chars": 6216,
+    "window": 475000,
+    "thread": "ef45b6aafbb9798a395c0ba6a4f753212c2041cb31407e3178f49f7e84a66e48",
+    "events": 1
+  }
+}

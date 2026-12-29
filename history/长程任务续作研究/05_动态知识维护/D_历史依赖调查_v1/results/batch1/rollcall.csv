@@ -1,0 +1,56 @@
+﻿start,project,decision,status,explicit_yes_ids,n_explicit,three,span,negative_or_withdrawal,note
+F22441,airflow,F22450,cancel,F22441,1,False,0,F22447,此前正票不覆盖换件
+F22455,airflow,F22464,pass,F22455 F22458 F22459 F22460,4,True,4,,F22460 明确修正 F22456 发信地址，仅一人
+F22528,airflow,F22596,pass,F22528 F22534 F22584,3,True,9,,不能把催票记成重复赞成
+F22531,airflow,F22615,pass,F22535 F22549 F22613 F22614,4,True,7,,发起者非约束票
+F22797,airflow,F22866,pass,F22797 F22800 F22807,3,True,5,,晚到 F22904
+F22954,airflow,F22972,partial,F22954 F22955 F22956 F22960,4,True,8,F22965,仅 Amazon 有负票，未标身份，F22971 先行排除该项
+F23129,airflow,F23176,partial,F23129 F23133 F23171,3,True,5,F23134,仅 Amazon 有负票，未标身份，另有排除由结果宣布
+F23165,airflow,F23229,pass,F23165 F23166 F23228,3,True,5,,标题和正文冲突需历史
+A32983,arrow,A32989,replace,A32986,1,False,0,,A32988 质疑
+A32990,arrow,A33013,pass,A32992 A32995 A32998 A33004,4,True,5,,显式声明
+A32991,arrow,A33007,replace,,0,False,0,A33006,A33003 未明示身份
+A33008,arrow,A33024,pass,A33010 A33017 A33018 A33019,4,True,3,,修复测试环境后补票
+A33022,arrow,A33037,pass,A33023 A33032,2,False,0,,A33033 未明示身份
+A33027,arrow,A33031,replace,A33028 A33029,2,False,0,,拟换件
+A33034,arrow,A33040,pass,A33035 A33038 A33039,3,True,3,,含发起人另投票
+A33058,arrow,A33079,pass,A33063 A33078,2,False,0,,未据结果倒推
+A33101,arrow,A33116,pass,A33105 A33106 A33109,3,True,4,,A33102 未明示
+A33119,arrow,A33133,pass,A33120 A33121,2,False,0,,发起不推定本人赞成
+A33123,arrow,A33134,pass,A33128 A33132,2,False,0,,另有未注明者
+A33163,arrow,A33168,pass,A33164 A33166 A33167,3,True,4,,本轮提及提前收票
+A33170,arrow,A33212,pass,A33171 A33176 A33177 A33178 A33179,5,True,5,,A33185 未明示
+A33182,arrow,A33218,pass,A33183 A33217,2,False,0,,未据结果倒推
+A33187,arrow,A33195,replace,,0,False,0,A33188,后改接手人
+A33196,arrow,A33220,pass,A33197 A33216,2,False,0,,不把发起人自动计为票
+A33241,arrow,A33262,replace,A33244 A33252 A33254,3,True,5,,收三张后需再验，A33261 为 +0
+A33267,arrow,A33291,pass,A33269 A33274 A33275 A33276 A33278,5,True,4,,不累计上一轮
+A33317,arrow,A33394,pass,A33320,1,False,0,,A33321 未明示
+A33430,arrow,A33464,pass,A33432 A33463,2,False,0,,A33434 未明示
+M143798,maven,M143821,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M143905,maven,M143928,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M143923,maven,M143952,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M143954,maven,M143992,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144050,maven,M144071,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144051,maven,M144070,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144062,maven,M144085,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144063,maven,M144086,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144109,maven,M144141,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144111,maven,M144151,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144112,maven,M144143,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144116,maven,M144152,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144117,maven,M144146,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144132,maven,M144166,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144172,maven,M144209,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144177,maven,M144220,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144214,maven,M144233,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144222,maven,M144237,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144241,maven,M144316,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144242,maven,M144318,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144357,maven,M144388,unclear,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144363,maven,M144366,cancel,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+M144370,maven,M144390,pass,,0,False,0,,未逐票自注约束身份，不把未注明当非约束票
+S37610,spark,S37652,fail,,0,False,0,S37619 S37627,分别标注身份与未明
+S37646,spark,S37698,pass,,0,False,0,,有 -0 与 +1，未把 -0 判为 -1
+S37701,spark,S37736,fail,,0,False,0,S37702 S37703 S37714 S37715 S37716,S37716 撤回 S37715，非五个反对
+S37958,spark,S38117,replace,,0,False,0,S37959 S37997 S38000,后称将切换

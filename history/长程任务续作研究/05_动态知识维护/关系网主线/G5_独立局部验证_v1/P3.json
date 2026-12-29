@@ -1,0 +1,3905 @@
+{
+ "code": "P3",
+ "coarse": false,
+ "n": 10,
+ "methods": {
+  "direct": {
+   "totals": {
+    "total_jobs": 38,
+    "writes_bytes": 4328917,
+    "due": 34,
+    "stable": 56,
+    "miss": 16,
+    "miss_untouched": 16,
+    "extra": 0,
+    "extra_correct": 0,
+    "harm": 0,
+    "stable_wrong": 2,
+    "old_wrong_again": 16,
+    "old_wrong_carried": 16,
+    "new_wrong": 2,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 18,
+    "changes": 9,
+    "correct_periods": 0,
+    "wrong": 18,
+    "jobs": 27,
+    "potential": 99,
+    "last_bytes": 465328
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pydantic-2.5.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "hatch/fragments",
+      "hatch/path",
+      "hatch/substitutions",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/requires-python",
+      "project/urls",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b7d4c1784355c465ff60e9e2bee99e3109dbb21232ae0d03e99157696c67f74d",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "e2b20b06280f9a482b65d00c2e1baef2a760b34e38a929e998763ab1b904729f",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 490337
+    },
+    {
+     "t": 1,
+     "label": "pydantic-2.5.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "78c109348836a77dfcf39acd66b62a4f85d109a553a63bcffa2007fcb1d9cbed",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "191242b68d22b6f61a79f9eb6720056461bb0f71bd3ea3040c75e7e5a9a7b0fd",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 400935,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [
+      "body",
+      "install"
+     ],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pydantic-2.5.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "1ef797af942d667847cbc56084dbc1910d23729a118d68174d75219e09bfb598",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "f7460ca8177ebfeeaf8f6b10d73be35c46651d132afc1b6e6267c082624e921b",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 402827,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pydantic-2.5.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "ebf817273c0c80b2889f7b6396b90c51a8ea5df546c4d396cbfecf66f139d107",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1ef5d912114454bdbff8336218ab44a6d694c4d47e305cdcfdfc219e7914e902",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 403567,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pydantic-2.6.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/classifiers",
+      "project/dependencies",
+      "project/requires-python",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires-python",
+      "classifiers",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "8ddeee406ee7bde896ac7887a9cba3f083fe173f6e6e508fbb0f26ea71abe47d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1c0543d6b47398281a527e40de0a4b3e848de3718f653db4ae3fb7cd6355ea4d",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 429843,
+     "due": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ],
+     "stable": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "classifiers",
+      "requires",
+      "requires-python",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pydantic-2.6.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "4ab68b86e21584c85cd60e0aedca3ef81a697e8213be4a73ddd88c162336d592",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "d9f721df4042352fcb2ed4571fc3ccd06031f2b2765bbb4f9181dca46efbd345",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 432657,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pydantic-2.6.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "0dfb4f7a3a8370b372e6fb34bd681c0318629b9a8c54440a44fe2eacd07cb236",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 433567,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pydantic-2.6.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "509dc3e16b223f27a7f3cce75b7c7be41f7df795a2c6cc8f37474b48c9da5aa1",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 434379,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body"
+     ],
+     "miss_untouched": [
+      "body"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pydantic-2.6.4.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 435477,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body"
+     ],
+     "miss_untouched": [
+      "body"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [
+      "install"
+     ],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pydantic-2.7.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires"
+     ],
+     "bad": [
+      "body",
+      "install"
+     ],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b9ee16917afb7bb24688826eabed6df6bcb6974115222eb318e4d565cfaa291e",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "c5c35dd3537a59f4ee44dbb40f09c01caba687a1cadc3dd06718a6c3337df6fe",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 465328,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [
+      "body",
+      "install"
+     ],
+     "miss_untouched": [
+      "body",
+      "install"
+     ],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [
+      "body",
+      "install"
+     ],
+     "old_wrong_carried": [
+      "body",
+      "install"
+     ],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "requires",
+      "version"
+     ]
+    }
+   ]
+  },
+  "full": {
+   "totals": {
+    "total_jobs": 110,
+    "writes_bytes": 3465257,
+    "due": 34,
+    "stable": 56,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 56,
+    "extra_correct": 56,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 90,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 99,
+    "potential": 99,
+    "last_bytes": 393334
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pydantic-2.5.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "hatch/fragments",
+      "hatch/path",
+      "hatch/substitutions",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/requires-python",
+      "project/urls",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b7d4c1784355c465ff60e9e2bee99e3109dbb21232ae0d03e99157696c67f74d",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "e2b20b06280f9a482b65d00c2e1baef2a760b34e38a929e998763ab1b904729f",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 489923
+    },
+    {
+     "t": 1,
+     "label": "pydantic-2.5.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "78c109348836a77dfcf39acd66b62a4f85d109a553a63bcffa2007fcb1d9cbed",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "191242b68d22b6f61a79f9eb6720056461bb0f71bd3ea3040c75e7e5a9a7b0fd",
+      "body": "64ba298a1fc4353dd5a84821ea873494b66ee1227c9f98cf38f81b7ef9a88917",
+      "install": "2e20f5ea4b69329ac312ac265f9f3309a2310e42731a40b480ff476a0d2b134b"
+     },
+     "snapshot_bytes": 289218,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pydantic-2.5.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "1ef797af942d667847cbc56084dbc1910d23729a118d68174d75219e09bfb598",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "f7460ca8177ebfeeaf8f6b10d73be35c46651d132afc1b6e6267c082624e921b",
+      "body": "662fe7962356f9ae540365469c4562cb182743c4c9ec03c80828c639050c0666",
+      "install": "f14215b6d118054a30f4a93580e01857350cc6f571e138c26a8eac4b362ecc62"
+     },
+     "snapshot_bytes": 292234,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pydantic-2.5.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "ebf817273c0c80b2889f7b6396b90c51a8ea5df546c4d396cbfecf66f139d107",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1ef5d912114454bdbff8336218ab44a6d694c4d47e305cdcfdfc219e7914e902",
+      "body": "d82f18714fbd6fa089cceec7bf955c1f92475fbddba81f72cfaa7145c465c69e",
+      "install": "250ddb5ea141ba7311f395d9ee8a24476d7815b22279759d4fdcae2f3463133b"
+     },
+     "snapshot_bytes": 293378,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pydantic-2.6.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/classifiers",
+      "project/dependencies",
+      "project/requires-python",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "8ddeee406ee7bde896ac7887a9cba3f083fe173f6e6e508fbb0f26ea71abe47d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1c0543d6b47398281a527e40de0a4b3e848de3718f653db4ae3fb7cd6355ea4d",
+      "body": "87458bb06a2265fb7ef5767896c02e1260f446e868b983c3d02a5a86988fd7bf",
+      "install": "4aac06539d5e01936f3ee46b9d7739d3ac113c11ac9c55fec5ab6babb3e83840"
+     },
+     "snapshot_bytes": 336081,
+     "due": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ],
+     "stable": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pydantic-2.6.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "4ab68b86e21584c85cd60e0aedca3ef81a697e8213be4a73ddd88c162336d592",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "d9f721df4042352fcb2ed4571fc3ccd06031f2b2765bbb4f9181dca46efbd345",
+      "body": "6eba837e6fa67ee47b0e8134cc21f311082d3d7fd341feeb4ee0146121df1367",
+      "install": "3fcdfa4c264656138c68da83a516b964b763e55c20a0bbc1378a85599214f6ba"
+     },
+     "snapshot_bytes": 340614,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pydantic-2.6.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "0dfb4f7a3a8370b372e6fb34bd681c0318629b9a8c54440a44fe2eacd07cb236",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "18f1629f99f1a137efb9fa01c7056cc9438638c54997cabfb6867228671c9940",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 342051,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pydantic-2.6.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "509dc3e16b223f27a7f3cce75b7c7be41f7df795a2c6cc8f37474b48c9da5aa1",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "08cbc99a3ee1816e35b81935e6bd056af12a00ec8c99fa3bc5f323c22edac3ed",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 343337,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pydantic-2.6.4.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "a9958bc7dbe32d0e8f327547eb86f76476ec28679dc159fda68bc5be98570623",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 345087,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pydantic-2.7.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b9ee16917afb7bb24688826eabed6df6bcb6974115222eb318e4d565cfaa291e",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "c5c35dd3537a59f4ee44dbb40f09c01caba687a1cadc3dd06718a6c3337df6fe",
+      "body": "b0ed51a422f986ab03e7fe40f94b6fe60af646b68650a998c571125e3127a4bc",
+      "install": "0361142b4f90c4b9797ef5ba2d2750a925b0ac4505190b297c82a06a3cac4258"
+     },
+     "snapshot_bytes": 393334,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "extra_correct": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls",
+      "version"
+     ]
+    }
+   ]
+  },
+  "journal": {
+   "totals": {
+    "total_jobs": 54,
+    "writes_bytes": 18847622,
+    "due": 34,
+    "stable": 56,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 0,
+    "extra_correct": 0,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 34,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 43,
+    "potential": 99,
+    "last_bytes": 3416696
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pydantic-2.5.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "hatch/fragments",
+      "hatch/path",
+      "hatch/substitutions",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/requires-python",
+      "project/urls",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b7d4c1784355c465ff60e9e2bee99e3109dbb21232ae0d03e99157696c67f74d",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "e2b20b06280f9a482b65d00c2e1baef2a760b34e38a929e998763ab1b904729f",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 490339
+    },
+    {
+     "t": 1,
+     "label": "pydantic-2.5.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "78c109348836a77dfcf39acd66b62a4f85d109a553a63bcffa2007fcb1d9cbed",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "191242b68d22b6f61a79f9eb6720056461bb0f71bd3ea3040c75e7e5a9a7b0fd",
+      "body": "64ba298a1fc4353dd5a84821ea873494b66ee1227c9f98cf38f81b7ef9a88917",
+      "install": "2e20f5ea4b69329ac312ac265f9f3309a2310e42731a40b480ff476a0d2b134b"
+     },
+     "snapshot_bytes": 773200,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pydantic-2.5.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "1ef797af942d667847cbc56084dbc1910d23729a118d68174d75219e09bfb598",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "f7460ca8177ebfeeaf8f6b10d73be35c46651d132afc1b6e6267c082624e921b",
+      "body": "662fe7962356f9ae540365469c4562cb182743c4c9ec03c80828c639050c0666",
+      "install": "f14215b6d118054a30f4a93580e01857350cc6f571e138c26a8eac4b362ecc62"
+     },
+     "snapshot_bytes": 1059077,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pydantic-2.5.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "ebf817273c0c80b2889f7b6396b90c51a8ea5df546c4d396cbfecf66f139d107",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1ef5d912114454bdbff8336218ab44a6d694c4d47e305cdcfdfc219e7914e902",
+      "body": "d82f18714fbd6fa089cceec7bf955c1f92475fbddba81f72cfaa7145c465c69e",
+      "install": "250ddb5ea141ba7311f395d9ee8a24476d7815b22279759d4fdcae2f3463133b"
+     },
+     "snapshot_bytes": 1346098,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pydantic-2.6.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/classifiers",
+      "project/dependencies",
+      "project/requires-python",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires-python",
+      "classifiers",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "8ddeee406ee7bde896ac7887a9cba3f083fe173f6e6e508fbb0f26ea71abe47d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1c0543d6b47398281a527e40de0a4b3e848de3718f653db4ae3fb7cd6355ea4d",
+      "body": "87458bb06a2265fb7ef5767896c02e1260f446e868b983c3d02a5a86988fd7bf",
+      "install": "4aac06539d5e01936f3ee46b9d7739d3ac113c11ac9c55fec5ab6babb3e83840"
+     },
+     "snapshot_bytes": 1681148,
+     "due": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ],
+     "stable": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pydantic-2.6.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "4ab68b86e21584c85cd60e0aedca3ef81a697e8213be4a73ddd88c162336d592",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "d9f721df4042352fcb2ed4571fc3ccd06031f2b2765bbb4f9181dca46efbd345",
+      "body": "6eba837e6fa67ee47b0e8134cc21f311082d3d7fd341feeb4ee0146121df1367",
+      "install": "3fcdfa4c264656138c68da83a516b964b763e55c20a0bbc1378a85599214f6ba"
+     },
+     "snapshot_bytes": 2015485,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pydantic-2.6.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "0dfb4f7a3a8370b372e6fb34bd681c0318629b9a8c54440a44fe2eacd07cb236",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "18f1629f99f1a137efb9fa01c7056cc9438638c54997cabfb6867228671c9940",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 2351259,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pydantic-2.6.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "509dc3e16b223f27a7f3cce75b7c7be41f7df795a2c6cc8f37474b48c9da5aa1",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "08cbc99a3ee1816e35b81935e6bd056af12a00ec8c99fa3bc5f323c22edac3ed",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 2687943,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pydantic-2.6.4.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "a9958bc7dbe32d0e8f327547eb86f76476ec28679dc159fda68bc5be98570623",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 3026377,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pydantic-2.7.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b9ee16917afb7bb24688826eabed6df6bcb6974115222eb318e4d565cfaa291e",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "c5c35dd3537a59f4ee44dbb40f09c01caba687a1cadc3dd06718a6c3337df6fe",
+      "body": "b0ed51a422f986ab03e7fe40f94b6fe60af646b68650a998c571125e3127a4bc",
+      "install": "0361142b4f90c4b9797ef5ba2d2750a925b0ac4505190b297c82a06a3cac4258"
+     },
+     "snapshot_bytes": 3416696,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    }
+   ]
+  },
+  "content": {
+   "totals": {
+    "total_jobs": 54,
+    "writes_bytes": 3469397,
+    "due": 34,
+    "stable": 56,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 0,
+    "extra_correct": 0,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 34,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 43,
+    "potential": 99,
+    "last_bytes": 393748
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pydantic-2.5.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "hatch/fragments",
+      "hatch/path",
+      "hatch/substitutions",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/requires-python",
+      "project/urls",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b7d4c1784355c465ff60e9e2bee99e3109dbb21232ae0d03e99157696c67f74d",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "e2b20b06280f9a482b65d00c2e1baef2a760b34e38a929e998763ab1b904729f",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 490337
+    },
+    {
+     "t": 1,
+     "label": "pydantic-2.5.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "78c109348836a77dfcf39acd66b62a4f85d109a553a63bcffa2007fcb1d9cbed",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "191242b68d22b6f61a79f9eb6720056461bb0f71bd3ea3040c75e7e5a9a7b0fd",
+      "body": "64ba298a1fc4353dd5a84821ea873494b66ee1227c9f98cf38f81b7ef9a88917",
+      "install": "2e20f5ea4b69329ac312ac265f9f3309a2310e42731a40b480ff476a0d2b134b"
+     },
+     "snapshot_bytes": 289632,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pydantic-2.5.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "1ef797af942d667847cbc56084dbc1910d23729a118d68174d75219e09bfb598",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "f7460ca8177ebfeeaf8f6b10d73be35c46651d132afc1b6e6267c082624e921b",
+      "body": "662fe7962356f9ae540365469c4562cb182743c4c9ec03c80828c639050c0666",
+      "install": "f14215b6d118054a30f4a93580e01857350cc6f571e138c26a8eac4b362ecc62"
+     },
+     "snapshot_bytes": 292648,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pydantic-2.5.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "ebf817273c0c80b2889f7b6396b90c51a8ea5df546c4d396cbfecf66f139d107",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1ef5d912114454bdbff8336218ab44a6d694c4d47e305cdcfdfc219e7914e902",
+      "body": "d82f18714fbd6fa089cceec7bf955c1f92475fbddba81f72cfaa7145c465c69e",
+      "install": "250ddb5ea141ba7311f395d9ee8a24476d7815b22279759d4fdcae2f3463133b"
+     },
+     "snapshot_bytes": 293792,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pydantic-2.6.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/classifiers",
+      "project/dependencies",
+      "project/requires-python",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires-python",
+      "classifiers",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "8ddeee406ee7bde896ac7887a9cba3f083fe173f6e6e508fbb0f26ea71abe47d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1c0543d6b47398281a527e40de0a4b3e848de3718f653db4ae3fb7cd6355ea4d",
+      "body": "87458bb06a2265fb7ef5767896c02e1260f446e868b983c3d02a5a86988fd7bf",
+      "install": "4aac06539d5e01936f3ee46b9d7739d3ac113c11ac9c55fec5ab6babb3e83840"
+     },
+     "snapshot_bytes": 336495,
+     "due": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ],
+     "stable": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pydantic-2.6.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "4ab68b86e21584c85cd60e0aedca3ef81a697e8213be4a73ddd88c162336d592",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "d9f721df4042352fcb2ed4571fc3ccd06031f2b2765bbb4f9181dca46efbd345",
+      "body": "6eba837e6fa67ee47b0e8134cc21f311082d3d7fd341feeb4ee0146121df1367",
+      "install": "3fcdfa4c264656138c68da83a516b964b763e55c20a0bbc1378a85599214f6ba"
+     },
+     "snapshot_bytes": 341028,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pydantic-2.6.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "0dfb4f7a3a8370b372e6fb34bd681c0318629b9a8c54440a44fe2eacd07cb236",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "18f1629f99f1a137efb9fa01c7056cc9438638c54997cabfb6867228671c9940",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 342465,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pydantic-2.6.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "509dc3e16b223f27a7f3cce75b7c7be41f7df795a2c6cc8f37474b48c9da5aa1",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "08cbc99a3ee1816e35b81935e6bd056af12a00ec8c99fa3bc5f323c22edac3ed",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 343751,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pydantic-2.6.4.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "a9958bc7dbe32d0e8f327547eb86f76476ec28679dc159fda68bc5be98570623",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 345501,
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pydantic-2.7.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b9ee16917afb7bb24688826eabed6df6bcb6974115222eb318e4d565cfaa291e",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "c5c35dd3537a59f4ee44dbb40f09c01caba687a1cadc3dd06718a6c3337df6fe",
+      "body": "b0ed51a422f986ab03e7fe40f94b6fe60af646b68650a998c571125e3127a4bc",
+      "install": "0361142b4f90c4b9797ef5ba2d2750a925b0ac4505190b297c82a06a3cac4258"
+     },
+     "snapshot_bytes": 393748,
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    }
+   ]
+  },
+  "G5": {
+   "totals": {
+    "total_jobs": 54,
+    "writes_bytes": 19339502,
+    "due": 34,
+    "stable": 56,
+    "miss": 0,
+    "miss_untouched": 0,
+    "extra": 0,
+    "extra_correct": 0,
+    "harm": 0,
+    "stable_wrong": 0,
+    "old_wrong_again": 0,
+    "old_wrong_carried": 0,
+    "new_wrong": 0,
+    "recovered": 0,
+    "input_induced": 0,
+    "prior_input_induced": 0,
+    "terminal_runs": 34,
+    "changes": 9,
+    "correct_periods": 9,
+    "wrong": 0,
+    "jobs": 43,
+    "potential": 99,
+    "last_bytes": 3500099
+   },
+   "timeline": [
+    {
+     "t": 0,
+     "label": "pydantic-2.5.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "hatch/fragments",
+      "hatch/path",
+      "hatch/substitutions",
+      "project/classifiers",
+      "project/dependencies",
+      "project/description",
+      "project/name",
+      "project/optional-dependencies",
+      "project/requires-python",
+      "project/urls",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "name",
+      "summary",
+      "version",
+      "requires-python",
+      "classifiers",
+      "urls",
+      "extras",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b7d4c1784355c465ff60e9e2bee99e3109dbb21232ae0d03e99157696c67f74d",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "e2b20b06280f9a482b65d00c2e1baef2a760b34e38a929e998763ab1b904729f",
+      "body": "fe2a95e4d0fbb8a209b38125eea3978bf18680365d52d334222a4f17423964dd",
+      "install": "a3a2a50c403c9bb6a0d451ea0d13b97b765804ad8bbce7bf702dbb771fffc63e"
+     },
+     "snapshot_bytes": 505456,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     }
+    },
+    {
+     "t": 1,
+     "label": "pydantic-2.5.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "78c109348836a77dfcf39acd66b62a4f85d109a553a63bcffa2007fcb1d9cbed",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "191242b68d22b6f61a79f9eb6720056461bb0f71bd3ea3040c75e7e5a9a7b0fd",
+      "body": "64ba298a1fc4353dd5a84821ea873494b66ee1227c9f98cf38f81b7ef9a88917",
+      "install": "2e20f5ea4b69329ac312ac265f9f3309a2310e42731a40b480ff476a0d2b134b"
+     },
+     "snapshot_bytes": 795421,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 2,
+     "label": "pydantic-2.5.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "1ef797af942d667847cbc56084dbc1910d23729a118d68174d75219e09bfb598",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "f7460ca8177ebfeeaf8f6b10d73be35c46651d132afc1b6e6267c082624e921b",
+      "body": "662fe7962356f9ae540365469c4562cb182743c4c9ec03c80828c639050c0666",
+      "install": "f14215b6d118054a30f4a93580e01857350cc6f571e138c26a8eac4b362ecc62"
+     },
+     "snapshot_bytes": 1088465,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 3,
+     "label": "pydantic-2.5.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "ebf817273c0c80b2889f7b6396b90c51a8ea5df546c4d396cbfecf66f139d107",
+      "requires-python": "0139824c37a87e165973a2eb5f2a7bf96aa533fb4cadcbd745a665d333266c95",
+      "classifiers": "75b121a179081747a71a247e7d831c21ff57b5168d8a9f7468412e3aeb1c4422",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1ef5d912114454bdbff8336218ab44a6d694c4d47e305cdcfdfc219e7914e902",
+      "body": "d82f18714fbd6fa089cceec7bf955c1f92475fbddba81f72cfaa7145c465c69e",
+      "install": "250ddb5ea141ba7311f395d9ee8a24476d7815b22279759d4fdcae2f3463133b"
+     },
+     "snapshot_bytes": 1382695,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 4,
+     "label": "pydantic-2.6.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/classifiers",
+      "project/dependencies",
+      "project/requires-python",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires-python",
+      "classifiers",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "8ddeee406ee7bde896ac7887a9cba3f083fe173f6e6e508fbb0f26ea71abe47d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "1c0543d6b47398281a527e40de0a4b3e848de3718f653db4ae3fb7cd6355ea4d",
+      "body": "87458bb06a2265fb7ef5767896c02e1260f446e868b983c3d02a5a86988fd7bf",
+      "install": "4aac06539d5e01936f3ee46b9d7739d3ac113c11ac9c55fec5ab6babb3e83840"
+     },
+     "snapshot_bytes": 1727530,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ],
+     "stable": [
+      "extras",
+      "name",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "classifiers",
+      "install",
+      "requires",
+      "requires-python",
+      "version"
+     ]
+    },
+    {
+     "t": 5,
+     "label": "pydantic-2.6.1.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "4ab68b86e21584c85cd60e0aedca3ef81a697e8213be4a73ddd88c162336d592",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "d9f721df4042352fcb2ed4571fc3ccd06031f2b2765bbb4f9181dca46efbd345",
+      "body": "6eba837e6fa67ee47b0e8134cc21f311082d3d7fd341feeb4ee0146121df1367",
+      "install": "3fcdfa4c264656138c68da83a516b964b763e55c20a0bbc1378a85599214f6ba"
+     },
+     "snapshot_bytes": 2069549,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 6,
+     "label": "pydantic-2.6.2.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "0dfb4f7a3a8370b372e6fb34bd681c0318629b9a8c54440a44fe2eacd07cb236",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "18f1629f99f1a137efb9fa01c7056cc9438638c54997cabfb6867228671c9940",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 2413050,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    },
+    {
+     "t": 7,
+     "label": "pydantic-2.6.3.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "509dc3e16b223f27a7f3cce75b7c7be41f7df795a2c6cc8f37474b48c9da5aa1",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "08cbc99a3ee1816e35b81935e6bd056af12a00ec8c99fa3bc5f323c22edac3ed",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 2756166,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 8,
+     "label": "pydantic-2.6.4.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "body"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "eaffa52e97dba4e70682a337f443c3f2e907790e1408929b0918ad24a9b8e18c",
+      "body": "a9958bc7dbe32d0e8f327547eb86f76476ec28679dc159fda68bc5be98570623",
+      "install": "a46395928f2036c0c0172771cad4385d11e114407ddc436819e0f9d95f233037"
+     },
+     "snapshot_bytes": 3101071,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "install",
+      "name",
+      "requires",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "version"
+     ]
+    },
+    {
+     "t": 9,
+     "label": "pydantic-2.7.0.tar.gz",
+     "changed": [
+      "HISTORY.md",
+      "README.md",
+      "project/dependencies",
+      "pydantic/version.py"
+     ],
+     "ran": [
+      "fragments",
+      "version",
+      "requires",
+      "body",
+      "install"
+     ],
+     "bad": [],
+     "values": {
+      "name": "395bbf7c1bea7d2d0be45d98a74fa3b1f8ebcdc210ab4e46a3345934e496d586",
+      "summary": "4233b878b768b6d55fb9265d82c283c59ca4a1ef93ee318281fc854dd961d2e3",
+      "version": "b9ee16917afb7bb24688826eabed6df6bcb6974115222eb318e4d565cfaa291e",
+      "requires-python": "12b31e341583cd44cea004c15a29a3eaaec606717da4d0c85b9c91d18cb99973",
+      "classifiers": "12b43257d7cbf8361cc23ecaa6848d415a5eb2d4c40c03e33a3bb12d3c1bca61",
+      "urls": "c457bc31a1ee43d6801f6157cc3089f1441a71247e11ef71b592a4fbbf2b97b8",
+      "extras": "663d341058bb4332eba62bf5887ed38d9f7651e18ab5b4b4d0635bbc713aadf2",
+      "requires": "c5c35dd3537a59f4ee44dbb40f09c01caba687a1cadc3dd06718a6c3337df6fe",
+      "body": "b0ed51a422f986ab03e7fe40f94b6fe60af646b68650a998c571125e3127a4bc",
+      "install": "0361142b4f90c4b9797ef5ba2d2750a925b0ac4505190b297c82a06a3cac4258"
+     },
+     "snapshot_bytes": 3500099,
+     "edges": {
+      "fragments": [
+       "HISTORY.md",
+       "README.md",
+       "hatch/fragments"
+      ],
+      "name": [
+       "project/name"
+      ],
+      "summary": [
+       "project/description"
+      ],
+      "version": [
+       "hatch/path",
+       "pydantic/version.py"
+      ],
+      "requires-python": [
+       "project/requires-python"
+      ],
+      "classifiers": [
+       "project/classifiers"
+      ],
+      "urls": [
+       "project/urls"
+      ],
+      "extras": [
+       "project/optional-dependencies"
+      ],
+      "requires": [
+       "project/dependencies"
+      ],
+      "body": [
+       "fragments",
+       "hatch/substitutions"
+      ],
+      "install": [
+       "requires"
+      ]
+     },
+     "due": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ],
+     "stable": [
+      "classifiers",
+      "extras",
+      "name",
+      "requires-python",
+      "summary",
+      "urls"
+     ],
+     "miss": [],
+     "miss_untouched": [],
+     "extra": [],
+     "extra_correct": [],
+     "harm": [],
+     "stable_wrong": [],
+     "old_wrong_again": [],
+     "old_wrong_carried": [],
+     "new_wrong": [],
+     "recovered": [],
+     "input_induced": [],
+     "prior_input_induced": [],
+     "terminal_runs": [
+      "body",
+      "install",
+      "requires",
+      "version"
+     ]
+    }
+   ]
+  }
+ },
+ "edges": {
+  "totals": {
+   "block_probes": 1980,
+   "read": 150,
+   "absent": 1830,
+   "swaps": 506,
+   "tp": 45,
+   "tn": 461
+  },
+  "exceptions": []
+ }
+}

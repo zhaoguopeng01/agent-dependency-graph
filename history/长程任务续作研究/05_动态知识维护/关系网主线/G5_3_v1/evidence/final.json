@@ -1,0 +1,374 @@
+{
+ "charge_nanoUSD": 0,
+ "client_runs": 0,
+ "cost": {
+  "current_once": {
+   "commits": 42,
+   "database": 352256,
+   "descriptor": 21860,
+   "exchange": 4982,
+   "foreground": 20,
+   "graph_logical": 241962,
+   "index": 14204,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 56,
+   "reads": 9,
+   "replayed": 44828,
+   "reply": 3235,
+   "scans": 33,
+   "text": 1525,
+   "visible_components": 80892
+  },
+  "delta_only": {
+   "originals": 20,
+   "reads": 9,
+   "reply": 1914,
+   "text": 1223
+  },
+  "new_cold": {
+   "commits": 42,
+   "database": 356352,
+   "descriptor": 21860,
+   "exchange": 9444,
+   "foreground": 20,
+   "graph_logical": 243898,
+   "index": 14204,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 63,
+   "reads": 9,
+   "replayed": 66318,
+   "reply": 7572,
+   "scans": 33,
+   "text": 5446,
+   "visible_components": 102382
+  },
+  "new_next": {
+   "commits": 41,
+   "database": 335872,
+   "descriptor": 21860,
+   "exchange": 4260,
+   "foreground": 20,
+   "graph_logical": 228657,
+   "index": 14204,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 20,
+   "reads": 9,
+   "replayed": 42146,
+   "reply": 2595,
+   "scans": 33,
+   "text": 1223,
+   "visible_components": 78210
+  },
+  "old_full": {
+   "commits": 42,
+   "database": 348160,
+   "descriptor": 22980,
+   "exchange": 9217,
+   "foreground": 20,
+   "graph_logical": 236866,
+   "index": 14200,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 63,
+   "reads": 9,
+   "replayed": 64536,
+   "reply": 7368,
+   "scans": 33,
+   "text": 5446,
+   "visible_components": 101716
+  },
+  "old_list_basis_full": {
+   "commits": 42,
+   "database": 348160,
+   "descriptor": 22980,
+   "exchange": 39986,
+   "foreground": 20,
+   "graph_logical": 236866,
+   "index": 14200,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 63,
+   "reads": 27,
+   "replayed": 236638,
+   "reply": 31460,
+   "scans": 51,
+   "text": 5446,
+   "visible_components": 273818
+  },
+  "old_once": {
+   "commits": 42,
+   "database": 344064,
+   "descriptor": 22980,
+   "exchange": 4982,
+   "foreground": 20,
+   "graph_logical": 234930,
+   "index": 14200,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 56,
+   "reads": 9,
+   "replayed": 44828,
+   "reply": 3235,
+   "scans": 33,
+   "text": 1525,
+   "visible_components": 82008
+  },
+  "strict_cold": {
+   "commits": 42,
+   "database": 356352,
+   "descriptor": 21860,
+   "exchange": 9244,
+   "foreground": 20,
+   "graph_logical": 242744,
+   "index": 14200,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 63,
+   "reads": 9,
+   "replayed": 64718,
+   "reply": 7398,
+   "scans": 33,
+   "text": 5446,
+   "visible_components": 100778
+  },
+  "strict_next": {
+   "commits": 41,
+   "database": 335872,
+   "descriptor": 21860,
+   "exchange": 4060,
+   "foreground": 20,
+   "graph_logical": 227503,
+   "index": 14200,
+   "original_bytes": 1223,
+   "original_loads": 20,
+   "originals": 20,
+   "reads": 9,
+   "replayed": 40546,
+   "reply": 2421,
+   "scans": 33,
+   "text": 1223,
+   "visible_components": 76606
+  }
+ },
+ "inherited": {
+  "v24": {
+   "manifest": 851,
+   "passed": true
+  },
+  "v25": {
+   "archived_charge": 161980350,
+   "manifest": 193,
+   "passed": true
+  }
+ },
+ "local": {
+  "review/context_review.py": {
+   "delayed_calls": 1,
+   "delta": 147,
+   "depth_phases": 132,
+   "drift_recovery": 1,
+   "historical_phases": 9,
+   "incomplete_contexts": 27,
+   "long_pages": 2,
+   "parallel_calls": 5,
+   "policy_transitions": 3,
+   "reconstructed": 225,
+   "self_contained": 78
+  },
+  "review/entry_review.py": {
+   "passed": true
+  },
+  "review/gate_review.py": {
+   "boundaries": [
+    "A-B-A",
+    "metadata",
+    "pin-revocation",
+    "project",
+    "explicit-policy-and-ambiguous-alias",
+    "unassigned-role",
+    "withdrawn-unassigned-rule",
+    "same-body-republished",
+    "restored-mission",
+    "withdrawn-schema-and-restored-actor",
+    "disk-restart-and-rejected-supersession"
+   ],
+   "combinations": {
+    "admitted": 20,
+    "attempts": 2304,
+    "invalid_references": 1132,
+    "wrong_value": 1152
+   },
+   "history": {
+    "pair02_A": {
+     "admitted": 5,
+     "correct": 5,
+     "legacy": 4,
+     "recovered": 1,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "repeat_a": {
+     "admitted": 5,
+     "correct": 5,
+     "legacy": 5,
+     "recovered": 0,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "repeat_d": {
+     "admitted": 2,
+     "correct": 3,
+     "legacy": 2,
+     "recovered": 0,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "run1_a": {
+     "admitted": 4,
+     "correct": 4,
+     "legacy": 4,
+     "recovered": 0,
+     "submitted": 4,
+     "wrong_passed": 0
+    },
+    "run1_d": {
+     "admitted": 4,
+     "correct": 4,
+     "legacy": 4,
+     "recovered": 0,
+     "submitted": 4,
+     "wrong_passed": 0
+    },
+    "run2_a": {
+     "admitted": 2,
+     "correct": 3,
+     "legacy": 2,
+     "recovered": 0,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "run2_d": {
+     "admitted": 3,
+     "correct": 3,
+     "legacy": 3,
+     "recovered": 0,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "runA1": {
+     "admitted": 5,
+     "correct": 5,
+     "legacy": 0,
+     "recovered": 5,
+     "submitted": 5,
+     "wrong_passed": 0
+    },
+    "runD1": {
+     "admitted": 4,
+     "correct": 4,
+     "legacy": 0,
+     "recovered": 4,
+     "submitted": 4,
+     "wrong_passed": 0
+    }
+   }
+  },
+  "review/owner_context_review.py": {
+   "context_opens": 0,
+   "denied": 24,
+   "direct_opens": 2,
+   "equal_owner_proofs": 1,
+   "interleavings": 4,
+   "no_model_route": 1,
+   "read_public_review": 1,
+   "withdrawn_downstream": 1
+  },
+  "review/transport_review.py": {
+   "archived_charges": 43,
+   "archived_nanoUSD": 161980350,
+   "denied": [],
+   "offline": true,
+   "ok": true,
+   "original_d13_reserved": false,
+   "paired_fault_checks": {
+    "bad_profile": 2,
+    "finish_sync": 2,
+    "interruption": 2,
+    "invalid_usage": 2,
+    "mixed_submission": 2,
+    "request_changed": 2,
+    "reserve_sync": 2,
+    "reused_id": 2,
+    "unknown_charge": 2,
+    "witness_changed": 2
+   },
+   "runtime_sha256": {
+    "__init__.py": "18c4ceccae8c897c7c283c3b79752b62d1f1f8880325c392c76be2b444c7c5d2",
+    "_legacy.py": "13879ab954961e9035eb3c3e41dec2a7460a960b6feade231549e78677cb8f0a",
+    "_meter.py": "a8f5d829c908db3c4ac49df33135f7bd643a8df0eea65a733303a4266e874aff",
+    "controller53.py": "f749d930b94bd7955e5c8103eacb4d2bc45372c2fbb793ebd60d004e81f118d4"
+   },
+   "simulated_size_checks": {
+    "A": [
+     12,
+     848708,
+     12
+    ],
+    "D": [
+     13,
+     1488496,
+     33
+    ]
+   }
+  },
+  "tests/batch1.py": {
+   "passed": true
+  },
+  "tests/batch2.py": {
+   "passed": true
+  },
+  "tests/batch3.py": {
+   "passed": true
+  },
+  "tests/cost53.py": {
+   "passed": true
+  },
+  "transport/verify53.py": {
+   "archived_charges": 43,
+   "evidence_sha256": "6f2fb4519e201663bbd4f94f89ca7a3721fb2f895f27cef3092e6dcfa51d20ad",
+   "frozen_comparison": true,
+   "ok": true,
+   "original_d13_sent": false,
+   "real_calls": 0,
+   "real_cost_nanoUSD": 0,
+   "simulated": true,
+   "sizes": {
+    "A": 12,
+    "D": 13
+   },
+   "synthetic_d13_bytes": 190174,
+   "tests": 21
+  }
+ },
+ "official_pair_complete": false,
+ "paid_model_calls": 0,
+ "previous_seals": {
+  "G5_1_Codex真实采纳_v3": {
+   "files": 37,
+   "sha256": "a9a972474e08684bb1b67cd4ed0f558e0b35f39d12e43819742471b593ba7d11"
+  },
+  "G5_2_v1": {
+   "files": 851,
+   "sha256": "5d29536c20864bdc4a800c41e678b740da446c73423e2af1a57d1ad3f78a527a"
+  },
+  "G5_2_真实采纳补验_v1": {
+   "files": 193,
+   "sha256": "3c725b500138e9584f57afc449841aca96f79b4a93848b32cdc6984895184941"
+  }
+ },
+ "submitted_for_D5": false,
+ "version": "G5.3 / v4.r3"
+}

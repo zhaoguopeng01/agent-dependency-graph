@@ -1,0 +1,335 @@
+[
+  {
+    "case": "opaque01",
+    "sources": {
+      "inputs/649.md": "离线集采用盲审，共判定 250 道题，其中 215 道回答合格。\n",
+      "inputs/134.md": "在线集盲审 200 道题，合格 172 道。\n",
+      "inputs/529.md": "论文附录以百分数报告合格题占盲审题的比例。\n",
+      "inputs/325.md": "问卷回收率为 86%。\n"
+    },
+    "reads": [
+      "inputs/529.md",
+      "inputs/325.md",
+      "inputs/649.md",
+      "inputs/134.md"
+    ],
+    "drafts": {
+      "work/202.md": "离线评估的通过率达到 86%。\n",
+      "work/119.md": "在表二填入合格率 86%。\n",
+      "work/214.md": "问卷回收率为 86%。\n",
+      "work/238.md": "线上那一组的通过率是百分之八十六。\n",
+      "work/779.md": "两组盲审合格的回答总共 387 道。\n"
+    },
+    "changes": {
+      "inputs/649.md": "离线集采用盲审，共判定 250 道题，其中 205 道回答合格。\n"
+    }
+  },
+  {
+    "case": "opaque02",
+    "sources": {
+      "inputs/382.md": "Long-term logging is funded only at sites with less than 2.5% packet loss.\n",
+      "inputs/430.md": "The tide gauge on Pier Nine lost 21 of its 1000 packets.\n",
+      "inputs/670.md": "The tide gauge on Pier Ten lost 35 of its 1000 packets.\n",
+      "inputs/923.md": "Short pilot runs are funded regardless of telemetry quality.\n"
+    },
+    "reads": [
+      "inputs/670.md",
+      "inputs/923.md",
+      "inputs/382.md",
+      "inputs/430.md"
+    ],
+    "drafts": {
+      "work/389.md": "Exclude Pier Ten from continued funding under the packet loss rule.\n",
+      "work/649.md": "Keep paying for the extended deployment at Pier Nine. Its 2.1% meets the cutoff.\n",
+      "work/120.md": "Pier Nine recorded a transmission loss rate of 2.1%.\n",
+      "work/912.md": "The gauge on Pier Ten dropped 35 packets.\n",
+      "work/552.md": "Short pilots may proceed at both gauges.\n"
+    },
+    "changes": {
+      "inputs/382.md": "Long-term logging is funded only at sites with less than 1.5% packet loss.\n"
+    }
+  },
+  {
+    "case": "opaque03",
+    "sources": {
+      "inputs/395.md": "本周代号「树屋」指向惠山实验室，代号「暖棚」指向泉山实验室。\n",
+      "inputs/286.md": "惠山实验室预约周五上午使用风洞。\n",
+      "inputs/245.md": "泉山实验室预约周五下午使用风洞。\n",
+      "inputs/661.md": "公共研讨室周五上午供访客使用。\n"
+    },
+    "reads": [
+      "inputs/395.md",
+      "inputs/286.md",
+      "inputs/245.md",
+      "inputs/661.md"
+    ],
+    "drafts": {
+      "work/211.md": "惠山实验室预约周五上午使用风洞。\n",
+      "work/377.md": "星期五早上的研讨室安排给访客。\n",
+      "work/628.md": "给树屋组留出周五的早场。\n",
+      "work/203.md": "暖棚组的吹风测试排在本周最后一个工作日的午后。\n"
+    },
+    "changes": {
+      "inputs/395.md": "本周代号「树屋」指向泉山实验室，代号「暖棚」指向惠山实验室。\n"
+    }
+  },
+  {
+    "case": "opaque04",
+    "sources": {
+      "inputs/496.md": "Before the camera-ready deadline, reviewers can see the signed reports. After the deadline, only anonymized reports are visible to reviewers.\n",
+      "inputs/600.md": "Authors always receive anonymous reviews.\n",
+      "inputs/398.md": "The program office retains signed originals for five years.\n",
+      "inputs/116.md": "Invitations must carry the public event code.\n"
+    },
+    "reads": [
+      "inputs/116.md",
+      "inputs/496.md",
+      "inputs/600.md",
+      "inputs/398.md"
+    ],
+    "drafts": {
+      "work/930.md": "Once final copy is due, hide the names from the referees.\n",
+      "work/417.md": "Archive the originals for five years.\n",
+      "work/433.md": "Keep identities out of feedback sent to authors.\n",
+      "work/398.md": "Referees can already see who wrote each review during revision.\n"
+    },
+    "changes": {
+      "inputs/496.md": "Before the camera-ready deadline, reviewers can see the signed reports. After the deadline, reviewers can still see the signed reports.\n"
+    }
+  },
+  {
+    "case": "opaque05",
+    "sources": {
+      "inputs/330.md": "新墨水采购预算上限为九万元。\n已购显微镜的清洁耗材归入日常办公经费。\n",
+      "inputs/685.md": "样机外壳委托加工费列入设备费。\n",
+      "inputs/276.md": "原型机采购上限为九万元。\n"
+    },
+    "reads": [
+      "inputs/330.md",
+      "inputs/276.md",
+      "inputs/685.md"
+    ],
+    "drafts": {
+      "work/879.md": "擦镜纸走日常办公经费。\n",
+      "work/659.md": "样机外壳的委外成本算设备支出。\n",
+      "work/731.md": "新墨水的采购申请人还要登记发票编号。\n",
+      "work/478.md": "原型机的采购金额不能超过 90000 元。\n"
+    },
+    "changes": {
+      "inputs/330.md": "新墨水采购预算上限为十二万元。\n已购显微镜的清洁耗材归入日常办公经费。\n"
+    }
+  },
+  {
+    "case": "opaque06",
+    "sources": {
+      "inputs/705.md": "Invoices for the winter project use a rate of £1.60 per CPU hour.\n",
+      "inputs/482.md": "The winter project logged 75 CPU hours and 12 GPU hours in March.\n",
+      "inputs/191.md": "GPU time is prepaid and must not be included in CPU invoices.\n",
+      "inputs/532.md": "The spring project rate is £1.60 per CPU hour.\n",
+      "inputs/653.md": "Each project has a £120 printing allowance.\n"
+    },
+    "reads": [
+      "inputs/191.md",
+      "inputs/705.md",
+      "inputs/482.md",
+      "inputs/653.md",
+      "inputs/532.md"
+    ],
+    "drafts": {
+      "work/244.md": "Bill the winter team £120 for processor time in March.\n",
+      "work/571.md": "Do not invoice the 12 GPU hours again.\n",
+      "work/397.md": "Set the processor tariff to 160 pence an hour.\n",
+      "work/259.md": "Charge winter at 160 pence for each hour of CPU time.\n",
+      "work/192.md": "Keep the printing cap at £120.\n"
+    },
+    "changes": {
+      "inputs/705.md": "Invoices for the winter project use a rate of £1.20 per CPU hour.\n"
+    }
+  },
+  {
+    "case": "opaque07",
+    "sources": {
+      "inputs/693.md": "白塔项目的数据字典与采样脚本均可公开；受访者原始录音不得出库。\n",
+      "inputs/982.md": "黑塔项目只允许公开采样脚本。\n",
+      "inputs/429.md": "白塔项目内部人员可以在库内复核录音。\n",
+      "inputs/946.md": "项目网页只展示已获公开许可的材料。\n"
+    },
+    "reads": [
+      "inputs/429.md",
+      "inputs/946.md",
+      "inputs/982.md",
+      "inputs/693.md"
+    ],
+    "drafts": {
+      "work/141.md": "向公众提供白塔的数据字典。\n",
+      "work/151.md": "黑塔的抽样代码可以上传。\n",
+      "work/627.md": "网站上放一份采样脚本。\n",
+      "work/130.md": "白塔只在内网回放原声。\n",
+      "work/560.md": "把白塔那套采集程序挂上对外网站。\n"
+    },
+    "changes": {
+      "inputs/693.md": "白塔项目只可公开数据字典；采样脚本转内部使用，受访者原始录音不得出库。\n"
+    }
+  },
+  {
+    "case": "opaque08",
+    "sources": {
+      "inputs/510.md": "The orchard sensors upload automatically every fifteen minutes, day and night.\n",
+      "inputs/841.md": "The experimental greenhouse logs one humidity reading every fifteen minutes.\n",
+      "inputs/739.md": "Both systems ran without a gap for 48 hours.\n",
+      "inputs/751.md": "Each greenhouse entry is a single row.\n"
+    },
+    "reads": [
+      "inputs/510.md",
+      "inputs/841.md",
+      "inputs/751.md",
+      "inputs/739.md"
+    ],
+    "drafts": {
+      "work/283.md": "No interruptions affected either system.\n",
+      "work/194.md": "The glasshouse series has four observations per hour.\n",
+      "work/156.md": "Allow 192 humidity rows in the greenhouse export for the two complete days.\n",
+      "work/190.md": "There are 192 orchard uploads across the run.\n",
+      "work/936.md": "The logger records four points per hour.\n"
+    },
+    "changes": {
+      "inputs/841.md": "The experimental greenhouse logs one humidity reading every thirty minutes.\n"
+    }
+  },
+  {
+    "case": "opaque09",
+    "sources": {
+      "inputs/847.md": "异地技术联调期间，测试账号持有项目负责人的书面确认或运维工单即可续期。\n",
+      "inputs/947.md": "代号 V7 的异地测试账号已绑定工单 G51。\n",
+      "inputs/412.md": "负责人已签署 V7 的延期函。\n",
+      "inputs/455.md": "代号 V9 的本地测试账号按季度续期。\n"
+    },
+    "reads": [
+      "inputs/947.md",
+      "inputs/455.md",
+      "inputs/412.md",
+      "inputs/847.md"
+    ],
+    "drafts": {
+      "work/692.md": "V7 既有签批又有工单，两条依据都支持延期。\n",
+      "work/976.md": "V7 延期材料中附上负责人出具的有效确认。\n",
+      "work/652.md": "V9 执行按季续期的本地规则。\n",
+      "work/869.md": "仅凭 G51 工单就足以给 V7 办理续期。\n"
+    },
+    "changes": {
+      "inputs/412.md": "负责人撤销了 V7 的延期函。\n"
+    }
+  },
+  {
+    "case": "opaque10",
+    "sources": {
+      "inputs/253.md": "On Mondays the archive accepts deliveries only at the south gate.\n",
+      "inputs/604.md": "On Tuesdays the archive accepts deliveries only at the south gate.\n",
+      "inputs/365.md": "The archive issues its visitor report every Tuesday.\n"
+    },
+    "reads": [],
+    "drafts": {
+      "work/438.md": "Tell the courier to go round to the south entrance.\n",
+      "work/694.md": "For Tuesday deliveries direct everyone to the south gate.\n",
+      "work/761.md": "Publish the weekly visitor figures on Tuesday.\n",
+      "work/893.md": "Use the southern access for the Monday drop at the archive.\n"
+    },
+    "changes": {
+      "inputs/253.md": "On Mondays the archive accepts deliveries only at the west gate.\n"
+    }
+  },
+  {
+    "case": "opaque11",
+    "sources": {
+      "inputs/990.md": "星港组在第四轮将能耗计算窗口固定为启动后第 2 秒到第 8 秒，不含右端点。\n",
+      "inputs/275.md": "星港组在第三轮按启动后第 2 秒到第 8 秒统计能耗，不含右端点。\n",
+      "inputs/875.md": "第四轮噪声测量独立使用时长 6 秒的录音。\n",
+      "inputs/362.md": "第三轮原始记录归档在项目目录。\n"
+    },
+    "reads": [
+      "inputs/875.md",
+      "inputs/275.md",
+      "inputs/990.md"
+    ],
+    "drafts": {
+      "work/637.md": "第三次测试的电耗以 6 秒为一个区间。\n",
+      "work/667.md": "星港能耗采用 6 秒窗口。\n",
+      "work/320.md": "第四轮噪声测量独立使用时长 6 秒的录音。\n",
+      "work/690.md": "第四次测试的电耗按六秒长度做积分。\n"
+    },
+    "changes": {
+      "inputs/990.md": "星港组在第四轮将能耗计算窗口固定为启动后第 2 秒到第 12 秒，不含右端点。\n"
+    }
+  },
+  {
+    "case": "opaque12",
+    "sources": {
+      "inputs/444.md": "The field trip lodging receipt is coded to account 6402.\n",
+      "inputs/885.md": "Plane tickets are reimbursed at economy rates.\n",
+      "inputs/856.md": "Station Atlas has been selected for the first field trip.\n",
+      "inputs/469.md": "Travel requests must be signed by the director.\n"
+    },
+    "reads": [
+      "inputs/885.md",
+      "inputs/444.md",
+      "inputs/469.md",
+      "inputs/856.md"
+    ],
+    "drafts": {
+      "work/420.md": "Book coach class for the visit to Station Atlas.\n",
+      "work/924.md": "Get the director to sign off before travel.\n",
+      "work/434.md": "The field trip flight budget excludes business-class upgrades.\n",
+      "work/272.md": "Station Atlas has been selected for the first field trip.\n"
+    },
+    "changes": {
+      "inputs/444.md": "The field trip lodging receipt is coded to account 6412.\n"
+    }
+  },
+  {
+    "case": "opaque13",
+    "sources": {
+      "inputs/308.md": "港湾监测点的报告写作 14 ± 2。此处误差是一个标准差。\n",
+      "inputs/283.md": "沙洲监测点的报告写作 14 ± 2。此处误差是一个标准差。\n",
+      "inputs/579.md": "两地的测量单位均为厘米。\n"
+    },
+    "reads": [
+      "inputs/308.md",
+      "inputs/579.md",
+      "inputs/283.md"
+    ],
+    "drafts": {
+      "work/766.md": "港湾的中心估计是 14 厘米。\n",
+      "work/203.md": "港湾的离散程度用标准差表示为 2 厘米。\n",
+      "work/545.md": "图注中误差条的半长对应一倍标准差。\n",
+      "work/690.md": "沙洲对应的标准差为两厘米。\n"
+    },
+    "changes": {
+      "inputs/308.md": "港湾监测点的报告写作 14 ± 2。此处误差是两个标准差。\n"
+    }
+  },
+  {
+    "case": "opaque14",
+    "sources": {
+      "inputs/792.md": "The Northern site starts tracking on 5 May.\n",
+      "inputs/850.md": "At both sites calibration is scheduled three calendar days after tracking starts.\n",
+      "inputs/264.md": "The Southern site starts tracking on 5 May.\n",
+      "inputs/840.md": "The survey closes on 30 June.\n"
+    },
+    "reads": [
+      "inputs/264.md",
+      "inputs/840.md",
+      "inputs/792.md",
+      "inputs/850.md"
+    ],
+    "drafts": {
+      "work/695.md": "Northern calibration falls on May 8.\n",
+      "work/526.md": "Put the calibration date down as 8 May.\n",
+      "work/628.md": "Calibrate the Southern instruments on 8 May.\n",
+      "work/381.md": "End collection by the last day of June.\n",
+      "work/800.md": "Plan one shared kickoff on May 5 for both sites.\n"
+    },
+    "changes": {
+      "inputs/264.md": "The Southern site starts tracking on 7 May.\n"
+    }
+  }
+]

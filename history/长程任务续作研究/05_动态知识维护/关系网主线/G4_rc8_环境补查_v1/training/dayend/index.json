@@ -1,0 +1,161 @@
+{
+  "method": "First-parent walk using github_fetch_commit on the next chronicle SHA and its ancestors, via <SHA>~n. Right boundary is the next first-parent commit after the end-of-day version. For T6 walked back from c3ec1f06e995, retaining only the adjacent date as metadata. No later text admitted.",
+  "records": [
+    {
+      "day": "2022-03-21",
+      "issue_sha": "72faf04db1cb12594fa0047ecce18bd44a4c4385",
+      "end_sha": "72faf04db1cb12594fa0047ecce18bd44a4c4385",
+      "following_sha": "ad189ab008ca5bdd725cc5abad9b4f1c83802b83",
+      "following_utc": "2022-03-22T01:01:45Z",
+      "commits": [
+        {
+          "sha": "72faf04db1cb12594fa0047ecce18bd44a4c4385",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/72faf04db1cb12594fa0047ecce18bd44a4c4385",
+          "date": "2022-03-21T18:55:22Z",
+          "message": "updates",
+          "paths": [
+            "train/tr11-176B-ml/chronicles.md"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2022-03-22",
+      "issue_sha": "ad189ab008ca5bdd725cc5abad9b4f1c83802b83",
+      "end_sha": "1e8c57d430a32db69eb0a899d290b6ed88d14af8",
+      "following_sha": "c3ceae7cb74b6d3f40a34cfc7fe6bf967c3b8087",
+      "following_utc": "2022-03-23T15:29:04Z",
+      "commits": [
+        {
+          "sha": "ad189ab008ca5bdd725cc5abad9b4f1c83802b83",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/ad189ab008ca5bdd725cc5abad9b4f1c83802b83",
+          "date": "2022-03-22T01:01:45Z",
+          "message": "updates",
+          "paths": [
+            "jz/slurm/README.md",
+            "train/tr11-176B-ml/README.md",
+            "train/tr11-176B-ml/chronicles.md",
+            "train/tr11-176B-ml/tr11-176B-ml.slurm"
+          ]
+        },
+        {
+          "sha": "1a829a2d7b010130f4999e4dbdc1783bcf4623c6",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/1a829a2d7b010130f4999e4dbdc1783bcf4623c6",
+          "date": "2022-03-22T18:17:12Z",
+          "message": "save checkpoints more often",
+          "paths": [
+            "train/tr11-176B-ml/tr11-176B-ml.slurm"
+          ]
+        },
+        {
+          "sha": "62b3b019937afd77cd47fcc55ba1b7f953b61cd9",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/62b3b019937afd77cd47fcc55ba1b7f953b61cd9",
+          "date": "2022-03-22T19:08:07Z",
+          "message": "make the environment sharable by both a100 and v100",
+          "paths": [
+            "train/tr11-176B-ml/start-tr11-176B-ml"
+          ]
+        },
+        {
+          "sha": "1e8c57d430a32db69eb0a899d290b6ed88d14af8",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/1e8c57d430a32db69eb0a899d290b6ed88d14af8",
+          "date": "2022-03-22T22:46:49Z",
+          "message": "smaller-sized models",
+          "paths": [
+            "train/tr11-176B-ml/smaller_models/tr11c-2B5-ml.slurm",
+            "train/tr11-176B-ml/smaller_models/tr11d-760M-ml.slurm",
+            "train/tr11-176B-ml/smaller_models/tr11e-350M-ml.slurm",
+            "train/tr11-176B-ml/smaller_models/tr11f-6B3-ml.slurm"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2022-03-24",
+      "issue_sha": "a89ace4485f6dbbe2e51c4dcfb7434d40b6bf463",
+      "end_sha": "a89ace4485f6dbbe2e51c4dcfb7434d40b6bf463",
+      "following_sha": "5a7af64d0e0a6154453b7699dde0d4e31daa5a08",
+      "following_utc": "2022-04-02T00:40:54Z",
+      "commits": [
+        {
+          "sha": "a89ace4485f6dbbe2e51c4dcfb7434d40b6bf463",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/a89ace4485f6dbbe2e51c4dcfb7434d40b6bf463",
+          "date": "2022-03-24T16:00:02Z",
+          "message": "updates",
+          "paths": [
+            "train/tr11-176B-ml/README.md",
+            "train/tr11-176B-ml/chronicles.md"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2022-04-02",
+      "issue_sha": "5a7af64d0e0a6154453b7699dde0d4e31daa5a08",
+      "end_sha": "5a7af64d0e0a6154453b7699dde0d4e31daa5a08",
+      "following_sha": "d57b76bb592832bb4d2054cd5cbf132796be2d83",
+      "following_utc": "2022-04-06T18:57:06Z",
+      "commits": [
+        {
+          "sha": "5a7af64d0e0a6154453b7699dde0d4e31daa5a08",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/5a7af64d0e0a6154453b7699dde0d4e31daa5a08",
+          "date": "2022-04-02T00:40:54Z",
+          "message": "updates",
+          "paths": [
+            "train/tr11-176B-ml/README.md",
+            "train/tr11-176B-ml/backup-schedule.md",
+            "train/tr11-176B-ml/chronicles.md"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2022-04-06",
+      "issue_sha": "d57b76bb592832bb4d2054cd5cbf132796be2d83",
+      "end_sha": "d57b76bb592832bb4d2054cd5cbf132796be2d83",
+      "following_sha": "3f0f8a998cb7099fef8f35d46ae80e9ded7d2cb3",
+      "following_utc": "2022-04-13T23:42:32Z",
+      "commits": [
+        {
+          "sha": "d57b76bb592832bb4d2054cd5cbf132796be2d83",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/d57b76bb592832bb4d2054cd5cbf132796be2d83",
+          "date": "2022-04-06T18:57:06Z",
+          "message": "updates",
+          "paths": [
+            "train/tr11-176B-ml/chronicles.md"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2022-04-13",
+      "issue_sha": "f2667fc348a5c8c2b0996b9819aebd475f1b8c58",
+      "end_sha": "f2667fc348a5c8c2b0996b9819aebd475f1b8c58",
+      "following_sha": "93cfe15e38e6630674201d9e926642e76f105e3f",
+      "following_utc": "2022-04-15T17:34:46Z",
+      "commits": [
+        {
+          "sha": "f2667fc348a5c8c2b0996b9819aebd475f1b8c58",
+          "url": "https://github.com/bigscience-workshop/bigscience/commit/f2667fc348a5c8c2b0996b9819aebd475f1b8c58",
+          "date": "2022-04-13T23:43:56Z",
+          "message": "first spike",
+          "paths": [
+            "train/tr11-176B-ml/chronicles.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "ref": "1e8c57d430",
+      "file": "dayend/1e8c57d430_tr11-176B-ml.slurm.txt",
+      "sha": "e0edc916cd4748be25cb9448ddff9b1b8e746374"
+    },
+    {
+      "ref": "1e8c57d430",
+      "file": "dayend/1e8c57d430_start-tr11-176B-ml.txt",
+      "sha": "2634114673dcc9511a4334eeeb2aca31e1aa6b7d"
+    }
+  ]
+}

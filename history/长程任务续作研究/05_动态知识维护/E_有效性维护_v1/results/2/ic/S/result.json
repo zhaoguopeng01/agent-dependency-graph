@@ -1,0 +1,94 @@
+{
+ "answer": {
+  "handoff": "截至本班末，目录未见外部团队观测报告。36522 是 IceCube 合作组的内部追加检验：以警报时刻为中心的 1000 秒内，在警报的 90% 空间包容区内，排除触发事件后未发现额外轨迹型事件；居中两日检验 p=0.72，无显著超额。通报所列点源灵敏度以 E^-2.5 能谱为条件，不是对应源确认。后续归档时核对原始级联警报记录，以及是否有新到的外部报告及其实际观测覆盖。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "S",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 1493,
+   "events": 1,
+   "input": 1103,
+   "output": 27,
+   "part": "eee4336b529713cd60804c78c3d1f544af7db0e3e0d64f02d342104b585ab995",
+   "reason": 0,
+   "request_sha256": "eee4336b529713cd60804c78c3d1f544af7db0e3e0d64f02d342104b585ab995",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "1e2828adaaf29b8329cf073f923c28cda64c7a80a5684b67a2599f04f75a0f61",
+   "wall": 3.4982,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 3521,
+   "events": 1,
+   "input": 1706,
+   "output": 309,
+   "part": "9db327449d185fe395d0446b76e8d60f642dfa6f5733e558c7c2fb3a64dacc53",
+   "reason": 58,
+   "request_sha256": "9db327449d185fe395d0446b76e8d60f642dfa6f5733e558c7c2fb3a64dacc53",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "f8e49a68821ba3114129874027e26d9a5f11d5e7e3a644524290d4caf3100f58",
+   "wall": 9.4655,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 648,
+ "period": 2,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 3145,
+ "trace": [
+  "eee4336b529713cd60804c78c3d1f544af7db0e3e0d64f02d342104b585ab995",
+  "9db327449d185fe395d0446b76e8d60f642dfa6f5733e558c7c2fb3a64dacc53"
+ ]
+}

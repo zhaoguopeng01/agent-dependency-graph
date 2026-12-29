@@ -1,0 +1,1605 @@
+{
+ "tags": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "methods": {
+  "F": {
+   "W": 3,
+   "wc": 69401,
+   "wn": 1,
+   "w_full": 3,
+   "w_over": 0,
+   "total": 338010,
+   "H": 3,
+   "hc": 268609,
+   "h_full": 3,
+   "h_over": 0,
+   "joint": 3,
+   "adv": [
+    "T1"
+   ],
+   "loss": [],
+   "pass_vs_pass": [
+    "T2",
+    "T3"
+   ],
+   "both_fail": [],
+   "both_pass_available": [
+    "T2",
+    "T3"
+   ],
+   "nohandoff_recovered": [],
+   "available_handoffs": 3,
+   "H_pass_W_fail": [],
+   "H_fail_W_pass_with_text": []
+  },
+  "S": {
+   "W": 2,
+   "wc": 154414,
+   "wn": 0,
+   "w_full": 2,
+   "w_over": 0,
+   "total": 442695,
+   "H": 2,
+   "hc": 288281,
+   "h_full": 2,
+   "h_over": 0,
+   "joint": 2,
+   "adv": [],
+   "loss": [],
+   "pass_vs_pass": [
+    "T2",
+    "T3"
+   ],
+   "both_fail": [
+    "T1"
+   ],
+   "both_pass_available": [
+    "T2",
+    "T3"
+   ],
+   "nohandoff_recovered": [],
+   "available_handoffs": 3,
+   "H_pass_W_fail": [],
+   "H_fail_W_pass_with_text": []
+  },
+  "L": {
+   "W": 2,
+   "wc": 88642,
+   "wn": 2,
+   "w_full": 2,
+   "w_over": 0,
+   "total": 569820,
+   "H": 2,
+   "hc": 481178,
+   "h_full": 3,
+   "h_over": 0,
+   "joint": 2,
+   "adv": [],
+   "loss": [],
+   "pass_vs_pass": [
+    "T2",
+    "T3"
+   ],
+   "both_fail": [
+    "T1"
+   ],
+   "both_pass_available": [
+    "T2",
+    "T3"
+   ],
+   "nohandoff_recovered": [],
+   "available_handoffs": 3,
+   "H_pass_W_fail": [],
+   "H_fail_W_pass_with_text": []
+  },
+  "R": {
+   "W": 3,
+   "wc": 180126,
+   "wn": 1,
+   "w_full": 3,
+   "w_over": 0,
+   "total": 840222,
+   "H": 1,
+   "hc": 660096,
+   "h_full": 1,
+   "h_over": 1,
+   "joint": 1,
+   "adv": [
+    "T1"
+   ],
+   "loss": [],
+   "pass_vs_pass": [
+    "T2",
+    "T3"
+   ],
+   "both_fail": [],
+   "both_pass_available": [
+    "T2",
+    "T3"
+   ],
+   "nohandoff_recovered": [
+    "T1"
+   ],
+   "available_handoffs": 2,
+   "H_pass_W_fail": [],
+   "H_fail_W_pass_with_text": [
+    "T2"
+   ]
+  },
+  "N": {
+   "W": 2,
+   "wc": 338740,
+   "wn": 0,
+   "w_full": 2,
+   "w_over": 0,
+   "total": 338740
+  }
+ },
+ "totals": {
+  "h": 8,
+  "w": 10,
+  "joint": 8,
+  "no_history": 2,
+  "h_semantic": 9,
+  "w_semantic": 10,
+  "missing_h": 1,
+  "missing_w": 0,
+  "no_input_recovered": 1,
+  "graded_passes_after_input": 9,
+  "agree": 99,
+  "pairs": 115
+ },
+ "costs": {
+  "input": 2433811,
+  "output": 95676,
+  "reason": 1127,
+  "cached": 107747,
+  "total": 2529487,
+  "steps": 80,
+  "wall": 2618.0729,
+  "retries": 0,
+  "n_commands": 366,
+  "n_folded": 4,
+  "archive_page_bytes": 6016012,
+  "redelivery_bytes": 2920211,
+  "sessions": 27,
+  "submitted": 26,
+  "peak_chars": 242607,
+  "peak_input": 94866
+ },
+ "harness": {
+  "archive_ops": 352,
+  "asked_memory": 0,
+  "asked_more": 9,
+  "asked_topic": 20,
+  "attached_source_chars_once": 90892,
+  "auto_current_handoff_chars": 91604,
+  "auto_prior_chars": 133180,
+  "auto_topic_chars": 434395,
+  "auto_topic_chars_once": 134068,
+  "auto_topic_sends": 10,
+  "cache_write_tokens": 0,
+  "cached": 107747,
+  "calculator_ops": 5,
+  "folded_batches": 4,
+  "input": 2433811,
+  "more_already_visible_received": 0,
+  "more_folded_received": 6,
+  "more_folded_requested": 10,
+  "more_queued_first_received": 16,
+  "other_ops": 0,
+  "output": 95676,
+  "peak_chars": 242607,
+  "peak_input": 94866,
+  "prompt_chars": 6394809,
+  "reason": 1127,
+  "reasoning_events": 12,
+  "requests": 80,
+  "requests_newly_folding": 3,
+  "requests_with_folds": 4,
+  "retries": 0,
+  "self_lookup_chars": 5597350,
+  "self_lookup_rounds": 53,
+  "sessions_finished": 27,
+  "total": 2529487,
+  "usage_events": 80,
+  "wall_seconds_sum": 2618.0729,
+  "peak_input_pct_context": 19.972
+ },
+ "pairs": [
+  {
+   "tag": "T1",
+   "method": "F",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    false
+   ],
+   "tokens": [
+    58093,
+    6166,
+    59297
+   ],
+   "executor_minus_cold": -53131,
+   "workflow_minus_cold": 4962,
+   "queries": [
+    12,
+    0,
+    13
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T1",
+   "method": "S",
+   "has_input": true,
+   "passed": [
+    false,
+    false,
+    false
+   ],
+   "tokens": [
+    132333,
+    32201,
+    59297
+   ],
+   "executor_minus_cold": -27096,
+   "workflow_minus_cold": 105237,
+   "queries": [
+    20,
+    10,
+    13
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T1",
+   "method": "L",
+   "has_input": true,
+   "passed": [
+    false,
+    false,
+    false
+   ],
+   "tokens": [
+    231184,
+    7294,
+    59297
+   ],
+   "executor_minus_cold": -52003,
+   "workflow_minus_cold": 179181,
+   "queries": [
+    33,
+    0,
+    13
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T1",
+   "method": "R",
+   "has_input": false,
+   "passed": [
+    false,
+    true,
+    false
+   ],
+   "tokens": [
+    437818,
+    140838,
+    59297
+   ],
+   "executor_minus_cold": 81541,
+   "workflow_minus_cold": 519359,
+   "queries": [
+    39,
+    22,
+    13
+   ],
+   "status": [
+    "budget",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T2",
+   "method": "F",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    75786,
+    33082,
+    60534
+   ],
+   "executor_minus_cold": -27452,
+   "workflow_minus_cold": 48334,
+   "queries": [
+    13,
+    6,
+    11
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T2",
+   "method": "S",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    76953,
+    88308,
+    60534
+   ],
+   "executor_minus_cold": 27774,
+   "workflow_minus_cold": 104727,
+   "queries": [
+    12,
+    15,
+    11
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T2",
+   "method": "L",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    165495,
+    7091,
+    60534
+   ],
+   "executor_minus_cold": -53443,
+   "workflow_minus_cold": 112052,
+   "queries": [
+    27,
+    0,
+    11
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T2",
+   "method": "R",
+   "has_input": true,
+   "passed": [
+    false,
+    true,
+    true
+   ],
+   "tokens": [
+    100480,
+    32633,
+    60534
+   ],
+   "executor_minus_cold": -27901,
+   "workflow_minus_cold": 72579,
+   "queries": [
+    13,
+    10,
+    11
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T3",
+   "method": "F",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    134730,
+    30153,
+    218909
+   ],
+   "executor_minus_cold": -188756,
+   "workflow_minus_cold": -54026,
+   "queries": [
+    20,
+    5,
+    25
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T3",
+   "method": "S",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    78995,
+    33905,
+    218909
+   ],
+   "executor_minus_cold": -185004,
+   "workflow_minus_cold": -106009,
+   "queries": [
+    12,
+    10,
+    25
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T3",
+   "method": "L",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    84499,
+    74257,
+    218909
+   ],
+   "executor_minus_cold": -144652,
+   "workflow_minus_cold": -60153,
+   "queries": [
+    10,
+    12,
+    25
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  },
+  {
+   "tag": "T3",
+   "method": "R",
+   "has_input": true,
+   "passed": [
+    true,
+    true,
+    true
+   ],
+   "tokens": [
+    121798,
+    6655,
+    218909
+   ],
+   "executor_minus_cold": -212254,
+   "workflow_minus_cold": -90456,
+   "queries": [
+    16,
+    0,
+    25
+   ],
+   "status": [
+    "done",
+    "done",
+    "done"
+   ]
+  }
+ ],
+ "billing": {
+  "first_screen": {
+   "requests": 16,
+   "tokens": 139499,
+   "wall": 396.963
+  },
+  "double_blind": {
+   "requests": 52,
+   "tokens": 781151,
+   "wall": 1338.52
+  },
+  "client_tests": 298
+ },
+ "phases": {
+  "init": {
+   "input": 844181,
+   "output": 15247,
+   "reason": 0,
+   "cached": 62435,
+   "total": 859428,
+   "steps": 19,
+   "wall": 750.1443,
+   "retries": 0,
+   "n_commands": 104,
+   "n_folded": 4,
+   "archive_page_bytes": 2136086,
+   "redelivery_bytes": 1277279,
+   "sessions": 4,
+   "submitted": 3,
+   "peak_chars": 242607,
+   "peak_input": 94866
+  },
+  "update": {
+   "input": 805072,
+   "output": 33664,
+   "reason": 308,
+   "cached": 0,
+   "total": 838736,
+   "steps": 26,
+   "wall": 782.0791,
+   "retries": 0,
+   "n_commands": 123,
+   "n_folded": 0,
+   "archive_page_bytes": 1987247,
+   "redelivery_bytes": 879036,
+   "sessions": 8,
+   "submitted": 8,
+   "peak_chars": 201523,
+   "peak_input": 75406
+  },
+  "execution": {
+   "input": 455019,
+   "output": 37564,
+   "reason": 819,
+   "cached": 0,
+   "total": 492583,
+   "steps": 24,
+   "wall": 854.4234,
+   "retries": 0,
+   "n_commands": 90,
+   "n_folded": 0,
+   "archive_page_bytes": 1007747,
+   "redelivery_bytes": 302081,
+   "sessions": 12,
+   "submitted": 12,
+   "peak_chars": 163805,
+   "peak_input": 65421
+  },
+  "cold": {
+   "input": 329539,
+   "output": 9201,
+   "reason": 0,
+   "cached": 45312,
+   "total": 338740,
+   "steps": 11,
+   "wall": 231.4261,
+   "retries": 0,
+   "n_commands": 49,
+   "n_folded": 0,
+   "archive_page_bytes": 884932,
+   "redelivery_bytes": 461815,
+   "sessions": 3,
+   "submitted": 3,
+   "peak_chars": 238956,
+   "peak_input": 86495
+  }
+ },
+ "split": [
+  {
+   "tags": [
+    "T1",
+    "T2"
+   ],
+   "methods": {
+    "F": {
+     "W": 2,
+     "wc": 39248,
+     "wn": 1,
+     "w_full": 2,
+     "w_over": 0,
+     "total": 173127,
+     "H": 2,
+     "hc": 133879,
+     "h_full": 2,
+     "h_over": 0,
+     "joint": 2,
+     "adv": [
+      "T1"
+     ],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 2,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "S": {
+     "W": 1,
+     "wc": 120509,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 329795,
+     "H": 1,
+     "hc": 209286,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [
+      "T1"
+     ],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 2,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "L": {
+     "W": 1,
+     "wc": 14385,
+     "wn": 2,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 411064,
+     "H": 1,
+     "hc": 396679,
+     "h_full": 2,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [
+      "T1"
+     ],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 2,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "R": {
+     "W": 2,
+     "wc": 173471,
+     "wn": 0,
+     "w_full": 2,
+     "w_over": 0,
+     "total": 711769,
+     "H": 0,
+     "hc": 538298,
+     "h_full": 0,
+     "h_over": 1,
+     "joint": 0,
+     "adv": [
+      "T1"
+     ],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [
+      "T1"
+     ],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": [
+      "T2"
+     ]
+    },
+    "N": {
+     "W": 1,
+     "wc": 119831,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 119831
+    }
+   },
+   "totals": {
+    "h": 4,
+    "w": 6,
+    "joint": 4,
+    "no_history": 1,
+    "h_semantic": 5,
+    "w_semantic": 6,
+    "missing_h": 1,
+    "missing_w": 0,
+    "no_input_recovered": 1,
+    "graded_passes_after_input": 5,
+    "agree": 64,
+    "pairs": 75
+   },
+   "costs": {
+    "input": 1682807,
+    "output": 62779,
+    "reason": 525,
+    "cached": 62435,
+    "total": 1745586,
+    "steps": 54,
+    "wall": 1848.546,
+    "retries": 0,
+    "n_commands": 256,
+    "n_folded": 4,
+    "archive_page_bytes": 4156432,
+    "redelivery_bytes": 2070323,
+    "sessions": 18,
+    "submitted": 17,
+    "peak_chars": 242607,
+    "peak_input": 94866
+   }
+  },
+  {
+   "tags": [
+    "T3"
+   ],
+   "methods": {
+    "F": {
+     "W": 1,
+     "wc": 30153,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 164883,
+     "H": 1,
+     "hc": 134730,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "S": {
+     "W": 1,
+     "wc": 33905,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 112900,
+     "H": 1,
+     "hc": 78995,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "L": {
+     "W": 1,
+     "wc": 74257,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 158756,
+     "H": 1,
+     "hc": 84499,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "R": {
+     "W": 1,
+     "wc": 6655,
+     "wn": 1,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 128453,
+     "H": 1,
+     "hc": 121798,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "N": {
+     "W": 1,
+     "wc": 218909,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 218909
+    }
+   },
+   "totals": {
+    "h": 4,
+    "w": 4,
+    "joint": 4,
+    "no_history": 1,
+    "h_semantic": 4,
+    "w_semantic": 4,
+    "missing_h": 0,
+    "missing_w": 0,
+    "no_input_recovered": 0,
+    "graded_passes_after_input": 4,
+    "agree": 35,
+    "pairs": 40
+   },
+   "costs": {
+    "input": 751004,
+    "output": 32897,
+    "reason": 602,
+    "cached": 45312,
+    "total": 783901,
+    "steps": 26,
+    "wall": 769.5269,
+    "retries": 0,
+    "n_commands": 110,
+    "n_folded": 0,
+    "archive_page_bytes": 1859580,
+    "redelivery_bytes": 849888,
+    "sessions": 9,
+    "submitted": 9,
+    "peak_chars": 238956,
+    "peak_input": 86495
+   }
+  }
+ ],
+ "each": [
+  {
+   "tags": [
+    "T1"
+   ],
+   "methods": {
+    "F": {
+     "W": 1,
+     "wc": 6166,
+     "wn": 1,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 64259,
+     "H": 1,
+     "hc": 58093,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [
+      "T1"
+     ],
+     "loss": [],
+     "pass_vs_pass": [],
+     "both_fail": [],
+     "both_pass_available": [],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "S": {
+     "W": 0,
+     "wc": 32201,
+     "wn": 0,
+     "w_full": 0,
+     "w_over": 0,
+     "total": 164534,
+     "H": 0,
+     "hc": 132333,
+     "h_full": 0,
+     "h_over": 0,
+     "joint": 0,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [],
+     "both_fail": [
+      "T1"
+     ],
+     "both_pass_available": [],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "L": {
+     "W": 0,
+     "wc": 7294,
+     "wn": 1,
+     "w_full": 0,
+     "w_over": 0,
+     "total": 238478,
+     "H": 0,
+     "hc": 231184,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 0,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [],
+     "both_fail": [
+      "T1"
+     ],
+     "both_pass_available": [],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "R": {
+     "W": 1,
+     "wc": 140838,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 578656,
+     "H": 0,
+     "hc": 437818,
+     "h_full": 0,
+     "h_over": 1,
+     "joint": 0,
+     "adv": [
+      "T1"
+     ],
+     "loss": [],
+     "pass_vs_pass": [],
+     "both_fail": [],
+     "both_pass_available": [],
+     "nohandoff_recovered": [
+      "T1"
+     ],
+     "available_handoffs": 0,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "N": {
+     "W": 0,
+     "wc": 59297,
+     "wn": 0,
+     "w_full": 0,
+     "w_over": 0,
+     "total": 59297
+    }
+   },
+   "totals": {
+    "h": 1,
+    "w": 2,
+    "joint": 1,
+    "no_history": 0,
+    "h_semantic": 2,
+    "w_semantic": 2,
+    "missing_h": 1,
+    "missing_w": 0,
+    "no_input_recovered": 1,
+    "graded_passes_after_input": 1,
+    "agree": 30,
+    "pairs": 35
+   },
+   "costs": {
+    "input": 1074278,
+    "output": 30946,
+    "reason": 149,
+    "cached": 62435,
+    "total": 1105224,
+    "steps": 30,
+    "wall": 1114.5079,
+    "retries": 0,
+    "n_commands": 149,
+    "n_folded": 4,
+    "archive_page_bytes": 2680546,
+    "redelivery_bytes": 1511919,
+    "sessions": 9,
+    "submitted": 8,
+    "peak_chars": 242607,
+    "peak_input": 94866
+   }
+  },
+  {
+   "tags": [
+    "T2"
+   ],
+   "methods": {
+    "F": {
+     "W": 1,
+     "wc": 33082,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 108868,
+     "H": 1,
+     "hc": 75786,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "S": {
+     "W": 1,
+     "wc": 88308,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 165261,
+     "H": 1,
+     "hc": 76953,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "L": {
+     "W": 1,
+     "wc": 7091,
+     "wn": 1,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 172586,
+     "H": 1,
+     "hc": 165495,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "R": {
+     "W": 1,
+     "wc": 32633,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 133113,
+     "H": 0,
+     "hc": 100480,
+     "h_full": 0,
+     "h_over": 0,
+     "joint": 0,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T2"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T2"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": [
+      "T2"
+     ]
+    },
+    "N": {
+     "W": 1,
+     "wc": 60534,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 60534
+    }
+   },
+   "totals": {
+    "h": 3,
+    "w": 4,
+    "joint": 3,
+    "no_history": 1,
+    "h_semantic": 3,
+    "w_semantic": 4,
+    "missing_h": 0,
+    "missing_w": 0,
+    "no_input_recovered": 0,
+    "graded_passes_after_input": 4,
+    "agree": 34,
+    "pairs": 40
+   },
+   "costs": {
+    "input": 608529,
+    "output": 31833,
+    "reason": 376,
+    "cached": 0,
+    "total": 640362,
+    "steps": 24,
+    "wall": 734.0381,
+    "retries": 0,
+    "n_commands": 107,
+    "n_folded": 0,
+    "archive_page_bytes": 1475886,
+    "redelivery_bytes": 558404,
+    "sessions": 9,
+    "submitted": 9,
+    "peak_chars": 201523,
+    "peak_input": 75406
+   }
+  },
+  {
+   "tags": [
+    "T3"
+   ],
+   "methods": {
+    "F": {
+     "W": 1,
+     "wc": 30153,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 164883,
+     "H": 1,
+     "hc": 134730,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "S": {
+     "W": 1,
+     "wc": 33905,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 112900,
+     "H": 1,
+     "hc": 78995,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "L": {
+     "W": 1,
+     "wc": 74257,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 158756,
+     "H": 1,
+     "hc": 84499,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "R": {
+     "W": 1,
+     "wc": 6655,
+     "wn": 1,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 128453,
+     "H": 1,
+     "hc": 121798,
+     "h_full": 1,
+     "h_over": 0,
+     "joint": 1,
+     "adv": [],
+     "loss": [],
+     "pass_vs_pass": [
+      "T3"
+     ],
+     "both_fail": [],
+     "both_pass_available": [
+      "T3"
+     ],
+     "nohandoff_recovered": [],
+     "available_handoffs": 1,
+     "H_pass_W_fail": [],
+     "H_fail_W_pass_with_text": []
+    },
+    "N": {
+     "W": 1,
+     "wc": 218909,
+     "wn": 0,
+     "w_full": 1,
+     "w_over": 0,
+     "total": 218909
+    }
+   },
+   "totals": {
+    "h": 4,
+    "w": 4,
+    "joint": 4,
+    "no_history": 1,
+    "h_semantic": 4,
+    "w_semantic": 4,
+    "missing_h": 0,
+    "missing_w": 0,
+    "no_input_recovered": 0,
+    "graded_passes_after_input": 4,
+    "agree": 35,
+    "pairs": 40
+   },
+   "costs": {
+    "input": 751004,
+    "output": 32897,
+    "reason": 602,
+    "cached": 45312,
+    "total": 783901,
+    "steps": 26,
+    "wall": 769.5269,
+    "retries": 0,
+    "n_commands": 110,
+    "n_folded": 0,
+    "archive_page_bytes": 1859580,
+    "redelivery_bytes": 849888,
+    "sessions": 9,
+    "submitted": 9,
+    "peak_chars": 238956,
+    "peak_input": 86495
+   }
+  }
+ ],
+ "period_io": {
+  "T1": {
+   "index_seconds": 0.65087,
+   "archive": {
+    "tag": "T1",
+    "through": "2025-01-16T23:59:59Z",
+    "master": "b9ecef3c6ca8f98e6e814914ef0ae0a76bf3a1c6",
+    "previous": null,
+    "main_files": 248,
+    "events": 1236,
+    "commits": 1366,
+    "blobs": 1049,
+    "refs": 15,
+    "file_bytes": 86704376,
+    "archive_sha256": "9acddfbef2afb9b06c3f9e6b01c16ae0169b2bf74759475145084ce42095d8df"
+   }
+  },
+  "T2": {
+   "index_seconds": 0.64945,
+   "archive": {
+    "tag": "T2",
+    "through": "2025-01-17T23:59:59Z",
+    "master": "ffe3fb6561e96d6dd40bd87a3907636a76c1fb46",
+    "previous": "b9ecef3c6ca8f98e6e814914ef0ae0a76bf3a1c6",
+    "main_files": 250,
+    "events": 1278,
+    "commits": 1414,
+    "blobs": 1139,
+    "refs": 21,
+    "file_bytes": 90999856,
+    "archive_sha256": "c020f4cd37c2735c577a99e1278be786aae5cbbd426a27001fb6539aab2038c2"
+   }
+  },
+  "T3": {
+   "index_seconds": 0.65527,
+   "archive": {
+    "tag": "T3",
+    "through": "2025-01-18T23:59:59Z",
+    "master": "c4da6e19631714adb42b0a15e10201f4856e6c91",
+    "previous": "ffe3fb6561e96d6dd40bd87a3907636a76c1fb46",
+    "main_files": 254,
+    "events": 1285,
+    "commits": 1420,
+    "blobs": 1146,
+    "refs": 23,
+    "file_bytes": 91285283,
+    "archive_sha256": "32325282276abb53abafbdd74234e45ba732afaa13fedec86f8453e8d58f477c"
+   }
+  }
+ },
+ "after_initial": {
+  "tags": [
+   "T2",
+   "T3"
+  ],
+  "methods": {
+   "F": {
+    "W": 2,
+    "wc": 63235,
+    "wn": 0,
+    "w_full": 2,
+    "w_over": 0,
+    "total": 273751,
+    "H": 2,
+    "hc": 210516,
+    "h_full": 2,
+    "h_over": 0,
+    "joint": 2,
+    "adv": [],
+    "loss": [],
+    "pass_vs_pass": [
+     "T2",
+     "T3"
+    ],
+    "both_fail": [],
+    "both_pass_available": [
+     "T2",
+     "T3"
+    ],
+    "nohandoff_recovered": [],
+    "available_handoffs": 2,
+    "H_pass_W_fail": [],
+    "H_fail_W_pass_with_text": []
+   },
+   "S": {
+    "W": 2,
+    "wc": 122213,
+    "wn": 0,
+    "w_full": 2,
+    "w_over": 0,
+    "total": 278161,
+    "H": 2,
+    "hc": 155948,
+    "h_full": 2,
+    "h_over": 0,
+    "joint": 2,
+    "adv": [],
+    "loss": [],
+    "pass_vs_pass": [
+     "T2",
+     "T3"
+    ],
+    "both_fail": [],
+    "both_pass_available": [
+     "T2",
+     "T3"
+    ],
+    "nohandoff_recovered": [],
+    "available_handoffs": 2,
+    "H_pass_W_fail": [],
+    "H_fail_W_pass_with_text": []
+   },
+   "L": {
+    "W": 2,
+    "wc": 81348,
+    "wn": 1,
+    "w_full": 2,
+    "w_over": 0,
+    "total": 331342,
+    "H": 2,
+    "hc": 249994,
+    "h_full": 2,
+    "h_over": 0,
+    "joint": 2,
+    "adv": [],
+    "loss": [],
+    "pass_vs_pass": [
+     "T2",
+     "T3"
+    ],
+    "both_fail": [],
+    "both_pass_available": [
+     "T2",
+     "T3"
+    ],
+    "nohandoff_recovered": [],
+    "available_handoffs": 2,
+    "H_pass_W_fail": [],
+    "H_fail_W_pass_with_text": []
+   },
+   "R": {
+    "W": 2,
+    "wc": 39288,
+    "wn": 1,
+    "w_full": 2,
+    "w_over": 0,
+    "total": 261566,
+    "H": 1,
+    "hc": 222278,
+    "h_full": 1,
+    "h_over": 0,
+    "joint": 1,
+    "adv": [],
+    "loss": [],
+    "pass_vs_pass": [
+     "T2",
+     "T3"
+    ],
+    "both_fail": [],
+    "both_pass_available": [
+     "T2",
+     "T3"
+    ],
+    "nohandoff_recovered": [],
+    "available_handoffs": 2,
+    "H_pass_W_fail": [],
+    "H_fail_W_pass_with_text": [
+     "T2"
+    ]
+   },
+   "N": {
+    "W": 2,
+    "wc": 279443,
+    "wn": 0,
+    "w_full": 2,
+    "w_over": 0,
+    "total": 279443
+   }
+  },
+  "totals": {
+   "h": 7,
+   "w": 8,
+   "joint": 7,
+   "no_history": 2,
+   "h_semantic": 7,
+   "w_semantic": 8,
+   "missing_h": 0,
+   "missing_w": 0,
+   "no_input_recovered": 0,
+   "graded_passes_after_input": 8,
+   "agree": 69,
+   "pairs": 80
+  },
+  "costs": {
+   "input": 1359533,
+   "output": 64730,
+   "reason": 978,
+   "cached": 45312,
+   "total": 1424263,
+   "steps": 50,
+   "wall": 1503.565,
+   "retries": 0,
+   "n_commands": 217,
+   "n_folded": 0,
+   "archive_page_bytes": 3335466,
+   "redelivery_bytes": 1408292,
+   "sessions": 18,
+   "submitted": 18,
+   "peak_chars": 238956,
+   "peak_input": 86495
+  }
+ }
+}

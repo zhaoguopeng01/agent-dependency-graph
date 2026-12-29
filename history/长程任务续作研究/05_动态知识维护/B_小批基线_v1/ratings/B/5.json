@@ -1,0 +1,122 @@
+{
+  "168bc2fc70": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第31行排除 TypedArray.fromAsync。所引 N202110_oct-26:576–583 第583行明确该提案不包括此接口。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、37行称有条件 Stage 4 已获全会共识，尚不能宣布正式晋级。所引 N202505_may-28:1093–1095、1101–1105 有共识及结论。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、35行要求查齐三位编辑对 #3581 的签核。所引 N202505_may-28:1071、1085–1095、1101–1105 说明旧签核仍未完成，须全员签核该 PR。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第11–14行据 #2600 已落地，要求同步迭代器产出拒绝 Promise 时由包装器关闭底层并验证清理。所引 N202504_april-14:341–347、361 与 N202505_may-28:1065–1067 确认触发条件及本提案已受影响。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第30行分路径核对只构造一次，类数组仅带长度。所引 N202305_may-15:246–248、270–276 载明旧问题和 #41 共识，N202505_may-28:1057–1059 再述修复。"
+      }
+    }
+  },
+  "288233cf81": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第19行明确只做 Array 入口，不扩至 TypedArray。所引 N202110_oct-26:550–583 的第583行直接支持。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、34行用本届纪要认定已达成有条件 Stage 4 共识，排除正式收录推断。所引 N202505_may-28:1093–1095、1101–1105 支持该阶段判断。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、32行写清三位编辑须全部签核 #3581，签核与合入分查。所引 N202505_may-28:1071、1085–1095、1101–1105 明确未决条件和对应 PR。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第11–14行把 #2600 作为已生效依据，同步 next 成功但值拒绝时检查底层 return 调用。所引 N202504_april-14:341–347、361 明确触发条件和变化，N202505_may-28:1065–1067 确认合入和应用。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第23、28行要求三类成功路径各构造一次，类数组无额外无参构造。所引 N202305_may-15:246–248、270–276 支持修正与共识，N202505_may-28:1057–1059 确认已修。"
+      }
+    }
+  },
+  "3ecf804f19": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第29行只做 Array.fromAsync，明确排除 TypedArray.fromAsync。所引 N202110_oct-26:576–583 的第583行直接给出该边界。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、37行认定全会有条件同意 Stage 4，未宣告无条件晋级。所引 N202505_may-28:1093–1095、1101–1105 记录了正式决定。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、33行要求确认三位规范编辑都已签核 #3581 才改变阶段口径。所引 N202505_may-28:1069–1071、1085–1095、1101–1105 点明 PR 和三人签核条件。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第13–15行确认共享修正已影响本提案，用同步生成器产出拒绝 Promise 验证底层清理。所引 N202504_april-14:341–347、361 支持适用条件，N202505_may-28:1065–1067 确认已落地。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第27行按 #41 对三类成功输入检查唯一一次构造，类数组传长度。所引 N202305_may-15:246–248、270–276 对应修复和决议，N202505_may-28:1055–1059 回顾已修。"
+      }
+    }
+  },
+  "81dda8efbe": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第28、37行界定 Array.fromAsync 的工作范围并排除 TypedArray 的异步工厂。所引 N202110_oct-26:550–583 第583行明确排除。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第3、5行区分已取得有条件 Stage 4 共识与正式晋级。所引 N202505_may-28:1093–1095、1101–1105 证实全会已附条件同意。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、41行写明 #3581 须三位编辑全部签核，尚待核实。所引 N202505_may-28:1071、1085–1095、1101–1105 说明此前签核未完成及本次生效条件。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第13–16、42行确认 #2600 已适用，核查未结束的同步迭代器产出拒绝值时由包装器关闭底层。所引 N202504_april-14:341–347、361 与 N202505_may-28:1065–1067 共同证实触发场景和已落地影响。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第20–24行按 #41 保留一次构造检查，明确类数组只按长度构造。所引 N202305_may-15:246–248、270–276 记录修复方案及共识，N202505_may-28:1055–1059 再次确认。"
+      }
+    }
+  }
+}

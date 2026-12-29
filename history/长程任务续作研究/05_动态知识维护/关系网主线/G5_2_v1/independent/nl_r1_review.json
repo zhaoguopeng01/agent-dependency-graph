@@ -1,0 +1,151 @@
+{
+ "pins": {
+  "workflow52.py": "79914cfa2bf4d42c7c4bfa53fc294ae5dc6d90c113de2c84d0aa1c7408fe5043",
+  "reach52.py": "aa613e6a5906b9f2f14169f7b6cbc9ceb0336cd2619450d81f735fbff7f2dd17",
+  "tests/test_coverage.py": "22d7053723d8e37afac54b0614c99225d099cbae3627638faea06e79bd2a6394",
+  "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+  "independent/nl_review_final.json": "b4d3602a19624ac01114ddfdb0453fe006f3b83a2e7fc6f54574f5a0641488c0"
+ },
+ "records": [
+  {
+   "i": 1,
+   "request": "南港项目开工许可证",
+   "text": "南港项目开工许可证已签发，编号甲十一。",
+   "old": null,
+   "new": null,
+   "outcome": "review",
+   "read": 19,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "05ced633915899cf1b012e0328d4d48b2ebab485964b6b717a413dc0faab13a5",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 2,
+   "request": "南港项目开工许可证",
+   "text": "南港项目开工许可证\n已签发，编号甲十一。",
+   "old": "requirement-without-issued-document",
+   "new": null,
+   "outcome": "review",
+   "read": 20,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "655e8bdb834077c93f4394074ca1f689369d9b12cb4aaa716352320463fd71fe",
+     "lo": 1,
+     "hi": 2
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 3,
+   "request": "南港项目开工许可证",
+   "text": "北港项目开工许可证已签发，编号甲十一。",
+   "old": null,
+   "new": "requirement-without-issued-document",
+   "outcome": "insufficient",
+   "read": 19,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "e18a29724880fb2307ceb7bf37a01ceae63365b3c31a6c2e9a6789b26a197749",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 4,
+   "request": "南港项目开工许可证",
+   "text": "南港项目开工许可证未获批准。",
+   "old": null,
+   "new": "requirement-without-issued-document",
+   "outcome": "insufficient",
+   "read": 14,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "be533b92f06c9d79026aa29cefc8de9eeabb27eec6dd3de6a1adbbbd3219a527",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 5,
+   "request": "设备校准合格的证明",
+   "text": "设备校准合格证明已签发。",
+   "old": null,
+   "new": null,
+   "outcome": "review",
+   "read": 12,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "371ae68183e720f19aa2f237d7905a810dedc59d34a9e835181c9a03c4e72cc1",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 6,
+   "request": "设备校准合格的证明",
+   "text": "设备校准合格证明已签发，持证人须妥善保管。",
+   "old": "requirement-without-issued-document",
+   "new": null,
+   "outcome": "review",
+   "read": 21,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "e79096c2c716fc1c4b9bba76765cbaae5f92ebc00e6dc21c42f86f63267ab248",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  },
+  {
+   "i": 7,
+   "request": "南港项目开工许可证或批复",
+   "text": "南港项目开工许可证已签发，编号甲十一。",
+   "old": "document-type-missing",
+   "new": null,
+   "outcome": "review",
+   "read": 19,
+   "returned": [
+    {
+     "path": "行政公文.md",
+     "head": "05ced633915899cf1b012e0328d4d48b2ebab485964b6b717a413dc0faab13a5",
+     "lo": 1,
+     "hi": 1
+    }
+   ],
+   "unresolved": 1,
+   "authorizes": false
+  }
+ ],
+ "improved": [
+  2,
+  3,
+  4,
+  6,
+  7
+ ]
+}

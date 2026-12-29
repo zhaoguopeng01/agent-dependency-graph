@@ -1,0 +1,76 @@
+{
+  "version": "G4-rc1.r1",
+  "date": "2026-12-20",
+  "parent": "G3.3-U",
+  "draft": 1,
+  "authorized": [
+    0,
+    1,
+    2
+  ],
+  "next": "await approval before step 3",
+  "features": {
+    "off": "G3 replay",
+    "A": "integrated/structured",
+    "B": "integrated/known relations",
+    "C": "not implemented"
+  },
+  "default_changed": false,
+  "model_calls": 0,
+  "prior_sha256": {
+    "0": "a34134ad29bad38d2e79f128c8c2eed52c3b6b7c7d33406792775b73650f0e21",
+    "1": "5cdd038b2cfcfbf02339a8c65a3fa3b8779378130e762dbb16464e3cee6d097e",
+    "2": "6fb72c687d61820fea0c7782cb5038ad6059887bc07b0ee3f6fa7a33ee0cf952"
+  },
+  "files": {
+    "core.py": "e485e67d201c72b1cef87da4e72f2f37820250ef88d51ba3c67c0a195b3c4ec6",
+    "adapt_rules.py": "3fec4f47d51675f084265f708c0b50c406c9643cf055e347f5f940a4e3706b57",
+    "adapt_e.py": "2b378340a8756a1d4700fee1c384bd4a3f90f717f9d19d6948c03d4e68808300",
+    "adapt_air.py": "7e670798ce4b676bb369d540d559c4b2caa3206c076a0f3318173860563728a4",
+    "adapt_lvk.py": "2ec91b29e26c1435a2bb6e5dfdb8874f87d7c99d0f1524cddbca3c0bd76c0adc",
+    "run.py": "e4e9e08b97dd1bb7a7a1f339db7fa865c8221fbece20e08efdba6327187beaf3",
+    "verify.py": "8d4e14a1442685608c76907f0f6830e74026bda98096590adfc1bf6a2e8c59ab",
+    "../登记快照_v1.json": "45d4e7987aedc6bc3fa282238c3b2a3706b2f2c6b152d2ea5328d1f6b580c2af",
+    "../G4_设计稿_v1/03_分阶段验证.md": "55df1f93b5d45e12a416423b3b831e6d09a84d1aa09cb56d6347a518a7a0b9b2",
+    "reports/T01_预先约定.md": "2499c84993902a708bbc4a7af8267b42ba3fd6dc3eb79872c35e2f447df7bc04"
+  },
+  "state_policy": "Django T3 inherits the sealed feedback T2. Each independent stream starts empty.",
+  "django_parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+  "first_batch_old_costs": {
+    "B1": {
+      "path": "../../../04_第三阶段/开发实验_v3/runs/G/T01/B1/final.json",
+      "sha256": "193ebf1e82e1963918c53cd8360b16f70c89a559f92215c3d6972aa516fecd69",
+      "tokens": 13323
+    },
+    "M1": {
+      "path": "../../../04_第三阶段/开发实验_v3/runs/G/T01/M1/final.json",
+      "sha256": "5544ff072cd937206c5721bbb45338577a539b214325dcae2c8c3f78fcaa0471",
+      "tokens": 13742
+    },
+    "F1": {
+      "path": "../../../04_第三阶段/开发实验_v3/runs/G/T01/F1/final.json",
+      "sha256": "6084e2bf941cc9101eaded0518db5b618cec1fb2cc50759e556200be326304f1",
+      "tokens": 13275
+    },
+    "R1": {
+      "path": "../../../04_第三阶段/开发实验_v3/runs/G/T01/R1/final.json",
+      "sha256": "2d659bd778391531f03aef89e015791e3246109569daf1cca449e8ecea16190f",
+      "tokens": 76400
+    }
+  },
+  "receipt": {
+    "g3": "output/compat.json",
+    "P1a": [
+      "output/pilot.json",
+      "output/rules.json"
+    ],
+    "A": "output/sums.json",
+    "E": "output/e.json",
+    "LVK": "output/lvk_2lvk.json",
+    "air": "output/air_batch_96.json",
+    "T01": "output/t01_stats.json",
+    "control": "output/controlled.json",
+    "patch": "output/patch.json",
+    "cost": "output/patch_cost.json"
+  }
+}

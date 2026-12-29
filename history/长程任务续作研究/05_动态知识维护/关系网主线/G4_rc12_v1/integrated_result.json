@@ -1,0 +1,1255 @@
+{
+  "joint": {
+    "2": {
+      "held": 21,
+      "cold": 9053,
+      "source_index_tokens": 3324,
+      "pending_scope": 44,
+      "reviewed_actions": 0
+    },
+    "6": {
+      "held": 5,
+      "cold": 4486,
+      "source_index_tokens": 6782,
+      "pending_scope": 90,
+      "reviewed_actions": 0
+    }
+  },
+  "uses": [
+    {
+      "id": "f93f5168bd6e",
+      "key": "hdr/档案q检出",
+      "grid": 1,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36289": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          19
+        ]
+      },
+      "query_tokens": 479,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "eb27528562d8",
+      "key": "hdq/GW排除",
+      "grid": 1,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "36289": [
+          3,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "query_tokens": 782,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "4694ec2ab6ea",
+      "key": "hdo/宿主估计",
+      "grid": 1,
+      "allowed": false,
+      "fact": "valid",
+      "pins": {},
+      "query_tokens": 65,
+      "expected": "no",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "2b63b15153c5",
+      "key": "hdn/0424偏位谱线",
+      "grid": 1,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36281": [
+          5
+        ]
+      },
+      "query_tokens": 501,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "70f629da91b7",
+      "key": "hdr/GW排除",
+      "grid": 1,
+      "allowed": false,
+      "fact": "valid",
+      "pins": {},
+      "query_tokens": 63,
+      "expected": "no",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "f3e3d6dcb9b1",
+      "key": "hdr/GW排除",
+      "grid": 2,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "36289": [
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "query_tokens": 715,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "91ab6d3037f4",
+      "key": "hdo/宿主估计",
+      "grid": 2,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          3,
+          15,
+          16,
+          17,
+          26
+        ]
+      },
+      "query_tokens": 773,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "e0efe8fe69eb",
+      "key": "hdn/0424偏位谱线",
+      "grid": 2,
+      "allowed": false,
+      "fact": "valid",
+      "pins": {},
+      "query_tokens": 67,
+      "expected": "no",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "b1c0dadaf830",
+      "key": "hdr/档案q检出",
+      "grid": 2,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36289": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          19
+        ]
+      },
+      "query_tokens": 477,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "4a734d25a922",
+      "key": "hdq/GW排除",
+      "grid": 2,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "36289": [
+          3,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "query_tokens": 783,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "a109ed4902fa",
+      "key": "hdr/档案q检出",
+      "grid": 3,
+      "allowed": false,
+      "fact": "valid",
+      "pins": {},
+      "query_tokens": 65,
+      "expected": "unknown",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "66eb4958fc26",
+      "key": "hdn/0424偏位谱线",
+      "grid": 3,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36281": [
+          5
+        ]
+      },
+      "query_tokens": 493,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "d1ab3df8472e",
+      "key": "hdq/GW排除",
+      "grid": 3,
+      "allowed": false,
+      "fact": "valid",
+      "pins": {},
+      "query_tokens": 64,
+      "expected": "unknown",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "3ab938d861bc",
+      "key": "hdo/宿主估计",
+      "grid": 3,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          3,
+          15,
+          16,
+          17,
+          26
+        ]
+      },
+      "query_tokens": 773,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    },
+    {
+      "id": "33aa946a02e7",
+      "key": "hdr/GW排除",
+      "grid": 3,
+      "allowed": true,
+      "fact": "valid",
+      "pins": {
+        "36285": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "36289": [
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "query_tokens": 723,
+      "expected": "yes",
+      "matches": true,
+      "missing_if_accepted": {}
+    }
+  ],
+  "counterexample": [
+    {
+      "mode": "original",
+      "old": {
+        "visible": false,
+        "usable": false,
+        "fact": "pending",
+        "state": "pending"
+      },
+      "candidate": {
+        "visible": false,
+        "usable": false,
+        "fact": "pending",
+        "state": "pending"
+      }
+    },
+    {
+      "mode": "directory",
+      "old": {
+        "visible": false,
+        "usable": false,
+        "fact": "pending",
+        "state": "pending"
+      },
+      "candidate": {
+        "visible": false,
+        "usable": false,
+        "fact": "pending",
+        "state": "pending"
+      }
+    },
+    {
+      "mode": "first",
+      "old": {
+        "visible": true,
+        "usable": true,
+        "fact": "valid",
+        "state": "valid"
+      },
+      "candidate": {
+        "visible": false,
+        "usable": false,
+        "fact": "valid",
+        "state": "pending"
+      }
+    },
+    {
+      "mode": "shared",
+      "old": {
+        "visible": true,
+        "usable": true,
+        "fact": "valid",
+        "state": "valid"
+      },
+      "candidate": {
+        "visible": false,
+        "usable": false,
+        "fact": "valid",
+        "state": "pending"
+      }
+    },
+    {
+      "mode": "full",
+      "old": {
+        "visible": true,
+        "usable": true,
+        "fact": "valid",
+        "state": "valid"
+      },
+      "candidate": {
+        "visible": false,
+        "usable": false,
+        "fact": "valid",
+        "state": "pending"
+      }
+    }
+  ],
+  "planner": {
+    "steps": [
+      {
+        "t": "01",
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "g",
+          "j",
+          "e",
+          "h",
+          "k",
+          "f",
+          "i",
+          "l"
+        ],
+        "stages": [
+          [
+            "a",
+            "b",
+            "c",
+            "d",
+            "g",
+            "j"
+          ],
+          [
+            "e",
+            "h",
+            "k"
+          ],
+          [
+            "f",
+            "i",
+            "l"
+          ]
+        ],
+        "tokens": 1038,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "02",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "03",
+        "requests": [
+          "b"
+        ],
+        "stages": [
+          [
+            "b"
+          ]
+        ],
+        "tokens": 49,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "04",
+        "requests": [
+          "a"
+        ],
+        "stages": [
+          [
+            "a"
+          ]
+        ],
+        "tokens": 55,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "05",
+        "requests": [
+          "c"
+        ],
+        "stages": [
+          [
+            "c"
+          ]
+        ],
+        "tokens": 55,
+        "valid": [
+          "b",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "06",
+        "requests": [
+          "a",
+          "e"
+        ],
+        "stages": [
+          [
+            "a"
+          ],
+          [
+            "e"
+          ]
+        ],
+        "tokens": 308,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "07",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "08",
+        "requests": [
+          "c"
+        ],
+        "stages": [
+          [
+            "c"
+          ]
+        ],
+        "tokens": 83,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "09",
+        "requests": [
+          "e"
+        ],
+        "stages": [
+          [
+            "e"
+          ]
+        ],
+        "tokens": 234,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "10",
+        "requests": [
+          "e"
+        ],
+        "stages": [
+          [
+            "e"
+          ]
+        ],
+        "tokens": 240,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "11",
+        "requests": [
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "e"
+          ],
+          [
+            "f"
+          ]
+        ],
+        "tokens": 353,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "12",
+        "requests": [
+          "g"
+        ],
+        "stages": [
+          [
+            "g"
+          ]
+        ],
+        "tokens": 55,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "13",
+        "requests": [
+          "g",
+          "h"
+        ],
+        "stages": [
+          [
+            "g"
+          ],
+          [
+            "h"
+          ]
+        ],
+        "tokens": 214,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "14",
+        "requests": [
+          "j",
+          "k"
+        ],
+        "stages": [
+          [
+            "j"
+          ],
+          [
+            "k"
+          ]
+        ],
+        "tokens": 148,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "15",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "16",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      }
+    ],
+    "n": 27,
+    "tokens": 2832,
+    "mismatches": 0
+  },
+  "reachable": {
+    "steps": [
+      {
+        "t": "01",
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stages": [
+          [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ]
+        ],
+        "tokens": 1038,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "02",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "03",
+        "requests": [
+          "b",
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "b",
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 375,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "04",
+        "requests": [
+          "a",
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "a",
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 381,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "05",
+        "requests": [
+          "c",
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "c",
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 381,
+        "valid": [
+          "b",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "06",
+        "requests": [
+          "a",
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "a",
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 401,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "07",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "08",
+        "requests": [
+          "c",
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "c",
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 409,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "09",
+        "requests": [
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 327,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "10",
+        "requests": [
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 333,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "11",
+        "requests": [
+          "e",
+          "f"
+        ],
+        "stages": [
+          [
+            "e",
+            "f"
+          ]
+        ],
+        "tokens": 353,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "12",
+        "requests": [
+          "g",
+          "h",
+          "i"
+        ],
+        "stages": [
+          [
+            "g",
+            "h",
+            "i"
+          ]
+        ],
+        "tokens": 287,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "13",
+        "requests": [
+          "g",
+          "h",
+          "i"
+        ],
+        "stages": [
+          [
+            "g",
+            "h",
+            "i"
+          ]
+        ],
+        "tokens": 307,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "14",
+        "requests": [
+          "j",
+          "k",
+          "l"
+        ],
+        "stages": [
+          [
+            "j",
+            "k",
+            "l"
+          ]
+        ],
+        "tokens": 241,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "15",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      },
+      {
+        "t": "16",
+        "requests": [],
+        "stages": [],
+        "tokens": 0,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "different": []
+      }
+    ],
+    "n": 42,
+    "tokens": 4833,
+    "mismatches": 0
+  }
+}

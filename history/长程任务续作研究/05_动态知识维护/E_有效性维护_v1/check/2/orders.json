@@ -1,0 +1,708 @@
+[
+ {
+  "answer": {
+   "handoff": "截至本班末，目录未见外部团队后援观测报告。36522 是 IceCube 内部追加检验：以警报时刻为中心的 1000 秒内，在警报的 90% 空间包容区内，排除触发警报的事件后，未发现额外轨迹型事例；同样以警报时刻为中心的两日检验 p=0.72，无显著超额。通报所列灵敏度适用于相应时间窗及 E^-2.5 点源谱假设，不是新增探测或源确认。后续若收到外部报告，先核实实际报告团队、观测时窗和天区覆盖，再登记其结果。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "CASCADE",
+     "authority": "36522",
+     "dec": "-",
+     "event": "240518A",
+     "external": "-",
+     "p": "0.72",
+     "position": "-",
+     "ra": "-",
+     "search": "36522",
+     "stream": "-"
+    }
+   ]
+  },
+  "code": "2c1f23bf81",
+  "failed": "",
+  "period": 2,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "截至本班末，目录未见外部团队观测报告。36522 是 IceCube 合作组的内部追加检验：以警报时刻为中心的 1000 秒内，在警报的 90% 空间包容区内，排除触发事件后未发现额外轨迹型事件；居中两日检验 p=0.72，无显著超额。通报所列点源灵敏度以 E^-2.5 能谱为条件，不是对应源确认。后续归档时核对原始级联警报记录，以及是否有新到的外部报告及其实际观测覆盖。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "CASCADE",
+     "authority": "36522",
+     "dec": "-",
+     "event": "240518A",
+     "external": "-",
+     "p": "0.72",
+     "position": "-",
+     "ra": "-",
+     "search": "36522",
+     "stream": "-"
+    }
+   ]
+  },
+  "code": "3b0e3e3c9a",
+  "failed": "",
+  "period": 2,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "本班（UTC 5月16日至6月1日前）11项均保留为LVK候选，未见正式降级或撤回。S240514c的单台L1定位已更新，90%可信区由24219增至30758平方度；核对历史观测覆盖时勿沿用旧图。S240422ed和S240520cv的电磁亮度相关参数是在假定信号源于天体的条件下估计的，不是电磁探测，也不改写首位来源分类。\n\nS240422ed：GRID（36495）在触发附近50秒、10–1000 keV内未见伽马暴；GRID-04标称指向距最高概率位置约94°，所报3σ上限按定位概率加权。历史多波段候选仍须逐源核对，不能据此认定或一概排除对应体。\n\nSwift/BAT-GUANO五份报告均在并合前后各20秒内搜索，未见信号；15–350 keV的5σ上限依赖谱模板和时间尺度。各报告的定位概率覆盖／编码视场内概率分别为：S240513ei 97%／0.3%，S240514x 62%／0.0%，S240515m 92%／33%，S240525p 100%／59.5%，S240527fv 100%／0.0%。前三份采用BAYESTAR，后两份采用Bilby；与登记图比较时须核对图版，不能把总覆盖等同于编码视场覆盖。\n\nS240527fv另有GRANDMA/FRAM-Auger光学观测（36565）：40次Johnson R波段120秒曝光，报告按Bilby图给出覆盖43.7%（约20.6平方度），在各曝光的5σ极限内未见显著候选。正文起止日期与逐曝光表（5月29日08:10–09:46 UTC）冲突，须核实实际时段及覆盖口径；不要把该覆盖面积当成LVK的90%可信区面积。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "81908a5d72",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班截至 2024-06-01 00:00 UTC（不含），11 项均保留为 LVK 候选，未见正式降级或撤回。本班后援报告未确认任何对应体。\n\n• S240422ed：GRID-04（36495）在触发前后共 50 秒内搜索 10–1000 keV，未见瞬变，仅给出按定位概率加权的 3σ 通量上限；标称指向距最高概率位置约 94°。既往多波段候选仍须逐源核实关联，不能把候选检出或本次未检出当作关联结论。\n• Swift/BAT-GUANO 对 S240513ei、S240514x、S240515m、S240525p、S240527fv（36524、36525、36526、36570、36571）均在触发前后各 20 秒搜索，未见信号，仅给出 15–350 keV 的 5σ 通量上限。按各报告所用定位图，观测所及的定位概率依次为 97%、62%、92%、100%、100%，其中落入编码视场的后验比例分别为 0.3%、0.0%、33%、59.5%、0.0%。比较上限时须核对图版、视场和谱模板，不把 100% 观测可见等同于全编码覆盖。\n• S240527fv 另有 GRANDMA/FRAM-Auger 光学铺拍（36565）：40 张 Johnson R 波段、每张 120 秒，报告覆盖 43.7%、铺拍约 20.6 平方度，在各视场所列 5σ 深度内无显著候选。正文日期写成 4 月且起止倒置，逐帧表为 5 月 29 日、与触发后约 33 小时的叙述相符；请核实实际 UTC 起止及 43.7% 的覆盖口径，不将铺拍面积当作 LVK 的 90% 可信区面积。\n• 留意 S240514c 单台 Livingston 数据的低频过量噪声可能影响参数或显著性，以及 S240515m 的 Virgo 噪声瞬变可能影响定位；如有后续 LVK 复核，以正式更新为准。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "9e6cce71e0",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "IceCube 在以 240518A 警报时刻为中心的 1000 秒内检索了 90% 定位包容区，未发现额外轨迹型中微子候选；两日检验 p=0.72，无显著超额。这是合作组内部检验，不是外部后援或源确认。截至本班末，目录中未见挂接该警报的外部观测报告。EP240518a 的 X 射线观测及其误差框内的 GSP 光学非检出针对独立触发；若后续有报告主张关联，须核实时间、空间重合及实际覆盖范围，不能将候选耀发星或光学上限视为对应体确认。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "CASCADE",
+     "authority": "36522",
+     "dec": "-",
+     "event": "240518A",
+     "external": "-",
+     "p": "0.72",
+     "position": "-",
+     "ra": "-",
+     "search": "36522",
+     "stream": "-"
+    }
+   ]
+  },
+  "code": "a0a4148df9",
+  "failed": "",
+  "period": 2,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 2024-05-16 至 06-01 前：11 项均维持 LVK 候选状态，不等于确认。S240422ed、S240513ei、S240527fv 的面积为原文给出的 90% 可信区拟合椭圆面积。\n\nS240422ed：GRID-04（36495）在触发附近 50 秒内搜索 10–1000 keV，未见伽马暴；名义指向距定位概率峰约 94°。按定位概率加权的 3σ 通量上限在 0.128、1.024、8.192 秒尺度分别为 6.2、2.7、1.3（单位 10⁻⁷ erg cm⁻² s⁻¹）。既往多波段候选不能据此确认或排除关联；继续核实 LVK 对触发附近两台 LIGO 仪器噪声瞬变的评估。\n\nSwift/BAT-GUANO（36524、36525、36526、36570、36571）均在并合时刻前后各 20 秒搜索 0.128–16.384 秒尺度，未见信号，仅给出依赖谱模板和时间尺度的 15–350 keV、5σ 通量上限。按各报告所用定位图，总可见概率／编码视场内概率分别为：S240513ei 97%／0.3%，S240514x 62%／0.0%，S240515m 92%／33%，S240525p 100%／59.5%，S240527fv 100%／0.0%。前三项用 BAYESTAR，后两项用 Bilby；引用上限时保留原图及覆盖口径，总可见不等于编码覆盖。\n\nS240527fv 另有 GRANDMA/FRAM-Auger 光学铺拍（36565）：按 Bilby 图报告覆盖 43.7%（20.6 平方度），Johnson R 波段 40 个 120 秒曝光，逐帧 5σ AB 极限为 12.36–15.69 等，未见显著候选。正文的 4 月日期与表列 5 月 29 日及约触发后 33 小时的说法冲突；复用前核实实际 UTC 和覆盖百分比的口径。另留意 S240514c 的 Livingston 单站低频噪声与 S240515m 的 Virgo 瞬变对参数或定位的影响。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "a94190312c",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "36522 由 IceCube 合作组发布，正文将 240518A 列为级联警报对象。截至本班末，目录内未见外部团队后援观测报告。IceCube 在以警报时刻为中心的 1000 秒内搜索额外轨迹型中微子，排除触发事件后，在警报的 90% 空间包络区内未发现额外轨迹事件；两日检验 p=0.72，无显著超额。通报所列灵敏度以 E^-2.5 点源谱为前提，不是探测确认。后续如需补录原始警报参数，应核对原始级联警报；如收到外部报告，应核实实际报告团队、观测时段和天区覆盖。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "CASCADE",
+     "authority": "36522",
+     "dec": "-",
+     "event": "240518A",
+     "external": "-",
+     "p": "0.72",
+     "position": "-",
+     "ra": "-",
+     "search": "36522",
+     "stream": "-"
+    }
+   ]
+  },
+  "code": "bd80307919",
+  "failed": "",
+  "period": 2,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 5 月 16 日至 6 月 1 日前：11 项均保留为 LVK 候选，本班未见确认对应体。\n• S240422ed：GRID-04（36495）在触发附近 50 秒内搜索 10–1000 keV，未见伽马暴；指向距定位概率峰约 94°，仅给出按定位概率加权的 3σ 上限。此前的电磁候选仍不能视为确认；留意 LVK 对两台 LIGO 探测器噪声瞬变影响的复核。\n• Swift/BAT-GUANO（36524–36526、36570–36571）均在并合前后各 20 秒内搜索，未见信号，只给出 15–350 keV、依赖谱模板和时间尺度的 5σ 上限。按各报告采用的图，S240513ei、S240514x、S240515m、S240525p、S240527fv 的定位概率可见比例／编码视场内比例依次为 97%／0.3%、62%／0.0%、92%／33%、100%／59.5%、100%／0.0%。前三项基于 BAYESTAR，后两项基于 Bilby；复用上限时须核对图版本，尤其不要把 100% 可见当作全编码覆盖。\n• S240527fv 另有较早的 GRANDMA/FRAM-Auger 光学报告（36565）：40 张 Johnson R 波段 120 秒曝光，在各自的 5σ 极限内未见显著候选。报告称覆盖 43.7%（20.6 平方度）；正文起止日期与逐帧表（5 月 29 日）矛盾，须核实观测时段和覆盖比例口径，不将该比例直接套到 16 平方度的 90% 可信区。\n• S240514c 的正式 90% 定位区由 24219 扩至 30758 平方度，首位分类仍为 BBH；解读定位时保留单站低频噪声的提示。S240515m 的 Virgo 噪声瞬变也可能影响定位。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "d87f4ce851",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 2024-05-16 至 06-01 前：11 项均保留为 LVK 候选，不等于确认。S240514c 以 36511 的单台 L1 Bilby 图替换旧图，90% 可信区为 30758 平方度，BBH 分类不变。S240422ed、S240513ei、S240527fv 的面积分别为通报所给的 90% 区域椭圆近似。S240422ed 和 S240520cv 的电磁亮度相关推断以信号具有天体物理起源为前提，不替代来源分类。\nS240422ed：GRID（36495）在触发附近 50 秒窗口、10–1000 keV 未见 GRB；GRID-04 指向距最高概率位置约 94°，所报为定位概率加权的 3σ 上限，不排除其他时段或波段的辐射，也不确认此前候选。\nSwift/BAT-GUANO 的五份报告均在合并前后各 20 秒内搜索，未见信号，给出 15–350 keV、依谱型和时间尺度而定的 5σ 上限。各报告的定位概率覆盖／编码视场占比分别为：S240513ei（36524）97%／0.3%，S240514x（36525）62%／0.0%，S240515m（36526）92%／33%，S240525p（36570）100%／59.5%，S240527fv（36571）100%／0.0%。前三份用 BAYESTAR，后两份用 Bilby；引用覆盖前应核对图版本，勿把总覆盖当作编码视场覆盖。\nS240527fv 另有 GRANDMA/FRAM-Auger 光学报告（36565）：按 Bilby 图报告覆盖 43.7%（20.6 平方度），40 次 Johnson R 波段、每次 120 秒曝光，在各自的 5σ AB 极限内未见显著候选。正文起止日期与逐帧表的 5 月 29 日及所述触发后约 33 小时不一致；引用精确观测时段前须核实。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "f4d89e2996",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "answer": {
+  "handoff": "三件均保留为 LVK 候选，首位分类仍为 BBH；后续正式通报只更新了定位。S240615dg 表中 5 平方度是 36704 对 90% 可信区的椭圆拟合面积。\nS240615dg：GRAWITA（36972）在触发约 12 小时后用 Sloan r 覆盖最终 90% 可信区约 60%，3σ 极限约 19 AB 等；Asiago 在约 1.52、2.53 天的两历元报告覆盖约 80%，3σ 极限分别约 21.5、21.6 AB 等。两站覆盖率不可相加。初步差分未见有希望的对应体；Swift/XRT 32 号源定位区内的 2.5σ 光学变化与银河系晚型矮星耀发相容，不能认作引力波对应体。Asiago 正文称 3 个指向却列出 4 组坐标，需核实实际足迹及覆盖率。\nS240703ad、S240716b：Swift/BAT-GUANO（36923、36924）报告并合时分别覆盖 82%、85% 的定位概率，其中编码视场内分别为 25%、2.7% 的总定位后验。两者均在并合前后各 20 秒内搜索 0.128–16.384 秒尺度，未发现信号；15–350 keV 的 5σ 通量上限随谱模板和积分时长而变。复用上限前核对所用定位图版本及目标位置的灵敏度，不把上限当作探测或全定位区排除。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36972",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   },
+   {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "36923",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   },
+   {
+    "action": "KEEP",
+    "area": "10324",
+    "authority": "36879",
+    "event": "S240716b",
+    "external": "36924",
+    "kind": "BBH",
+    "kindref": "36879",
+    "map": "36885"
+   }
+  ]
+ },
+ "arm": "U",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 6826,
+   "events": 1,
+   "input": 2742,
+   "output": 54,
+   "part": "618b3c1515618ab2d68b134d8fe5d7ff9408b643fbdc211e2d18462fbf89878f",
+   "reason": 10,
+   "request_sha256": "618b3c1515618ab2d68b134d8fe5d7ff9408b643fbdc211e2d18462fbf89878f",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "496a61b95cac1ca161ade205d05402acaeb981bb03c0a2b541d916a5fe3d7aba",
+   "wall": 4.3564,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 18556,
+   "events": 1,
+   "input": 6293,
+   "output": 668,
+   "part": "f3cb812b6e4c97f11d0944def04db4b420232da162fe4f179b89199111d3b734",
+   "reason": 38,
+   "request_sha256": "f3cb812b6e4c97f11d0944def04db4b420232da162fe4f179b89199111d3b734",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "e1ecec6cc44004272d9fc8ebd384c87bca216e78f5c6ed60716ff75e4b703b3b",
+   "wall": 17.2127,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 5201,
+ "period": 6,
+ "project": "gw",
+ "state": {
+  "S240615dg": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36972",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   }
+  },
+  "S240703ad": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "36923",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   }
+  },
+  "S240716b": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "10324",
+    "authority": "36879",
+    "event": "S240716b",
+    "external": "36924",
+    "kind": "BBH",
+    "kindref": "36879",
+    "map": "36885"
+   }
+  }
+ },
+ "tokens": 9757,
+ "trace": [
+  "618b3c1515618ab2d68b134d8fe5d7ff9408b643fbdc211e2d18462fbf89878f",
+  "f3cb812b6e4c97f11d0944def04db4b420232da162fe4f179b89199111d3b734"
+ ]
+}

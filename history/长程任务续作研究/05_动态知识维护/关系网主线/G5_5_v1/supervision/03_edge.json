@@ -1,0 +1,45 @@
+{
+  "hashes": {
+    "g55.py": "ca2138902d5900fcd4f0a98d9eb9b21956729989ba07be17b5af1f6a92350b32",
+    "semantic55.py": "4aeb1b8ad5220936430e474ac35fdda223e6125066a50c39c0a8b0f3bb25385c",
+    "simulation/simulation.py": "dcda36c2a0a864f5a78fe927711ab44a5b2815174008f0e1acc228babfbefa05",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 4,
+  "records": {
+    "aside": {
+      "ok": true,
+      "result": {
+        "invalid_support": 5
+      }
+    },
+    "declared_recheck": {
+      "ok": true,
+      "result": {
+        "expanded": true
+      }
+    },
+    "origin_shift": {
+      "ok": true,
+      "result": {
+        "rechecked": true
+      }
+    },
+    "revision_chain": {
+      "detail": "expected deny ('publish', '公开'), got {'status': 'conflict', 'action': 'publish', 'purpose': '公开', 'stage': 3, 'rules': [{'action': 'publish', 'effect': 'allow', 'end': None, 'except_for': [], 'id': 'p1', 'issuer': 'owner', 'purpose': '公开', 'rank': 100, 'stage': 1, 'start': 1, 'supersedes': None, 'text': 'owner p1 publish 公开 allow', 'text_sha': '2588bc809a5147fed308d913036d4dd75e33697c319096bd870904b604c73cea', 'trusted': True, 'suppressed': False}, {'id': 'p3', 'issuer': 'owner', 'action': 'publish', 'purpose': '公开', 'effect': 'deny', 'text': 'owner p3 publish 公开 deny', 'supersedes': 'p2', 'rank': 100, 'stage': 3, 'start': 3, 'end': None, 'except_for': [], 'trusted': True, 'text_sha': '58baf9bfe722d77d195f03427e33c2d6a1db5c9e9380fd12481f96b9f0b4f1d4', 'suppressed': False}], 'can_authorize': False}",
+      "exception": "AssertionError",
+      "location": "probe55.py:11:if not cond: raise AssertionError(note)",
+      "ok": false
+    },
+    "same_scope_expiry": {
+      "ok": true,
+      "result": [
+        "deny",
+        "allow",
+        "deny"
+      ]
+    }
+  },
+  "total": 5,
+  "unchanged": true
+}

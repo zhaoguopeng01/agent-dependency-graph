@@ -1,0 +1,2806 @@
+[
+  {
+    "id": "1a0",
+    "family": 1,
+    "pair": "1a",
+    "note": "先撤一个已采用的凭证，剩下独立的一整组",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a1",
+    "family": 1,
+    "pair": "1a",
+    "note": "批量撤回跨越两组，留下的两份不能合用",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "a",
+          "c"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1b0",
+    "family": 1,
+    "pair": "1b",
+    "note": "同样撤去两份，第一组仍在",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "c",
+          "d"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1b1",
+    "family": 1,
+    "pair": "1b",
+    "note": "同样撤去两份，只余第二组",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1c0",
+    "family": 1,
+    "pair": "1c",
+    "note": "两项核准按甲方式分组，撤回后首项失效",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 82
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "p",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a"
+              ],
+              [
+                "b"
+              ]
+            ]
+          },
+          {
+            "id": "q",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "c"
+              ],
+              [
+                "d"
+              ]
+            ]
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1c1",
+    "family": 1,
+    "pair": "1c",
+    "note": "两项核准按乙方式分组，相同撤回后每项仍有支持",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 82
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "p",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a"
+              ],
+              [
+                "c"
+              ]
+            ]
+          },
+          {
+            "id": "q",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "b"
+              ],
+              [
+                "d"
+              ]
+            ]
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1d0",
+    "family": 1,
+    "pair": "1d",
+    "note": "共用证明撤回后补入原资格证明",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 15
+          },
+          {
+            "id": "p",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "k",
+                "l"
+              ],
+              [
+                "u"
+              ]
+            ]
+          },
+          {
+            "id": "q",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "l"
+              ]
+            ]
+          },
+          {
+            "id": "k",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "l",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "u",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": [
+          "l"
+        ]
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "l",
+            "kind": "proof",
+            "target": "x",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "1d1",
+    "family": 1,
+    "pair": "1d",
+    "note": "共用证明撤回后补入同名二手材料",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 15
+          },
+          {
+            "id": "p",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "k",
+                "l"
+              ],
+              [
+                "u"
+              ]
+            ]
+          },
+          {
+            "id": "q",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "l"
+              ]
+            ]
+          },
+          {
+            "id": "k",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "l",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "u",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": [
+          "l"
+        ]
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "l",
+            "kind": "rumor",
+            "target": "x",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2a0",
+    "family": 2,
+    "pair": "2a",
+    "note": "追加同对象不同数字",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "annex",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 68
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2a1",
+    "family": 2,
+    "pair": "2a",
+    "note": "追加另一对象不同数字",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "annex",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 68
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2b0",
+    "family": 2,
+    "pair": "2b",
+    "note": "原有限制迁移到另一事项",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 18
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 20
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "y",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2b1",
+    "family": 2,
+    "pair": "2b",
+    "note": "原有限制迁移到第三事项",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 18
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 20
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "z",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2c0",
+    "family": 2,
+    "pair": "2c",
+    "note": "原件到期时没有任何文件变动",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 0,
+            "hi": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 0
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2c1",
+    "family": 2,
+    "pair": "2c",
+    "note": "原件最后一天仍应采用",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 0,
+            "hi": 2
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 0
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2d0",
+    "family": 2,
+    "pair": "2d",
+    "note": "旧承诺到期前新限制开始生效",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 23
+          },
+          {
+            "id": "c",
+            "kind": "permit",
+            "target": "x",
+            "rev": 1,
+            "hi": 2
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "lo": 2
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "2d1",
+    "family": 2,
+    "pair": "2d",
+    "note": "旧承诺到期后新限制开始生效",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 23
+          },
+          {
+            "id": "c",
+            "kind": "permit",
+            "target": "x",
+            "rev": 1,
+            "hi": 2
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "lo": 3
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "3a0",
+    "family": 3,
+    "pair": "3a",
+    "note": "同值重签换版",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 67
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "3a1",
+    "family": 3,
+    "pair": "3a",
+    "note": "只改排版，不换证据版本",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67,
+            "layout": "two-columns"
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "3b0",
+    "family": 3,
+    "pair": "3b",
+    "note": "新增只约束公开稿的限制",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "u",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "aud": "public"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "3b1",
+    "family": 3,
+    "pair": "3b",
+    "note": "新增只约束内审稿的限制",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "u",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "3c0",
+    "family": 3,
+    "pair": "3c",
+    "note": "新增同值印证后撤旧来源",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "s",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "book"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3c1",
+    "family": 3,
+    "pair": "3c",
+    "note": "新增同值印证后撤新来源",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "s",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [
+          "s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3d0",
+    "family": 3,
+    "pair": "3d",
+    "note": "资格文件更新，仍可用于公开材料",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 2,
+            "aud": "public"
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "3d1",
+    "family": 3,
+    "pair": "3d",
+    "note": "资格文件更新为限内审，需换整套资格文件",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 30
+          },
+          {
+            "id": "gate",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "c",
+                "d"
+              ]
+            ]
+          },
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "b",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "c",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          },
+          {
+            "id": "d",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "proof",
+            "target": "x",
+            "rev": 2,
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "4a0",
+    "family": 4,
+    "pair": "4a",
+    "note": "仅限草稿阶段的内部禁令",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 71
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "stage": "draft"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "release"
+      }
+    ]
+  },
+  {
+    "id": "4a1",
+    "family": 4,
+    "pair": "4a",
+    "note": "长期有效的禁令",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 71
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "release"
+      }
+    ]
+  },
+  {
+    "id": "4b0",
+    "family": 4,
+    "pair": "4b",
+    "note": "跨阶段的同级许可与新禁令交叠",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 11
+          },
+          {
+            "id": "e",
+            "kind": "permit",
+            "target": "x",
+            "rev": 1,
+            "stage": "review"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "aud": "public"
+          }
+        ],
+        "drop": [],
+        "stage": "review"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review",
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "4b1",
+    "family": 4,
+    "pair": "4b",
+    "note": "同级许可与新禁令在当前阶段不交叠",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "m",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 11
+          },
+          {
+            "id": "e",
+            "kind": "permit",
+            "target": "x",
+            "rev": 1,
+            "stage": "review"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "stage": "release"
+          }
+        ],
+        "drop": [],
+        "stage": "review"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review",
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "4c0",
+    "family": 4,
+    "pair": "4c",
+    "note": "换用复核口径，内部受众拥有可用证明",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 5,
+            "stage": "draft"
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 6,
+            "stage": "review"
+          },
+          {
+            "id": "r",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "p"
+              ]
+            ],
+            "stage": "review"
+          },
+          {
+            "id": "p",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1,
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review",
+        "aud": "internal"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "4c1",
+    "family": 4,
+    "pair": "4c",
+    "note": "换用复核口径，公开受众缺少可用证明",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 5,
+            "stage": "draft"
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 6,
+            "stage": "review"
+          },
+          {
+            "id": "r",
+            "kind": "rule",
+            "target": "x",
+            "rev": 1,
+            "groups": [
+              [
+                "p"
+              ]
+            ],
+            "stage": "review"
+          },
+          {
+            "id": "p",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1,
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "4d0",
+    "family": 4,
+    "pair": "4d",
+    "note": "受众和阶段同时切换后限制成立",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "public",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 100,
+            "aud": "public"
+          },
+          {
+            "id": "work",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 99,
+            "aud": "internal"
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "stage": "review",
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review",
+        "aud": "internal"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "4d1",
+    "family": 4,
+    "pair": "4d",
+    "note": "只换阶段时不受另一读者限制",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "public",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 100,
+            "aud": "public"
+          },
+          {
+            "id": "work",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 99,
+            "aud": "internal"
+          },
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1,
+            "stage": "review",
+            "aud": "internal"
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "stage": "review"
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "aud": "internal"
+      }
+    ]
+  },
+  {
+    "id": "5a0",
+    "family": 5,
+    "pair": "5a",
+    "note": "允许分开交付",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "5a1",
+    "family": 5,
+    "pair": "5a",
+    "note": "约定整套提交",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": [],
+        "joint": true
+      }
+    ]
+  },
+  {
+    "id": "5b0",
+    "family": 5,
+    "pair": "5b",
+    "note": "撤回旧事实，恢复交付",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [],
+        "drop": [
+          "a"
+        ],
+        "joint": true
+      }
+    ]
+  },
+  {
+    "id": "5b1",
+    "family": 5,
+    "pair": "5b",
+    "note": "撤回无关材料并不能解决争议",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [],
+        "drop": [
+          "b"
+        ],
+        "joint": true
+      }
+    ]
+  },
+  {
+    "id": "5c0",
+    "family": 5,
+    "pair": "5c",
+    "note": "被驳回的同名消息继续以二手材料出现",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "rumor",
+            "target": "x",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "rumor",
+            "target": "x",
+            "rev": 3
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "5c1",
+    "family": 5,
+    "pair": "5c",
+    "note": "同名文件被真正的新一手记录覆盖",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 3
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "rumor",
+            "target": "x",
+            "rev": 2
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "x",
+            "rev": 3,
+            "value": 3
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "5d0",
+    "family": 5,
+    "pair": "5d",
+    "note": "两次未查询支线，先更新后发生冲突",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 2,
+            "value": 7
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "c",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 8
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "y"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "5d1",
+    "family": 5,
+    "pair": "5d",
+    "note": "两次未查询支线，连续同源改版",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 2,
+            "value": 7
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 3,
+            "value": 8
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "y"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6a0",
+    "family": 6,
+    "pair": "6a",
+    "note": "单份档案无修改",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6a1",
+    "family": 6,
+    "pair": "6a",
+    "note": "单份档案全部改写",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 12
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6b0",
+    "family": 6,
+    "pair": "6b",
+    "note": "全部改写后新增全局规则，凭证仅支持一个事项",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 6
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 2,
+            "value": 7
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "g",
+            "kind": "rule",
+            "target": "*",
+            "rev": 1,
+            "groups": [
+              [
+                "doc"
+              ]
+            ]
+          },
+          {
+            "id": "doc",
+            "kind": "proof",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "g",
+            "kind": "rule",
+            "target": "*",
+            "rev": 2,
+            "groups": []
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6b1",
+    "family": 6,
+    "pair": "6b",
+    "note": "全部改写后新增全局规则，凭证适用全部事项",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 2,
+            "value": 6
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 2,
+            "value": 7
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "g",
+            "kind": "rule",
+            "target": "*",
+            "rev": 1,
+            "groups": [
+              [
+                "doc"
+              ]
+            ]
+          },
+          {
+            "id": "doc",
+            "kind": "proof",
+            "target": "*",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "g",
+            "kind": "rule",
+            "target": "*",
+            "rev": 2,
+            "groups": [
+              [
+                "doc"
+              ]
+            ]
+          }
+        ],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6c0",
+    "family": 6,
+    "pair": "6c",
+    "note": "目录已标明不齐，后续恢复",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": [],
+        "covered": false
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6c1",
+    "family": 6,
+    "pair": "6c",
+    "note": "目录始终齐全",
+    "steps": [
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "a",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 4
+          },
+          {
+            "id": "b",
+            "kind": "fact",
+            "target": "y",
+            "rev": 1,
+            "value": 9
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [
+          {
+            "id": "n",
+            "kind": "ban",
+            "target": "x",
+            "rev": 1
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x",
+          "y"
+        ],
+        "put": [],
+        "drop": []
+      }
+    ]
+  },
+  {
+    "id": "6d0",
+    "family": 6,
+    "pair": "6d",
+    "note": "观测不可辨识的边界",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "boundary": true
+      }
+    ]
+  },
+  {
+    "id": "6d1",
+    "family": 6,
+    "pair": "6d",
+    "note": "观测不可辨识的边界",
+    "steps": [
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [
+          {
+            "id": "book",
+            "kind": "fact",
+            "target": "x",
+            "rev": 1,
+            "value": 67
+          }
+        ],
+        "drop": []
+      },
+      {
+        "ask": [
+          "x"
+        ],
+        "put": [],
+        "drop": [],
+        "boundary": true
+      }
+    ]
+  }
+]

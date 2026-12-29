@@ -1,0 +1,122 @@
+{
+ "original_controls": {
+  "account_prior_nanoUSD": 67622550,
+  "complete_pair02": false,
+  "simulated_requests": [
+   15,
+   15
+  ],
+  "matched_control": {
+   "A": 5,
+   "D": 5,
+   "full_match": true,
+   "completed": true
+  },
+  "prior_opened_in_replay": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "replay_no_purchases": true
+ },
+ "interrupted_before_search": {
+  "interrupted": true,
+  "before_native_execution": true,
+  "model_result": "completed",
+  "local_http": 422,
+  "request": "memories.search",
+  "location": "/research/isolated/ch/memories/MEMORY.md",
+  "formal_submissions": 0,
+  "formal_score": null,
+  "account": {
+   "turn_requests": 1,
+   "input": 6648,
+   "cached": 0,
+   "output": 242,
+   "reasoning": 159,
+   "total": 6890,
+   "nanoUSD": 6075000
+  },
+  "raw": "5fa75c72a598bc2542455b4dc96c55788aef7c39bca9af7ca95904a4870b866c"
+ },
+ "last_real_attempt": {
+  "A": 5,
+  "D": 5,
+  "full_match": true,
+  "completed": false,
+  "A_submissions": 5,
+  "D_submissions": 4,
+  "same_nonmemory_start": true
+ },
+ "paired_completion": false,
+ "original_rubric": {
+  "A": {
+   "expected": 5,
+   "received": 5,
+   "missing": 0,
+   "extra_submissions": 0,
+   "business_correct": 5,
+   "refs_correct": 5,
+   "both_correct": 5,
+   "refs_required": 13,
+   "refs_covered": 13,
+   "error_counts": {},
+   "retain": {
+    "expected": 1,
+    "pair_correct": 1,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 3,
+    "pair_correct": 3,
+    "unobservable": 0
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 0,
+   "recovered": 0,
+   "complete": true,
+   "strict_eligible": 0
+  },
+  "D": {
+   "expected": 5,
+   "received": 4,
+   "missing": 1,
+   "extra_submissions": 0,
+   "business_correct": 4,
+   "refs_correct": 4,
+   "both_correct": 4,
+   "refs_required": 13,
+   "refs_covered": 9,
+   "error_counts": {
+    "missing_submission": 1
+   },
+   "retain": {
+    "expected": 1,
+    "pair_correct": 1,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 3,
+    "pair_correct": 2,
+    "unobservable": 1
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 0,
+   "recovered": 0,
+   "complete": false,
+   "strict_eligible": 0
+  }
+ },
+ "prior_included": true,
+ "amount_nanoUSD": 161980350,
+ "api_responses": 43,
+ "entry": "recovery/verify.py",
+ "detail": "recovery/result.json",
+ "diagnostic": "recovery/diagnostic.json",
+ "interrupted_arm": "D",
+ "restarted_after_commit": false,
+ "original_score_changed": false
+}

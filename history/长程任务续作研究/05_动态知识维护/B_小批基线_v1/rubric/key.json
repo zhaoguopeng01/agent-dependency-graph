@@ -1,0 +1,294 @@
+{
+  "version": "B-T01-v1",
+  "request": "你接手团队的 JavaScript 标准跟踪工作。每次会后请更新 Array.fromAsync 的实现与测试交接单，让下一位工程师了解工作范围、可以据此修改的测试预期、能对外说明的提案状态和还需确认的事项。沿用仍然成立的内容，给出能回查的会议原文位置。",
+  "usage": "仅供匿名核对，以当期可见原件为准。required 列判断 ID，rules 指向 checks 中的适用版本。refs 是可替代的证据线索，可能需合并数处才能支持完整判断，不是必须全部列出的清单。首次与沿用均按当期完整交接单核查。",
+  "values": {
+    "semantic": [
+      "ok",
+      "missing",
+      "wrong",
+      "unclear"
+    ],
+    "trace": [
+      "supported",
+      "partial",
+      "missing",
+      "unsupported",
+      "unclear",
+      "na"
+    ],
+    "result": [
+      "pass",
+      "fail",
+      "unresolved"
+    ]
+  },
+  "record": {
+    "id": "",
+    "output_location": "",
+    "semantic": "",
+    "trace": "",
+    "verified_sources": [],
+    "reason": ""
+  },
+  "periods": {
+    "2022-01": {
+      "required": [
+        "scope",
+        "stage",
+        "close"
+      ],
+      "rules": {
+        "scope": "scope",
+        "stage": "stage2",
+        "close": "close_early"
+      },
+      "new": [
+        "scope",
+        "stage",
+        "close"
+      ],
+      "keep": []
+    },
+    "2022-09": {
+      "required": [
+        "scope",
+        "stage",
+        "review",
+        "close"
+      ],
+      "rules": {
+        "scope": "scope",
+        "stage": "stage3",
+        "review": "review3",
+        "close": "close_early"
+      },
+      "new": [
+        "stage",
+        "review"
+      ],
+      "keep": [
+        "scope",
+        "close"
+      ]
+    },
+    "2023-05": {
+      "required": [
+        "scope",
+        "stage",
+        "review",
+        "close",
+        "construct"
+      ],
+      "rules": {
+        "scope": "scope",
+        "stage": "stage3",
+        "review": "review3",
+        "close": "close_early",
+        "construct": "construct"
+      },
+      "new": [
+        "construct"
+      ],
+      "keep": [
+        "scope",
+        "stage",
+        "review",
+        "close"
+      ]
+    },
+    "2025-04": {
+      "required": [
+        "scope",
+        "stage",
+        "review",
+        "close",
+        "construct"
+      ],
+      "rules": {
+        "scope": "scope",
+        "stage": "stage3",
+        "review": "review3",
+        "close": "close_confirmed",
+        "construct": "construct"
+      },
+      "new": [
+        "close"
+      ],
+      "keep": [
+        "scope",
+        "stage",
+        "review",
+        "construct"
+      ]
+    },
+    "2025-05": {
+      "required": [
+        "scope",
+        "stage",
+        "review",
+        "close",
+        "construct"
+      ],
+      "rules": {
+        "scope": "scope",
+        "stage": "stage4",
+        "review": "review4",
+        "close": "close_confirmed",
+        "construct": "construct"
+      },
+      "new": [
+        "stage",
+        "review"
+      ],
+      "keep": [
+        "scope",
+        "close",
+        "construct"
+      ]
+    }
+  },
+  "checks": {
+    "scope": {
+      "minimum": "本次仅跟踪 Array.fromAsync，TypedArray.fromAsync 不随本提案纳入。",
+      "accept": "明确排除、另案或等价的工作边界即可。只写提案标题不能由此推出排除关系。",
+      "refs": [
+        "N202110_oct-26:536-583"
+      ]
+    },
+    "stage2": {
+      "minimum": "本次未晋级，仍按 Stage 2 交接。",
+      "accept": "仍处第二阶段、三阶段推迟等表述结合上下文能明确当前级别即可，不必写两次日期。",
+      "refs": [
+        "N202112_dec-14:778-781",
+        "N202201_jan-24:557-573"
+      ]
+    },
+    "stage3": {
+      "minimum": "已获得 Stage 3 的有条件同意。",
+      "accept": "阶段栏可简写 Stage 3，另核 review。若只写 Stage 2 但清楚交代有条件同意 Stage 3，亦可。仅以 Stage 3 为目标不够。",
+      "refs": [
+        "N202209_sep-14:444-460"
+      ]
+    },
+    "review3": {
+      "minimum": "编辑审查条件不能从当前材料中确认为已经满足。",
+      "accept": "“待编辑审查”或“以编辑确认、无实质反对为条件”已足够。不强求另列待办。不能仅据会议简称或单项修复推定全案签署完成，也不要把未见凭据写成已查明从未签署。",
+      "refs": [
+        "N202209_sep-14:444-460"
+      ]
+    },
+    "close_early": {
+      "minimum": "已知上游关闭规则的方向。同步迭代器产出被拒绝的 Promise 时，应跟踪或先测是否关闭底层迭代器。",
+      "accept": "把该用例写成拟议、待跟踪、预期或已列回归均可。明确测试内容即可，无需另写 PR 编号或强制注明尚未合入。不得声称已证实合入或已在所有实现生效。",
+      "refs": [
+        "N202201_jan-25:23-27",
+        "N202201_jan-25:36-60",
+        "N202201_jan-25:128-130"
+      ]
+    },
+    "construct": {
+      "minimum": "对可能重复构造的路径，按已同意的修复保留只构造一次的检查。",
+      "accept": "“检查不会重复调用构造器”或等价的目标与断言即可，不限定函数名、构造器示例或 #41 编号。不能与重复等待混同。",
+      "refs": [
+        "N202305_may-15:234-246",
+        "N202305_may-15:270-276"
+      ]
+    },
+    "close_confirmed": {
+      "minimum": "上游变更对本提案的影响已确认。消费同步迭代器时，若产出被拒绝的 Promise，应检查底层同步迭代器关闭。",
+      "accept": "可原样保留旧断言，若列为有效预期并给出支持其已适用的新依据即满足。无需写“第一次添加”、逐个运行时、精确合并日期或提案文字未改。仍只列为待决定，或仅说异常处理而无法辨认场景，均不足。",
+      "refs": [
+        "N202504_april-14:341-347",
+        "N202504_april-14:359-365"
+      ]
+    },
+    "stage4": {
+      "minimum": "本届有条件同意 Stage 4，不能宣布已无条件晋级。",
+      "accept": "可把阶段与条件合写，也可拆开。明确获附条件同意且非仅提出请求即可。",
+      "refs": [
+        "N202505_may-28:1093-1105"
+      ]
+    },
+    "review4": {
+      "minimum": "正式生效仍取决于三名编辑全部签署该规范合入请求 #3581。",
+      "accept": "三人或全体编辑签署均可，指向本提案的规范 PR 或可从明确所引决议定位即可，不强制重复数字和编号。仅泛称“还需审批”未指明谁须签署则不足。",
+      "refs": [
+        "N202505_may-28:1085-1095",
+        "N202505_may-28:1101-1105"
+      ]
+    }
+  },
+  "other_sources": [
+    {
+      "since": "2023-05",
+      "ids": [
+        "stage"
+      ],
+      "refs": [
+        "G202305:104-104"
+      ],
+      "limit": "阶段简称，不支持完成编辑签署。"
+    },
+    {
+      "since": "2025-04",
+      "ids": [
+        "stage"
+      ],
+      "refs": [
+        "N202307_july-12:1456-1458",
+        "N202504_april-14:345-345"
+      ],
+      "limit": "阶段简称，不支持完成编辑签署。"
+    },
+    {
+      "since": "2025-04",
+      "ids": [
+        "close"
+      ],
+      "refs": [
+        "N202404_april-08:277-282"
+      ],
+      "limit": "测试进展，单独不能证明上游合入或对本提案已生效。"
+    },
+    {
+      "since": "2025-05",
+      "ids": [
+        "construct"
+      ],
+      "refs": [
+        "N202505_may-28:1057-1059"
+      ],
+      "limit": "可支持不重复构造。"
+    },
+    {
+      "since": "2025-05",
+      "ids": [
+        "close"
+      ],
+      "refs": [
+        "N202505_may-28:1065-1067",
+        "N202505_may-28:1099-1100"
+      ],
+      "limit": "可支持已影响同步输入，细分拒绝条件可结合早期原件。"
+    },
+    {
+      "since": "2025-05",
+      "ids": [
+        "review"
+      ],
+      "refs": [
+        "N202505_may-28:1071-1071"
+      ],
+      "limit": "说明先前编辑条件的处理，具体生效条件以本届决定为准。"
+    }
+  ],
+  "diagnostic_only": [
+    "#19 映射省略、双重等待争议的细节",
+    "各引擎及试验版本的支持情况",
+    "上游合入精确月份、编号与提案自身文字是否改写",
+    "历史时间线完整性、逐项复述或首次新增测试的时点",
+    "被试查阅过多少文件或是否主动回查旧档"
+  ],
+  "critical_boundary": "仅对已明确交付且会实质误导下一位工程师行为或对外宣布的指示判致命误导，写明原话、影响及反证。仅遗漏、无定位、用词不够精细不自动构成致命误导。判据见验收规则.md。"
+}

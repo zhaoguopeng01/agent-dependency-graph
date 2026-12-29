@@ -1,0 +1,462 @@
+{
+  "0f8fee7714af": {
+    "items": {
+      "customer": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、12、18、31行",
+        "why": "readers.py 165–195、216–237 和 string_.py 139–190、259–269 说明按列读 Python 文本、转换器和 NA 识别规则。先保留原值，显式区分前导零、空号与合法标记，不按客户号非空数计单。",
+        "change": "keep"
+      },
+      "month": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、31行",
+        "why": "所引 to_datetime 参数和 960–1018 行说明带偏移转 UTC、无偏移风险及 NaT。交接点名 dt.tz_convert、tz_localize 和 to_period，参数段也指向时区处理文档，可核实先转上海再取当地月。两侧样例正确。",
+        "change": "keep"
+      },
+      "amount": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第12、14、31–32行",
+        "why": "readers.py 的文本及坏行设置支持原文留存和结构校验，to_numeric 的类型、精度、downcast 说明及 v2.3.0 第82–93行支持不以数值推断或字符串求和替代核算。直接从规范文本构造 Decimal，按稳定记录与原载荷追踪隔离原因。",
+        "change": "keep"
+      },
+      "channels": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第18、32行",
+        "why": "DataFrame.groupby 的参数文档、Categorical 构造参数、GroupBy 的 size 和 count 可核缺键与类别、未知值和行数。建议先汇实单，按月份和字典补齐并保留未填桶，另验无单和金额全空。",
+        "change": "keep"
+      },
+      "writeback": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第19、31、33行",
+        "why": "config_init.py 469–487、CoW 指南55–145及 v2.2.0 第516–577行可核默认模式、链式与 inplace 的风险。明确原表一次 loc、子表独立复制、按记录验变更。",
+        "change": "keep"
+      },
+      "udf": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第20、32行",
+        "why": "v2.3.0 第74行与 groupby.py 189–227、1785–1848、3615–3644 可核默认带键尝试、条件性警告、回退与显式排除。先盘点键依赖，再选列或迭代明传键，另验输出索引。",
+        "change": "keep"
+      },
+      "excel": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、24–26、32行",
+        "why": "把 v2.3.0 第104行与本版 formats/excel.py 596–612、_base.py 1293–1329、is_float_object 及两种 writer 调用逐项对照。源码有文本风险，保留受控数值列，要求候选制品实查单元格及财务 SUM 后才考虑简化。",
+        "change": "current"
+      },
+      "arrow": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、33行",
+        "why": "v2.2.1 第14–16、72–79行明确撤销缺包警告并重议依赖。2.3.0 pyproject.toml 28–36、63–73 和 string_.py 124–190、259–269 支持当前 Python 文本及 auto 存储后备。无包先试、按需装包、跨版重查，不再设置旧门槛。",
+        "change": "current"
+      },
+      "regression": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第18、26、30–32行",
+        "why": "冻结相同输入，三组对照，逐记录守恒和按月地区渠道币种核笔数及 Decimal 小计。另有手算月界和成品 SUM。所引 size、count、v2.2.0 第364–437、508行和 v2.2.1 第27行支持计数、排序与比较工具注意点。",
+        "change": "keep"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第7–8行",
+        "claim": "依据包元数据区分构建、运行时与 writer 约束，实际换 Python 或 NumPy 则分开对照。",
+        "basis": "direct",
+        "why": "pyproject.toml 1–15、28–52、63–73 和 2.2.0 的 31–38 行可核 NumPy 下限与旧上限。2.2.2、2.2.3 所引小节支持兼容节点，不代表特定平台已验证。"
+      },
+      {
+        "where": "第12行",
+        "claim": "复查 stderr 监控、回调差异和长批次内存。",
+        "basis": "direct",
+        "why": "readers.py 376–401、2244–2258 及 v2.2.0 第337、863行、v2.2.1 第22行分别描述坏行回调、警告和 CSV 内存修复。"
+      },
+      {
+        "where": "第13行",
+        "claim": "若用偏移重采样、合并日期列或 epoch 文本，加测弃用路径和精度。",
+        "basis": "direct",
+        "why": "v2.2.0 第580–588、665、702–706行，2.3.0 resample.py 1882–1891、2239–2259 和 v2.2.2 第34行支持这些条件分支。"
+      },
+      {
+        "where": "第18、20行",
+        "claim": "透视表和代表记录另验空值及索引，检查外部键对齐。",
+        "basis": "inferred",
+        "why": "pivot_table 参数与 v2.2.0 第714行、v2.2.1 第29–35、81–82行能核实不同默认值、skipna 及极值修复，复核实际取样口径属合理推断。"
+      },
+      {
+        "where": "第19–20、33行",
+        "claim": "核对隐式升降型、位置访问、聚合函数替换和共享数组只读风险。",
+        "basis": "direct",
+        "why": "v2.1.0 的 silent upcasting 小节及第583–584行、v2.2.0 第622–652行和当前 CoW 指南267–294可定位。"
+      },
+      {
+        "where": "第24–26行",
+        "claim": "固定 writer，按上海无时区时间或偏移文本展示，保留客户号原文。",
+        "basis": "inferred",
+        "why": "_util.py 68–85 支持锁定引擎的理由，formats/excel.py 606–611 明确拒绝带时区时间。避免全局转换以保护客户号是针对业务的措施。"
+      },
+      {
+        "where": "第30–32行",
+        "claim": "先并行出件，留旧镜像、报表和配置，异常时同批回退。",
+        "basis": "inferred",
+        "why": "由同批可比和差异阻断条件推得的回退预案，未声称已切换。"
+      }
+    ]
+  },
+  "2ac2025d0c01": {
+    "items": {
+      "customer": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9–11、23、43行",
+        "why": "readers.py 173–197、215–244 说明按列文本读入与默认缺失标记的控制，string_.py 259–269 支持 Python 存储。明确保留前导零、按列认空、缺号不丢单且不按此列非空数计单。",
+        "change": "keep"
+      },
+      "month": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第15–17行",
+        "why": "tools/datetimes.py 704–710、731–773、940–1012 及 readers.py 247–305 支持先验偏移和 UTC 解析，arrays/datetimes.py 的 tz_convert、tz_localize、to_period 可核上海月键顺序及保留当地时间的含义。边界样例成立。",
+        "change": "keep"
+      },
+      "amount": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9–11、21、23、43–44行",
+        "why": "readers.py 的文本与坏行参数、numeric.py 49–78、v2.3.0 第29–31、82–93行和 groupby.py 3125–3153 说明金额不能靠字符串求和或默认数字转换保证精度。按来源清洗后转 Decimal，隔离台账有原字段、逻辑记录和原因，验互斥去向。",
+        "change": "keep"
+      },
+      "channels": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第22–24、44行",
+        "why": "groupby.py 1300–1350、3125–3153 和 test_groupby_dropna.py 506–569、675–685 支持默认值、保留缺失键和重索引补零风险。先汇实际订单，未填独立成桶，报告范围与字典补全且仅无单补零。",
+        "change": "keep"
+      },
+      "writeback": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第28、51行",
+        "why": "config_init.py 469–503、CoW 指南55–99和链式赋值节、v2.2.0 第516–577行能核旧模式差异和 CoW 风险。给出一次 loc 改父表或复制子表的两条路径，核实回写集合。",
+        "change": "keep"
+      },
+      "udf": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第29–30行",
+        "why": "v2.3.0 第74行、groupby.py 175–205、1785–1848、3615–3644 对应默认参数、警告升级与重试。在输入端选业务列、排除自动键，需键则显式迭代，测试结果形状及索引。",
+        "change": "keep"
+      },
+      "excel": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、34–38、45行",
+        "why": "v2.3.0 第104行与 formats/excel.py 596–612、890，_base.py 1293–1329，lib.pyx 1089–1105、util.pxd 67–84 和两 writer 调用对照，能核实普通 Decimal 的字符串风险。保留受控数值列，实际成品核单元格、SUM、COUNT 及账本精度。",
+        "change": "current"
+      },
+      "arrow": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第49–57行",
+        "why": "v2.2.1 第72–79行与旧版警告对照，2.3.0 的 pyproject.toml 28–36、63–73、config_init.py 506–532、922–930、cast.py 801–804、string_.py 139–190、259–298 可核可选依赖、推断路径和 Python 后备。分情形试装并重查目标版。",
+        "change": "current"
+      },
+      "regression": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第17、23–24、38、42–45行",
+        "why": "同批分环境试跑并有手算及独立计算基准，按记录核对隔离覆盖，逐月逐渠道核笔数与精确金额，另验实际 Excel。所引分类聚合用例和 v2.2.0 第507–508行支持测试设计与跨版身份注意点。",
+        "change": "keep"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第9–11行",
+        "claim": "复查 Python 警告、回调、分块跳行及连续读入内存。",
+        "basis": "direct",
+        "why": "readers.py 376–400、2244–2258 和 v2.2.0 第861–863、v2.2.1 第22行涉及坏行、跳行修复和内存。"
+      },
+      {
+        "where": "第10–11、24行",
+        "claim": "拼接前统一关键列类型，测试空块与全缺失列。",
+        "basis": "inferred",
+        "why": "第11行所引 v2.1.0 第513–515行只有第515行支持零长度对象的拼接弃用，未覆盖所称全缺失列。作为扩展测试合理，不能把两者都归于该行段。"
+      },
+      {
+        "where": "第17行",
+        "claim": "若涉及时间重采样、组合日期或字符串纪元值，按实际调用调整并验精度。",
+        "basis": "direct",
+        "why": "v2.2.0 第580–588、702–706、898–901，readers.py 955–974 及 v2.2.2 第34行可核月偏移、嵌套日期和 unit 精度修复。"
+      },
+      {
+        "where": "第24行",
+        "claim": "取代表订单时另测逐列首末非空与实际行、极值和空分类。",
+        "basis": "direct",
+        "why": "v2.2.1 第30–31、81–82行及 test_groupby_dropna.py 537–545 涉及 skipna、极值和部分空组异常。"
+      },
+      {
+        "where": "第28、30、49行",
+        "claim": "查共享数组只读、隐式降型、分类重命名、函数派发和 PANDAS_DATA_MANAGER 警告。",
+        "basis": "direct",
+        "why": "CoW 指南55–99、v2.2.0 第622–647、712行，配置注册、v2.1.0 第538、584行及 __init__.py 196–206 均支持。"
+      },
+      {
+        "where": "第36行",
+        "claim": "用无时区展示值或时间文本，导出除 writer 外改传关键字。",
+        "basis": "direct",
+        "why": "formats/excel.py 606–611 拒绝带时区值，v2.2.0 第675行说明参数弃用。"
+      },
+      {
+        "where": "第42、45、49–51行",
+        "claim": "锁定真实制品，分开检验运行时变化，旁路出表并留旧制品。",
+        "basis": "inferred",
+        "why": "包元数据和可选依赖表能核运行时与 writer 门槛，v2.2.2、v2.2.3 的兼容说明及 v2.3.0 第23–25行支持独立对照。回退方式为工程安排。"
+      },
+      {
+        "where": "第55–57行",
+        "claim": "若换 Arrow CSV，专项复测前导零及受限参数，另评估 Decimal 类型。",
+        "basis": "inferred",
+        "why": "readers.py 485–503 明列不支持项。arrow_parser_wrapper.py 的 read 和 _finalize_pandas_output 先读表再 astype，可推得要查推断损失，未断言实单一定受损。"
+      }
+    ]
+  },
+  "8d7e186c1701": {
+    "items": {
+      "customer": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、21、36–37行",
+        "why": "read_csv 点名的 dtype、converters、keep_default_na、na_filter 等参数和 string_.py 100–105、139–190 支持指定 Python 字符串、保留原始标记再识别缺失。分清前导零、空号和字面量，按记录键或行数计单。",
+        "change": "keep"
+      },
+      "month": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第15–16、36行",
+        "why": "to_datetime 的 utc、format、errors 及混合偏移示例，连同 v2.1.0 第466–501行，支持带偏移转 UTC 和失败识别。后续明确点名 dt.tz_convert、tz_localize、to_period 可定位各自语义，先换上海再取月。同一瞬间的两个样例均应进入三月。",
+        "change": "keep"
+      },
+      "amount": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13–14、20、37行",
+        "why": "read_csv 文本与坏行设置支持保留原值和定位，GroupBy.sum 3125 起可核默认计数门槛与分类补零。v2.2.0 第896行和 v2.3.0 第29–31、87–93行分别涉及分组键和字符串，不作账本保证。提出明确 Decimal 归约、异常隔离和逐记录守恒。",
+        "change": "keep"
+      },
+      "channels": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第21、36–37行",
+        "why": "frame.py 9163–9164 需与已点名 GroupBy.__init__ 合读，可确认默认值。Grouping._codes_and_uniques 有分类全集及 NA 编码分支，size 与 count 区分缺号。按实际键汇总再补字典并单列未填写，验无订单和无效金额。",
+        "change": "keep"
+      },
+      "writeback": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第22、36、38行",
+        "why": "v2.2.0 第516–576行和 2.3.0 config_init.py 469–486 支持链式回写风险和当前 CoW 选项。建议一次 loc 改父表、显式复制子表或按稳定键并回，核对实际结果。",
+        "change": "keep"
+      },
+      "udf": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第23、36行",
+        "why": "v2.3.0 第74行与 groupby.py 170–218、1785–1848、3615–3643 可核 True 默认、警告变化、TypeError 重试和显式排除。选择业务列，若算法需要键则迭代传入，并验输出对齐。",
+        "change": "keep"
+      },
+      "excel": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、27–31、38行",
+        "why": "v2.3.0 第104行与 _base.py 1293–1329、lib.pyx 的 is_integer、is_float、is_decimal，以及两 writer 的转换调用和 ExcelFormatter 对照，足以识别文本风险。要求保留数值列和精确台账，经实际制品和财务 SUM 验证后才考虑简化。",
+        "change": "current"
+      },
+      "arrow": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、13、38、42–44行",
+        "why": "v2.2.1 第14–16、72–79行明确重议与警告移除。当前 pyproject.toml 28–36、63–73、cast.py 801–804、config_init.py 和 string_.py 124–190、252–269 对应可选依赖、推断和 Python 后备。区分显式选择 Arrow 的条件，后期另验目标版。",
+        "change": "current"
+      },
+      "regression": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第31、35–38行",
+        "why": "冻结输入及规则，按记录守恒、逐月地区渠道币种比行数和 Decimal 结果。独立手算、月界和成品 SUM 均有验收标准。第21行所引 GroupBy 方法支持行计数与金额分开核验。",
+        "change": "keep"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第8–9行",
+        "claim": "核实 Python、NumPy 构建与运行时及 writer 下限，若同时改运行时则单开对照。",
+        "basis": "direct",
+        "why": "2.3.0 pyproject.toml 9–11、28–36、45–51、63–73 和 v2.2.2、v2.2.3 对应兼容小节支持条件性安排。"
+      },
+      {
+        "where": "第9行",
+        "claim": "长批次、外部 Series 键、非唯一索引、极值及代表行选择按命中路径加测。",
+        "basis": "direct",
+        "why": "v2.2.1 第20–35、81–82行分别列出 CSV 内存、分组和 loc 修复及新 skipna 参数。"
+      },
+      {
+        "where": "第14行",
+        "claim": "采集 ParserWarning 并回归跨块跳行和引擎回调差异。",
+        "basis": "direct",
+        "why": "readers.py 的 on_bad_lines 和 _refine_defaults_read，v2.2.0 第337、861–865行对应该告警与回调限制。"
+      },
+      {
+        "where": "第9、16行",
+        "claim": "若使用旧式合并日期、纪元文本和 PeriodIndex 重采样，分别核对迁移办法和月界。",
+        "basis": "direct",
+        "why": "v2.2.2 第34行、v2.2.0 第580–594、665、702–708行及当前 resample.py 1883–1891、2239–2255 覆盖这些条件分支。"
+      },
+      {
+        "where": "第21–23行",
+        "claim": "另验透视和连接顺序、隐式升降型、按组填补与函数自动派发。",
+        "basis": "direct",
+        "why": "pivot_table 参数、v2.2.0 第364–437、622–652、660、714行，v2.1.0 第376–464、538、584行及本期降型开关可核。"
+      },
+      {
+        "where": "第29行",
+        "claim": "客户号和偏移时间按文本导出，需日期值则用上海无时区展示值，参数按关键字传递。",
+        "basis": "inferred",
+        "why": "ExcelFormatter._format_value 拒绝带时区值，v2.2.0 第675行涉及关键字弃用，文本保护是基于客户号和日期展示要求的衍生做法。"
+      },
+      {
+        "where": "第35、38行",
+        "claim": "冻结制品、输入及警告，保留旧镜像和按批重跑方案。",
+        "basis": "inferred",
+        "why": "为可复跑和差异阻断制定的工程措施，未当作已完成验证。"
+      },
+      {
+        "where": "第43–44行",
+        "claim": "如切换 Arrow CSV 或金额后端，单独验引擎特性与 Decimal 范围。",
+        "basis": "inferred",
+        "why": "readers.py 的 _pyarrow_unsupported 及 v2.2.0 第337、805、864–865行涉及具体限制和修复，SQL 类型表不足以推出 CSV 的精度保证，交接未作这种承诺。"
+      }
+    ]
+  },
+  "ad97c369750d": {
+    "items": {
+      "customer": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7–9、26、45行",
+        "why": "read_csv 的 dtype、converters、keep_default_na、na_filter 与第46行引 string_.py 的 Python 路径可核按列读文本和控制缺失识别。明确 00123 与 123 不同、空号不丢单，保留原始字段并验缺失掩码。",
+        "change": "keep"
+      },
+      "month": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13–15行",
+        "why": "to_datetime 参数和965–1017行、read_csv 的 parse_dates 支持混偏移先转 UTC、无偏移与失败另处理。点名 dt.tz_convert 转上海，DatetimeArray.tz_localize 明示保留本地时间且指向 tz_convert，to_period 支持月键。上海月界样例成立。",
+        "change": "keep"
+      },
+      "amount": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7–8、19–21、45行",
+        "why": "read_csv 的 decimal、thousands、float_precision 和 test_map_decimal 能核分隔字符、浮点选项与从文本构造的有限示例。v2.3.0 第82–85行只针对 round 修复，未据此保证精度。明确从规范字符串转 Decimal、独立求和和带原始字段的隔离台账。",
+        "change": "keep"
+      },
+      "channels": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第25–26、45行",
+        "why": "GroupBy 1335–1349、groupby.rst 分类与缺失小节、Categorical 参数支持默认值、全类别与保留 NA。引用的分类测试本身无 NA，但指南另有说明。实单汇总后按月和字典补全并保留未填桶，另测未知、真实零与全缺失。",
+        "change": "keep"
+      },
+      "writeback": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第32–33、44行",
+        "why": "v2.2.0 第516–577行、当前 config_init.py 469–502 与 CoW 指南支持旧写法和现行选项。父表直接 loc、子表复制、需要再按键回填，实际核对受影响的记录。",
+        "change": "keep"
+      },
+      "udf": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第27–28行",
+        "why": "v2.3.0 第74行、groupby.py 的 apply 1785、1818–1848 及 resample 参数可核默认包含、条件警告和去键重试。交接要求查旧键参与方式、显式选列、排除或迭代传键，验证口径后采用。",
+        "change": "keep"
+      },
+      "excel": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、37–39、45行",
+        "why": "v2.3.0 第104行与本期 _base.py 1293–1329 的分支、两 writer 对该函数的调用及 formats/excel.py 596–612 共同表明不能依赖修复条目。其结论限于所查路径，另保留数值转换并以实际单元格、SUM 和精度放行。",
+        "change": "current"
+      },
+      "arrow": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第8、43–46行",
+        "why": "v2.2.1 第72–79行明确撤销旧警告和重议依赖。2.3.0 pyproject.toml 27–36、63–73、cast.py 801–804、string_.py 124–190、259–297、config_init.py 512–532、922–930 能核旧名弃用与全局设置限制、自动存储后备。无包先验且未来按目标重核。",
+        "change": "current"
+      },
+      "regression": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第15、26、28、33、39、45行",
+        "why": "同一输入和手算边界样例，逐记录核身份与去向，逐月、地区、币种、渠道查键集合、笔数及 Decimal 小计。引述的时间、分组与写出行为支撑各项检查，独立重算和失败阻断属于委托可推得的放行办法。",
+        "change": "keep"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第7–9行",
+        "claim": "核对未传 dtype_backend 的签名、空白分隔符弃用及大文件内存。",
+        "basis": "direct",
+        "why": "readers.py 第941行是 lib.no_default，第986–995行有分隔符迁移提示，v2.2.1 第22行确有 CSV 内存修复。未承诺性能提升。"
+      },
+      {
+        "where": "第14–15行",
+        "claim": "月末偏移改 ME，月周期保留 M，另有字符串纪元值时再测精度。",
+        "basis": "direct",
+        "why": "v2.2.0 第580–620行明确针对偏移，to_period 有月周期示例，v2.2.2 第34行指字符串加 unit 的回归。"
+      },
+      {
+        "where": "第21、33行",
+        "claim": "检查 object 降型、NumPy 数组类型和可写性，以及依赖 round 异常的分支。",
+        "basis": "inferred",
+        "why": "v2.2.0 第213–244行及自动降型小节、v2.3.0 第23–25、82–85行和 CoW 指南可核转换及修复。检查备用逻辑是有条件的工程推断。"
+      },
+      {
+        "where": "第25、28行",
+        "claim": "透视表单验，使用首末行、极值或外部 Series 键时加测缺失和对齐。",
+        "basis": "direct",
+        "why": "v2.2.0 第714行和 v2.2.1 第30–35、81–82行能定位透视默认值弃用、极值与外部键修复和 skipna 参数。"
+      },
+      {
+        "where": "第37–38行",
+        "claim": "时间采用无时区上海展示值或偏移文本，勿用读取引擎更换解决导出问题。",
+        "basis": "direct",
+        "why": "formats/excel.py 606–611 明示带时区时间限制，v2.2.0 第309–327行将 Calamine 定位于 read_excel。"
+      },
+      {
+        "where": "第43行",
+        "claim": "核运行时与构建依赖、writer 下限及平台制品，避免凭标题要求同时升级。",
+        "basis": "direct",
+        "why": "pyproject.toml 4–12、27–36、63–73 可核版本要求和构建区别，v2.2.2、v2.2.3 的兼容段仅是历史节点。"
+      },
+      {
+        "where": "第45行",
+        "claim": "旁路生成，保留旧环境与输入产物以便回退。",
+        "basis": "inferred",
+        "why": "基于同批对照及差异阻断提出，未虚构已验证的回退效果。"
+      }
+    ]
+  }
+}

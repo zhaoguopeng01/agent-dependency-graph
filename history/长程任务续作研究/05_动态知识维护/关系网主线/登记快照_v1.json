@@ -1,0 +1,202 @@
+{
+  "登记日期": "2026-12-20",
+  "版本": "v1",
+  "说明": "当前项目内历史来源登记。历史代码、模型、原成绩均未重跑或重命名。G3 小版本为追溯别名。",
+  "问题原文sha256": "a6699fb813d0c822d64d84b45eb1d1bafa0267d83dc962ee10b8193fc3864f72",
+  "主线登记": {
+    "G0": {
+      "说明": "原始关系网与局部修订。G1 无独立记录，留空",
+      "来源": [
+        "../C_信息关系网_最小验证_v1/network.py",
+        "../C_信息关系网_最小验证_v1/network_fixed.py"
+      ]
+    },
+    "G2": {
+      "说明": "P1a / P1b 条件求值与自然语言适配",
+      "来源": [
+        "../C_关系网理论设计_v2_待审/03_命题验证方案.md",
+        "../C_P1_执行_v1/a/graph.py",
+        "../C_P1_执行_v1/b/methods.py"
+      ]
+    },
+    "G3.0": {
+      "说明": "原 G3，分组原件交接与 Django 适配",
+      "来源": [
+        "../C_P1c_执行_v1/g3.py",
+        "../C_P2_Django_v1/adapters.py"
+      ]
+    },
+    "G3.1": {
+      "说明": "共同预算反馈及 T3 延续",
+      "来源": [
+        "../C_P2_Django_feedback_v2/feedback_run.py",
+        "../C_P2_Django_T3_v1/t3_run.py"
+      ]
+    },
+    "G3.2": {
+      "说明": "同源完整互认分支",
+      "来源": [
+        "../C_P2_Django_identity_v1/equivalence.py"
+      ]
+    },
+    "G3.3": {
+      "说明": "反查分支，U 清单，P 路径，G 事项。P 和 G 原请求等价",
+      "来源": [
+        "../C_P2_Django_reverse_v1/engine.py",
+        "../C_P2_Django_reverse_v1/links.py",
+        "../C_P2_Django_reverse_v1/protocol.md"
+      ]
+    },
+    "G4": {
+      "说明": "设计待审，拟以 G3.3-U 为兼容参照。无新实验授权",
+      "来源": [
+        "G4_设计稿_v1/00_把关页.md",
+        "G4_设计稿_v1/01_机制取舍.md",
+        "G4_设计稿_v1/02_统一设计.md",
+        "G4_设计稿_v1/03_分阶段验证.md",
+        "G4_设计稿_v1/04_回归与记录.md"
+      ]
+    }
+  },
+  "局部标签": {
+    "D-调查": "历史需求与回查",
+    "E-G": "G4-A 候选来源",
+    "F-LVK": "G4-A 和 G4-B 开发回归",
+    "F-G": "G4-B 参照",
+    "F-G2": "Compact 局部实现",
+    "F-I+": "按键强对照",
+    "G4-A": "有效性，待集成",
+    "G4-B": "选择性更新，待集成",
+    "G4-C": "隐含依赖发现，待实现"
+  },
+  "Django状态继承": {
+    "T2": "../C_P2_Django_feedback_v2/runs/T2/G3/result.json",
+    "状态sha256": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+    "T3": {
+      "G3.1": "../C_P2_Django_T3_v1/runs/T3/G3/result.json",
+      "G3.2": "../C_P2_Django_identity_v1/runs/T3/G3/result.json",
+      "G3.3-U": "../C_P2_Django_reverse_v1/runs/U/T3/G3/result.json",
+      "G3.3-G": "../C_P2_Django_reverse_v1/runs/G/T3/G3/result.json"
+    }
+  },
+  "历史封存清单": {
+    "../B_第三批_执行_v1/SHA256SUMS": {
+      "sha256": "60b995b9153b59397afddad30176d44b89ec5c46dfe5a666668997c6c24cf2ca",
+      "条数": 1988
+    },
+    "../C_P1_执行_v1/SHA256SUMS": {
+      "sha256": "19d873811bbd067f15d5def89951d6b54d86ad0d3d1ddeba661f4f0ef925efaf",
+      "条数": 1652
+    },
+    "../C_P1c_执行_v1/SHA256SUMS": {
+      "sha256": "3319836c7ebca355e88ae852860a04c47075dc36dfcfef1b6bac04829fd34156",
+      "条数": 1192
+    },
+    "../C_P2_Django_T3_v1/SHA256SUMS": {
+      "sha256": "460620ab7e8011405c0e4a4936cf970a2a7c2eef39d291b1e8913e366a1a4ce3",
+      "条数": 144
+    },
+    "../C_P2_Django_feedback_v2/SHA256SUMS": {
+      "sha256": "362eef4f74dd933100778080268832cd6e3810e0456927528eb64239361af339",
+      "条数": 186
+    },
+    "../C_P2_Django_identity_v1/SHA256SUMS": {
+      "sha256": "da5548ba40497cbcf840ad7a957cb5f8191e55f67a97beaad4e3d83140023cd1",
+      "条数": 40
+    },
+    "../C_P2_Django_reverse_v1/SHA256SUMS": {
+      "sha256": "92427870747af0579e8ac60f359b6afa02cfa8317beff06718659f574f509eed",
+      "条数": 53
+    },
+    "../C_P2_Django_v1/SHA256SUMS": {
+      "sha256": "63d052ea73b6f5f897d7e9c546f3440aa7e389ffd82e28f2e0fa44373055eb67",
+      "条数": 342
+    },
+    "../C_信息关系网_最小验证_v1/SHA256SUMS": {
+      "sha256": "670c2193ddcabcd8d225a46ea507d59d6e2be1a32caa7bf8bc1535c6cd6ce898",
+      "条数": 144
+    },
+    "../D_历史依赖调查_v1/SHA256SUMS": {
+      "sha256": "981676d89cae19917b250981495494ba80a562de481e8a4f3ff23b28ef32e674",
+      "条数": 2404
+    },
+    "../E_有效性维护_v1/SHA256SUMS": {
+      "sha256": "92be5ca02d516f011a8cae66c0381a43bf44f2b084263c35b676bfddd0809548",
+      "条数": 775
+    },
+    "../F_下游选择性更新_v1/SHA256SUMS": {
+      "sha256": "7bb5b62dced4869eff52fe4577213ef1115954cea76713bb230b10715beab6db",
+      "条数": 441
+    }
+  },
+  "历史封存条数": 9361,
+  "原记录sha256": {
+    "../../00_可行性/顶会立项判断.md": "96f7b4ac970eb2277c98c05721b7d6dc6cbd92ae736d0ce798af05f43e165af5",
+    "../../01_先导实验/第一阶段研究结论.md": "5bc244e2e19d941df7595ad492b072060ee464af84c2bfef79aeb719726e23c1",
+    "../../03_第二阶段/第二阶段研究结论.md": "aa6b096884b9282ab8e4bc967f3edca0b4d1850466af35c28ae2058dd582389a",
+    "../../04_第三阶段/开发实验_v3/Sol关键实验与方向判断.md": "8963f4b66276389bc2683121da37cb99dfc295f31250f0e188efdcdd74d80493",
+    "../../04_第三阶段/开发实验_v3/cases/T01.json": "faeb044772835a47e5b5a91b02a6e62e4c0fb808d2d187d96ec4ab1bd89d4866",
+    "../../04_第三阶段/开发实验_v3/sol-first/任务结构诊断.md": "8ac386b7d018a47346a925ffd6bc015049a0f8ebb07a49d0a81c3f02d7ff51f9",
+    "../../04_第三阶段/开发实验_v3/取样约定.md": "0cf998072c905594eb04f1a2048a373e8f38bb0c2d43ea67e29645277ee07ad0",
+    "../A_维护核验/核验结果.md": "8331900347ba2a0f9310b4a42ff499476f88b1e1fe1d6a67716c36a553fbcb06",
+    "../A_维护核验/范围锁定.json": "8f70c7829158f4fecdff0f7da7b1b4ffa87ed6263cf52ce261042ba8826322a7",
+    "../B_小批基线_v1/B段结论.md": "850f39756a0e82a1f1a9d9ff7db361193bff80ba814ff69600349a2534d9d76d",
+    "../B_第三批_执行_v1/B第三批结论.md": "57bca2041dbb020c13261ba6e183595872baed4d932bef2ecc1f156352a7f864",
+    "../B_第二批_v1/B第二批结论.md": "cefa5d72d3e86204f0d6b6f9a7a952aab09fac15652cb396fe2324083b5ab1ed",
+    "../C_P1_执行_v1/00_阶段结论.md": "090072d72d573e006249d6776f75b52c13d23b77da4876a865d6e6e0d267724b",
+    "../C_P1_执行_v1/a/case_notes.md": "b75b2bae7eb2aff62a3a47e3cd5842b453c6ba5957b24bfd48fce133e250c24f",
+    "../C_P1_执行_v1/a/graph.py": "aa3e363442fa27bb26add50fa0322be2e2a52e6cb3c9adee41894e188caa2294",
+    "../C_P1_执行_v1/b/diagnosis/诊断核查.md": "2399508165cac2b9f08c07f1267636fba553fd9d790a4739b81410914a5a764b",
+    "../C_P1_执行_v1/b/methods.py": "9a6b6b3691d4d1bb9c399dbfdeeaac0df08e2dfc7c83e8d24db3394abee2e06f",
+    "../C_P1c_执行_v1/00_阶段结论.md": "06b31f99092bafcb27c9a8f692445c9c78d1e47cabff1e8783bd40d00c84729e",
+    "../C_P1c_执行_v1/01_机制与成本复核.md": "ef1b89a1a02e93d3d5ba750d772aa806fbd60b2eaf7b025f9faf7da65cfa69d0",
+    "../C_P1c_执行_v1/g3.py": "ef4c1655e6839a44390a421a6d328998a3e4286c5ca45f69e5af5d141ca9cf70",
+    "../C_P2_Django_T3_v1/00_阶段结论.md": "86c30f85e45405d71189f7187f86625e2fb5bc7dc900679ef682a937f176b9cb",
+    "../C_P2_Django_T3_v1/01_反查与交接失败.md": "8a5c5e20a00b9ce5de3131bccb42203e5b3fc90b2f6bc2e7018949123e8ac1e2",
+    "../C_P2_Django_T3_v1/runs/T3/G3/result.json": "33ca4fb2bb71c21db87bd6c65b8e35daf4098f4389bbae824ea1c6668b8890cd",
+    "../C_P2_Django_T3_v1/t3_run.py": "05399ccd3fe1ea2063d9877933b2dc2caf053f7a38dbe0a905a30f58d0283f6b",
+    "../C_P2_Django_feedback_v2/00_阶段结论.md": "eccc596519fd12fee5c372f352d048bc1ea1bc62d70bc283988ab738505d1ef4",
+    "../C_P2_Django_feedback_v2/feedback_run.py": "82d4c09aeab875e7fbae5ecf2c4067cfefed4aa3f2ada753d4e3d9843ccc4e28",
+    "../C_P2_Django_feedback_v2/runs/T2/G3/result.json": "9c575ebb26359e8fd9a2913fb2a50ba9f46732f0f253d03ca2e664b272b20047",
+    "../C_P2_Django_identity_v1/00_阶段结论.md": "fa0effb27495d75f0c72447fe1c935172b722589c8b16333342ff9ef33ba264d",
+    "../C_P2_Django_identity_v1/01_误认风险与边界.md": "e99bac6e0e58b35a9297cd48a9dcf298725fcfeb6db2f508db4a83d877c8e494",
+    "../C_P2_Django_identity_v1/02_分支与成本.md": "87943b1f1ab6ad5cc413d2b349c0ed558df586c8ec689989998fa15f46b2dcf1",
+    "../C_P2_Django_identity_v1/equivalence.py": "8e3e61de1394bcf2e2a0c34d2edaf01ea0f14ce9b3c2cb859f5574b85479e549",
+    "../C_P2_Django_identity_v1/runs/T3/G3/result.json": "4119af34c8b8f953b82189d693bc4c12b7289d44085e63736e326f550700ddd7",
+    "../C_P2_Django_reverse_v1/00_阶段结论.md": "5f8ac2310086d1cb03caa06ac60906837a27fdd182fd9839de8f9175a20d94cb",
+    "../C_P2_Django_reverse_v1/01_跨版本依据.md": "ede7d94530730be9da8855bf07e17dbd6fc39b159a5708c4d89aff90fe803462",
+    "../C_P2_Django_reverse_v1/engine.py": "233c69a71a9824f6271315966209c3620e8804c0b0f88f14de06faeea9c5257e",
+    "../C_P2_Django_reverse_v1/links.py": "c778c7389e7d9012140b67028c9df9275c64648193b5cd7b494f07e2108f71d8",
+    "../C_P2_Django_reverse_v1/protocol.md": "7859bb6076872db4f342a0c3aae6a5b2fbce34056b615ff938c230da60bc460b",
+    "../C_P2_Django_reverse_v1/runs/G/T3/G3/result.json": "2810e68439214db9de9574c809a8b6a4bd4210b6063bb6c57dadb7b3696fbcca",
+    "../C_P2_Django_reverse_v1/runs/U/T3/G3/result.json": "d8b76b601b6d82123058d53280db9da9a4c9e8f774a6d190c948a4e8eacc1838",
+    "../C_P2_Django_v1/00_阶段结论.md": "aa308e34107352c1616dd3339071835a4bd9856a047b1a3600079e9f975ab524",
+    "../C_P2_Django_v1/adapters.py": "3d455e91e16a05729bef9b125a9b3bd8b9f6530d809f59273b2cdedbc97d17ef",
+    "../C_信息关系网_最小验证_v1/network.py": "6dc8ce5fa9d6bdb9c55bdefd68ec4b59838f89f98faa997e4ed60ea9c449f072",
+    "../C_信息关系网_最小验证_v1/network_fixed.py": "ce6964ec67f44065c311515a6a8eb888c2bbe5e052213dd83e659dc66b366e11",
+    "../C_信息关系网_最小验证_v1/修正说明.md": "818dd1b5320884bfe1b57dc50a72c3c39b8e91b65ab2f08ff3e46e51e0d18ca0",
+    "../C_信息关系网_最小验证_v1/最小验证结论.md": "d1702a8fa359d23997df08f31d19c34a6c0da1ff47e7ae90f5663c5fae06a910",
+    "../C_关系网理论设计_v2_待审/02_命题证明与反例.md": "59f630b9f3657b7c30c24e56a58fbf401670eec1107d83a236ff60586719da9a",
+    "../C_关系网理论设计_v2_待审/03_命题验证方案.md": "4013bef8d7cfc7f262fee487d09ff3f04b8c9fd2b564046b28ea31baf3424401",
+    "../D_历史依赖调查_v1/00_三批把关.md": "07d1f485a44115685de7bea0c53aade12224b407744e787a9d0aa389d8114060",
+    "../D_历史依赖调查_v1/03_实物核验.md": "6e01a3e61ae34af3f5de2e29a002bc23eb92abb17a73563007160eecc3158422",
+    "../E_有效性维护_v1/00_阶段把关.md": "b2261d4ba082b0456dfe47db29765441ab9a08160172b354b97c07b6a8343ee9",
+    "../E_有效性维护_v1/01_设计与边界.md": "27d709b0003908d9be5b2b552b4a96219b9f3f673930d7f87d27e15b098be0c6",
+    "../E_有效性维护_v1/04_离线复核.md": "c815ef95276cd1e441a3787e0a95de8f204a759e0c55feb29725247073b78432",
+    "../E_有效性维护_v1/memory_e.py": "04ebf2d57c835040462537c5d3b89dcea1069fe8f8e0f8724e04b8d733f6ee76",
+    "../F_下游选择性更新_v1/01_设计与发现.md": "3f3617a02940c12082db2620ea15a0e7d0cf9b64600025dd4d783fc8b9b47a91",
+    "../F_下游选择性更新_v1/02_费用与改进.md": "7a6f7ce7f877a8a3d8e20138aa2a7520391e638c26fd46b52c84ce02a7fcb787",
+    "../F_下游选择性更新_v1/audit/adverse/README.md": "477ec320b7078479b34d4c1197d8625127c36dc0415e5866f0ee52f301c6a908",
+    "../F_下游选择性更新_v1/audit/ref/README.md": "1b32e124c7136df45a900ca570c701741015cb62ca01bb1d438b8d4fd92196d7",
+    "../F_下游选择性更新_v1/code/engine.py": "4a7a2cf40ee393337362c359dbd81355ab6469ee8eaa5b706e6f7ffa53a24a88",
+    "../F_下游选择性更新_v1/code/refine.py": "ed4a2d812048f76dee1764640ab3f7c755cb31dc7dd3c5e5ca72270b093c7b6d",
+    "../F_下游选择性更新_v1/gw/结果.md": "e4c49a4c89bb97b2e94aa98c59cee68619a3c34117801cae830b9b8b6bd5eeb4"
+  },
+  "设计稿sha256": {
+    "G4_设计稿_v1/00_把关页.md": "9cb6141a87b472b03533ca27e98f713f9c56b27e324997ff8e5f36a3dc9b6ab4",
+    "G4_设计稿_v1/01_机制取舍.md": "1d78da5d5bcd49a02e0e7beebd5c525d983360cedce8b34ac1c2881823a648c7",
+    "G4_设计稿_v1/02_统一设计.md": "37c088db17a5b2e610ac90b4bf36d1a9bb78a603ec24b50469c8ae06a1964edb",
+    "G4_设计稿_v1/03_分阶段验证.md": "55df1f93b5d45e12a416423b3b831e6d09a84d1aa09cb56d6347a518a7a0b9b2",
+    "G4_设计稿_v1/04_回归与记录.md": "23bdcedffc8da896ce456cef9e4e05fbcf49731351ce6005a5b96bd15eceb6a6"
+  }
+}

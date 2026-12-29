@@ -1,0 +1,120 @@
+{
+ "G": [
+  {
+   "roles": {
+    "write": {
+     "rows": 2,
+     "decl": 2,
+     "origins": 2,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 4,
+     "start": 1797959254.664918,
+     "finish": 1797959275.704906,
+     "sec": 21.04,
+     "input_file_bytes": 952,
+     "input_file_tokens": 271,
+     "read_bytes": 940,
+     "read_tokens": 282,
+     "query_tokens": 6,
+     "answer_tokens": 68,
+     "answer_bytes": 212,
+     "visible": 356
+    }
+   },
+   "visible": 356,
+   "state_bytes": 50264,
+   "wall": 21.21,
+   "cpu": 0.1799,
+   "source_count": 1,
+   "deliver_bytes": 195,
+   "plan": {
+    "delivered": 0,
+    "items": 0,
+    "outside": 0,
+    "packet_bytes": 0,
+    "packet_count": 0,
+    "role_bytes": 0,
+    "separate_bytes": 0,
+    "source_versions": 1
+   }
+  },
+  {
+   "roles": {
+    "action": {
+     "requests": 3,
+     "start": 1797959276.062935,
+     "finish": 1797959298.200842,
+     "sec": 22.14,
+     "input_file_bytes": 2947,
+     "input_file_tokens": 843,
+     "read_bytes": 2385,
+     "read_tokens": 705,
+     "query_tokens": 11,
+     "answer_tokens": 98,
+     "answer_bytes": 279,
+     "visible": 814
+    },
+    "basis": {
+     "requests": 3,
+     "start": 1797959298.2027142,
+     "finish": 1797959307.104734,
+     "sec": 8.9,
+     "input_file_bytes": 2535,
+     "input_file_tokens": 704,
+     "read_bytes": 2189,
+     "read_tokens": 632,
+     "query_tokens": 11,
+     "answer_tokens": 42,
+     "answer_bytes": 132,
+     "visible": 685
+    },
+    "write": {
+     "rows": 2,
+     "decl": 2,
+     "origins": 3,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 2,
+     "start": 1797959307.1234791,
+     "finish": 1797959353.0833778,
+     "sec": 45.96,
+     "input_file_bytes": 1678,
+     "input_file_tokens": 495,
+     "read_bytes": 1662,
+     "read_tokens": 504,
+     "query_tokens": 8,
+     "answer_tokens": 96,
+     "answer_bytes": 278,
+     "visible": 608
+    }
+   },
+   "visible": 2107,
+   "state_bytes": 125199,
+   "wall": 77.22,
+   "cpu": 0.2433,
+   "source_count": 3,
+   "deliver_bytes": 448,
+   "plan": {
+    "delivered": 2,
+    "items": 2,
+    "outside": 0,
+    "packet_bytes": 1814,
+    "packet_count": 1,
+    "role_bytes": 1643,
+    "separate_bytes": 2968,
+    "source_versions": 4
+   },
+   "queues": {
+    "basis_change": 0,
+    "basis_open": 0,
+    "change": 1,
+    "keep": 1,
+    "refresh_only": 0,
+    "replace": 0,
+    "review": 1,
+    "uncertain": 0
+   }
+  }
+ ]
+}

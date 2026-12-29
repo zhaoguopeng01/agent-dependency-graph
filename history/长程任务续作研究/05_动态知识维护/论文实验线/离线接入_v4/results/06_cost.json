@@ -1,0 +1,614 @@
+{
+  "scope": "Non-scoring neutral workload. All generated calls and spend are hypothetical. No model API was used. No S0 or S1 authorization.",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "effort": "medium",
+  "price_basis": "v3 standard, no cache deductions",
+  "book_sha256": "ecb21a1d5adc46d57c6c7fd15f24946802eb8b6e529ee284198e6159832f66c6",
+  "v3_prices": {
+    "input_per_million": 0.75,
+    "cache_per_million": 0.075,
+    "output_per_million": 4.5
+  },
+  "v3_per_unit_cap": {
+    "api": 1.0,
+    "fixed": 1.5,
+    "owner": 4.0
+  },
+  "v3_usd": {
+    "low": {
+      "api_A": 0.0825,
+      "fixed_R": 0.0495,
+      "fixed_F": 0.134775,
+      "fixed_G": 0.0495,
+      "owner_R": 0.297,
+      "owner_F": 0.4968,
+      "owner_G": 0.297,
+      "owner_M": 0.3402
+    },
+    "central": {
+      "api_A": 0.0825,
+      "fixed_R": 0.09825,
+      "fixed_F": 0.5277375,
+      "fixed_G": 0.09825,
+      "owner_R": 0.5895,
+      "owner_F": 1.5977325,
+      "owner_G": 0.5895,
+      "owner_M": 0.7659
+    },
+    "stress": {
+      "api_A": 0.0825,
+      "fixed_R": 0.21675,
+      "fixed_F": 2.377875,
+      "fixed_G": 0.21675,
+      "owner_R": 1.3005,
+      "owner_F": 7.741875,
+      "owner_G": 1.3005,
+      "owner_M": 1.9665
+    }
+  },
+  "checks": {
+    "previous_adapter": "c88fa7e3fb59def0668845a47947fab321ed129820642c0f03be87ee36019c62",
+    "final_adapter": "53cfc0a7968a9ac3182cf348372c04bf031ec595920e6ec5948b23b4de5c0009",
+    "encoder": "141d2a0446e981d03c2e9d4c32b53d3780fd0160493d1366baa4fe7f5faf3ab8",
+    "parity_top10": "9a41760549172c1b8f50f7b5d72b8b97eb565beff8ba9a7fd601587793d78887",
+    "matching_runs": 16,
+    "scope": "All four captures have the same normalized data, including payload volumes, stages, comparisons and verification counts. Excluded clocks, CPU, RSS, version IDs and numeric distance from threshold.",
+    "normalized_fingerprint": "b18f5b687ed06ca8789dbcc3c0b3cd8b1744d687a16cdc20b32a7ee6ada95bab"
+  },
+  "pricing_rule": "Keep v3 executor. For each short callback kind use max(v3 input * count, summed local JSON o200k), plus v3 output * count including reasoning. Actual API framing unknown. No generated drafts or long extraction measured. No double-counted retrieval text.",
+  "wall_rule": "Single serial control. Transfer collapsed into one window. Ongoing combines first three releases then one window per remaining release; all 50 routes placed last. No model latency measured.",
+  "sensitivity": [
+    {
+      "shape": "transfer",
+      "entities": 42,
+      "facts": 168,
+      "pairs": 252,
+      "candidates": 12,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 168,
+        "order": 0,
+        "route": 10,
+        "verify": 12
+      },
+      "logical_calls": 190,
+      "payload_input_o200k": 35519,
+      "per_unit_cap_usd": 1.5,
+      "if_serial": {
+        "calls_per_window": [
+          190
+        ],
+        "seconds_per_call_to_fill_60min": 18.94737,
+        "peak_minutes": {
+          "1": 3.1667,
+          "3": 9.5,
+          "5": 15.8333
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.0495,
+          "aux_input": 57251,
+          "aux_output": 19000,
+          "aux_usd": 0.12843825,
+          "unit_usd": 0.17793825,
+          "over_cap": false,
+          "remaining_usd": 1.32206175,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.16163925,
+          "S0_plus_S1a_before_caps_usd": 0.6363765
+        },
+        "central": {
+          "executor_usd": 0.09825,
+          "aux_input": 85500,
+          "aux_output": 34200,
+          "aux_usd": 0.218025,
+          "unit_usd": 0.316275,
+          "over_cap": false,
+          "remaining_usd": 1.183725,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.27878925,
+          "S0_plus_S1a_before_caps_usd": 1.10805,
+          "affordable_short_calls": 1221,
+          "affordable_verifications_if_others_fixed": 1043,
+          "avg_output_limit_raw_no_wrapper": 1608.3167
+        },
+        "stress": {
+          "executor_usd": 0.21675,
+          "aux_input": 123500,
+          "aux_output": 66500,
+          "aux_usd": 0.391875,
+          "unit_usd": 0.608625,
+          "over_cap": false,
+          "remaining_usd": 0.891375,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.54263925,
+          "S0_plus_S1a_before_caps_usd": 2.16675
+        }
+      }
+    },
+    {
+      "shape": "transfer",
+      "entities": 12,
+      "facts": 168,
+      "pairs": 1092,
+      "candidates": 86,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 168,
+        "order": 0,
+        "route": 10,
+        "verify": 86
+      },
+      "logical_calls": 264,
+      "payload_input_o200k": 59274,
+      "per_unit_cap_usd": 1.5,
+      "if_serial": {
+        "calls_per_window": [
+          264
+        ],
+        "seconds_per_call_to_fill_60min": 13.63636,
+        "peak_minutes": {
+          "1": 4.4,
+          "3": 13.2,
+          "5": 22.0
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.0495,
+          "aux_input": 81006,
+          "aux_output": 26400,
+          "aux_usd": 0.1795545,
+          "unit_usd": 0.2290545,
+          "over_cap": false,
+          "remaining_usd": 1.2709455,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.2127555,
+          "S0_plus_S1a_before_caps_usd": 0.738609
+        },
+        "central": {
+          "executor_usd": 0.09825,
+          "aux_input": 118800,
+          "aux_output": 47520,
+          "aux_usd": 0.30294,
+          "unit_usd": 0.40119,
+          "over_cap": false,
+          "remaining_usd": 1.09881,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.3565455,
+          "S0_plus_S1a_before_caps_usd": 1.27788,
+          "affordable_short_calls": 1221,
+          "affordable_verifications_if_others_fixed": 1043,
+          "avg_output_limit_raw_no_wrapper": 1142.5038
+        },
+        "stress": {
+          "executor_usd": 0.21675,
+          "aux_input": 171600,
+          "aux_output": 92400,
+          "aux_usd": 0.5445,
+          "unit_usd": 0.76125,
+          "over_cap": false,
+          "remaining_usd": 0.73875,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.6770055,
+          "S0_plus_S1a_before_caps_usd": 2.472
+        }
+      }
+    },
+    {
+      "shape": "transfer",
+      "entities": 3,
+      "facts": 168,
+      "pairs": 4620,
+      "candidates": 389,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 168,
+        "order": 0,
+        "route": 10,
+        "verify": 389
+      },
+      "logical_calls": 567,
+      "payload_input_o200k": 156463,
+      "per_unit_cap_usd": 1.5,
+      "if_serial": {
+        "calls_per_window": [
+          567
+        ],
+        "seconds_per_call_to_fill_60min": 6.34921,
+        "peak_minutes": {
+          "1": 9.45,
+          "3": 28.35,
+          "5": 47.25
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.0495,
+          "aux_input": 178195,
+          "aux_output": 56700,
+          "aux_usd": 0.38879625,
+          "unit_usd": 0.43829625,
+          "over_cap": false,
+          "remaining_usd": 1.06170375,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.42199725,
+          "S0_plus_S1a_before_caps_usd": 1.1570925
+        },
+        "central": {
+          "executor_usd": 0.09825,
+          "aux_input": 255150,
+          "aux_output": 102060,
+          "aux_usd": 0.6506325,
+          "unit_usd": 0.7488825,
+          "over_cap": false,
+          "remaining_usd": 0.7511175,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.67486725,
+          "S0_plus_S1a_before_caps_usd": 1.973265,
+          "affordable_short_calls": 1221,
+          "affordable_verifications_if_others_fixed": 1043,
+          "avg_output_limit_raw_no_wrapper": 503.3912
+        },
+        "stress": {
+          "executor_usd": 0.21675,
+          "aux_input": 368550,
+          "aux_output": 198450,
+          "aux_usd": 1.1694375,
+          "unit_usd": 1.3861875,
+          "over_cap": false,
+          "remaining_usd": 0.1138125,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.22712225,
+          "S0_plus_S1a_before_caps_usd": 3.721875
+        }
+      }
+    },
+    {
+      "shape": "transfer",
+      "entities": 1,
+      "facts": 168,
+      "pairs": 14028,
+      "candidates": 1191,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 168,
+        "order": 0,
+        "route": 10,
+        "verify": 1191
+      },
+      "logical_calls": 1369,
+      "payload_input_o200k": 413990,
+      "per_unit_cap_usd": 1.5,
+      "if_serial": {
+        "calls_per_window": [
+          1369
+        ],
+        "seconds_per_call_to_fill_60min": 2.62966,
+        "peak_minutes": {
+          "1": 22.8167,
+          "3": 68.45,
+          "5": 114.0833
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.0495,
+          "aux_input": 435722,
+          "aux_output": 136900,
+          "aux_usd": 0.9428415,
+          "unit_usd": 0.9923415,
+          "over_cap": false,
+          "remaining_usd": 0.5076585,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.9760425,
+          "S0_plus_S1a_before_caps_usd": 2.265183
+        },
+        "central": {
+          "executor_usd": 0.09825,
+          "aux_input": 616050,
+          "aux_output": 246420,
+          "aux_usd": 1.5709275,
+          "unit_usd": 1.6691775,
+          "over_cap": true,
+          "remaining_usd": -0.1691775,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.5176325,
+          "S0_plus_S1a_before_caps_usd": 3.813855,
+          "affordable_short_calls": 1221,
+          "affordable_verifications_if_others_fixed": 1043,
+          "avg_output_limit_raw_no_wrapper": 177.1378
+        },
+        "stress": {
+          "executor_usd": 0.21675,
+          "aux_input": 889850,
+          "aux_output": 479150,
+          "aux_usd": 2.8235625,
+          "unit_usd": 3.0403125,
+          "over_cap": true,
+          "remaining_usd": -1.5403125,
+          "unit_if_raw_json_input_no_wrapper_usd": 2.6834175,
+          "S0_plus_S1a_before_caps_usd": 7.030125
+        }
+      }
+    },
+    {
+      "shape": "ongoing",
+      "entities": 42,
+      "facts": 178,
+      "pairs": 292,
+      "candidates": 20,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 178,
+        "order": 0,
+        "route": 50,
+        "verify": 20
+      },
+      "logical_calls": 248,
+      "payload_input_o200k": 45262,
+      "per_unit_cap_usd": 4.0,
+      "if_serial": {
+        "calls_per_window": [
+          83,
+          18,
+          27,
+          22,
+          26,
+          72
+        ],
+        "seconds_per_call_to_fill_60min": 43.37349,
+        "peak_minutes": {
+          "1": 1.3833,
+          "3": 4.15,
+          "5": 6.9167
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.297,
+          "aux_input": 74824,
+          "aux_output": 24800,
+          "aux_usd": 0.167718,
+          "unit_usd": 0.464718,
+          "over_cap": false,
+          "remaining_usd": 3.535282,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.4425465
+        },
+        "central": {
+          "executor_usd": 0.5895,
+          "aux_input": 111600,
+          "aux_output": 44640,
+          "aux_usd": 0.28458,
+          "unit_usd": 0.87408,
+          "over_cap": false,
+          "remaining_usd": 3.12592,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.8243265,
+          "affordable_short_calls": 2972,
+          "affordable_verifications_if_others_fixed": 2744,
+          "avg_output_limit_raw_no_wrapper": 3025.5856
+        },
+        "stress": {
+          "executor_usd": 1.3005,
+          "aux_input": 161200,
+          "aux_output": 86800,
+          "aux_usd": 0.5115,
+          "unit_usd": 1.812,
+          "over_cap": false,
+          "remaining_usd": 2.188,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.7250465
+        }
+      }
+    },
+    {
+      "shape": "ongoing",
+      "entities": 12,
+      "facts": 178,
+      "pairs": 1232,
+      "candidates": 109,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 178,
+        "order": 0,
+        "route": 50,
+        "verify": 109
+      },
+      "logical_calls": 337,
+      "payload_input_o200k": 73866,
+      "per_unit_cap_usd": 4.0,
+      "if_serial": {
+        "calls_per_window": [
+          107,
+          24,
+          41,
+          35,
+          45,
+          85
+        ],
+        "seconds_per_call_to_fill_60min": 33.64486,
+        "peak_minutes": {
+          "1": 1.7833,
+          "3": 5.35,
+          "5": 8.9167
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.297,
+          "aux_input": 103428,
+          "aux_output": 33700,
+          "aux_usd": 0.229221,
+          "unit_usd": 0.526221,
+          "over_cap": false,
+          "remaining_usd": 3.473779,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.5040495
+        },
+        "central": {
+          "executor_usd": 0.5895,
+          "aux_input": 151650,
+          "aux_output": 60660,
+          "aux_usd": 0.3867075,
+          "unit_usd": 0.9762075,
+          "over_cap": false,
+          "remaining_usd": 3.0237925,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.9178695,
+          "affordable_short_calls": 2972,
+          "affordable_verifications_if_others_fixed": 2744,
+          "avg_output_limit_raw_no_wrapper": 2212.3973
+        },
+        "stress": {
+          "executor_usd": 1.3005,
+          "aux_input": 219050,
+          "aux_output": 117950,
+          "aux_usd": 0.6950625,
+          "unit_usd": 1.9955625,
+          "over_cap": false,
+          "remaining_usd": 2.0044375,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.8866745
+        }
+      }
+    },
+    {
+      "shape": "ongoing",
+      "entities": 3,
+      "facts": 178,
+      "pairs": 5192,
+      "candidates": 418,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 178,
+        "order": 0,
+        "route": 50,
+        "verify": 418
+      },
+      "logical_calls": 646,
+      "payload_input_o200k": 173087,
+      "per_unit_cap_usd": 4.0,
+      "if_serial": {
+        "calls_per_window": [
+          167,
+          60,
+          93,
+          76,
+          109,
+          141
+        ],
+        "seconds_per_call_to_fill_60min": 21.55689,
+        "peak_minutes": {
+          "1": 2.7833,
+          "3": 8.35,
+          "5": 13.9167
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.297,
+          "aux_input": 202649,
+          "aux_output": 64600,
+          "aux_usd": 0.44268675,
+          "unit_usd": 0.73968675,
+          "over_cap": false,
+          "remaining_usd": 3.26031325,
+          "unit_if_raw_json_input_no_wrapper_usd": 0.71751525
+        },
+        "central": {
+          "executor_usd": 0.5895,
+          "aux_input": 290700,
+          "aux_output": 116280,
+          "aux_usd": 0.741285,
+          "unit_usd": 1.330785,
+          "over_cap": false,
+          "remaining_usd": 2.669215,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.24257525,
+          "affordable_short_calls": 2972,
+          "affordable_verifications_if_others_fixed": 2744,
+          "avg_output_limit_raw_no_wrapper": 1128.5465
+        },
+        "stress": {
+          "executor_usd": 1.3005,
+          "aux_input": 419900,
+          "aux_output": 226100,
+          "aux_usd": 1.332375,
+          "unit_usd": 2.632875,
+          "over_cap": false,
+          "remaining_usd": 1.367125,
+          "unit_if_raw_json_input_no_wrapper_usd": 2.44776525
+        }
+      }
+    },
+    {
+      "shape": "ongoing",
+      "entities": 1,
+      "facts": 178,
+      "pairs": 15753,
+      "candidates": 1325,
+      "callbacks": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 178,
+        "order": 0,
+        "route": 50,
+        "verify": 1325
+      },
+      "logical_calls": 1553,
+      "payload_input_o200k": 464301,
+      "per_unit_cap_usd": 4.0,
+      "if_serial": {
+        "calls_per_window": [
+          333,
+          156,
+          257,
+          178,
+          302,
+          327
+        ],
+        "seconds_per_call_to_fill_60min": 10.81081,
+        "peak_minutes": {
+          "1": 5.55,
+          "3": 16.65,
+          "5": 27.75
+        }
+      },
+      "levels": {
+        "low": {
+          "executor_usd": 0.297,
+          "aux_input": 493863,
+          "aux_output": 155300,
+          "aux_usd": 1.06924725,
+          "unit_usd": 1.36624725,
+          "over_cap": false,
+          "remaining_usd": 2.63375275,
+          "unit_if_raw_json_input_no_wrapper_usd": 1.34407575
+        },
+        "central": {
+          "executor_usd": 0.5895,
+          "aux_input": 698850,
+          "aux_output": 279540,
+          "aux_usd": 1.7820675,
+          "unit_usd": 2.3715675,
+          "over_cap": false,
+          "remaining_usd": 1.6284325,
+          "unit_if_raw_json_input_no_wrapper_usd": 2.19565575,
+          "affordable_short_calls": 2972,
+          "affordable_verifications_if_others_fixed": 2744,
+          "avg_output_limit_raw_no_wrapper": 438.1876
+        },
+        "stress": {
+          "executor_usd": 1.3005,
+          "aux_input": 1009450,
+          "aux_output": 543550,
+          "aux_usd": 3.2030625,
+          "unit_usd": 4.5035625,
+          "over_cap": true,
+          "remaining_usd": -0.5035625,
+          "unit_if_raw_json_input_no_wrapper_usd": 4.09470075
+        }
+      }
+    }
+  ]
+}

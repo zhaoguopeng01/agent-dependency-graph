@@ -1,0 +1,2021 @@
+{
+  "sequence": {
+    "nodes": 12,
+    "groups": {
+      "a": [],
+      "b": [],
+      "c": [],
+      "d": [],
+      "e": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "f": [
+        [
+          "e"
+        ]
+      ],
+      "g": [],
+      "h": [
+        [
+          "i"
+        ],
+        [
+          "g"
+        ]
+      ],
+      "i": [
+        [
+          "h"
+        ]
+      ],
+      "j": [],
+      "k": [
+        [
+          "j"
+        ]
+      ],
+      "l": [
+        [
+          "k"
+        ]
+      ]
+    },
+    "trace": [
+      {
+        "at": "01",
+        "event": "initial",
+        "key": null,
+        "decision": null,
+        "changed_fact_records": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [],
+          "queries": 12,
+          "visits": 12
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "impact": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "direct": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 1038,
+        "extra_tokens": 0,
+        "full_tokens": 1038,
+        "planner_queries": 12,
+        "planner_visits": 28,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "02",
+        "event": "unchanged",
+        "key": null,
+        "decision": null,
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "impact": [],
+        "direct": [],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 0,
+        "extra_tokens": 0,
+        "full_tokens": 1038,
+        "planner_queries": 0,
+        "planner_visits": 0,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "03",
+        "event": "receipt_due",
+        "key": "b",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [
+            "a",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "impact": [
+          "b",
+          "e",
+          "f"
+        ],
+        "direct": [
+          "b"
+        ],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 49,
+        "extra_tokens": 0,
+        "full_tokens": 1038,
+        "planner_queries": 3,
+        "planner_visits": 12,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "04",
+        "event": "challenge",
+        "key": "a",
+        "decision": "no",
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "impact": [
+          "a",
+          "e",
+          "f"
+        ],
+        "direct": [
+          "a"
+        ],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 56,
+        "extra_tokens": 0,
+        "full_tokens": 1045,
+        "planner_queries": 2,
+        "planner_visits": 7,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        }
+      },
+      {
+        "at": "05",
+        "event": "challenge",
+        "key": "c",
+        "decision": "unknown",
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "impact": [
+          "c",
+          "e",
+          "f"
+        ],
+        "direct": [
+          "c"
+        ],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 56,
+        "extra_tokens": 0,
+        "full_tokens": 1066,
+        "planner_queries": 5,
+        "planner_visits": 6,
+        "cold": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        }
+      },
+      {
+        "at": "06",
+        "event": "challenge",
+        "key": "a",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_review": {
+          "valid": [
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "impact": [
+          "a",
+          "e",
+          "f"
+        ],
+        "direct": [
+          "a"
+        ],
+        "extra": [
+          "e"
+        ],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [
+          "e",
+          "f"
+        ],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 310,
+        "extra_tokens": 233,
+        "full_tokens": 1087,
+        "planner_queries": 7,
+        "planner_visits": 17,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "07",
+        "event": "arrival",
+        "key": null,
+        "decision": null,
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_screen": {
+          "valid": [],
+          "queries": 12,
+          "visits": 0
+        },
+        "before_review": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "impact": [],
+        "direct": [],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 0,
+        "extra_tokens": 0,
+        "full_tokens": 1087,
+        "planner_queries": 0,
+        "planner_visits": 0,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "08",
+        "event": "arrival",
+        "key": "c",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 12,
+        "before_screen": {
+          "valid": [],
+          "queries": 12,
+          "visits": 0
+        },
+        "before_review": {
+          "valid": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "after_direct": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "impact": [
+          "c",
+          "e",
+          "f"
+        ],
+        "direct": [
+          "c"
+        ],
+        "extra": [],
+        "full": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        },
+        "full_check": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 84,
+        "extra_tokens": 0,
+        "full_tokens": 1101,
+        "planner_queries": 3,
+        "planner_visits": 8,
+        "cold": {
+          "valid": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 24
+        }
+      },
+      {
+        "at": "09",
+        "event": "revoke_fact",
+        "key": "a",
+        "decision": null,
+        "changed_fact_records": [
+          "a",
+          "e"
+        ],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "impact": [
+          "a",
+          "e",
+          "f"
+        ],
+        "direct": [],
+        "extra": [
+          "e"
+        ],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [
+          "e",
+          "f"
+        ],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 234,
+        "extra_tokens": 234,
+        "full_tokens": 1025,
+        "planner_queries": 6,
+        "planner_visits": 16,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "10",
+        "event": "challenge",
+        "key": "e",
+        "decision": "no",
+        "changed_fact_records": [],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "impact": [
+          "e",
+          "f"
+        ],
+        "direct": [
+          "e"
+        ],
+        "extra": [],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 20
+        },
+        "local_tokens": 241,
+        "extra_tokens": 0,
+        "full_tokens": 1032,
+        "planner_queries": 2,
+        "planner_visits": 2,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        }
+      },
+      {
+        "at": "11",
+        "event": "challenge",
+        "key": "e",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 23
+        },
+        "impact": [
+          "e",
+          "f"
+        ],
+        "direct": [
+          "e"
+        ],
+        "extra": [
+          "f"
+        ],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [
+          "f"
+        ],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 355,
+        "extra_tokens": 93,
+        "full_tokens": 1053,
+        "planner_queries": 4,
+        "planner_visits": 16,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "12",
+        "event": "challenge",
+        "key": "g",
+        "decision": "no",
+        "changed_fact_records": [],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "impact": [
+          "g",
+          "h",
+          "i"
+        ],
+        "direct": [
+          "g"
+        ],
+        "extra": [],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 56,
+        "extra_tokens": 0,
+        "full_tokens": 1060,
+        "planner_queries": 5,
+        "planner_visits": 9,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        }
+      },
+      {
+        "at": "13",
+        "event": "challenge",
+        "key": "g",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "impact": [
+          "g",
+          "h",
+          "i"
+        ],
+        "direct": [
+          "g"
+        ],
+        "extra": [
+          "h"
+        ],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [
+          "h",
+          "i"
+        ],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 216,
+        "extra_tokens": 139,
+        "full_tokens": 1081,
+        "planner_queries": 7,
+        "planner_visits": 13,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "14",
+        "event": "challenge",
+        "key": "j",
+        "decision": "yes",
+        "changed_fact_records": [],
+        "valid_facts": 11,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j"
+          ],
+          "queries": 12,
+          "visits": 26
+        },
+        "impact": [
+          "j",
+          "k",
+          "l"
+        ],
+        "direct": [
+          "j"
+        ],
+        "extra": [
+          "k"
+        ],
+        "full": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [
+          "k",
+          "l"
+        ],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        },
+        "local_tokens": 149,
+        "extra_tokens": 93,
+        "full_tokens": 1088,
+        "planner_queries": 6,
+        "planner_visits": 10,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 28
+        }
+      },
+      {
+        "at": "15",
+        "event": "fact_due",
+        "key": "d",
+        "decision": null,
+        "changed_fact_records": [
+          "d",
+          "e",
+          "f"
+        ],
+        "valid_facts": 8,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "impact": [
+          "d",
+          "e",
+          "f"
+        ],
+        "direct": [],
+        "extra": [],
+        "full": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "local_tokens": 0,
+        "extra_tokens": 0,
+        "full_tokens": 684,
+        "planner_queries": 0,
+        "planner_visits": 0,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        }
+      },
+      {
+        "at": "16",
+        "event": "unchanged",
+        "key": null,
+        "decision": null,
+        "changed_fact_records": [],
+        "valid_facts": 8,
+        "before_review": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "after_direct": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "impact": [],
+        "direct": [],
+        "extra": [],
+        "full": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ],
+        "stalled_after_direct": [],
+        "after_repair": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "full_check": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        },
+        "local_tokens": 0,
+        "extra_tokens": 0,
+        "full_tokens": 684,
+        "planner_queries": 0,
+        "planner_visits": 0,
+        "cold": {
+          "valid": [
+            "b",
+            "c",
+            "g",
+            "h",
+            "i",
+            "j",
+            "k",
+            "l"
+          ],
+          "queries": 12,
+          "visits": 19
+        }
+      }
+    ],
+    "including_initial": {
+      "direct": 22,
+      "extra": 5,
+      "full": 178,
+      "stalled_after_direct": 9,
+      "local": 27,
+      "local_tokens": 2844,
+      "extra_tokens": 792,
+      "full_tokens": 16207,
+      "planner_queries": 62,
+      "planner_visits": 144,
+      "events": 16,
+      "stalled_ticks": 5,
+      "query_pairs": 192,
+      "mismatches": 0,
+      "settled_visits": 403,
+      "frontier_reviews": 2
+    },
+    "after_initial": {
+      "direct": 10,
+      "extra": 5,
+      "full": 166,
+      "stalled_after_direct": 9,
+      "local": 15,
+      "local_tokens": 1806,
+      "extra_tokens": 792,
+      "full_tokens": 15169,
+      "planner_queries": 50,
+      "planner_visits": 116,
+      "events": 15,
+      "stalled_ticks": 5,
+      "query_pairs": 180,
+      "mismatches": 0,
+      "settled_visits": 375,
+      "frontier_reviews": 2
+    }
+  },
+  "truth_table": {
+    "patterns": 256,
+    "complete": 31,
+    "blocked": 225,
+    "fragmented": 36,
+    "queries": 512
+  },
+  "switch_without_stale_branch": {
+    "changed": [
+      "a",
+      "e"
+    ],
+    "old_proof": [
+      "a",
+      "b",
+      "e",
+      "f"
+    ],
+    "new_proof": [
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "additional_reviews": 0
+  },
+  "limits": [
+    "Synthetic external decisions and fixed dependency structure. No semantic correctness test. Local repair is an external test driver.",
+    "Counts concern submitted use reviews. Shared source screening, planner, and diagnostic query costs are separate.",
+    "Tokens count review request bodies only. A full comparator reissues all fact-eligible decisions on a same-start fork at every tick."
+  ]
+}

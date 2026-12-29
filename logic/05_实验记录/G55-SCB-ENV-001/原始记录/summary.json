@@ -1,0 +1,34 @@
+{
+  "actual_method_alignment_on_real_cases": null,
+  "benchmark_predictions": 0,
+  "differing_native_stage_seals": 3,
+  "files_sha256": {
+    "check.py": "4dfd57a376f461e62a34692ab1777ae5f29cf80e9e55cd401c40c983575b3380",
+    "common.py": "cfecb148e9ae16e1ef27b4f649caa253559a38615cd775a6d8bac97696396538",
+    "fixture.py": "73bfa478f2f2850855d58b554e38fee98721ab3f69825a23fae6140223e25f05",
+    "g_adapter.py": "7dc3598981f43fe594cbf51661bc32937a6ecca559c645bd712c94783d5274a4",
+    "paired.py": "24f96cba35bc9da9a993561ecf416788b5d5402d1e72f36beaddb96498a16e06",
+    "sg_adapter.py": "e1281fae8af57d7671739852b24b32c79baa66ed1d3f9e49ff93844405976c6c",
+    "test_bridge.py": "88edc227a4a838841a80179d09eeda8248e4616d142d312ecdba5e2951c9cdbd",
+    "test_paired.py": "81f6b94af215b2c593964606c702981a1b101d3f065d6ecc0d3305bf6d1ba8a9",
+    "verify.zsh": "964975ef9e9f57d7c71e307ddb27aa74125fa0537af02d002a7cef878f1b16b5"
+  },
+  "formal_registration": false,
+  "historical_anchors": 205,
+  "input_repeat_byte_identical": true,
+  "model_calls": 0,
+  "paired_synthetic_checks": true,
+  "same_sources_as_SG_ENV_001": true,
+  "scope": "offline_only",
+  "shared_diagnostics": [
+    "Impact-F1",
+    "Over-Inv",
+    "Under-Inv"
+  ],
+  "source_cases": 50,
+  "source_events_identical": 256,
+  "synthetic_G_reader_exchanges": 12,
+  "synthetic_SG_reader_exchanges": 10,
+  "synthetic_repeat_identical_except_native_seals": true,
+  "verified_G_copies": 163
+}

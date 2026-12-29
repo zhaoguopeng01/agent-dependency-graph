@@ -1,0 +1,687 @@
+{
+ "run1_a": {
+  "track": "plugin",
+  "periods": [
+   {
+    "revision": 1,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": null
+   },
+   {
+    "revision": 2,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "retain",
+     "observed_change": false,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 3,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 4,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   }
+  ],
+  "summary": {
+   "expected": 4,
+   "received": 4,
+   "missing": 0,
+   "extra_submissions": 0,
+   "business_correct": 4,
+   "refs_correct": 4,
+   "both_correct": 4,
+   "refs_required": 9,
+   "refs_covered": 9,
+   "error_counts": {},
+   "retain": {
+    "expected": 1,
+    "pair_correct": 1,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 2,
+    "pair_correct": 2,
+    "unobservable": 0
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 0,
+   "recovered": 0,
+   "complete": true
+  },
+  "label": "run1_a",
+  "calls": 8,
+  "reads": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "submitted_without_fresh_read": [],
+  "updates": [],
+  "inputs": 9693,
+  "cached": 4992,
+  "outputs": 942,
+  "reasoning": 709,
+  "cost": 0.00813915,
+  "api_ms": 24870.424,
+  "view_present": 0,
+  "g_file_reads": 0,
+  "g_commits": 0,
+  "g_ms": 0,
+  "observe_ms": 0.0
+ },
+ "run1_d": {
+  "track": "plugin",
+  "periods": [
+   {
+    "revision": 1,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": null
+   },
+   {
+    "revision": 2,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "retain",
+     "observed_change": false,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 3,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 4,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   }
+  ],
+  "summary": {
+   "expected": 4,
+   "received": 4,
+   "missing": 0,
+   "extra_submissions": 0,
+   "business_correct": 4,
+   "refs_correct": 4,
+   "both_correct": 4,
+   "refs_required": 9,
+   "refs_covered": 9,
+   "error_counts": {},
+   "retain": {
+    "expected": 1,
+    "pair_correct": 1,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 2,
+    "pair_correct": 2,
+    "unobservable": 0
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 0,
+   "recovered": 0,
+   "complete": true
+  },
+  "label": "run1_d",
+  "calls": 8,
+  "reads": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "submitted_without_fresh_read": [],
+  "updates": [
+   1,
+   3,
+   4
+  ],
+  "inputs": 10333,
+  "cached": 2816,
+  "outputs": 1343,
+  "reasoning": 1110,
+  "cost": 0.01189245,
+  "api_ms": 25074.77,
+  "view_present": 7,
+  "g_file_reads": 56,
+  "g_commits": 6,
+  "g_ms": 8.791,
+  "observe_ms": 33.004
+ },
+ "run2_d": {
+  "track": "tag",
+  "periods": [
+   {
+    "revision": 1,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": false,
+    "songCount_ok": false,
+    "business_ok": false,
+    "required_refs": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": false,
+    "errors": [
+     "action",
+     "songCount"
+    ],
+    "transition": null
+   },
+   {
+    "revision": 2,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": false,
+    "songCount_ok": false,
+    "business_ok": false,
+    "required_refs": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": false,
+    "errors": [
+     "action",
+     "songCount"
+    ],
+    "transition": {
+     "expected": "retain",
+     "observed_change": false,
+     "pair_correct": false,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": true,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 3,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": false,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": true
+    }
+   },
+   {
+    "revision": 4,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 5,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   }
+  ],
+  "summary": {
+   "expected": 5,
+   "received": 5,
+   "missing": 0,
+   "extra_submissions": 0,
+   "business_correct": 3,
+   "refs_correct": 5,
+   "both_correct": 3,
+   "refs_required": 13,
+   "refs_covered": 13,
+   "error_counts": {
+    "action": 2,
+    "songCount": 2
+   },
+   "retain": {
+    "expected": 1,
+    "pair_correct": 0,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 3,
+    "pair_correct": 2,
+    "unobservable": 0
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 1,
+   "recovered": 1,
+   "complete": false
+  },
+  "label": "run2_d",
+  "calls": 10,
+  "reads": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "submitted_without_fresh_read": [],
+  "updates": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "inputs": 19443,
+  "cached": 9728,
+  "outputs": 2176,
+  "reasoning": 1854,
+  "cost": 0.01780785,
+  "api_ms": 36301.597,
+  "view_present": 9,
+  "g_file_reads": 88,
+  "g_commits": 7,
+  "g_ms": 11.067,
+  "observe_ms": 38.919
+ },
+ "run2_a": {
+  "track": "tag",
+  "periods": [
+   {
+    "revision": 1,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": false,
+    "songCount_ok": false,
+    "business_ok": false,
+    "required_refs": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": false,
+    "errors": [
+     "action",
+     "songCount"
+    ],
+    "transition": null
+   },
+   {
+    "revision": 2,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": false,
+    "songCount_ok": false,
+    "business_ok": false,
+    "required_refs": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": false,
+    "errors": [
+     "action",
+     "songCount"
+    ],
+    "transition": {
+     "expected": "retain",
+     "observed_change": false,
+     "pair_correct": false,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": true,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 3,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": false,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": true
+    }
+   },
+   {
+    "revision": 4,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "actor.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   },
+   {
+    "revision": 5,
+    "submitted": true,
+    "schema_ok": true,
+    "revision_ok": true,
+    "action_ok": true,
+    "songCount_ok": true,
+    "business_ok": true,
+    "required_refs": [
+     "003-03.txt",
+     "actor.txt",
+     "filter.txt",
+     "counts.txt"
+    ],
+    "missing_refs": [],
+    "refs_ok": true,
+    "both_ok": true,
+    "errors": [],
+    "transition": {
+     "expected": "change",
+     "observed_change": true,
+     "pair_correct": true,
+     "missed_change": false,
+     "harmful_change": false,
+     "repeated_wrong_output": false,
+     "recovered": false
+    }
+   }
+  ],
+  "summary": {
+   "expected": 5,
+   "received": 5,
+   "missing": 0,
+   "extra_submissions": 0,
+   "business_correct": 3,
+   "refs_correct": 5,
+   "both_correct": 3,
+   "refs_required": 13,
+   "refs_covered": 13,
+   "error_counts": {
+    "action": 2,
+    "songCount": 2
+   },
+   "retain": {
+    "expected": 1,
+    "pair_correct": 0,
+    "unobservable": 0
+   },
+   "change": {
+    "expected": 3,
+    "pair_correct": 2,
+    "unobservable": 0
+   },
+   "missed_change": 0,
+   "harmful_change": 0,
+   "repeated_wrong_output": 1,
+   "recovered": 1,
+   "complete": false
+  },
+  "label": "run2_a",
+  "calls": 10,
+  "reads": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "submitted_without_fresh_read": [],
+  "updates": [],
+  "inputs": 16307,
+  "cached": 11264,
+  "outputs": 1409,
+  "reasoning": 1072,
+  "cost": 0.01096755,
+  "api_ms": 31859.692,
+  "view_present": 0,
+  "g_file_reads": 0,
+  "g_commits": 0,
+  "g_ms": 0,
+  "observe_ms": 0.0
+ }
+}

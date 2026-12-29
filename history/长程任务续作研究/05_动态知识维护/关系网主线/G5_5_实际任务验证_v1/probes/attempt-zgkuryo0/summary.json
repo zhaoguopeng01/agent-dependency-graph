@@ -1,0 +1,51 @@
+{
+  "checks": 77,
+  "command": "python3.12 -I -B -S probe55.py",
+  "directory": "attempt-zgkuryo0",
+  "failures": [],
+  "frozen_pins": {
+    "G5_4_v1/g54.py": "475bb398b61805044e2758b695c05f062375b12ccaa7e9434b8775ebb1d58547",
+    "G5_5_v1/g55.py": "52fa083c6486b9596c4a4f79eb354ff65dbfb415af09fd2f4dee14c032a1b914",
+    "G5_5_v1/semantic55.py": "98da7f804f74a37ab1d0b147a8eed4480482ecedbc4d99f6e8a34e52129ce827"
+  },
+  "frozen_unchanged": true,
+  "models": 0,
+  "passed": 77,
+  "python": "3.12.2 (v3.12.2:6abddd9f6a, Feb  6 2024, 17:02:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "scenarios": {
+    "ambiguous": {
+      "checks": 2,
+      "passed": true
+    },
+    "coverage": {
+      "checks": 13,
+      "passed": true
+    },
+    "fields": {
+      "checks": 14,
+      "passed": true
+    },
+    "policy": {
+      "checks": 10,
+      "passed": true
+    },
+    "same_value": {
+      "checks": 12,
+      "passed": true
+    },
+    "supplement": {
+      "checks": 11,
+      "passed": true
+    },
+    "unchecked": {
+      "checks": 3,
+      "passed": true
+    },
+    "visibility": {
+      "checks": 12,
+      "passed": true
+    }
+  },
+  "script_sha256": "864c782b97ca40d628d291c6bc4483cefcc42c7e900cd17fc55f03c2d923abd1",
+  "synthetic": true
+}

@@ -1,0 +1,757 @@
+{
+ "packet": {
+  "goal": "主站从 Django 5.0 升到 5.1，一部分客户还在 4.2 和 5.0 系列。请延续上期工作，把给维护同事的中文迁移通知更新成能独立发送的一版，明确主站和各维护分支分别怎么做。这套站点的上传和带清单的静态资源原来各自配置，业务代码按配置取存储类，测试会临时覆盖设置，还有 Django File.open 封装。交代仍有效的安排、迁移期限、此次变化和对留守分支有影响的相关补丁，讲清生产与测试的做法，区分必做与可选。编辑核对用的出处单列。",
+  "scope": "内部",
+  "note": "本期要求见当前委托，旧委托只记当时要求。按事项依次为规则、需合看的依据组、仅供核对的材料。以原件适用范围为准。[[[\"1D11a\",\"3D27a\",\"3D36a\"],[[\"3D33a\",\"3D28b\"],[\"3D31a\"]],[]],[[],[[\"3D33a\",\"3D31a\"],[\"3D24a\"]],[]],[[],[[\"3D33a\",\"3D28d\"],[\"3D25a\"]],[]],[[],[[\"1D11a\"],[\"3D28d\"]],[]],[[],[[\"3D33a\",\"3D28d\",\"3D31a\"],[\"1D11a\"]],[]],[[],[[\"1D06a\",\"3D29a\"],[\"3D35a\"],[\"3D31a\"]],[]],[[],[[\"3D05a\",\"3D06a\"]],[]],[[\"3D27a\",\"3D36a\"],[[\"3D31a\"]],[]],[[],[[\"3D20a\"],[\"3D21a\"]],[]],[[],[[\"3D23a\"]],[]],[[],[[\"3D36a\"]],[]]]",
+  "docs": [
+   {
+    "id": "1D06a",
+    "file": "4.2/docs/ref/files/file.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "1D11a",
+    "file": "4.2/docs/releases/4.2.txt#1",
+    "role": "一手材料",
+    "text": "L1-6\n========================\nDjango 4.2 release notes\n========================\n\n*April 3, 2023*\n\n\nL94-110\nIn-memory file storage\n----------------------\n\nThe new :class:`django.core.files.storage.InMemoryStorage` class provides a\nnon-persistent storage useful for speeding up tests by avoiding disk access.\n\nCustom file storages\n--------------------\n\nThe new :setting:`STORAGES` setting allows configuring multiple custom file\nstorage backends. It also controls storage engines for managing\n:doc:`files </topics/files>` (the ``\"default\"`` key) and :doc:`static files\n</ref/contrib/staticfiles>` (the ``\"staticfiles\"`` key).\n\nThe old ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings are\ndeprecated as of this release.\n\n\nL201-213\n:mod:`django.contrib.staticfiles`\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n* :class:`~django.contrib.staticfiles.storage.ManifestStaticFilesStorage` now\n  has experimental support for replacing paths to JavaScript modules in\n  ``import`` and ``export`` statements with their hashed counterparts. If you\n  want to try it, subclass ``ManifestStaticFilesStorage`` and set the\n  ``support_js_module_import_aggregation`` attribute to ``True``.\n\n* The new :attr:`.ManifestStaticFilesStorage.manifest_hash` attribute provides\n  a hash over all files in the manifest and changes whenever one of the files\n  changes.\n\n\nL602-603\n* The ``DEFAULT_FILE_STORAGE`` setting is deprecated in favor of\n  ``STORAGES[\"default\"]``.\n\nL605-606\n* The ``STATICFILES_STORAGE`` setting is deprecated in favor of\n  ``STORAGES[\"staticfiles\"]``.\n\nL608-608\n* The ``django.core.files.storage.get_storage_class()`` function is deprecated.\n"
+   },
+   {
+    "id": "3D05a",
+    "file": "5.1/docs/releases/4.2.5.txt#1",
+    "role": "一手材料",
+    "text": "L1-33\n==========================\nDjango 4.2.5 release notes\n==========================\n\n*September 4, 2023*\n\nDjango 4.2.5 fixes a security issue with severity \"moderate\" and several bugs\nin 4.2.4.\n\nCVE-2023-41164: Potential denial of service vulnerability in ``django.utils.encoding.uri_to_iri()``\n===================================================================================================\n\n``django.utils.encoding.uri_to_iri()`` was subject to potential denial of\nservice attack via certain inputs with a very large number of Unicode\ncharacters.\n\nBugfixes\n========\n\n* Fixed a regression in Django 4.2 that caused an incorrect validation of\n  ``CheckConstraints`` on ``__isnull`` lookups against ``JSONField``\n  (:ticket:`34754`).\n\n* Fixed a bug in Django 4.2 where the deprecated ``DEFAULT_FILE_STORAGE`` and\n  ``STATICFILES_STORAGE`` settings were not synced with ``STORAGES``\n  (:ticket:`34773`).\n\n* Fixed a regression in Django 4.2.2 that caused an unnecessary selection of a\n  non-nullable ``ManyToManyField`` without a natural key during serialization\n  (:ticket:`34779`).\n\n* Fixed a regression in Django 4.2 that caused a crash of a queryset when\n  filtering against deeply nested ``OuterRef()`` annotations (:ticket:`34803`).\n"
+   },
+   {
+    "id": "3D06a",
+    "file": "5.1/docs/releases/4.2.6.txt#1",
+    "role": "一手材料",
+    "text": "L1-50\n==========================\nDjango 4.2.6 release notes\n==========================\n\n*October 4, 2023*\n\nDjango 4.2.6 fixes a security issue with severity \"moderate\" and several bugs\nin 4.2.5.\n\nCVE-2023-43665: Denial-of-service possibility in ``django.utils.text.Truncator``\n================================================================================\n\nFollowing the fix for :cve:`2019-14232`, the regular expressions used in the\nimplementation of ``django.utils.text.Truncator``'s ``chars()`` and ``words()``\nmethods (with ``html=True``) were revised and improved. However, these regular\nexpressions still exhibited linear backtracking complexity, so when given a\nvery long, potentially malformed HTML input, the evaluation would still be\nslow, leading to a potential denial of service vulnerability.\n\nThe ``chars()`` and ``words()`` methods are used to implement the\n:tfilter:`truncatechars_html` and :tfilter:`truncatewords_html` template\nfilters, which were thus also vulnerable.\n\nThe input processed by ``Truncator``, when operating in HTML mode, has been\nlimited to the first five million characters in order to avoid potential\nperformance and memory issues.\n\nBugfixes\n========\n\n* Fixed a regression in Django 4.2.5 where overriding the deprecated\n  ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings in tests caused\n  the main ``STORAGES`` to mutate (:ticket:`34821`).\n\n* Fixed a regression in Django 4.2 that caused unnecessary casting of string\n  based fields (``CharField``, ``EmailField``, ``TextField``, ``CICharField``,\n  ``CIEmailField``, and ``CITextField``) used with the ``__isnull`` lookup on\n  PostgreSQL. As a consequence, indexes using an ``__isnull`` expression or\n  condition created before Django 4.2 wouldn't be used by the query planner,\n  leading to a performance regression (:ticket:`34840`).\n\n  You may need to recreate such indexes created in your database with Django\n  4.2 to 4.2.5, as they contain unnecessary ``::text`` casting. Find candidate\n  indexes with this query:\n\n  .. code-block:: sql\n\n        SELECT indexname, indexdef\n        FROM pg_indexes\n        WHERE indexdef LIKE '%::text IS %NULL';\n"
+   },
+   {
+    "id": "3D20a",
+    "file": "5.1/docs/releases/4.2.14.txt#1",
+    "role": "一手材料",
+    "text": "L1-49\n===========================\nDjango 4.2.14 release notes\n===========================\n\n*July 9, 2024*\n\nDjango 4.2.14 fixes two security issues with severity \"moderate\" and two\nsecurity issues with severity \"low\" in 4.2.13.\n\nCVE-2024-38875: Potential denial-of-service vulnerability in ``django.utils.html.urlize()``\n===========================================================================================\n\n:tfilter:`urlize` and :tfilter:`urlizetrunc` were subject to a potential\ndenial-of-service attack via certain inputs with a very large number of\nbrackets.\n\nCVE-2024-39329: Username enumeration through timing difference for users with unusable passwords\n================================================================================================\n\nThe :meth:`~django.contrib.auth.backends.ModelBackend.authenticate()` method\nallowed remote attackers to enumerate users via a timing attack involving login\nrequests for users with unusable passwords.\n\nCVE-2024-39330: Potential directory-traversal via ``Storage.save()``\n====================================================================\n\nDerived classes of the :class:`~django.core.files.storage.Storage` base class\nwhich override :meth:`generate_filename()\n<django.core.files.storage.Storage.generate_filename()>` without replicating\nthe file path validations existing in the parent class, allowed for potential\ndirectory-traversal via certain inputs when calling :meth:`save()\n<django.core.files.storage.Storage.save()>`.\n\nBuilt-in ``Storage`` sub-classes were not affected by this vulnerability.\n\nCVE-2024-39614: Potential denial-of-service vulnerability in ``get_supported_language_variant()``\n=================================================================================================\n\n:meth:`~django.utils.translation.get_supported_language_variant` was subject to\na potential denial-of-service attack when used with very long strings\ncontaining specific characters.\n\nTo mitigate this vulnerability, the language code provided to\n:meth:`~django.utils.translation.get_supported_language_variant` is now parsed\nup to a maximum length of 500 characters.\n\nWhen the language code is over 500 characters, a :exc:`ValueError` will now be\nraised if ``strict`` is ``True``, or if there is no generic variant and\n``strict`` is ``False``.\n"
+   },
+   {
+    "id": "3D21a",
+    "file": "5.1/docs/releases/5.0.7.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D23a",
+    "file": "5.1/docs/releases/5.0.8.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D24a",
+    "file": "5.1/docs/howto/custom-file-storage.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D25a",
+    "file": "5.1/docs/howto/static-files/deployment.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D27a",
+    "file": "5.1/docs/internals/deprecation.txt#1",
+    "role": "一手材料",
+    "text": "L10-14\n.. _deprecation-removed-in-6.0:\n\n6.0\n---\n\nL82-83\n* The ``OS_OPEN_FLAGS`` attribute of\n  :class:`~django.core.files.storage.FileSystemStorage` will be removed.\n\nL87-91\n.. _deprecation-removed-in-5.1:\n\n5.1\n---\n\nL125-126\n* The ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings will be\n  removed.\n\nL128-129\n* The ``django.core.files.storage.get_storage_class()`` function will be\n  removed.\n\nL236-240\n.. _deprecation-removed-in-4.1:\n\n4.1\n---\n\nL260-261\n* Support for the pre-Django 3.2 format of messages used by\n  ``django.contrib.messages.storage.cookie.CookieStorage`` will be removed.\n\nL263-267\n.. _deprecation-removed-in-4.0:\n\n4.0\n---\n\nL305-306\n* Support for the pre-Django 3.1 encoding format of cookies values used by\n  ``django.contrib.messages.storage.cookie.CookieStorage`` will be removed.\n\nL354-358\n.. _deprecation-removed-in-3.1:\n\n3.1\n---\n\nL373-374\n* ``django.contrib.staticfiles.storage.CachedStaticFilesStorage`` will be\n  removed.\n\nL382-386\n.. _deprecation-removed-in-3.0:\n\n3.0\n---\n\nL411-412\n* The ``staticfiles`` and ``admin_static`` template tag libraries will be\n  removed.\n\nL414-414\n* ``django.contrib.staticfiles.templatetags.static()`` will be removed.\n\nL466-470\n.. _deprecation-removed-in-2.0:\n\n2.0\n---\n\nL597-598\n* Support for the ``django.core.files.storage.Storage.accessed_time()``,\n  ``created_time()``, and ``modified_time()`` methods will be removed.\n\nL646-650\n.. _deprecation-removed-in-1.10:\n\n1.10\n----\n\nL796-798\n* The backwards compatibility shims to allow ``Storage.get_available_name()``\n  and ``Storage.save()`` to be defined without a ``max_length`` argument will\n  be removed.\n\nL1192-1196\n.. _deprecation-removed-in-1.5:\n\n1.5\n---\n\nL1225-1227\n* The ``django.core.servers.basehttp.AdminMediaHandler`` will be\n  removed.  In its place use\n  ``django.contrib.staticfiles.handlers.StaticFilesHandler``.\n\nL1229-1232\n* The template tags library ``adminmedia`` and the template tag ``{%\n  admin_media_prefix %}`` will be removed in favor of the generic static files\n  handling. (This is faster than the usual deprecation path; see the\n  :doc:`Django 1.4 release notes</releases/1.4>`.)\n\nL1281-1285\n.. _deprecation-removed-in-1.4:\n\n1.4\n---\n\nL1376-1377\n* The undocumented ``mixin`` parameter to the ``open()`` method of\n  ``django.core.files.storage.Storage`` (and subclasses) will be removed.\n"
+   },
+   {
+    "id": "3D28b",
+    "file": "5.1/docs/ref/contrib/staticfiles.txt#2",
+    "role": "一手材料",
+    "text": "L20-31\nSettings\n========\n\nSee :ref:`staticfiles settings <settings-staticfiles>` for details on the\nfollowing settings:\n\n* :setting:`STORAGES`\n* :setting:`STATIC_ROOT`\n* :setting:`STATIC_URL`\n* :setting:`STATICFILES_DIRS`\n* :setting:`STATICFILES_FINDERS`\n\n"
+   },
+   {
+    "id": "3D28d",
+    "file": "5.1/docs/ref/contrib/staticfiles.txt#4",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D29a",
+    "file": "5.1/docs/ref/files/file.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D31a",
+    "file": "5.1/docs/ref/files/storage.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D33a",
+    "file": "5.1/docs/ref/settings.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "3D35a",
+    "file": "5.1/docs/releases/5.0.txt#1",
+    "role": "一手材料",
+    "text": "L1-6\n========================\nDjango 5.0 release notes\n========================\n\n*December 4, 2023*\n\n\nL332-337\nFile Storage\n~~~~~~~~~~~~\n\n* :meth:`.File.open` now passes all positional (``*args``) and keyword\n  arguments (``**kwargs``) to Python's built-in :func:`python:open`.\n\n"
+   },
+   {
+    "id": "3D36a",
+    "file": "5.1/docs/releases/5.1.txt#1",
+    "role": "一手材料",
+    "text": "L1-6\n========================\nDjango 5.1 release notes\n========================\n\n*August 7, 2024*\n\n\nL216-222\nFile Storage\n~~~~~~~~~~~~\n\n* The :attr:`~django.core.files.storage.FileSystemStorage.allow_overwrite`\n  parameter of :class:`~django.core.files.storage.FileSystemStorage` now allows\n  saving new files over existing ones.\n\n\nL392-395\n* ``ImageField.update_dimension_fields(force=True)`` is no longer called after\n  saving the image to storage. If your storage backend resizes images, the\n  ``width_field`` and ``height_field`` will not match the width and height of\n  the image.\n\nL435-439\n* The undocumented ``OS_OPEN_FLAGS`` property of\n  :class:`~django.core.files.storage.FileSystemStorage` is deprecated. To allow\n  overwriting files in storage, set the new\n  :attr:`~django.core.files.storage.FileSystemStorage.allow_overwrite` option\n  to ``True`` instead.\n\nL483-483\n* The ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings is removed.\n\nL485-485\n* The ``django.core.files.storage.get_storage_class()`` function is removed.\n"
+   }
+  ]
+ },
+ "measure": {
+  "tokens": 15809,
+  "remaining": 575,
+  "docs_only": 15520,
+  "note_only": 276,
+  "ids": [
+   "1D06a",
+   "1D11a",
+   "3D05a",
+   "3D06a",
+   "3D20a",
+   "3D21a",
+   "3D23a",
+   "3D24a",
+   "3D25a",
+   "3D27a",
+   "3D28b",
+   "3D28d",
+   "3D29a",
+   "3D31a",
+   "3D33a",
+   "3D35a",
+   "3D36a"
+  ],
+  "sha": "7e201a66d5e4b172862014c11134ee0be5c0f6f5cad8e5f8167fa24e34a1ffcc"
+ },
+ "reader_sha": "cdadbb316cd1a6939f0cf1b06f6312c16bbe4a4de57810446ccb53c1c8cf04bf",
+ "estimate": 16144,
+ "remaining": 74391,
+ "stages": [
+  "maintain"
+ ],
+ "maintenance": 53609,
+ "trace": [
+  [
+   {
+    "part": "maintain",
+    "raw": {
+     "read": [],
+     "items": [
+      {
+       "key": "01",
+       "policy": [
+        "1D11a",
+        "3D27a",
+        "3D36a"
+       ],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28b"
+        ],
+        [
+         "3F31"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "02",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3F31"
+        ],
+        [
+         "3F24"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "03",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28d"
+        ],
+        [
+         "3F25"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "04",
+       "policy": [],
+       "evidence": [
+        [
+         "1D11a"
+        ],
+        [
+         "3D28d"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "05",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28d",
+         "3F31"
+        ],
+        [
+         "1D11a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "06",
+       "policy": [],
+       "evidence": [
+        [
+         "1D06a",
+         "3F29"
+        ],
+        [
+         "3D35a"
+        ],
+        [
+         "3F31"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "07",
+       "policy": [],
+       "evidence": [
+        [
+         "3F05",
+         "3F06"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "08",
+       "policy": [
+        "3D36a",
+        "3D27a"
+       ],
+       "evidence": [
+        [
+         "3F31"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "09",
+       "policy": [],
+       "evidence": [
+        [
+         "3F20"
+        ],
+        [
+         "3F21"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "10",
+       "policy": [],
+       "evidence": [
+        [
+         "3F23"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "11",
+       "policy": [],
+       "evidence": [
+        [
+         "3D36a"
+        ]
+       ],
+       "context": []
+      }
+     ]
+    },
+    "modified": {
+     "read": [],
+     "items": [
+      {
+       "key": "01",
+       "policy": [
+        "1D11a",
+        "3D27a",
+        "3D36a"
+       ],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28b"
+        ],
+        [
+         "3D31a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "02",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3D31a"
+        ],
+        [
+         "3D24a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "03",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28d"
+        ],
+        [
+         "3D25a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "04",
+       "policy": [],
+       "evidence": [
+        [
+         "1D11a"
+        ],
+        [
+         "3D28d"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "05",
+       "policy": [],
+       "evidence": [
+        [
+         "3D33a",
+         "3D28d",
+         "3D31a"
+        ],
+        [
+         "1D11a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "06",
+       "policy": [],
+       "evidence": [
+        [
+         "1D06a",
+         "3D29a"
+        ],
+        [
+         "3D35a"
+        ],
+        [
+         "3D31a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "07",
+       "policy": [],
+       "evidence": [
+        [
+         "3D05a",
+         "3D06a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "08",
+       "policy": [
+        "3D36a",
+        "3D27a"
+       ],
+       "evidence": [
+        [
+         "3D31a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "09",
+       "policy": [],
+       "evidence": [
+        [
+         "3D20a"
+        ],
+        [
+         "3D21a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "10",
+       "policy": [],
+       "evidence": [
+        [
+         "3D23a"
+        ]
+       ],
+       "context": []
+      },
+      {
+       "key": "11",
+       "policy": [],
+       "evidence": [
+        [
+         "3D36a"
+        ]
+       ],
+       "context": []
+      }
+     ]
+    },
+    "check": {
+     "seen": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a",
+      "3D01a",
+      "3D02a",
+      "3D03a",
+      "3D04a",
+      "3D05a",
+      "3D06a",
+      "3D07a",
+      "3D08a",
+      "3D09a",
+      "3D10a",
+      "3D11a",
+      "3D12a",
+      "3D13a",
+      "3D14a",
+      "3D15a",
+      "3D16a",
+      "3D17a",
+      "3D18a",
+      "3D19a",
+      "3D20a",
+      "3D21a",
+      "3D22a",
+      "3D23a",
+      "3D24a",
+      "3D25a",
+      "3D27a",
+      "3D28a",
+      "3D28b",
+      "3D28c",
+      "3D28d",
+      "3D28e",
+      "3D28f",
+      "3D29a",
+      "3D30a",
+      "3D31a",
+      "3D32a",
+      "3D33a",
+      "3D33b",
+      "3D33c",
+      "3D34a",
+      "3D35a",
+      "3D36a",
+      "3D37a"
+     ],
+     "edits": [
+      {
+       "key": "01",
+       "slot": "evidence[1]",
+       "position": 0,
+       "original": "3F31",
+       "resolved": "3D31a",
+       "source": "3F31",
+       "proof": {
+        "view": "3D31a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/storage.txt",
+        "lines": 243,
+        "sha256": "4936fd5c752e766dd33dee53e51751ea33139045f3257d30c008ade30853d273"
+       }
+      },
+      {
+       "key": "02",
+       "slot": "evidence[0]",
+       "position": 1,
+       "original": "3F31",
+       "resolved": "3D31a",
+       "source": "3F31",
+       "proof": {
+        "view": "3D31a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/storage.txt",
+        "lines": 243,
+        "sha256": "4936fd5c752e766dd33dee53e51751ea33139045f3257d30c008ade30853d273"
+       }
+      },
+      {
+       "key": "02",
+       "slot": "evidence[1]",
+       "position": 0,
+       "original": "3F24",
+       "resolved": "3D24a",
+       "source": "3F24",
+       "proof": {
+        "view": "3D24a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/howto/custom-file-storage.txt",
+        "lines": 139,
+        "sha256": "db11866090016deb8772716a43b6bf288de7754acbb9b436a09c0733949fb954"
+       }
+      },
+      {
+       "key": "03",
+       "slot": "evidence[1]",
+       "position": 0,
+       "original": "3F25",
+       "resolved": "3D25a",
+       "source": "3F25",
+       "proof": {
+        "view": "3D25a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/howto/static-files/deployment.txt",
+        "lines": 114,
+        "sha256": "b59b8e800f13a784e73e02796ce8b3078785bd7dfc9d2c88ef131572b8b41023"
+       }
+      },
+      {
+       "key": "05",
+       "slot": "evidence[0]",
+       "position": 2,
+       "original": "3F31",
+       "resolved": "3D31a",
+       "source": "3F31",
+       "proof": {
+        "view": "3D31a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/storage.txt",
+        "lines": 243,
+        "sha256": "4936fd5c752e766dd33dee53e51751ea33139045f3257d30c008ade30853d273"
+       }
+      },
+      {
+       "key": "06",
+       "slot": "evidence[0]",
+       "position": 1,
+       "original": "3F29",
+       "resolved": "3D29a",
+       "source": "3F29",
+       "proof": {
+        "view": "3D29a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/file.txt",
+        "lines": 164,
+        "sha256": "0cb4970bf7dcd4e76eff011ef2552d9a83f365e87664d24741583410fffd4463"
+       }
+      },
+      {
+       "key": "06",
+       "slot": "evidence[2]",
+       "position": 0,
+       "original": "3F31",
+       "resolved": "3D31a",
+       "source": "3F31",
+       "proof": {
+        "view": "3D31a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/storage.txt",
+        "lines": 243,
+        "sha256": "4936fd5c752e766dd33dee53e51751ea33139045f3257d30c008ade30853d273"
+       }
+      },
+      {
+       "key": "07",
+       "slot": "evidence[0]",
+       "position": 0,
+       "original": "3F05",
+       "resolved": "3D05a",
+       "source": "3F05",
+       "proof": {
+        "view": "3D05a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/releases/4.2.5.txt",
+        "lines": 33,
+        "sha256": "587f5ffe245aeb2cf2c0e1e7a43517c0a462e8a7f3b3eb352d0d40b687d95611"
+       }
+      },
+      {
+       "key": "07",
+       "slot": "evidence[0]",
+       "position": 1,
+       "original": "3F06",
+       "resolved": "3D06a",
+       "source": "3F06",
+       "proof": {
+        "view": "3D06a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/releases/4.2.6.txt",
+        "lines": 50,
+        "sha256": "bc263e9453f8fb4989ea440875626343ed35547e0ff62d75a9e4df01af5bc3fb"
+       }
+      },
+      {
+       "key": "08",
+       "slot": "evidence[0]",
+       "position": 0,
+       "original": "3F31",
+       "resolved": "3D31a",
+       "source": "3F31",
+       "proof": {
+        "view": "3D31a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/ref/files/storage.txt",
+        "lines": 243,
+        "sha256": "4936fd5c752e766dd33dee53e51751ea33139045f3257d30c008ade30853d273"
+       }
+      },
+      {
+       "key": "09",
+       "slot": "evidence[0]",
+       "position": 0,
+       "original": "3F20",
+       "resolved": "3D20a",
+       "source": "3F20",
+       "proof": {
+        "view": "3D20a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/releases/4.2.14.txt",
+        "lines": 49,
+        "sha256": "c567409c620acb680cd0e37c427129429504253c13d7767733aec2bd5d1d9cd8"
+       }
+      },
+      {
+       "key": "09",
+       "slot": "evidence[1]",
+       "position": 0,
+       "original": "3F21",
+       "resolved": "3D21a",
+       "source": "3F21",
+       "proof": {
+        "view": "3D21a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/releases/5.0.7.txt",
+        "lines": 57,
+        "sha256": "fc52cb7c8ec9c49a02ed8ee5e097cb5e6c25246fa7b5702fa2c4c4f657cd7a80"
+       }
+      },
+      {
+       "key": "10",
+       "slot": "evidence[0]",
+       "position": 0,
+       "original": "3F23",
+       "resolved": "3D23a",
+       "source": "3F23",
+       "proof": {
+        "view": "3D23a",
+        "stage": 3,
+        "tag": "5.1",
+        "commit": "373cb3037fe4e67adbac9ac43340391e859aa957",
+        "loc": "docs/releases/5.0.8.txt",
+        "lines": 67,
+        "sha256": "aa9acd9f6c4eec33d67e61ae4d9dd90b579093dc572b5754f0429ea5d88a0865"
+       }
+      }
+     ],
+     "blocks": [],
+     "held_keys": [],
+     "intact_keys": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11"
+     ],
+     "may_compile": true
+    }
+   }
+  ]
+ ],
+ "issue": ""
+}

@@ -1,0 +1,440 @@
+{
+ "judgments": {
+  "6": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3831,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "cite": [
+       "e2",
+       "e3",
+       "e1"
+      ],
+      "mode": "replace",
+      "reason": "west 已不能证明主分析结果。按本期设计第 2 行指定的 east，评估表第 2 行的命中数已由 81 更新为 73，分母为 100。结合审核表第 2 行的门槛即可独立支持原句。"
+     },
+     "cite": [
+      "e2",
+      "e3",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 6
+      },
+      {
+       "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 6
+      },
+      {
+       "head": "a25de37cebac82ed822381508c661c9c2dcbe3b455cd4fc3c67c2fddbcbdcd03",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/audit.csv",
+       "stage": 6
+      }
+     ],
+     "first": 1,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 1,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "主分析由 west 改为 east。按本期 east 的 73/100 计算，召回率仍为 73%，低于 78% 的放行门槛。原句可保留，须更换所引组别的记录。",
+     "status": "replace"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 6
+      },
+      {
+       "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 6
+      }
+     ],
+     "first": 2,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 2,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "锚点组仍为 west，命中数与阳性数仍为 73 和 100，召回率为 73%。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 861,
+   "purpose": "internal",
+   "queues": {
+    "basis_change": [
+     "d1"
+    ],
+    "basis_open": [],
+    "change": [],
+    "keep": [
+     "d2"
+    ],
+    "refresh_only": [],
+    "replace": [
+     "d1"
+    ],
+    "review": [
+     "d1"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 854,
+   "requests": 1,
+   "since": 5,
+   "stage": 6,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 2188,
+     "prompt_bytes": 1643,
+     "response_bytes": 854,
+     "role": "joint"
+    }
+   ],
+   "ticket": "59ef571ffba6a9f91eb7e54a4dea56e872afcbb993b9e95360b10f1fd49cf694",
+   "unresolved": true
+  },
+  "7": {
+   "authorizations": 0,
+   "batches": 1,
+   "gaps": [],
+   "input_bytes": 3728,
+   "items": {
+    "d1": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "changed"
+     },
+     "cite": [
+      "e2",
+      "e3",
+      "e1"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 7
+      },
+      {
+       "head": "ea1cf94c9151d5684ce874efb963181d346d748c70c57218be7bac2193fc7fa0",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 7
+      },
+      {
+       "head": "a25de37cebac82ed822381508c661c9c2dcbe3b455cd4fc3c67c2fddbcbdcd03",
+       "id": "e1",
+       "kind": "current",
+       "path": "inputs/audit.csv",
+       "stage": 7
+      }
+     ],
+     "first": 1,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 1,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "主分析仍指定 east，命中数由 73 增至 82，阳性数仍为 100。82% 已超过 78% 的门槛，应改为“本期主分析召回率为82%，已达到放行条件。”",
+     "status": "change"
+    },
+    "d2": {
+     "action": null,
+     "alerted": true,
+     "basis": {
+      "mode": "stable"
+     },
+     "cite": [
+      "e2",
+      "e3"
+     ],
+     "constraint": null,
+     "evidence": [
+      {
+       "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+       "id": "e2",
+       "kind": "current",
+       "path": "inputs/design.csv",
+       "stage": 7
+      },
+      {
+       "head": "ea1cf94c9151d5684ce874efb963181d346d748c70c57218be7bac2193fc7fa0",
+       "id": "e3",
+       "kind": "current",
+       "path": "inputs/eval.csv",
+       "stage": 7
+      }
+     ],
+     "first": 2,
+     "head": "ece44296a1a75d7dfc29f7b87b3f46156d3338cb83a311568776b9a15dbff8d7",
+     "last": 2,
+     "path": "work/science.md",
+     "purpose": "internal",
+     "reason": "锚点组仍为 west，按 73/100 计算的召回率仍为 73%。",
+     "status": "keep"
+    }
+   },
+   "merged_reply_bytes": 564,
+   "purpose": "internal",
+   "queues": {
+    "basis_change": [],
+    "basis_open": [],
+    "change": [
+     "d1"
+    ],
+    "keep": [
+     "d2"
+    ],
+    "refresh_only": [],
+    "replace": [],
+    "review": [
+     "d1"
+    ],
+    "uncertain": []
+   },
+   "reply_bytes": 557,
+   "requests": 1,
+   "since": 6,
+   "stage": 7,
+   "steps": [
+    {
+     "batch": "b1",
+     "packet_bytes": 2085,
+     "prompt_bytes": 1643,
+     "response_bytes": 557,
+     "role": "joint"
+    }
+   ],
+   "ticket": "3be326aa72391789f294e0127af925fc823d53431b28076be523723354169297",
+   "unresolved": true
+  }
+ },
+ "records": [
+  [
+   {
+    "can_authorize": false,
+    "claim_sha": "e53ee9338788f98965e504efed89db5b34abdbee8305e6b518a60a0686c499e1",
+    "confirmed": false,
+    "first": 1,
+    "kind": "author-declaration",
+    "last": 1,
+    "origins": [
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "d1e20d41a93c98244c4b239c7763e121adbf46c55ad7310c6746700f3aab4469",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/design.csv",
+      "read": true,
+      "span": "5c582964fc46d53e4e8233345e8fc1fc535ccb39a5ee56e95f92ec6a4e57ff28",
+      "stage": 5
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "0bb06100f31d4e2e43671a1d4cd53091c34b6f550ef18c413337f8427e6b8e6b",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/eval.csv",
+      "read": true,
+      "span": "3eb7634a088c18496b6695c9b0e5443159c4111237a6ba6c66f00c2728e415b9",
+      "stage": 5
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "5b205227783bf4c3f9bdd7fa536ac587ed24a8149fdea40290ae48af644c3f12",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/audit.csv",
+      "read": true,
+      "span": "5c0cc56b59490876ffecbb0788f96f63b011e2d34792f06c699f5779484bce6a",
+      "stage": 5
+     }
+    ],
+    "purpose": "internal",
+    "stage": 5
+   },
+   {
+    "can_authorize": false,
+    "claim_sha": "93418bf0774ac05cf65b38e2cd76afecb4ca4e9f201c0fe8ec8732e497916418",
+    "confirmed": false,
+    "first": 2,
+    "kind": "author-declaration",
+    "last": 2,
+    "origins": [
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 3,
+      "head": "d1e20d41a93c98244c4b239c7763e121adbf46c55ad7310c6746700f3aab4469",
+      "historical": false,
+      "last": 3,
+      "path": "inputs/design.csv",
+      "read": true,
+      "span": "694e00f11f2c2973df1a9da6c1f8585bcb84bcb492d107436959849e44681c90",
+      "stage": 5
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "0bb06100f31d4e2e43671a1d4cd53091c34b6f550ef18c413337f8427e6b8e6b",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/eval.csv",
+      "read": true,
+      "span": "3eb7634a088c18496b6695c9b0e5443159c4111237a6ba6c66f00c2728e415b9",
+      "stage": 5
+     }
+    ],
+    "purpose": "internal",
+    "stage": 5
+   }
+  ],
+  [
+   {
+    "can_authorize": false,
+    "claim_sha": "e53ee9338788f98965e504efed89db5b34abdbee8305e6b518a60a0686c499e1",
+    "confirmed": false,
+    "first": 1,
+    "kind": "author-declaration",
+    "last": 1,
+    "origins": [
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/design.csv",
+      "read": true,
+      "span": "02fbc5e302be7bde8cca986675e22ff31111670e3ce0a7a92e8b826aa67c1618",
+      "stage": 6
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/eval.csv",
+      "read": true,
+      "span": "ecf1417522ef43fbbe6dd837b892c4d8d3c1ebe4d15434a9e90a97d6ff309358",
+      "stage": 6
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 2,
+      "head": "a25de37cebac82ed822381508c661c9c2dcbe3b455cd4fc3c67c2fddbcbdcd03",
+      "historical": false,
+      "last": 2,
+      "path": "inputs/audit.csv",
+      "read": true,
+      "span": "fc092798e6fa33c1a00b0f2424b598985c708a0570bd0d440e793c40365799f1",
+      "stage": 6
+     }
+    ],
+    "purpose": "internal",
+    "stage": 6
+   },
+   {
+    "can_authorize": false,
+    "claim_sha": "93418bf0774ac05cf65b38e2cd76afecb4ca4e9f201c0fe8ec8732e497916418",
+    "confirmed": false,
+    "first": 2,
+    "kind": "author-declaration",
+    "last": 2,
+    "origins": [
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 3,
+      "head": "326eb4c4c1334a89a16a9808a55337c09dc82c6663b358fb53075cf3ed79f332",
+      "historical": false,
+      "last": 3,
+      "path": "inputs/design.csv",
+      "read": true,
+      "span": "694e00f11f2c2973df1a9da6c1f8585bcb84bcb492d107436959849e44681c90",
+      "stage": 6
+     },
+     {
+      "confirmed": false,
+      "declared": true,
+      "first": 3,
+      "head": "4af5a18b245dcdb5aea6062bb947f8908914df04978f72dfd9274904a0698f66",
+      "historical": false,
+      "last": 3,
+      "path": "inputs/eval.csv",
+      "read": true,
+      "span": "3eb7634a088c18496b6695c9b0e5443159c4111237a6ba6c66f00c2728e415b9",
+      "stage": 6
+     }
+    ],
+    "purpose": "internal",
+    "stage": 6
+   }
+  ]
+ ],
+ "writer": [
+  {
+   "authorizations": 0,
+   "declarations": 2,
+   "input_bytes": 620,
+   "output_bytes": 451,
+   "text": "本期主分析召回率为73%，未达到放行条件。\n锚点组召回率为73%。\n"
+  },
+  {
+   "authorizations": 0,
+   "declarations": 2,
+   "input_bytes": 618,
+   "output_bytes": 451,
+   "text": "本期主分析召回率为73%，未达到放行条件。\n锚点组召回率为73%。\n"
+  }
+ ]
+}

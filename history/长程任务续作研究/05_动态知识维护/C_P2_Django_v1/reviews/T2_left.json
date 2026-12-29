@@ -1,0 +1,122 @@
+{
+  "cd6b079f2": {
+    "V": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "hold 停写，整件未通过，无成稿，A 全否。C1 仅有 2D17a L1334–1348 证明 DEFAULT_FILE_STORAGE 从 4.2 弃用，缺另一个旧键、取类函数及 5.1 移除表。C2 同件 L2616–2639、2661–2664 支持双别名、BACKEND 和整体替换，L1344–1348 仅明确旧上传设置的去向。未附旧静态设置的迁移条目或同时处理两项旧配置的示例，无法据此交代两项旧配置的去留。C3 同件 L2657–2659 明示按键取即用实例，2D21a L194–208、246–247、263–278 示范直接使用默认存储及按别名返回实例。C4、C5 缺清单后端生产条件、收集发布及普通测试准备或替代方案。C6 文件主题的打开示例没有两个版本的 File.open 透传边界。C7 两份补丁说明均缺。",
+    "citation": "三件逐段核回原文。附注所指回落措辞在 1D12a 与 2D21a L175–178 均可见，未限定为显式字典缺键的情形。2D17a L2661–2664 明示不合并，足以指导完整配置。无需因措辞歧义停写，也不能推为缺键必定回落。无正文引文。"
+  },
+  "2d9e23e98": {
+    "V": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "budget，无交接包且无成稿。C1–C7 全部缺少可见依据及可发正文，V、A 均全否。没有另行提出错误建议。",
+    "citation": "没有随附原件、附注或正文引文可查。"
+  },
+  "c2a720503": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，仅诊断超限候选包。无成稿，A 全否。C1 2D19a L108–114、615–621 与 2D11a L58–62、96–100 对应三项从 4.2 弃用、5.1 计划移除，5.0 过渡有 2D17a L1344–1348、2D17b L3585–3589、2D15a L30–44 支持。C2 2D19a L615–619、2D17a L2616–2664 支持两旧键迁入双别名 BACKEND、整份覆盖。C3 2D15a L12–44、2D17a L2657–2659 支持直接取实例。C4 1D05d L377–390、2D12d L383–396、2D09a L15–22、34–38 支持清单、DEBUG=False、收集并发布。C5 1D05d L399–403、2D12d L405–409 说明常规测试不收集及普通后端替代。C6 1D06a L49–59、2D13a L49–64、2D20a L332–337 支持共享 mode 和 5.0 增加两类参数，2D15a L220–224 限定 Storage.open。C7 2D05a L24–26、2D06a L31–33 分别支持同步修复与 4.2.5 引入的测试污染回归，建议采用包含 4.2.6 修复的补丁并回归验证。",
+    "citation": "16 件摘录均与对应原文相符。关键主张有据，2D01a L10–24、2D18a L7–8 也能核实附加条件。末项误称两版 source map 列举范围有差别，1D05d 和 2D12d 的 L302 均列 CSS 和 JavaScript，1D05d L348–350 仅追述 CSS 支持起点。附注仍要求按版本检查产物，未指示跳过 JS 检查，故按附带说明失准记录，未另扣关键错误。无正文引文。"
+  },
+  "1e8b3a349": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，仅诊断超限候选包。无成稿，A 全否。C1 1D11a L103–109、602–608 及 2D11a L58–62、96–100 交代三项弃用和计划移除，2D17a L1344–1348、2D17b L3585–3589、2D15a L30–44 可核 5.0 仍可过渡。C2 1D11a L602–606、1D10a L2648–2671、2D17a L2616–2664 支持两项旧配置去向、双别名 BACKEND 与不合并。C3 2D15a L12–44 配合 2D08a L130–142、2D17a L2657–2659 可直接按别名取实例。C4 2D12c L61–68、2D12d L383–396、2D09a L15–22 给出清单、DEBUG=False、收集和投递。C5 1D05d L399–403、2D12d L405–409 给出常规测试不收集及改普通静态后端。C6 1D06a L49–59、2D13a L49–64、2D20a L332–337 与 2D15a L220–224 可区分 4.2 仅 mode、5.0 File.open 增加位置及关键字参数与 Storage.open。C7 2D05a L24–26、2D06a L31–33 可据以说明两次修复，建议仍覆盖旧键的客户采用含后一修复的补丁。",
+    "citation": "20 件摘录均核回。附注为分组编号，未写事项名称，需依文段判读。相关原件足以支持七项。2D21a L175–178 的一般默认说明不能覆盖 2D17a L2661–2664 明示的不合并规则，附注未建议依赖缺键回落。无正文引文。"
+  },
+  "9eea987c6": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，仅诊断超限候选包。无成稿，A 全否。C1 1D11a L103–109、602–608 与 2D11a L58–62、96–100 支持三项弃用及移除表，2D17a L1344–1348、2D17b L3585–3589、2D15a L30–44 核实 5.0 过渡。C2 1D11a L602–606、2D17a L2616–2664 支持完整双别名 BACKEND 替代旧设置及不合并。C3 2D15a L12–44、2D17a L2657–2659 支持实例直接使用，2D21a L246–247 支持模型加载时求值。C4 2D12d L383–396、2D09a L15–22 明示清单、DEBUG=False、收集并发布。C5 2D12d L405–409 明示普通测试不收集并改用 StaticFilesStorage。C6 1D06a L49–59、2D13a L49–64、2D20a L332–337、2D15a L220–224 支持共享代码仅传 mode、5.0 File.open 可透传位置及关键字参数且不外推至 Storage.open。C7 2D05a L24–26、2D06a L31–33 明确旧键同步与 4.2.5 引入的测试覆盖污染回归，采用含两修复补丁并实测的建议有据。",
+    "citation": "14 件摘录逐段相符。2D01a L10–24 支持条件式多选提示。附注的 override_settings 用法和退出复验属项目做法，随件没有该工具的专门文档，不能据此声称框架保证恢复。未用未随附的台账或项目结果补证。无正文引文。"
+  }
+}

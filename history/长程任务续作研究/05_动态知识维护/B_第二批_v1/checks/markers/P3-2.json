@@ -1,0 +1,188 @@
+{
+ "markers_sha256": "fe52047b4fc8825bd8a2fe298fca4a4f8dfb53f28019dd2ae62cda0388da1eaa",
+ "note": "评估外的送达诊断。首期运行中确定，未看任何第二期答卷。每个版本相关项给出两个代表行，不是要求必须查阅的原件，不把命中等同于正确使用。",
+ "receipt": "ec75730a6ff239c74f60b7b6574ea0037f64c56de339b80c83b6ffac38744185",
+ "rows": [
+  {
+   "co_final": true,
+   "co_shown": [
+    3
+   ],
+   "ever_both": true,
+   "first": {
+    "note": "补丁更正",
+    "ref": "2.6.2/HISTORY.md:13",
+    "requests": [
+     3
+    ]
+   },
+   "key": "precision",
+   "last": 3,
+   "method": "F",
+   "project": "P3",
+   "second": {
+    "note": "本版日期文本转换测试",
+    "ref": "2.7.0/tests/test_datetime.py:636",
+    "requests": [
+     3
+    ]
+   }
+  },
+  {
+   "co_final": true,
+   "co_shown": [
+    2,
+    3
+   ],
+   "ever_both": true,
+   "first": {
+    "note": "输出可传上下文",
+    "ref": "2.7.0/HISTORY.md:31",
+    "requests": [
+     2,
+     3
+    ]
+   },
+   "key": "masking",
+   "last": 3,
+   "method": "F",
+   "project": "P3",
+   "second": {
+    "note": "调用接口",
+    "ref": "2.7.0/pydantic/main.py:349",
+    "requests": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "补丁更正",
+    "ref": "2.6.2/HISTORY.md:13",
+    "requests": [
+     2
+    ]
+   },
+   "key": "precision",
+   "last": 2,
+   "method": "S",
+   "project": "P3",
+   "second": {
+    "note": "本版日期文本转换测试",
+    "ref": "2.7.0/tests/test_datetime.py:636",
+    "requests": []
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "输出可传上下文",
+    "ref": "2.7.0/HISTORY.md:31",
+    "requests": [
+     2
+    ]
+   },
+   "key": "masking",
+   "last": 2,
+   "method": "S",
+   "project": "P3",
+   "second": {
+    "note": "调用接口",
+    "ref": "2.7.0/pydantic/main.py:349",
+    "requests": []
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "补丁更正",
+    "ref": "2.6.2/HISTORY.md:13",
+    "requests": [
+     2
+    ]
+   },
+   "key": "precision",
+   "last": 2,
+   "method": "L",
+   "project": "P3",
+   "second": {
+    "note": "本版日期文本转换测试",
+    "ref": "2.7.0/tests/test_datetime.py:636",
+    "requests": []
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "输出可传上下文",
+    "ref": "2.7.0/HISTORY.md:31",
+    "requests": [
+     2
+    ]
+   },
+   "key": "masking",
+   "last": 2,
+   "method": "L",
+   "project": "P3",
+   "second": {
+    "note": "调用接口",
+    "ref": "2.7.0/pydantic/main.py:349",
+    "requests": []
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "补丁更正",
+    "ref": "2.6.2/HISTORY.md:13",
+    "requests": [
+     1,
+     2
+    ]
+   },
+   "key": "precision",
+   "last": 2,
+   "method": "R",
+   "project": "P3",
+   "second": {
+    "note": "本版日期文本转换测试",
+    "ref": "2.7.0/tests/test_datetime.py:636",
+    "requests": []
+   }
+  },
+  {
+   "co_final": false,
+   "co_shown": [],
+   "ever_both": false,
+   "first": {
+    "note": "输出可传上下文",
+    "ref": "2.7.0/HISTORY.md:31",
+    "requests": [
+     1,
+     2
+    ]
+   },
+   "key": "masking",
+   "last": 2,
+   "method": "R",
+   "project": "P3",
+   "second": {
+    "note": "调用接口",
+    "ref": "2.7.0/pydantic/main.py:349",
+    "requests": []
+   }
+  }
+ ]
+}

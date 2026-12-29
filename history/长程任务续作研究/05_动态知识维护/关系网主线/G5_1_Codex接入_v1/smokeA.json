@@ -1,0 +1,174 @@
+{
+ "arm": "A",
+ "rpc": [
+  {
+   "t": 3364711625,
+   "method": "turn/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 3368389583,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 3368436375,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 3414645916,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 3414654166,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "completed",
+   "exit": 0
+  },
+  {
+   "t": 3418376833,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 3418382916,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 3419209708,
+   "method": "turn/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "completed",
+   "exit": null
+  }
+ ],
+ "requests": [
+  {
+   "t": 3396495000,
+   "index": 0,
+   "body_digest": "dd598d5a7f1c57d0a671a2cc45df9bd4fa619545a6e6113dc0a205ffb1e22e17",
+   "body_bytes": 37490,
+   "tool": "exec_command",
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "model": "gpt-5.4",
+   "user_messages": 2,
+   "items": 4,
+   "markers": [],
+   "outputs": [],
+   "marker_present": false,
+   "any_evidence": false
+  },
+  {
+   "t": 3417217083,
+   "index": 1,
+   "body_digest": "9e6f1373b43ca0a663b326efc92cf92010e001349cd61fe5342d4d8dadb01c7b",
+   "body_bytes": 37881,
+   "tool": "exec_command",
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "model": "gpt-5.4",
+   "user_messages": 2,
+   "items": 6,
+   "markers": [],
+   "outputs": [
+    {
+     "index": 5,
+     "call": "c_0",
+     "tail": "Chunk ID: 6d7150\nWall time: 0.0002 seconds\nProcess exited with code 0\nOriginal token count: 3\nOutput:\nready-one\n"
+    }
+   ],
+   "marker_present": false,
+   "any_evidence": false
+  }
+ ],
+ "hooks": [],
+ "commands": [
+  "/bin/cat TASK_QUEUE.md"
+ ],
+ "auth": false,
+ "isolation": {
+  "binary": "dff4bebb18d09865a49a8175b4872cbeebeef752e60cdce0d061fa94ad5ab7bf",
+  "version": "0.179.0",
+  "write_inside": true,
+  "deny_sibling_read": true,
+  "deny_sibling_write": true,
+  "deny_user_read": true,
+  "deny_other_listener": true,
+  "clean_environment": [
+   "CFFIXED_USER_HOME",
+   "CODEX_HOME",
+   "DO_NOT_TRACK",
+   "GIT_CONFIG_GLOBAL",
+   "GIT_CONFIG_NOSYSTEM",
+   "HOME",
+   "LANG",
+   "LC_ALL",
+   "NO_PROXY",
+   "OTEL_SDK_DISABLED",
+   "PATH",
+   "SHELL",
+   "TERM",
+   "TMPDIR",
+   "XDG_CACHE_HOME",
+   "XDG_CONFIG_HOME",
+   "XDG_DATA_HOME",
+   "XDG_STATE_HOME"
+  ]
+ },
+ "started": 3241988791,
+ "source": {
+  "pilot.py": "b4baecffd1816a2dfd70b5e8fdae8d8099c7ef1bf3385f61b1d3c7b30dd39579",
+  "isolate.py": "d675a7c7140e25ee3fa1e5f53105018572f85427ffdf142c5a3cd895ff2e3ee6"
+ },
+ "thread": "00000000-0000-0000-0000-000000000000",
+ "turn": "00000000-0000-0000-0000-000000000000",
+ "complete": 3419221458,
+ "subprocess_exit": 0,
+ "files_in_work": [
+  "TASK_QUEUE.md",
+  "ok"
+ ],
+ "auth_file_created": false,
+ "cleaned": true
+}

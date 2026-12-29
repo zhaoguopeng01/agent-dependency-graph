@@ -1,0 +1,35 @@
+"""Only offline operations. Child processes and socket connections disabled inside checks."""
+import sys, os, json
+from pathlib import Path
+from time import perf_counter
+
+HERE=Path(__file__).resolve().parent
+os.chdir(HERE)
+sys.dont_write_bytecode=True
+def offline(event,args):
+    if event in ('socket.connect','socket.getaddrinfo','subprocess.Popen','os.system','os.posix_spawn'):
+        raise RuntimeError('offline: '+event)
+    if event=='open' and isinstance(args[0],(str,bytes)) and args[2] & (os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC):
+        if HERE not in Path(os.fsdecode(args[0])).resolve().parents:
+            raise RuntimeError('read-only source: '+str(args[0]))
+sys.addaudithook(offline)
+if not __debug__:
+    raise RuntimeError('assertions required')
+
+def store(name,obj):
+    p=HERE/'output'/(name+'.json')
+    raw=(json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode()
+    if p.exists():
+        assert raw==p.read_bytes(),p
+    else:
+        with p.open('xb') as f:f.write(raw)
+
+def main(phase):
+    t=perf_counter()
+    if phase=='0':
+        from checks.check_compat import run
+        store('compat',run())
+    else:
+        raise ValueError(phase)
+    print('verified',phase,round(perf_counter()-t,3),'s')
+if __name__=='__main__':main(sys.argv[1])

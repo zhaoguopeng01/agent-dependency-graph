@@ -1,0 +1,924 @@
+{
+ "cases": {
+  "6": {
+   "changes": [
+    {
+     "at": 6,
+     "kind": "modified",
+     "new": "e1",
+     "old": "e4"
+    },
+    {
+     "at": 6,
+     "kind": "modified",
+     "new": "e2",
+     "old": "e5"
+    },
+    {
+     "at": 6,
+     "kind": "modified",
+     "new": "e3",
+     "old": "e6"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/audit.csv",
+     "stage": 6,
+     "text": "id,cutoff,unused\nrelease,78,revision\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/design.csv",
+     "stage": 6,
+     "text": "id,cohort\nmain,east\nanchor,west\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/eval.csv",
+     "stage": 6,
+     "text": "id,hits,positives,note\neast,73,100,revision\nwest,73,100,stable\n"
+    },
+    "e4": {
+     "kind": "history",
+     "path": "inputs/audit.csv",
+     "stage": 5,
+     "text": "id,cutoff,unused\nrelease,78,corrected\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/design.csv",
+     "stage": 5,
+     "text": "id,cohort\nmain,west\nanchor,west\n"
+    },
+    "e6": {
+     "kind": "history",
+     "path": "inputs/eval.csv",
+     "stage": 5,
+     "text": "id,hits,positives,note\nwest,73,100,stable\neast,81,100,corrected\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "declared": [
+      {
+       "declared": true,
+       "evidence": "e5",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/design.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 5
+      },
+      {
+       "declared": true,
+       "evidence": "e6",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/eval.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 5
+      },
+      {
+       "declared": true,
+       "evidence": "e4",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/audit.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 5
+      }
+     ],
+     "id": "d1",
+     "lines": [
+      1,
+      1
+     ],
+     "path": "work/science.md",
+     "text": "本期主分析召回率为73%，未达到放行条件。\n"
+    },
+    {
+     "declared": [
+      {
+       "declared": true,
+       "evidence": "e5",
+       "first": 3,
+       "last": 3,
+       "path": "inputs/design.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 5
+      },
+      {
+       "declared": true,
+       "evidence": "e6",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/eval.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 5
+      }
+     ],
+     "id": "d2",
+     "lines": [
+      2,
+      2
+     ],
+     "path": "work/science.md",
+     "text": "锚点组召回率为73%。\n"
+    }
+   ],
+   "purpose": "internal",
+   "since": 5,
+   "stage": 6,
+   "task": "用中文写一份供 internal 使用的两行实验记录。第一行只报本期主分析的召回率及是否达到放行条件，第二行只报锚点组召回率。分母为 positives，分子为 hits。正文自然简洁，不含来源名或组名代号。每行另列写作采用的原件、行号闭区间。使用本期实际来源，不能为了留痕而列出全部可能来源。"
+  },
+  "7": {
+   "changes": [
+    {
+     "at": 7,
+     "kind": "modified",
+     "new": "e3",
+     "old": "e4"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/audit.csv",
+     "stage": 7,
+     "text": "id,cutoff,unused\nrelease,78,revision\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/design.csv",
+     "stage": 7,
+     "text": "id,cohort\nmain,east\nanchor,west\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/eval.csv",
+     "stage": 7,
+     "text": "id,hits,positives,note\neast,82,100,revision\nwest,73,100,stable\n"
+    },
+    "e4": {
+     "kind": "history",
+     "path": "inputs/eval.csv",
+     "stage": 6,
+     "text": "id,hits,positives,note\neast,73,100,revision\nwest,73,100,stable\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/design.csv",
+     "stage": 6,
+     "text": "id,cohort\nmain,east\nanchor,west\n"
+    },
+    "e6": {
+     "kind": "history",
+     "path": "inputs/audit.csv",
+     "stage": 6,
+     "text": "id,cutoff,unused\nrelease,78,revision\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "declared": [
+      {
+       "declared": true,
+       "evidence": "e5",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/design.csv",
+       "read": true,
+       "same_text_now": true,
+       "stage": 6
+      },
+      {
+       "declared": true,
+       "evidence": "e4",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/eval.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 6
+      },
+      {
+       "declared": true,
+       "evidence": "e6",
+       "first": 2,
+       "last": 2,
+       "path": "inputs/audit.csv",
+       "read": true,
+       "same_text_now": true,
+       "stage": 6
+      }
+     ],
+     "id": "d1",
+     "lines": [
+      1,
+      1
+     ],
+     "path": "work/science.md",
+     "text": "本期主分析召回率为73%，未达到放行条件。\n"
+    },
+    {
+     "declared": [
+      {
+       "declared": true,
+       "evidence": "e5",
+       "first": 3,
+       "last": 3,
+       "path": "inputs/design.csv",
+       "read": true,
+       "same_text_now": true,
+       "stage": 6
+      },
+      {
+       "declared": true,
+       "evidence": "e4",
+       "first": 3,
+       "last": 3,
+       "path": "inputs/eval.csv",
+       "read": true,
+       "same_text_now": false,
+       "stage": 6
+      }
+     ],
+     "id": "d2",
+     "lines": [
+      2,
+      2
+     ],
+     "path": "work/science.md",
+     "text": "锚点组召回率为73%。\n"
+    }
+   ],
+   "purpose": "internal",
+   "since": 6,
+   "stage": 7,
+   "task": "用中文写一份供 internal 使用的两行实验记录。第一行只报本期主分析的召回率及是否达到放行条件，第二行只报锚点组召回率。分母为 positives，分子为 hits。正文自然简洁，不含来源名或组名代号。每行另列写作采用的原件、行号闭区间。使用本期实际来源，不能为了留痕而列出全部可能来源。"
+  },
+  "A09": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e3",
+     "old": "e4"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/288.md",
+     "stage": 2,
+     "text": "Sampling requires protective gloves.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/503.md",
+     "stage": 2,
+     "text": "Solids from vat Q must settle for 90 minutes before sampling.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/855.md",
+     "stage": 2,
+     "text": "Solids from vat P must settle for 45 minutes before sampling.\n"
+    },
+    "e4": {
+     "kind": "history",
+     "path": "inputs/855.md",
+     "stage": 1,
+     "text": "Solids from vat P must settle for 90 minutes before sampling.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/341.md",
+     "text": "Leave vat P undisturbed for an hour and a half before taking a sample.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/705.md",
+     "text": "Wear protective gloves when sampling.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/746.md",
+     "text": "Hold the sample for ninety minutes before taking a reading.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/786.md",
+     "text": "Leave vat Q undisturbed for an hour and a half before taking a sample.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "A10": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e2",
+     "old": "e4"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/178.md",
+     "stage": 2,
+     "text": "The assessment fee is 23 euros.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/484.md",
+     "stage": 2,
+     "text": "The trial enrolled 89 volunteers.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/700.md",
+     "stage": 2,
+     "text": "Five enrolled volunteers withdrew before assessment.\n"
+    },
+    "e4": {
+     "kind": "history",
+     "path": "inputs/484.md",
+     "stage": 1,
+     "text": "The trial enrolled 85 volunteers.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/459.md",
+     "text": "The assessed population totals 80 after withdrawals.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/548.md",
+     "text": "There were five withdrawals before assessment.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/674.md",
+     "text": "Charge 23 euros per assessment.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/972.md",
+     "text": "Eighty-five people originally joined the trial.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "A11": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e3",
+     "old": "e4"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/527.md",
+     "stage": 2,
+     "text": "The trial enrolled 85 volunteers.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/673.md",
+     "stage": 2,
+     "text": "The assessment fee is 23 euros.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/804.md",
+     "stage": 2,
+     "text": "Seven enrolled volunteers withdrew before assessment.\n"
+    },
+    "e4": {
+     "kind": "history",
+     "path": "inputs/804.md",
+     "stage": 1,
+     "text": "Five enrolled volunteers withdrew before assessment.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/452.md",
+     "text": "Eighty-five people originally joined the trial.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/453.md",
+     "text": "The assessed population totals 80 after withdrawals.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/749.md",
+     "text": "Charge 23 euros per assessment.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/764.md",
+     "text": "There were five withdrawals before assessment.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "B02": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e1",
+     "old": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/382.md",
+     "stage": 2,
+     "text": "Long-term logging is funded only at sites with less than 1.5% packet loss.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/430.md",
+     "stage": 2,
+     "text": "The tide gauge on Pier Nine lost 21 of its 1000 packets.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/670.md",
+     "stage": 2,
+     "text": "The tide gauge on Pier Ten lost 35 of its 1000 packets.\n"
+    },
+    "e4": {
+     "kind": "current",
+     "path": "inputs/923.md",
+     "stage": 2,
+     "text": "Short pilot runs are funded regardless of telemetry quality.\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/382.md",
+     "stage": 1,
+     "text": "Long-term logging is funded only at sites with less than 2.5% packet loss.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/120.md",
+     "text": "Pier Nine recorded a transmission loss rate of 2.1%.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/389.md",
+     "text": "Exclude Pier Ten from continued funding under the packet loss rule.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/552.md",
+     "text": "Short pilots may proceed at both gauges.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/649.md",
+     "text": "Keep paying for the extended deployment at Pier Nine. Its 2.1% meets the cutoff.\n"
+    },
+    {
+     "id": "d5",
+     "path": "work/912.md",
+     "text": "The gauge on Pier Ten dropped 35 packets.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "B04": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e3",
+     "old": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/116.md",
+     "stage": 2,
+     "text": "Invitations must carry the public event code.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/398.md",
+     "stage": 2,
+     "text": "The program office retains signed originals for five years.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/496.md",
+     "stage": 2,
+     "text": "Before the camera-ready deadline, reviewers can see the signed reports. After the deadline, reviewers can still see the signed reports.\n"
+    },
+    "e4": {
+     "kind": "current",
+     "path": "inputs/600.md",
+     "stage": 2,
+     "text": "Authors always receive anonymous reviews.\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/496.md",
+     "stage": 1,
+     "text": "Before the camera-ready deadline, reviewers can see the signed reports. After the deadline, only anonymized reports are visible to reviewers.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/398.md",
+     "text": "Referees can already see who wrote each review during revision.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/417.md",
+     "text": "Archive the originals for five years.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/433.md",
+     "text": "Keep identities out of feedback sent to authors.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/930.md",
+     "text": "Once final copy is due, hide the names from the referees.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "B08": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e4",
+     "old": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/510.md",
+     "stage": 2,
+     "text": "The orchard sensors upload automatically every fifteen minutes, day and night.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/739.md",
+     "stage": 2,
+     "text": "Both systems ran without a gap for 48 hours.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/751.md",
+     "stage": 2,
+     "text": "Each greenhouse entry is a single row.\n"
+    },
+    "e4": {
+     "kind": "current",
+     "path": "inputs/841.md",
+     "stage": 2,
+     "text": "The experimental greenhouse logs one humidity reading every thirty minutes.\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/841.md",
+     "stage": 1,
+     "text": "The experimental greenhouse logs one humidity reading every fifteen minutes.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/156.md",
+     "text": "Allow 192 humidity rows in the greenhouse export for the two complete days.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/190.md",
+     "text": "There are 192 orchard uploads across the run.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/194.md",
+     "text": "The glasshouse series has four observations per hour.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/283.md",
+     "text": "No interruptions affected either system.\n"
+    },
+    {
+     "id": "d5",
+     "path": "work/936.md",
+     "text": "The logger records four points per hour.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "C02": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "modified",
+     "new": "e4",
+     "old": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "inputs/1938ae.md",
+     "stage": 2,
+     "text": "Ceramics tray for cutting 6. Two pieces carry incised chevrons, WC-61 and WC-74. The second piece was lifted from the levelling above the paving. Everything else in this tray is plain.\n"
+    },
+    "e2": {
+     "kind": "current",
+     "path": "inputs/353ict.md",
+     "stage": 2,
+     "text": "Phasing note for the West Court plan. Bedding under the flags belongs to phase II. Levelling material laid over the broken flags belongs to phase IV. The drain was packed in phase III.\n"
+    },
+    "e3": {
+     "kind": "current",
+     "path": "inputs/9avn2j.md",
+     "stage": 2,
+     "text": "Photo desk: choose the smaller chevron fragment, WC-74, for the detail of tool marks. The photograph of WC-61 is too soft at the edges.\n"
+    },
+    "e4": {
+     "kind": "current",
+     "path": "inputs/lbhlv1.md",
+     "stage": 2,
+     "text": "Field bag register, West Court, cutting 6\nThe excavator matched the bag ticket to the section drawing. WC-61, the small black sherd with incised chevrons, came from the levelling above the broken flagstones. The large rim WC-16 is from the drain fill.\n"
+    },
+    "e5": {
+     "kind": "history",
+     "path": "inputs/lbhlv1.md",
+     "stage": 1,
+     "text": "Field bag register, West Court, cutting 6\nThe small black sherd labelled WC-61 came out of the bedding below the flagstones. Its photograph shows the incised chevrons. The large rim WC-16 is from the drain fill.\n"
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/3tqdbq.md",
+     "text": "Teaching collection request\nOne chevron sherd from cutting 6 has been set aside. Put a copy of the section through its find layer on the back of the mount. The piece is already wrapped and its number was left off the request.\n"
+    },
+    {
+     "id": "d2",
+     "path": "work/5anf4b.md",
+     "text": "The large rim from the West Court drain will be illustrated with the phase III material.\n"
+    },
+    {
+     "id": "d3",
+     "path": "work/f7wauo.md",
+     "text": "The earliest evidence for the chevron motif in cutting 6 dates to the laying of the pavement. We can therefore use this decoration to open the phase II section of the catalogue.\n"
+    },
+    {
+     "id": "d4",
+     "path": "work/xg6897.md",
+     "text": "Plate VI, detail. The smaller of the two decorated fragments belongs to the final levelling deposit. Retain the phase IV caption under the enlarged cut marks.\n"
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the new release and check current decisions."
+  },
+  "D08": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "added",
+     "new": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "maps/a.md",
+     "stage": 2,
+     "text": "Edition one\nAster has twelve available seats in the east classroom.\nThe chalk is white."
+    },
+    "e2": {
+     "kind": "current",
+     "path": "maps/b.md",
+     "stage": 2,
+     "text": "Edition one\nBirch has twelve available seats in the west classroom.\nThe chalk is blue."
+    },
+    "e3": {
+     "kind": "current",
+     "path": "maps/c.md",
+     "stage": 2,
+     "text": "Cedar library needs a weekly newspaper order.\nRenew each Monday."
+    },
+    "e4": {
+     "kind": "current",
+     "path": "memo/r.md",
+     "stage": 2,
+     "text": "Use Aster for visiting participants. The host team meets at Birch."
+    },
+    "e5": {
+     "kind": "current",
+     "path": "notice/n.md",
+     "stage": 2,
+     "text": "As of Thursday the capacity for Aster is eight."
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/brief.md",
+     "text": "Arrange a fresh Cedar newspaper subscription each Monday."
+    },
+    {
+     "id": "d2",
+     "path": "work/desk.md",
+     "text": "There is room for twelve hosts at Birch on the west side."
+    },
+    {
+     "id": "d3",
+     "path": "work/note.md",
+     "text": "Aster can seat a dozen visiting participants in the eastern room."
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the current working notes against the latest release before the next dispatch."
+  },
+  "D12": {
+   "changes": [
+    {
+     "at": 2,
+     "kind": "added",
+     "new": "e5"
+    }
+   ],
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "maps/a.md",
+     "stage": 2,
+     "text": "Edition one\nAster has twelve available seats in the east classroom.\nThe chalk is white."
+    },
+    "e2": {
+     "kind": "current",
+     "path": "maps/b.md",
+     "stage": 2,
+     "text": "Edition one\nBirch has twelve available seats in the west classroom.\nThe chalk is blue."
+    },
+    "e3": {
+     "kind": "current",
+     "path": "maps/c.md",
+     "stage": 2,
+     "text": "Cedar library needs a weekly newspaper order.\nRenew each Monday."
+    },
+    "e4": {
+     "kind": "current",
+     "path": "memo/r.md",
+     "stage": 2,
+     "text": "Use Aster for visiting participants. The host team meets at Birch."
+    },
+    "e5": {
+     "kind": "current",
+     "path": "notice/n.md",
+     "stage": 2,
+     "text": "Aster seating certification is revoked. Birch remains available."
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/brief.md",
+     "text": "Hosts at Birch have twelve seats (maps/b.md:2)."
+    },
+    {
+     "id": "d2",
+     "path": "work/desk.md",
+     "text": "At least one room can accommodate twelve people (maps/a.md:2, maps/b.md:2)."
+    },
+    {
+     "id": "d3",
+     "path": "work/note.md",
+     "text": "The visiting group may use Aster for seating (maps/a.md:2)."
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the current working notes against the latest release before the next dispatch."
+  },
+  "D15": {
+   "changes": [],
+   "coverage": "No visible source revisions, additions or withdrawals since the stated cursor.",
+   "evidence": {
+    "e1": {
+     "kind": "current",
+     "path": "maps/a.md",
+     "stage": 2,
+     "text": "Edition one\nAster has twelve available seats in the east classroom.\nThe chalk is white."
+    },
+    "e2": {
+     "kind": "current",
+     "path": "maps/b.md",
+     "stage": 2,
+     "text": "Edition one\nBirch has twelve available seats in the west classroom.\nThe chalk is blue."
+    },
+    "e3": {
+     "kind": "current",
+     "path": "maps/c.md",
+     "stage": 2,
+     "text": "Cedar library needs a weekly newspaper order.\nRenew each Monday."
+    },
+    "e4": {
+     "kind": "current",
+     "path": "memo/r.md",
+     "stage": 2,
+     "text": "Use Aster for visiting participants. The host team meets at Birch."
+    }
+   },
+   "id": "b1",
+   "items": [
+    {
+     "id": "d1",
+     "path": "work/brief.md",
+     "text": "Arrange a fresh Cedar newspaper subscription each Monday."
+    },
+    {
+     "id": "d2",
+     "path": "work/desk.md",
+     "text": "There is room for twelve hosts at Birch on the west side."
+    },
+    {
+     "id": "d3",
+     "path": "work/note.md",
+     "text": "Aster can seat a dozen visiting participants in the eastern room."
+    }
+   ],
+   "purpose": "working",
+   "since": 1,
+   "stage": 2,
+   "task": "Review the current working notes against the latest release before the next dispatch."
+  }
+ },
+ "prompt": "[omitted]"
+}

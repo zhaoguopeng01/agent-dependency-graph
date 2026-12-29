@@ -1,0 +1,134 @@
+{
+  "mechanism_examples": {
+    "alternative": {
+      "arithmetic": {},
+      "final": {
+        "a": "STALE",
+        "b": "CURRENT",
+        "c": "CURRENT"
+      },
+      "initial": {
+        "a": "STALE",
+        "b": "CURRENT",
+        "c": "CURRENT"
+      },
+      "repairs": []
+    },
+    "calculation": {
+      "arithmetic": {
+        "b": "12"
+      },
+      "final": {
+        "a": "HISTORICAL",
+        "b": "NEEDS_RECOMPUTE"
+      },
+      "initial": {
+        "a": "HISTORICAL",
+        "b": "NEEDS_RECOMPUTE"
+      },
+      "repairs": []
+    },
+    "corrected": {
+      "arithmetic": {},
+      "final": {
+        "a": "STALE",
+        "b": "STALE",
+        "c": "STALE",
+        "d": "STALE"
+      },
+      "initial": {
+        "a": "STALE",
+        "b": "STALE",
+        "c": "CURRENT",
+        "d": "CURRENT"
+      },
+      "repairs": [
+        {
+          "added_parents": [
+            "b"
+          ],
+          "at": 5,
+          "binding": {
+            "exhaustive": true,
+            "formula": null,
+            "routes": [
+              [
+                {
+                  "basis": "EXPLICIT",
+                  "justification": "Necessary for this use.",
+                  "parent": "b",
+                  "parent_quote": "Press access depends on the red permit.",
+                  "relation": "DEPENDS_ON",
+                  "target_quote": "Trial operation requires press access.",
+                  "window": null
+                }
+              ]
+            ],
+            "target": "c",
+            "weak": []
+          },
+          "removed_parents": [],
+          "target": "c"
+        }
+      ]
+    },
+    "joint": {
+      "arithmetic": {},
+      "final": {
+        "a": "STALE",
+        "b": "CURRENT",
+        "c": "STALE"
+      },
+      "initial": {
+        "a": "STALE",
+        "b": "CURRENT",
+        "c": "STALE"
+      },
+      "repairs": []
+    },
+    "uncorrected": {
+      "arithmetic": {},
+      "final": {
+        "a": "STALE",
+        "b": "STALE",
+        "c": "CURRENT",
+        "d": "CURRENT"
+      },
+      "initial": {
+        "a": "STALE",
+        "b": "STALE",
+        "c": "CURRENT",
+        "d": "CURRENT"
+      },
+      "repairs": []
+    }
+  },
+  "same_mechanism_packets": true,
+  "same_overall_transcript": true,
+  "same_registered_plans_inputs_predictions_scores": true,
+  "synthetic_summary": {
+    "cases": 5,
+    "formal_predictions": 0,
+    "incomplete_and_damaged_blocked": true,
+    "kind": "synthetic_integration_only",
+    "methods": [
+      "g60",
+      "cup_cascade",
+      "stategraph",
+      "full_context",
+      "edge_cascade"
+    ],
+    "paired_records": 50,
+    "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+    "real_calls": 0,
+    "rounds": 2,
+    "same_scoring_inputs": true,
+    "scripted_replies": {
+      "cup_cascade": 364,
+      "edge_cascade": 52,
+      "full_context": 52,
+      "g60": 52,
+      "stategraph": 122
+    }
+  }
+}

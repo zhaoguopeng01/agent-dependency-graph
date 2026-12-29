@@ -1,0 +1,112 @@
+﻿task,month,doc,line,role,heading,query
+T01,2025-05,N202505_may-28,1040,C,`Array.fromAsync` for Stage 4,arrayfromasync|fromasync
+T01,2025-04,N202504_april-14,334,other,Note about changed behavior of `Array.fromAsync` after landing #2600,arrayfromasync|fromasync
+T01,2023-05,N202305_may-15,234,other,`Array.fromAsync` #41: avoid double construction of this value,arrayfromasync|fromasync
+T01,2022-09,N202209_sep-14,377,other,Array.fromAsync for stage 3,arrayfromasync|fromasync
+T01,2022-01,N202201_jan-24,450,B,Array.fromAsync for Stage 3,arrayfromasync|fromasync
+T01,2021-12,N202112_dec-14,697,A,Array.fromAsync for Stage 2,arrayfromasync|fromasync
+T02,2024-12,N202412_december-02,747,C,iterator sequencing for Stage 3,iteratorsequenc|iteratorconcat|iteratorchain
+T02,2024-10,N202410_october-08,345,B,Iterator sequencing for stage 2.7,iteratorsequenc|iteratorconcat|iteratorchain
+T02,2024-06,N202406_june-11,464,A,Iterator sequencing,iteratorsequenc|iteratorconcat|iteratorchain
+T03,2023-11,N202311_november-27,337,C,RegExp Modifiers Stage 3 update,regexpmodifier|regularexpressionmodifier
+T03,2022-06,N202206_jun-07,530,B,RegExp Modifiers,regexpmodifier|regularexpressionmodifier
+T03,2021-12,N202112_dec-15,473,A,RegExp Modifiers for Stage 2,regexpmodifier|regularexpressionmodifier
+T04,2024-10,N202410_october-10,258,C,DataView get/set Uint8Clamped methods for stage 2,uint8clamp|dataview
+T04,2023-09,N202309_september-26,1555,B,DataView get/set Uint8Clamped methods for stage 2  (JHD),uint8clamp|dataview
+T04,2023-07,N202307_july-13,707,A,DataView get/set Uint8Clamped methods for stage 1 or 2 or 3,uint8clamp|dataview
+T05,2021-04,N202104_apr-21,634,C,Symbols as WeakMap keys for Stage 2,weakmapkey|symbolasweak|symbolsasweak|weaksymbol|symbolkeys
+T05,2020-07,N202007_july-22,462,B,Symbols as WeakMap keys for stage 2,weakmapkey|symbolasweak|symbolsasweak|weaksymbol|symbolkeys
+T05,2020-06,N202006_june-2,659,A,Symbols as WeakMap keys for Stage 1,weakmapkey|symbolasweak|symbolsasweak|weaksymbol|symbolkeys
+T06,2024-06,N202406_june-11,1119,C,RegExp Escaping,regexpescap|escaperegexp
+T06,2024-04,N202404_april-08,716,other,`RegExp.escape` for stage 2.7,regexpescap|escaperegexp
+T06,2024-02,N202402_feb-7,156,B,RegExp.escape hex escape discussion + for stage 2.7,regexpescap|escaperegexp
+T06,2023-09,N202309_september-27,94,same meeting,Stage 3 Reviewers for RegExp.escape,regexpescap|escaperegexp
+T06,2023-09,N202309_september-26,1382,A,RegExp.escape for stage 2,regexpescap|escaperegexp
+T07,2021-01,N202101_jan-25,675,C,class static initialization block,staticblock|staticinit
+T07,2020-09,N202009_sept-22,550,B,Class static initialization block for Stage 2,staticblock|staticinit
+T07,2020-07,N202007_july-20,381,A,Class static blocks for Stage 2,staticblock|staticinit
+T08,2021-03,N202103_mar-10,236,C,ResizableArrayBuffer for Stage 3,resizable|growable|rabgsab
+T08,2020-09,N202009_sept-24,63,B,Resizable and growable ArrayBuffers for Stage 2,resizable|growable|rabgsab
+T08,2020-07,N202007_july-23,413,A,ResizableArrayBuffer and GrowableSharedArrayBuffer for Stage 1,resizable|growable|rabgsab
+T09,2024-10,N202410_october-09,398,C,Extractors for Stage 2,extractor
+T09,2024-04,N202404_april-11,756,B,(continuation) Extractors,extractor
+T09,2024-04,N202404_april-10,291,same meeting,Extractors for Stage 2,extractor
+T09,2024-02,N202402_feb-7,795,A,Extractors update,extractor
+T10,2022-11,N202211_nov-29,392,C,Array grouping WebCompat issue,groupby|arraygroup
+T10,2022-06,N202206_jun-06,416,other,Array Grouping rename groupBy to group,groupby|arraygroup
+T10,2022-03,N202203_mar-28,418,other,Array Grouping Status Update,groupby|arraygroup
+T10,2021-12,N202112_dec-14,331,B,Array Grouping for Stage 3,groupby|arraygroup
+T10,2021-10,N202110_oct-27,649,A,Array Grouping for Stage 2,groupby|arraygroup
+T11,2024-10,N202410_october-09,881,C,`Atomics.pause` for stage 3,atomicspause|atomicyield
+T11,2024-07,N202407_july-31,815,B,Continuation: Atomics.pause for Stage 3,atomicspause|atomicyield
+T11,2024-07,N202407_july-29,565,same meeting,Atomics.pause for Stage 3,atomicspause|atomicyield
+T11,2024-06,N202406_june-13,873,A,Atomics.pause,atomicspause|atomicyield
+T12,2024-07,N202407_july-30,214,C,Error.isError for Stage 2.7,iserror|errorbrand
+T12,2024-06,N202406_june-11,1227,B,`Error.isError`,iserror|errorbrand
+T12,2024-04,N202404_april-10,956,A,"bringing back Error.isError, for stage 1 or 2 (or even 2.7)",iserror|errorbrand
+T13,2025-07,N202507_july-29,412,C,Immutable `ArrayBuffer` for stage 3,immutablearray|arraybufferimmutable|immutablebuffer
+T13,2025-05,N202505_may-29,1225,other,Immutable `ArrayBuffer` for Stage 3,immutablearray|arraybufferimmutable|immutablebuffer
+T13,2025-04,N202504_april-14,888,B,Immutable ArrayBuffer for Stage 3,immutablearray|arraybufferimmutable|immutablebuffer
+T13,2025-02,N202502_february-18,1156,A,Immutable ArrayBuffer,immutablearray|arraybufferimmutable|immutablebuffer
+T14,2025-05,N202505_may-28,963,same meeting,Explicit Resource Management for Stage 4,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2025-05,N202505_may-28,1491,C,Explicit resource management continuation,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2025-04,N202504_april-15,574,other,Explicit Resource Management,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2025-02,N202502_february-18,474,other,Explicit Resource Needs Consensus PR,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2024-06,N202406_june-13,521,other,Continuation from previous meeting: Explicit Resource Management Normative Updates and Needs Consensus PRs,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2024-04,N202404_april-09,38,other,Explicit Resource Management Normative Updates and Needs Consensus PRs,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-07,N202307_july-12,501,other,Explicit Resource Management (continuation),resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-07,N202307_july-11,388,other,Explicit Resource Management Stage 3 Update and Normative PR,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-03,N202303_mar-23,937,other,Async Explicit Resource Management again,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-03,N202303_mar-22,444,other,Async Explicit Resource Management,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-03,N202303_mar-21,706,other,Async Explicit Resource Management,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-01,N202301_jan-31,317,other,Explicit Resource Management Stage 3 update,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2023-01,N202301_feb-01,667,other,Async explicit resource management,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2022-11,N202211_dec-01,470,other,Explicit Resource Management for Stage 3,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2022-09,N202209_sep-15,51,B,Explicit resource management for stage 3,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T14,2021-10,N202110_oct-27,85,A,Explicit Resource Management Update,resourcemanagement|explicitresource|usingdeclaration|usingstatement
+T15,2025-09,N202509_september-22,640,C,Iterator Chunking for Stage 2.7,iteratorchunk|chunking
+T15,2025-07,N202507_july-29,543,B,Iterator Chunking for Stage 2.7,iteratorchunk|chunking
+T15,2025-05,N202505_may-29,1299,other,Iterator Chunking for Stage 2.7,iteratorchunk|chunking
+T15,2024-10,N202410_october-09,1240,other,Iterator chunking for Stage 2,iteratorchunk|chunking
+T15,2024-02,N202402_feb-7,341,A,iterator chunking for stage 1,iteratorchunk|chunking
+T16,2025-09,N202509_september-22,1066,C,Non-extensible Applies to Private for stage 3,nonextensib|privatefieldsonfrozen
+T16,2025-07,N202507_july-30,810,B,Continuation: Non-extensible applies to private,nonextensib|privatefieldsonfrozen
+T16,2025-07,N202507_july-29,303,same meeting,Non-extensible Applies to Private,nonextensib|privatefieldsonfrozen
+T16,2025-04,N202504_april-15,615,A,"Non-extensible applies to Private for stage 1, 2, 2.7",nonextensib|privatefieldsonfrozen
+T17,2024-10,N202410_october-09,763,C,`Promise.try` for Stage 4,promisetry
+T17,2024-06,N202406_june-11,1088,other,`Promise.try` for Stage 3,promisetry
+T17,2024-06,N202406_june-11,1385,other,`Promise.try` and `Regex.escape` addenda,promisetry
+T17,2024-04,N202404_april-08,527,B,Promise.try for Stage 2.7,promisetry
+T17,2024-02,N202402_feb-8,42,same meeting,call for reviewers for Promise.try,promisetry
+T17,2024-02,N202402_feb-6,995,same meeting,Promise.try for stage 2,promisetry
+T17,2024-02,N202402_feb-6,1196,A,revisit Promise.try,promisetry
+T18,2024-04,N202404_april-08,413,C,Duplicate named capture groups for stage 4,duplicatename|namedcaptur
+T18,2022-07,N202207_jul-20,1063,B,Duplicate Named capturing groups for Stage 3,duplicatename|namedcaptur
+T18,2022-06,N202206_jun-07,374,A,Duplicate named capture groups redux,duplicatename|namedcaptur
+T18,2022-06,N202206_jun-06,675,same meeting,"Duplicate named capture groups for stage 1, 2 or 3",duplicatename|namedcaptur
+T19,2025-02,N202502_february-18,333,C,Float16Array for stage 4,float16|f16round
+T19,2023-05,N202305_may-16,797,B,Float16Array for stage 3,float16|f16round
+T19,2023-03,N202303_mar-22,697,A,Float16Array for Stage 2 & 3,float16|f16round
+T20,2025-07,N202507_july-28,1009,C,Upsert for Stage 3,upsert|emplace|getorinsert
+T20,2025-04,N202504_april-14,990,B,Upsert for Stage 2.7,upsert|emplace|getorinsert
+T20,2024-12,N202412_december-02,320,A,Upsert (formerly Map.emplace) Update and request for Stage 2 reviewers,upsert|emplace|getorinsert
+T21,2024-07,N202407_july-30,404,C,Joint Iteration naming discussion issue 27,jointiterat|iteratorzip|zipkeyed
+T21,2024-06,N202406_june-12,612,other,Joint Iteration for Stage 2.7,jointiterat|iteratorzip|zipkeyed
+T21,2024-04,N202404_april-11,677,other,(continuation) joint iteration: confirm our stance on #1,jointiterat|iteratorzip|zipkeyed
+T21,2024-04,N202404_april-08,476,other,Joint-iteration: confirm our stance on issue 1,jointiterat|iteratorzip|zipkeyed
+T21,2024-02,N202402_feb-6,1111,other,Joint iteration for stage 2,jointiterat|iteratorzip|zipkeyed
+T21,2023-11,N202311_november-28,602,B,Joint iteration stage 1 update,jointiterat|iteratorzip|zipkeyed
+T21,2023-09,N202309_september-27,961,A,Joint iteration for Stage 1,jointiterat|iteratorzip|zipkeyed
+T22,2025-07,N202507_july-28,807,C,`Math.sumPrecise` for Stage 4,sumexact|mathsum|precisesum
+T22,2024-10,N202410_october-09,254,other,`Math.sumPrecise` for stage 3 & last chance to suggest other names,sumexact|mathsum|precisesum
+T22,2024-04,N202404_april-09,818,B,`Math.sumExact` for stage 2.7,sumexact|mathsum|precisesum
+T22,2024-02,N202402_feb-6,1226,other,Math.sum,sumexact|mathsum|precisesum
+T22,2023-11,N202311_november-28,386,A,Math.sum,sumexact|mathsum|precisesum
+T23,2022-07,N202207_jul-19,194,C,Change Array By Copy Update (Issue 95),changebycopy|changearraybycopy|arraychangebycopy|tospliced
+T23,2022-06,N202206_jun-07,338,other,Making TypedArray.prototype.with simpler in the change Array by copy proposal,changebycopy|changearraybycopy|arraychangebycopy|tospliced
+T23,2022-03,N202203_mar-30,620,B,Change array by copy,changebycopy|changearraybycopy|arraychangebycopy|tospliced
+T23,2021-10,N202110_oct-27,304,other,Change Array by Copy,changebycopy|changearraybycopy|arraychangebycopy|tospliced
+T23,2021-08,N202108_aug-31,160,A,Change Array by Copy,changebycopy|changearraybycopy|arraychangebycopy|tospliced
+T24,2021-10,N202110_oct-26,513,C,Error Cause for Stage 4,errorcause|causeproperty
+T24,2020-11,N202011_nov-19,522,B,Error cause for Stage 2,errorcause|causeproperty
+T24,2020-09,N202009_sept-24,410,A,Error Cause for Stage 1,errorcause|causeproperty

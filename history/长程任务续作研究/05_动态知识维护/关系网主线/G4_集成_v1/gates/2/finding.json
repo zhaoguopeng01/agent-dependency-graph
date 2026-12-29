@@ -1,0 +1,50 @@
+{
+  "kind": "controlled; legacy filename queue",
+  "queue": {
+    "current": {
+      "1": {
+        "event": "a",
+        "official": "2",
+        "version_alert": true
+      }
+    },
+    "review": {},
+    "history": {
+      "1": {
+        "id": "1",
+        "event": "a",
+        "role": "bat",
+        "utc": "1",
+        "map": "x.fits",
+        "version": "2"
+      }
+    }
+  },
+  "state": {
+    "value": {
+      "same_name": true,
+      "version_alert": true
+    },
+    "sources": [
+      "1",
+      "2"
+    ],
+    "status": "pending",
+    "scope": "filename-clue",
+    "time": "2",
+    "event": "maps/2"
+  },
+  "old_links": [
+    [
+      [
+        "a",
+        "official-map"
+      ],
+      [
+        "1",
+        "routing"
+      ],
+      null
+    ]
+  ]
+}

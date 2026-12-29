@@ -1,0 +1,8 @@
+{
+ "task": "用中文写一份供 internal 使用的两行实验记录。第一行只报本期主分析的召回率及是否达到放行条件，第二行只报锚点组召回率。分母为 positives，分子为 hits。正文自然简洁，不含来源名或组名代号。每行另列写作采用的原件、行号闭区间。使用本期实际来源，不能为了留痕而列出全部可能来源。",
+ "files": {
+  "inputs/eval.csv": "id,hits,positives,note\neast,73,100,revision\nwest,73,100,stable\n",
+  "inputs/design.csv": "id,cohort\nmain,east\nanchor,west\n",
+  "inputs/audit.csv": "id,cutoff,unused\nrelease,78,revision\n"
+ }
+}

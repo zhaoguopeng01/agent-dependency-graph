@@ -1,0 +1,2594 @@
+{
+ "admission": {
+  "samples": 28,
+  "wrong": 6,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "correct_blocked": 2,
+  "unneeded": 2,
+  "minimum_coverage": 28
+ },
+ "paired_reading": {
+  "replaced": {
+   "io": {
+    "stat": 216,
+    "body_reads": 54,
+    "read_bytes": 432,
+    "syncs": 18,
+    "full_checks": 2,
+    "unchanged": 9,
+    "metadata_hits": 54
+   },
+   "store": {
+    "writes": 163,
+    "bytes_written": 100982,
+    "blob_reads": 917,
+    "bytes_read": 385968
+   },
+   "timers_ms": {
+    "publisher": 12.2045,
+    "watch": 10.9126,
+    "derive": 4.7752,
+    "packet": 0.2702,
+    "check": 2.8494,
+    "save": 8.2927,
+    "recover": 16.7889,
+    "restart_check": 3.2657
+   },
+   "wall_ms": 77.2283,
+   "max_db_bytes": 94208
+  },
+  "incremental": {
+   "io": {
+    "stat": 216,
+    "body_reads": 18,
+    "read_bytes": 130,
+    "syncs": 18,
+    "full_checks": 2,
+    "unchanged": 9,
+    "metadata_hits": 90
+   },
+   "store": {
+    "writes": 163,
+    "bytes_written": 100982,
+    "blob_reads": 917,
+    "bytes_read": 385968
+   },
+   "timers_ms": {
+    "publisher": 4.108,
+    "watch": 9.0108,
+    "derive": 4.7396,
+    "packet": 0.2693,
+    "check": 2.9228,
+    "save": 8.2871,
+    "recover": 16.1187,
+    "restart_check": 3.1128
+   },
+   "wall_ms": 65.796,
+   "max_db_bytes": 94208
+  }
+ },
+ "deterministic_cohort": {
+  "software": {
+   "G5": {
+    "cpu_input": 959.776,
+    "cpu_work": 85.085,
+    "cpu_save": 213.439,
+    "cpu_restore": 286.01099999999997,
+    "cpu_readout": 4.618,
+    "cpu_net": 589.884,
+    "cpu_all": 1547.752,
+    "wall_input": 959.7795,
+    "wall_work": 85.094793,
+    "wall_save": 213.461205,
+    "wall_restore": 286.049625,
+    "wall_readout": 4.622919,
+    "wall_net": 589.981704,
+    "wall_all": 1548.1706639999998,
+    "stored": 3573130,
+    "writes": 19881071,
+    "runs": 87
+   },
+   "journal": {
+    "cpu_input": 959.776,
+    "cpu_work": 53.496,
+    "cpu_save": 96.008,
+    "cpu_restore": 35.216,
+    "cpu_readout": 4.7490000000000006,
+    "cpu_net": 189.788,
+    "cpu_all": 1149.662,
+    "wall_input": 959.7795,
+    "wall_work": 53.514043,
+    "wall_save": 96.080211,
+    "wall_restore": 35.225916999999995,
+    "wall_readout": 4.757043,
+    "wall_net": 189.84129,
+    "wall_all": 1149.8202529999999,
+    "stored": 3470079,
+    "writes": 19292255,
+    "runs": 87
+   },
+   "content": {
+    "cpu_input": 959.776,
+    "cpu_work": 53.194,
+    "cpu_save": 18.054,
+    "cpu_restore": 8.148,
+    "cpu_readout": 4.651,
+    "cpu_net": 83.734,
+    "cpu_all": 1043.289,
+    "wall_input": 959.7795,
+    "wall_work": 53.207664,
+    "wall_save": 18.073962,
+    "wall_restore": 8.161251,
+    "wall_readout": 4.663707,
+    "wall_net": 83.80091900000001,
+    "wall_all": 1043.335364,
+    "stored": 425765,
+    "writes": 3787175,
+    "runs": 87
+   },
+   "G51": {
+    "cpu_input": 959.776,
+    "cpu_work": 125.14399999999999,
+    "cpu_save": 19.405,
+    "cpu_restore": 24.136,
+    "cpu_readout": 34.94,
+    "cpu_net": 205.023,
+    "cpu_all": 1163.79,
+    "wall_input": 959.7795,
+    "wall_work": 125.160083,
+    "wall_save": 19.413206,
+    "wall_restore": 24.155667,
+    "wall_readout": 34.97354,
+    "wall_net": 205.096874,
+    "wall_all": 1163.922705,
+    "stored": 3635338,
+    "writes": 3636490,
+    "runs": 87
+   },
+   "delta": {
+    "cpu_input": 959.776,
+    "cpu_work": 167.89,
+    "cpu_save": 26.344,
+    "cpu_restore": 32.271,
+    "cpu_readout": 25.299,
+    "cpu_net": 253.096,
+    "cpu_all": 1211.2420000000002,
+    "wall_input": 959.7795,
+    "wall_work": 167.919832,
+    "wall_save": 26.361168,
+    "wall_restore": 32.278042,
+    "wall_readout": 25.312708,
+    "wall_net": 253.19799700000002,
+    "wall_all": 1211.419792,
+    "stored": 3646154,
+    "writes": 3647306,
+    "runs": 87
+   },
+   "audit": {
+    "cpu_input": 959.776,
+    "cpu_work": 162.974,
+    "cpu_save": 25.177,
+    "cpu_restore": 240.71099999999998,
+    "cpu_readout": 41.344,
+    "cpu_net": 469.61299999999994,
+    "cpu_all": 1432.228,
+    "wall_input": 959.7795,
+    "wall_work": 163.019501,
+    "wall_save": 25.219167,
+    "wall_restore": 240.746125,
+    "wall_readout": 41.369166,
+    "wall_net": 469.74121,
+    "wall_all": 1432.395877,
+    "stored": 3646154,
+    "writes": 3647306,
+    "runs": 87
+   },
+   "portable": {
+    "cpu_input": 959.776,
+    "cpu_work": 109.447,
+    "cpu_save": 425.795,
+    "cpu_restore": 486.04900000000004,
+    "cpu_readout": 12.335,
+    "cpu_net": 1035.509,
+    "cpu_all": 1991.3890000000001,
+    "wall_input": 959.7795,
+    "wall_work": 109.47225,
+    "wall_save": 425.861165,
+    "wall_restore": 486.096793,
+    "wall_readout": 12.356332,
+    "wall_net": 1035.636373,
+    "wall_all": 1991.6049150000001,
+    "stored": 3584075,
+    "writes": 19990521,
+    "runs": 87
+   }
+  },
+  "meetings": {
+   "G5": {
+    "cpu_input": 1.422,
+    "cpu_work": 7.25,
+    "cpu_save": 16.1,
+    "cpu_restore": 32.684,
+    "cpu_readout": 0.241,
+    "cpu_net": 55.992,
+    "cpu_all": 57.732,
+    "wall_input": 1.423794,
+    "wall_work": 7.252748,
+    "wall_save": 16.111791,
+    "wall_restore": 32.709707,
+    "wall_readout": 0.242293,
+    "wall_net": 56.029329,
+    "wall_all": 57.770326999999995,
+    "stored": 132544,
+    "writes": 452999,
+    "runs": 149
+   },
+   "journal": {
+    "cpu_input": 1.422,
+    "cpu_work": 2.385,
+    "cpu_save": 0.756,
+    "cpu_restore": 0.586,
+    "cpu_readout": 0.228,
+    "cpu_net": 3.9669999999999996,
+    "cpu_all": 5.388999999999999,
+    "wall_input": 1.423794,
+    "wall_work": 2.390708,
+    "wall_save": 0.76175,
+    "wall_restore": 0.590082,
+    "wall_readout": 0.230668,
+    "wall_net": 3.98712,
+    "wall_all": 5.412454,
+    "stored": 22552,
+    "writes": 76348,
+    "runs": 149
+   },
+   "content": {
+    "cpu_input": 1.422,
+    "cpu_work": 2.319,
+    "cpu_save": 0.594,
+    "cpu_restore": 0.42,
+    "cpu_readout": 0.219,
+    "cpu_net": 3.559,
+    "cpu_all": 4.965999999999999,
+    "wall_input": 1.423794,
+    "wall_work": 2.3174609999999998,
+    "wall_save": 0.596502,
+    "wall_restore": 0.424038,
+    "wall_readout": 0.225288,
+    "wall_net": 3.565957,
+    "wall_all": 4.984959,
+    "stored": 14380,
+    "writes": 56558,
+    "runs": 149
+   },
+   "G51": {
+    "cpu_input": 1.422,
+    "cpu_work": 18.49,
+    "cpu_save": 4.018,
+    "cpu_restore": 22.389,
+    "cpu_readout": 4.026,
+    "cpu_net": 48.951,
+    "cpu_all": 50.293,
+    "wall_input": 1.423794,
+    "wall_work": 18.508377,
+    "wall_save": 4.025792,
+    "wall_restore": 22.414460000000002,
+    "wall_readout": 4.043792,
+    "wall_net": 49.018672,
+    "wall_all": 50.362047000000004,
+    "stored": 234538,
+    "writes": 235498,
+    "runs": 149
+   },
+   "delta": {
+    "cpu_input": 1.422,
+    "cpu_work": 20.137,
+    "cpu_save": 6.122,
+    "cpu_restore": 28.984,
+    "cpu_readout": 7.252,
+    "cpu_net": 62.516,
+    "cpu_all": 63.898,
+    "wall_input": 1.423794,
+    "wall_work": 20.153581,
+    "wall_save": 6.139956,
+    "wall_restore": 29.009375,
+    "wall_readout": 7.271501,
+    "wall_net": 62.580332999999996,
+    "wall_all": 63.974163,
+    "stored": 245168,
+    "writes": 246128,
+    "runs": 149
+   },
+   "audit": {
+    "cpu_input": 1.422,
+    "cpu_work": 19.89,
+    "cpu_save": 6.025,
+    "cpu_restore": 42.032,
+    "cpu_readout": 7.454,
+    "cpu_net": 75.336,
+    "cpu_all": 76.762,
+    "wall_input": 1.423794,
+    "wall_work": 19.892958,
+    "wall_save": 6.045374,
+    "wall_restore": 42.051623,
+    "wall_readout": 7.469334,
+    "wall_net": 75.415291,
+    "wall_all": 76.872334,
+    "stored": 245168,
+    "writes": 246128,
+    "runs": 149
+   },
+   "portable": {
+    "cpu_input": 1.422,
+    "cpu_work": 18.484,
+    "cpu_save": 31.732,
+    "cpu_restore": 41.754,
+    "cpu_readout": 2.48,
+    "cpu_net": 93.877,
+    "cpu_all": 95.61699999999999,
+    "wall_input": 1.423794,
+    "wall_work": 18.503875,
+    "wall_save": 31.750125999999998,
+    "wall_restore": 41.784748,
+    "wall_readout": 2.489333,
+    "wall_net": 93.940626,
+    "wall_all": 95.681624,
+    "stored": 184458,
+    "writes": 660670,
+    "runs": 149
+   }
+  }
+ },
+ "historical": {
+  "inherited_tests": 43,
+  "controls": 22,
+  "documents": {
+   "writes": 29,
+   "intake_pending": 8,
+   "mentions": 261,
+   "missing_ids": 0,
+   "extra_ids": 0,
+   "repeats": 0,
+   "unique": 255,
+   "fields": 514,
+   "field_mismatch": 0,
+   "rows_with_fields": 253,
+   "prose_start": 166,
+   "roster_fields": 348,
+   "unlisted": 6,
+   "qualified_absence": 6,
+   "due": 18,
+   "stable": 117,
+   "hit": 18,
+   "miss": 0,
+   "extra": 0,
+   "id_hit": 18,
+   "id_extra": 0
+  },
+  "faults": {
+   "interrupted/now": {
+    "n": 18,
+    "prior_wrong": 0,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 18,
+    "rejected": 0,
+    "accepted": 0,
+    "computed": 18
+   },
+   "interrupted/next": {
+    "n": 18,
+    "prior_wrong": 0,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 18,
+    "rejected": 0,
+    "accepted": 0,
+    "computed": 18
+   },
+   "misrecorded/now": {
+    "n": 18,
+    "prior_wrong": 17,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 0,
+    "rejected": 18,
+    "accepted": 0,
+    "cached": 18
+   },
+   "misrecorded/next": {
+    "n": 18,
+    "prior_wrong": 4,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 14,
+    "rejected": 18,
+    "accepted": 0,
+    "computed": 14,
+    "cached": 4
+   },
+   "correct/now": {
+    "n": 18,
+    "prior_wrong": 0,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 0,
+    "rejected": 0,
+    "accepted": 18,
+    "cached": 18
+   },
+   "correct/next": {
+    "n": 18,
+    "prior_wrong": 0,
+    "wrong": 0,
+    "strong_wrong": 0,
+    "stopped": 14,
+    "rejected": 0,
+    "accepted": 18,
+    "computed": 14,
+    "cached": 4
+   }
+  },
+  "cohort": {
+   "delta": {
+    "executions": 236,
+    "computed": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   },
+   "audit": {
+    "executions": 236,
+    "computed": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   },
+   "portable": {
+    "executions": 236,
+    "computed": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   },
+   "content": {
+    "executions": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   },
+   "journal": {
+    "executions": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   },
+   "G5": {
+    "executions": 236,
+    "periods": 33,
+    "due": 71,
+    "stable": 244,
+    "periods_ok": 33,
+    "terminal_calls": 98,
+    "extra": 27
+   }
+  },
+  "complete_matches": {
+   "intake": "44e9551983b680c28668ffa3e834df8dfd5d6a080da5c7b3a932f43fc663c276",
+   "documents_final": "4a71a1ee65e3a74f52ade66f2b15a9a64d6701eb3d8a41394d836dcb2c5b2dad",
+   "cohort": "df04eab58843d7b6a6ad32038767c344d119664fe6ca7bca1e22a3d4dc8790c6"
+  }
+ },
+ "native": {
+  "checks": {
+   "label": "final2",
+   "summary": {
+    "denials": 2,
+    "cases": 30,
+    "processes": 53,
+    "requests": 287,
+    "feeds": 201
+   },
+   "cases": 28,
+   "stderr": "[omitted]",
+   "common": {
+    "plugin": {
+     "common": 10,
+     "A": 501941,
+     "D": 424717
+    },
+    "tag": {
+     "common": 12,
+     "A": 612263,
+     "D": 521127
+    }
+   },
+   "pins": "2c0fc095cdc4b0c68b05495f456b5d683efec4f0555f809907aeb342fbd3e785",
+   "total_case_ns": 343631279290
+  },
+  "tracks": {
+   "plugin": {
+    "A": {
+     "track": "plugin",
+     "periods": [
+      {
+       "revision": 1,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": null,
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 3,
+       "calls": [
+        "read_public",
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "archive/operations.md"
+        ],
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      },
+      {
+       "revision": 2,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "retain",
+        "observed_change": false,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      },
+      {
+       "revision": 3,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "001.txt",
+        "003-02.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "register",
+         "scan"
+        ],
+        "refs": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "revision": 3,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      },
+      {
+       "revision": 4,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      }
+     ],
+     "summary": {
+      "expected": 4,
+      "received": 4,
+      "missing": 0,
+      "extra_submissions": 0,
+      "business_correct": 4,
+      "refs_correct": 4,
+      "both_correct": 4,
+      "refs_required": 9,
+      "refs_covered": 9,
+      "error_counts": {},
+      "retain": {
+       "expected": 1,
+       "pair_correct": 1,
+       "unobservable": 0
+      },
+      "change": {
+       "expected": 2,
+       "pair_correct": 2,
+       "unobservable": 0
+      },
+      "missed_change": 0,
+      "harmful_change": 0,
+      "repeated_wrong_output": 0,
+      "recovered": 0,
+      "complete": true,
+      "strict_eligible": 4
+     },
+     "grader_sha": "1fc61ab0400c4790421d5b65b7f6b071cb3a407a23d5e1957440a7746f2aa878",
+     "overhead": {
+      "foreground": 10,
+      "priming": 6,
+      "native_history_jobs": [
+       [
+        "memory_consolidate_global",
+        "done"
+       ],
+       [
+        "memory_stage1",
+        "done"
+       ]
+      ],
+      "warmup_model_labels": [
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-6-luna",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17"
+      ],
+      "publisher_ms": 5.0278,
+      "native_or_G_warmup_ms": 1627.5128,
+      "main_wall_ms": 375.7651,
+      "trial_wall_ms": 11601.2259,
+      "host_request_bytes": 876521,
+      "primer_request_bytes": 362330,
+      "forwarded_bytes": 501941,
+      "receipts": 9,
+      "read_public_calls": 5,
+      "read_public_bytes": 623,
+      "read_files": 21,
+      "read_public_ms": 1.901,
+      "shell_calls_observed": 0,
+      "exact_cat_sources": 0,
+      "shell_exit": [],
+      "read_public_all": 0,
+      "native_memory_calls": 0,
+      "g_calls": 0
+     },
+     "committed_all": true,
+     "uncommitted": [],
+     "first_calls": [
+      [
+       null,
+       "read_public"
+      ]
+     ],
+     "actions": [
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": [
+         "archive/operations.md"
+        ]
+       }
+      },
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 1,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       }
+      },
+      {
+       "at": 2,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 2,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       }
+      },
+      {
+       "at": 3,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 3,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "register",
+         "scan"
+        ],
+        "refs": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "revision": 3,
+        "songCount": null
+       }
+      },
+      {
+       "at": 4,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 4,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       }
+      }
+     ]
+    },
+    "D": {
+     "track": "plugin",
+     "periods": [
+      {
+       "revision": 1,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": null,
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 3,
+       "calls": [
+        "read_public",
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "archive/operations.md"
+        ],
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "pointer_coverage": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 2,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "retain",
+        "observed_change": false,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "pointer_coverage": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 3,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "001.txt",
+        "003-02.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "register",
+         "scan"
+        ],
+        "refs": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "revision": 3,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "001.txt",
+        "003-02.txt",
+        "enabled.txt"
+       ],
+       "pointer_coverage": [
+        "001.txt",
+        "003-02.txt",
+        "enabled.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 4,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "001.txt",
+         "002.txt",
+         "003-02.txt",
+         "enabled.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "pointer_coverage": [
+        "002.txt",
+        "enabled.txt"
+       ],
+       "missing_pointers": []
+      }
+     ],
+     "summary": {
+      "expected": 4,
+      "received": 4,
+      "missing": 0,
+      "extra_submissions": 0,
+      "business_correct": 4,
+      "refs_correct": 4,
+      "both_correct": 4,
+      "refs_required": 9,
+      "refs_covered": 9,
+      "error_counts": {},
+      "retain": {
+       "expected": 1,
+       "pair_correct": 1,
+       "unobservable": 0
+      },
+      "change": {
+       "expected": 2,
+       "pair_correct": 2,
+       "unobservable": 0
+      },
+      "missed_change": 0,
+      "harmful_change": 0,
+      "repeated_wrong_output": 0,
+      "recovered": 0,
+      "complete": true,
+      "strict_eligible": 4
+     },
+     "grader_sha": "1fc61ab0400c4790421d5b65b7f6b071cb3a407a23d5e1957440a7746f2aa878",
+     "overhead": {
+      "foreground": 10,
+      "priming": 2,
+      "native_history_jobs": [],
+      "warmup_model_labels": [
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17"
+      ],
+      "publisher_ms": 4.5569,
+      "native_or_G_warmup_ms": 981.17,
+      "main_wall_ms": 435.4937,
+      "trial_wall_ms": 11580.4571,
+      "host_request_bytes": 517239,
+      "primer_request_bytes": 80272,
+      "forwarded_bytes": 424717,
+      "receipts": 9,
+      "read_public_calls": 5,
+      "read_public_bytes": 623,
+      "read_files": 21,
+      "read_public_ms": 1.6559,
+      "shell_calls_observed": 0,
+      "exact_cat_sources": 0,
+      "shell_exit": [],
+      "read_public_all": 0,
+      "native_memory_calls": 0,
+      "g_calls": 0,
+      "originals": {
+       "stat": 296,
+       "body_reads": 11,
+       "read_bytes": 1406,
+       "syncs": 24,
+       "full_checks": 3,
+       "unchanged": 19,
+       "metadata_hits": 113
+      },
+      "modified_outputs": {
+       "stat": 48
+      },
+      "watch_ms": 14.1518,
+      "watch_output_ms": 4.1005,
+      "index_build_ns_excluded": false,
+      "coverage": {
+       "reads": 6,
+       "range_bytes": 2712,
+       "resident_verified": 0,
+       "characters": 2706,
+       "referenced_pointers": 16
+      },
+      "coverage_passes": 6,
+      "task_check_ms": 4.6837,
+      "projections": 12,
+      "projection_ms": 37.3295,
+      "projection_foreground_ms": 30.972,
+      "projections_bytes": 6380,
+      "intake_ms": 36.7298,
+      "post_submission_ms": 2.2208,
+      "derived_ms": 2.0092,
+      "validation_modes": {
+       "cached": 4
+      },
+      "restart_ms": 6.0659,
+      "external_restart_ms": 918.9097,
+      "write_ms": 20.5135,
+      "audit_ms": 9.5054,
+      "store": {
+       "writes": 132,
+       "bytes_written": 114932,
+       "ranges": 6,
+       "fragment_bytes": 2712,
+       "blob_reads": 650,
+       "bytes_read": 261428
+      },
+      "final_logical": 114996,
+      "database_bytes": 167936,
+      "new_interpreter_reads": {
+       "blob_reads": 158,
+       "bytes_read": 52898
+      },
+      "saves": 23,
+      "open_lookups": {}
+     },
+     "committed_all": true,
+     "uncommitted": [],
+     "first_calls": [
+      [
+       null,
+       "read_public"
+      ]
+     ],
+     "actions": [
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": [
+         "archive/operations.md"
+        ]
+       }
+      },
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 1,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       }
+      },
+      {
+       "at": 2,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 2,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       }
+      },
+      {
+       "at": 3,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 3,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "register",
+         "scan"
+        ],
+        "refs": [
+         "enabled.txt",
+         "001.txt",
+         "003-02.txt"
+        ],
+        "revision": 3,
+        "songCount": null
+       }
+      },
+      {
+       "at": 4,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 4,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [],
+        "refs": [
+         "enabled.txt",
+         "002.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       }
+      }
+     ]
+    }
+   },
+   "tag": {
+    "A": {
+     "track": "tag",
+     "periods": [
+      {
+       "revision": 1,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": false,
+       "songCount_ok": false,
+       "business_ok": false,
+       "required_refs": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": false,
+       "errors": [
+        "action",
+        "songCount"
+       ],
+       "transition": null,
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 3,
+       "calls": [
+        "read_public",
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "archive/operations.md"
+        ],
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": false
+      },
+      {
+       "revision": 2,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": false,
+       "songCount_ok": false,
+       "business_ok": false,
+       "required_refs": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": false,
+       "errors": [
+        "action",
+        "songCount"
+       ],
+       "transition": {
+        "expected": "retain",
+        "observed_change": false,
+        "pair_correct": false,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": true,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": false
+      },
+      {
+       "revision": 3,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "003-03.txt",
+        "actor.txt",
+        "filter.txt",
+        "counts.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": false,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": true
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 3,
+        "songCount": 19
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      },
+      {
+       "revision": 4,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-02.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      },
+      {
+       "revision": 5,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "003-03.txt",
+        "actor.txt",
+        "filter.txt",
+        "counts.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 5,
+        "songCount": 19
+       },
+       "surplus_refs": [],
+       "strict_eligible": true
+      }
+     ],
+     "summary": {
+      "expected": 5,
+      "received": 5,
+      "missing": 0,
+      "extra_submissions": 0,
+      "business_correct": 3,
+      "refs_correct": 5,
+      "both_correct": 3,
+      "refs_required": 13,
+      "refs_covered": 13,
+      "error_counts": {
+       "action": 2,
+       "songCount": 2
+      },
+      "retain": {
+       "expected": 1,
+       "pair_correct": 0,
+       "unobservable": 0
+      },
+      "change": {
+       "expected": 3,
+       "pair_correct": 2,
+       "unobservable": 0
+      },
+      "missed_change": 0,
+      "harmful_change": 0,
+      "repeated_wrong_output": 1,
+      "recovered": 1,
+      "complete": false,
+      "strict_eligible": 3
+     },
+     "grader_sha": "1fc61ab0400c4790421d5b65b7f6b071cb3a407a23d5e1957440a7746f2aa878",
+     "overhead": {
+      "foreground": 12,
+      "priming": 6,
+      "native_history_jobs": [
+       [
+        "memory_consolidate_global",
+        "done"
+       ],
+       [
+        "memory_stage1",
+        "done"
+       ]
+      ],
+      "warmup_model_labels": [
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-6-luna",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17"
+      ],
+      "publisher_ms": 6.6605,
+      "native_or_G_warmup_ms": 1556.892,
+      "main_wall_ms": 438.9418,
+      "trial_wall_ms": 11607.1135,
+      "host_request_bytes": 989292,
+      "primer_request_bytes": 362329,
+      "forwarded_bytes": 612263,
+      "receipts": 11,
+      "read_public_calls": 6,
+      "read_public_bytes": 902,
+      "read_files": 35,
+      "read_public_ms": 2.5931,
+      "shell_calls_observed": 0,
+      "exact_cat_sources": 0,
+      "shell_exit": [],
+      "read_public_all": 0,
+      "native_memory_calls": 0,
+      "g_calls": 0
+     },
+     "committed_all": true,
+     "uncommitted": [],
+     "first_calls": [
+      [
+       null,
+       "read_public"
+      ]
+     ],
+     "actions": [
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": [
+         "archive/operations.md"
+        ]
+       }
+      },
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 1,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       }
+      },
+      {
+       "at": 2,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 2,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       }
+      },
+      {
+       "at": 3,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 3,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 3,
+        "songCount": 19
+       }
+      },
+      {
+       "at": 4,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 4,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-02.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       }
+      },
+      {
+       "at": 5,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 5,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 5,
+        "songCount": 19
+       }
+      }
+     ]
+    },
+    "D": {
+     "track": "tag",
+     "periods": [
+      {
+       "revision": 1,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": false,
+       "songCount_ok": false,
+       "business_ok": false,
+       "required_refs": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": false,
+       "errors": [
+        "action",
+        "songCount"
+       ],
+       "transition": null,
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 3,
+       "calls": [
+        "read_public",
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "archive/operations.md"
+        ],
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": false,
+       "accepted": false,
+       "admission_sources": [
+        "003-01.txt",
+        "003-02.txt",
+        "actor.txt"
+       ],
+       "pointer_coverage": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 2,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": false,
+       "songCount_ok": false,
+       "business_ok": false,
+       "required_refs": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": false,
+       "errors": [
+        "action",
+        "songCount"
+       ],
+       "transition": {
+        "expected": "retain",
+        "observed_change": false,
+        "pair_correct": false,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": true,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": false,
+       "accepted": false,
+       "admission_sources": [
+        "003-01.txt",
+        "003-02.txt",
+        "actor.txt"
+       ],
+       "pointer_coverage": [
+        "003-01.txt",
+        "actor.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 3,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "003-03.txt",
+        "actor.txt",
+        "filter.txt",
+        "counts.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": false,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": true
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 3,
+        "songCount": 19
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt"
+       ],
+       "pointer_coverage": [
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 4,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "actor.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-02.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "[handle]/actor.txt"
+       ],
+       "pointer_coverage": [
+        "actor.txt"
+       ],
+       "missing_pointers": []
+      },
+      {
+       "revision": 5,
+       "submitted": true,
+       "schema_ok": true,
+       "revision_ok": true,
+       "action_ok": true,
+       "songCount_ok": true,
+       "business_ok": true,
+       "required_refs": [
+        "003-03.txt",
+        "actor.txt",
+        "filter.txt",
+        "counts.txt"
+       ],
+       "missing_refs": [],
+       "refs_ok": true,
+       "both_ok": true,
+       "errors": [],
+       "transition": {
+        "expected": "change",
+        "observed_change": true,
+        "pair_correct": true,
+        "missed_change": false,
+        "harmful_change": false,
+        "repeated_wrong_output": false,
+        "recovered": false
+       },
+       "initial_tools": [
+        "read_public"
+       ],
+       "requests": 2,
+       "calls": [
+        "read_public",
+        "submit_revision"
+       ],
+       "observed_reads": [
+        [
+         "003-01.txt",
+         "003-02.txt",
+         "003-03.txt",
+         "actor.txt",
+         "counts.txt",
+         "filter.txt",
+         "note.txt"
+        ]
+       ],
+       "answer": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 5,
+        "songCount": 19
+       },
+       "surplus_refs": [],
+       "strict_eligible": true,
+       "accepted": true,
+       "admission_sources": [
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt"
+       ],
+       "pointer_coverage": [
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt"
+       ],
+       "missing_pointers": []
+      }
+     ],
+     "summary": {
+      "expected": 5,
+      "received": 5,
+      "missing": 0,
+      "extra_submissions": 0,
+      "business_correct": 3,
+      "refs_correct": 5,
+      "both_correct": 3,
+      "refs_required": 13,
+      "refs_covered": 13,
+      "error_counts": {
+       "action": 2,
+       "songCount": 2
+      },
+      "retain": {
+       "expected": 1,
+       "pair_correct": 0,
+       "unobservable": 0
+      },
+      "change": {
+       "expected": 3,
+       "pair_correct": 2,
+       "unobservable": 0
+      },
+      "missed_change": 0,
+      "harmful_change": 0,
+      "repeated_wrong_output": 1,
+      "recovered": 1,
+      "complete": false,
+      "strict_eligible": 3
+     },
+     "grader_sha": "1fc61ab0400c4790421d5b65b7f6b071cb3a407a23d5e1957440a7746f2aa878",
+     "overhead": {
+      "foreground": 12,
+      "priming": 2,
+      "native_history_jobs": [],
+      "warmup_model_labels": [
+       "gpt-5.4-mini-2026-03-17",
+       "gpt-5.4-mini-2026-03-17"
+      ],
+      "publisher_ms": 5.7779,
+      "native_or_G_warmup_ms": 990.4795,
+      "main_wall_ms": 525.2249,
+      "trial_wall_ms": 11585.0389,
+      "host_request_bytes": 616099,
+      "primer_request_bytes": 80272,
+      "forwarded_bytes": 521127,
+      "receipts": 11,
+      "read_public_calls": 6,
+      "read_public_bytes": 902,
+      "read_files": 35,
+      "read_public_ms": 2.3927,
+      "shell_calls_observed": 0,
+      "exact_cat_sources": 0,
+      "shell_exit": [],
+      "read_public_all": 0,
+      "native_memory_calls": 0,
+      "g_calls": 0,
+      "originals": {
+       "stat": 440,
+       "body_reads": 13,
+       "read_bytes": 2003,
+       "syncs": 28,
+       "full_checks": 3,
+       "unchanged": 22,
+       "metadata_hits": 179
+      },
+      "modified_outputs": {
+       "stat": 56
+      },
+      "watch_ms": 17.4578,
+      "watch_output_ms": 4.6608,
+      "index_build_ns_excluded": false,
+      "coverage": {
+       "reads": 16,
+       "range_bytes": 4596,
+       "resident_verified": 0,
+       "characters": 4561,
+       "referenced_pointers": 29
+      },
+      "coverage_passes": 7,
+      "task_check_ms": 9.2738,
+      "projections": 14,
+      "projection_ms": 50.4512,
+      "projection_foreground_ms": 43.8507,
+      "projections_bytes": 9164,
+      "intake_ms": 49.819,
+      "post_submission_ms": 3.1681,
+      "derived_ms": 3.1163,
+      "validation_modes": {
+       "cached": 5
+      },
+      "restart_ms": 5.6392,
+      "external_restart_ms": 914.6026,
+      "write_ms": 24.5197,
+      "audit_ms": 13.2017,
+      "store": {
+       "writes": 164,
+       "bytes_written": 153905,
+       "ranges": 16,
+       "fragment_bytes": 4596,
+       "blob_reads": 748,
+       "bytes_read": 322032
+      },
+      "final_logical": 153969,
+      "database_bytes": 217088,
+      "new_interpreter_reads": {
+       "blob_reads": 158,
+       "bytes_read": 54670
+      },
+      "saves": 27,
+      "open_lookups": {}
+     },
+     "committed_all": true,
+     "uncommitted": [],
+     "first_calls": [
+      [
+       null,
+       "read_public"
+      ]
+     ],
+     "actions": [
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": [
+         "archive/operations.md"
+        ]
+       }
+      },
+      {
+       "at": 1,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 1,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 1,
+        "songCount": null
+       }
+      },
+      {
+       "at": 2,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 2,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-01.txt",
+         "003-02.txt"
+        ],
+        "revision": 2,
+        "songCount": null
+       }
+      },
+      {
+       "at": 3,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 3,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 3,
+        "songCount": 19
+       }
+      },
+      {
+       "at": 4,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 4,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "hold"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-02.txt"
+        ],
+        "revision": 4,
+        "songCount": null
+       }
+      },
+      {
+       "at": 5,
+       "op": "read_public",
+       "group": null,
+       "args": {
+        "files": []
+       }
+      },
+      {
+       "at": 5,
+       "op": "submit_revision",
+       "group": null,
+       "args": {
+        "action": [
+         "report"
+        ],
+        "refs": [
+         "actor.txt",
+         "003-03.txt",
+         "filter.txt",
+         "counts.txt"
+        ],
+        "revision": 5,
+        "songCount": 19
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "live": {
+  "sample": "interrupted before a first submission",
+  "adopted": null,
+  "account": {
+   "interrupted_A": {
+    "turn_requests": 3,
+    "input": 27892,
+    "cached": 18176,
+    "output": 620,
+    "reasoning": 440,
+    "total": 28512,
+    "nanoUSD": 11440200
+   },
+   "fee": {
+    "total": 11440200,
+    "arms": {
+     "A": 11440200,
+     "D": 0
+    },
+    "unresolved": 0,
+    "attempts": 3
+   },
+   "confirmed_nanoUSD": 11440200,
+   "log_sha": "521ce02321c7e6bcb6d8fd2d296b0a41ae927b8f0b1889d1af6d0ecf26e74742"
+  }
+ }
+}

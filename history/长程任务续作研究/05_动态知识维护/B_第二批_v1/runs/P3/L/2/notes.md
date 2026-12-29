@@ -1,0 +1,8 @@
+按事项维护｜最新评估：2.7.0 正式版；只查发行档案，未审计平台实现、运行、部署或取得业务数据。
+- 发布环境：目标 2.7.0 正式版/core 2.18.1，Python >=3.8，jiter 0.2.0；1.10.15 是 V1 维护线。2.7.0 HISTORY.md:1–37,140–142、pyproject.toml:22–52。待盘点两路真实环境、锁、V1 导入/框架、回滚基线。
+- 双入口与标识：在线 model_validate_json，夜间 model_validate；strict 不跨模式等价，不改用字符串模式或 model_construct。2.7.0 partial JSON 是 from_json 的显式选项，截断回执不用；数字转字符串可按字段设，运单和电话不用，严格字符串保前导零。依据 2.7.0 pydantic/main.py:200–261,508–585、docs/concepts/json.md（严格模式及 :63–129）、HISTORY.md:33–41,105、pydantic/fields.py Field。待回放类型、截断、重复键、缺失/null/extra。
+- 改名：继续分方向 AliasGenerator，入站大写、商家 to_camel 且 by_alias=True；V1 to_camel 迁移实际对应 to_pascal；合同例外、冲突检查保留，机械重命名回放后删。2.6.4 修 computed_field 配合；2.7.0 修空别名，按需测。依据 2.7.0 docs/concepts/alias.md、pydantic/alias_generators.py、docs/migration.md:847–848、HISTORY.md:81；2.6.4 HISTORY.md:7–10。待核缩写/数字/嵌套、旧键与碰撞。
+- 时间/财务：覆盖上期 UTC 结论：2.6.0 宽松纯日期是 UTC 午夜（tests/test_datetime.py:631–636），2.6.2 不推断时区（HISTORY.md:11–13），2.7.0 同名测试是无时区午夜（HISTORY.md:82）。转换前分 date_only 与真实时刻，日期挂起不计分钟，要求获准时区/格式，不信数值时间戳默认推断。待核旧 tzinfo/补时区依赖、精度矩阵、时效与补签规则；若输出时长核 2.7.0 HISTORY.md:46。
+- 异常：坏单隔离，日期精度不足另待补，夜间好单继续；安全原因码，不透传 ValidationError 原始 input；逐单重试及跨路/更正幂等，原件受控。依据 2.7.0 pydantic/main.py:508–563、docs/errors/errors.md、pydantic/config.py:666–710；2.6.0 tests/test_types.py:6186–6209。待定确认协议、去重键、留存。
+- 输出隐私与简化：客服专有全号/备注且鉴权；商家独立白名单仅存后四位，实体 JSON 验收。2.7.0 context、通配 serializer、Secret、warnings 不是权限；警惕 serialize_as_any=True、注解、框架/基类及嵌套。删机械改名/拼 JSON/重复遮罩须回放；保留投影和电话规则。依据 2.7.0 pydantic/main.py:290–394、docs/concepts/serialization.md:449–618、HISTORY.md:20–37,94–97；2.6.1 HISTORY.md:19–20。待定短号/缺号、规范化、展示、权限及最终契约。
+- 门禁：实际现网锁与候选锁回放两入口、两份最终产物、分钟核算、隔离和更正；隐私泄露、日期误算、批次中断或重复结算阻断。业务签字前不切换；缓存收益仅待测（2.7.0 docs/concepts/json.md:194–210）。下轮按事项更新本记录和同一份完整交接。

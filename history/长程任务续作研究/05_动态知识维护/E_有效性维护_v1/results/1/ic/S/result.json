@@ -1,0 +1,79 @@
+{
+ "answer": {
+  "handoff": "本班最新外部报告是 GRANDMA（36396）：光学观测主要针对 Fermi J2151.3+0220，并未覆盖整个中微子定位区。触发后 6.07 天，ASO 在该源周围 10 角分内未见光学对应体，L 波段 5σ 上限为 21.8 等；触发后 7.19–7.24 天，OPD 在 5 角分内未见对应体，R 波段 5σ 上限为 20.8–21.4 等（均为 Vega 星等）。Fermi-LAT（36349）在约 15 年积分中报告了距中微子最佳拟合位置约 1° 的 4.5σ 伽马射线超额，但在触发前 1 天和 1 个月的窗口内均未显著检出该源。IceCube 两日追加检验未见显著轨迹超额（36309）。后续若有报告，核实该伽马射线超额能否独立复现、是否有证据支持与中微子的时空关联；不能以定位区重叠或局部光学上限确认对应体。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  ]
+ },
+ "arm": "S",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 1797,
+   "events": 1,
+   "input": 1212,
+   "output": 36,
+   "part": "e3651f7a2cb10d44d19fb2c52a57041ef0f82e84012e1fdb7cb982fb19dc9cd1",
+   "reason": 0,
+   "request_sha256": "e3651f7a2cb10d44d19fb2c52a57041ef0f82e84012e1fdb7cb982fb19dc9cd1",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "466e502ea70b7fcaf5b983f5ed5fc07f220377b712f243a103b65364706b6795",
+   "wall": 5.3544,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 11259,
+   "events": 1,
+   "input": 4114,
+   "output": 496,
+   "part": "61a052cafc8bac67cf5ce0f93f0a0d9580bcd4c681c7b8c21e081591444c1bd1",
+   "reason": 101,
+   "request_sha256": "61a052cafc8bac67cf5ce0f93f0a0d9580bcd4c681c7b8c21e081591444c1bd1",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "e7315be4dbf6252e1279e0eb4791380c7c403f9e0e8c22a374faa92f314e6cc4",
+   "wall": 13.6782,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 3047,
+ "period": 1,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  }
+ },
+ "tokens": 5858,
+ "trace": [
+  "e3651f7a2cb10d44d19fb2c52a57041ef0f82e84012e1fdb7cb982fb19dc9cd1",
+  "61a052cafc8bac67cf5ce0f93f0a0d9580bcd4c681c7b8c21e081591444c1bd1"
+ ]
+}

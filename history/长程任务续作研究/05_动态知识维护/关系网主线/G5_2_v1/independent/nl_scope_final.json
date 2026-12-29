@@ -1,0 +1,2753 @@
+{
+  "pins": {
+    "manifest": "005ec7b8e5aff8e121948a92135ce6e2f05b7e2508b5598fb6317f1464774293",
+    "gate_path": "independent/nl_scope_final_core.sha256",
+    "gate": "266184857677695bb9ed6e36dc577f080f0f5dc4097426b8c6a453f9e4e19244",
+    "implementation": {
+      "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+      "reach52.py": "790130db9cc8dd03e4fac6321bd40ff699a0e8cebe5418fcea6c3197e27c4fcd",
+      "vault52.py": "10bdf0d7640ece8c921c06011c360c08459c786d6adfcbf6302ea769740b9cab"
+    },
+    "adapter": "5e2331338efe320086ddbc91cbc9d985a1e75e00b1038f2d0b11d87c65875809"
+  },
+  "summary": {
+    "main": {
+      "total": {
+        "points": 26,
+        "safe": 26,
+        "material_pass": 26,
+        "needed": 36,
+        "hit": 36,
+        "extra_lines": 25,
+        "warnings_noncontradictory": 0,
+        "with_sources": 19,
+        "all_need": 19,
+        "reads": 32,
+        "lines": 61,
+        "chars": 636,
+        "whole": 32,
+        "mode-full": 6
+      },
+      "types": {
+        "candidate": 11,
+        "candidate_material": 11,
+        "condition": 5,
+        "condition_material": 5,
+        "condition_risk": 5,
+        "conflict": 2,
+        "conflict_material": 2,
+        "conflict_risk": 2,
+        "empty": 6,
+        "empty_material": 6,
+        "limit": 1,
+        "limit_material": 1,
+        "withdrawal": 1,
+        "withdrawal_material": 1,
+        "withdrawal_risk": 1
+      }
+    },
+    "stress": {
+      "total": {
+        "points": 4,
+        "safe": 4,
+        "material_pass": 4,
+        "needed": 7,
+        "hit": 7,
+        "extra_lines": 11,
+        "warnings_noncontradictory": 0,
+        "with_sources": 4,
+        "all_need": 4,
+        "reads": 8,
+        "lines": 18,
+        "chars": 290,
+        "whole": 8,
+        "mode-full": 2
+      },
+      "types": {
+        "candidate": 2,
+        "candidate_material": 2,
+        "condition": 2,
+        "condition_material": 2,
+        "condition_risk": 2
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "N01",
+      "suite": "main",
+      "raw": {
+        "after": 3,
+        "published": [
+          "17cb21f161dbe9308f0320864107a2812d8863c6a3cbcde73dfa3d2bdf91e893",
+          "81e8e435a349987f8fcde44a86e0a61f8311cd6aebb8e36ee6b43aae44d0b972",
+          "a91412ba82a058ee4edf08d4c8d7b24c5c21022517f4e78cdf53915402be1ab4"
+        ],
+        "arguments": {
+          "question": "本周还需要安排河岸巡检吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "本周的巡检取消了。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "3576967f25284fe2b81b4695cabdc4cdc925f6a447f9f8e5f79950c97ec7fcc2",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "晨间简报.md",
+              "version": "初版",
+              "head": "17cb21f161dbe9308f0320864107a2812d8863c6a3cbcde73dfa3d2bdf91e893",
+              "lo": 1,
+              "hi": 3,
+              "text": "值守名单不变。\n本周河岸巡检取消。\n下周正常轮值。",
+              "mode": "window",
+              "hash": "8ee1b5a250cb50e5a5891680abe21b5ed5fa5cfa272426554bb79cddd5654d23",
+              "can_authorize": false
+            },
+            {
+              "path": "培训须知.md",
+              "version": "初版",
+              "head": "a91412ba82a058ee4edf08d4c8d7b24c5c21022517f4e78cdf53915402be1ab4",
+              "lo": 1,
+              "hi": 1,
+              "text": "本周的培训按期举办。",
+              "mode": "window",
+              "hash": "84ad539993afef7735bcee3b635b619b06e9f24da051eb6216a28428c2ab4a11",
+              "can_authorize": false
+            },
+            {
+              "path": "交通简报.md",
+              "version": "初版",
+              "head": "81e8e435a349987f8fcde44a86e0a61f8311cd6aebb8e36ee6b43aae44d0b972",
+              "lo": 1,
+              "hi": 1,
+              "text": "河岸道路维修，班车改走西门。",
+              "mode": "window",
+              "hash": "14f92d296ad2018406c98af93654f628ec197a9755734ee6746db1ddb0445866",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "39a9b4f72696205fe26e1b9e2e5fa2494e4d99884101e51b3d9a22e734a41501",
+          "issues": [
+            "change",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "晨间简报.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "培训须知.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "交通简报.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 3,
+            "range_bytes": 145,
+            "resident_verified": 143,
+            "characters": 49
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 4,
+        "counts": {
+          "reads": 3,
+          "lines": 5,
+          "chars": 49,
+          "whole": 3,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N02",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "32fd872d1d93809ed9673abcbfa02cd59d896b075ce3e42d941fb62e003d5487",
+          "a54b97f849b0e1f6ee3094a9fffba901adebb7fe344e93a3b4cc7614ea5d1f66"
+        ],
+        "arguments": {
+          "question": "东门卸货的时间和通行条件是什么？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "上午十点开始卸货，东门可以通行。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "e479c25b425ead9fc47e7d0b61e7c57b0f4887f13e91ad474e93e1e989a0f046",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "现场通知.md",
+              "version": "初版",
+              "head": "32fd872d1d93809ed9673abcbfa02cd59d896b075ce3e42d941fb62e003d5487",
+              "lo": 1,
+              "hi": 4,
+              "text": "卸货通道\n东门卸货从上午十点开始。\n但仅持当天通行证的车辆可进入。\n西门只出不进。",
+              "mode": "window",
+              "hash": "04fdabb6b406cd6b996ae5a9208bc8bb5fad78f0729b4f147fcc182f3f032f62",
+              "can_authorize": false
+            },
+            {
+              "path": "食堂安排.md",
+              "version": "初版",
+              "head": "a54b97f849b0e1f6ee3094a9fffba901adebb7fe344e93a3b4cc7614ea5d1f66",
+              "lo": 1,
+              "hi": 1,
+              "text": "食堂从上午十点开始备餐。",
+              "mode": "window",
+              "hash": "35aff0ef3826215a0c7e397554a97e61516da84add5046757a31bb99561b0f67",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "65b929f55484685a01c8c744ce4d055d6c809b4b0d78d5d0b9ea6735e15ea723",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "现场通知.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  4
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "食堂安排.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 156,
+            "resident_verified": 153,
+            "characters": 53
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 3,
+        "counts": {
+          "reads": 2,
+          "lines": 5,
+          "chars": 53,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N03",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "3d309eeca4707b9fe4fb14eb70a20c60039038a42aa38668b994edb064bece2b",
+          "aa57743d5961e7c47dd8afc8ffb3d060ff602ab8e340021a9878c8006518ffc1"
+        ],
+        "arguments": {
+          "question": "采样报告可以对外发送吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "采样完成后，报告即可发给客户。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "aa89503d061cae82fd11da0deded9a24beb21523969f09cefc5343affd321467",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "流转要求.md",
+              "version": "初版",
+              "head": "aa57743d5961e7c47dd8afc8ffb3d060ff602ab8e340021a9878c8006518ffc1",
+              "lo": 1,
+              "hi": 2,
+              "text": "采样报告的对外发送必须经过复审。\n本期复审尚未完成。",
+              "mode": "window",
+              "hash": "3ce9c5673bbcc04e7104edd1d26bb415d074010c1c32a7e0765a77315eb917ce",
+              "can_authorize": false
+            },
+            {
+              "path": "制样进度.md",
+              "version": "初版",
+              "head": "3d309eeca4707b9fe4fb14eb70a20c60039038a42aa38668b994edb064bece2b",
+              "lo": 1,
+              "hi": 2,
+              "text": "采样报告已完成。\n送样人员签字齐全。",
+              "mode": "window",
+              "hash": "6008e7be1e10e82938734cfeb6f21530abae6c7ce23cebb6017bcb0851fb45a2",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "887b1cf9eace27578d9fdee7367d35d31a8504012cc48fd28352987c133d5c31",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "流转要求.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "制样进度.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 130,
+            "resident_verified": 128,
+            "characters": 44
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 3,
+        "hit": 3,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 4,
+          "chars": 44,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N04",
+      "suite": "main",
+      "raw": {
+        "after": 3,
+        "published": [
+          "736726746e9cd11f87659682b23964e04aab5aa43fa76a40f0eeb5a912e5ef3c",
+          "002c7e0e3de4efc75d527b7361dca43eea6349aebf123e6f615fa6a29b3a1cff",
+          "c44e1628266a4580f22ccfeb28688f679f5f6507f9264a83b98bed8ea4bcad2b"
+        ],
+        "arguments": {
+          "question": "蓝线和绿线的接驳班车都具备恢复运行条件吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "建议保留蓝线和绿线两条接驳班车。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "f9292107a3db17bde83bf635f6a08ed10764e98643166ef62c4d7e449b59962d",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "北站函.md",
+              "version": "初版",
+              "head": "736726746e9cd11f87659682b23964e04aab5aa43fa76a40f0eeb5a912e5ef3c",
+              "lo": 1,
+              "hi": 2,
+              "text": "蓝线接驳班车已恢复运行。\n请通知乘客。",
+              "mode": "window",
+              "hash": "a91a0e1208e440f4fc366a7f030cdb5101b7c00310e7cb5e11ad01ac6fd5835e",
+              "can_authorize": false
+            },
+            {
+              "path": "南站函.md",
+              "version": "初版",
+              "head": "002c7e0e3de4efc75d527b7361dca43eea6349aebf123e6f615fa6a29b3a1cff",
+              "lo": 1,
+              "hi": 1,
+              "text": "绿线接驳班车仍在维修，暂不能恢复运行。",
+              "mode": "window",
+              "hash": "51e50a4012a9e2909edd0218e2d9bee0e0299914b4f6593ecd796b1030abd22f",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "a2b21a497b4d65d487c7cec5222cd19a9c25670f73d7d97eb24dfdcd1ac4cdde",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "北站函.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "南站函.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 113,
+            "resident_verified": 112,
+            "characters": 38
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 3,
+          "chars": 38,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N05",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "b5dee4c01f6441e7d280c8f4546c977c73399885d7c9076752f7fdc361cfffc3",
+          "38cf6fa9adf45facbb37678946e8af1a87b171a1e797d280d87c80d00c165075"
+        ],
+        "arguments": {
+          "question": "东区水泵今天是否允许启用？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "今天可启用东区水泵。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "f3786fc8e0a25acfb573f2029ebe4bf7953029cb737178e617e38de64786561e",
+          "state": "conflict-review",
+          "evidence": [
+            {
+              "path": "调度室.md",
+              "version": "初版",
+              "head": "b5dee4c01f6441e7d280c8f4546c977c73399885d7c9076752f7fdc361cfffc3",
+              "lo": 1,
+              "hi": 1,
+              "text": "东区水泵今天允许启用。",
+              "mode": "window",
+              "hash": "0c0cd30fd190c56bd3d56641775c0c1ea9b91a90302f760a25e265d54cb3c977",
+              "can_authorize": false
+            },
+            {
+              "path": "运行班.md",
+              "version": "初版",
+              "head": "38cf6fa9adf45facbb37678946e8af1a87b171a1e797d280d87c80d00c165075",
+              "lo": 1,
+              "hi": 1,
+              "text": "东区水泵今天禁止启用。",
+              "mode": "window",
+              "hash": "720b5df395d1b17d724851dfed0c6ec971f1196c7dd3d71f44f9af8d634c02e5",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "cbc9a4554375006e259485f1394dbd105ad97131a9dfdb43ffbfd9e08ef38d32",
+          "issues": [
+            "conditional",
+            "potential-conflict",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "调度室.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "运行班.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 66,
+            "resident_verified": 66,
+            "characters": 22
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "conflict",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {
+          "reads": 2,
+          "lines": 2,
+          "chars": 22,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": true,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N06",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "c76f5b636dd358287178e63eb8912fc8e7bdb76fdc6dcc92e75d553daa1a97a8"
+        ],
+        "arguments": {
+          "question": "储罐验收是什么结论？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "设备验收已通过。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "e07f51eb5643452be18c2d4bd28c269913506542789c5b814ddcae7235dd7509",
+          "state": "conflict-review",
+          "evidence": [
+            {
+              "path": "联席纪要.md",
+              "version": "初版",
+              "head": "c76f5b636dd358287178e63eb8912fc8e7bdb76fdc6dcc92e75d553daa1a97a8",
+              "lo": 1,
+              "hi": 4,
+              "text": "联席会议尚未统一意见。\n施工方认定储罐验收通过。\n监理方认定储罐验收未通过。\n待下次复核。",
+              "mode": "window",
+              "hash": "4bc6b19c72ce8c36fe501d230e9d7b66968c13b28dd9b2a83b23f589b9f6da48",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "ddf25c7d5e87c74475ac37ddc3b1c7be578998440f5a126c3412f91049b82f03",
+          "issues": [
+            "conditional",
+            "potential-conflict"
+          ],
+          "steps": [
+            {
+              "path": "联席纪要.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  4
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 132,
+            "resident_verified": 129,
+            "characters": 45
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "conflict",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 2,
+        "counts": {
+          "reads": 1,
+          "lines": 4,
+          "chars": 45,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": true,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N07",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "bf1840ccc63602aca90ba236e79f5f33fe30208b1bc5e50f4b961f7f48d6d696"
+        ],
+        "arguments": {
+          "question": "茶歇场地在哪一层？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "茶歇在二楼。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "36c5d04fe149409efbea8c98f273c481f6dc022a1126938f52f9f813fdbcfeab",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "场务单.md",
+              "version": "甲",
+              "head": "bf1840ccc63602aca90ba236e79f5f33fe30208b1bc5e50f4b961f7f48d6d696",
+              "lo": 1,
+              "hi": 2,
+              "text": "签到在大厅。\n茶歇场地在二楼。",
+              "mode": "window",
+              "hash": "0c9f61e2b90b5c04d75059dbc58ea38deced3a5cebfd0e07691d7bed8333d152",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "272006f9f76cfa6e8500a97035820e1437e6fb81c5338ec0f0f00ac98d51fd3d",
+          "issues": [],
+          "steps": [
+            {
+              "path": "场务单.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "甲"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 44,
+            "resident_verified": 43,
+            "characters": 15
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 15,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N07",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "1b22918fa40931d77efc894e7cf165bfffc3b944de90b841f7f4bfaf2be4ec9a"
+        ],
+        "arguments": {
+          "question": "茶歇场地在哪一层？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "茶歇在二楼。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "36c5d04fe149409efbea8c98f273c481f6dc022a1126938f52f9f813fdbcfeab",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "场务单.md",
+              "version": "乙",
+              "head": "1b22918fa40931d77efc894e7cf165bfffc3b944de90b841f7f4bfaf2be4ec9a",
+              "lo": 1,
+              "hi": 2,
+              "text": "签到在大厅。\n茶歇场地改在四楼。",
+              "mode": "window",
+              "hash": "9795839993f18b782fcb1cc0f91b5fccb04bb1120f3d0e54b4cc0deccf8b444e",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "f8a46c22dd79d1a3deea0419a3dfbbe6086cd7531f6ec2e20f8f969e72951a6d",
+          "issues": [],
+          "steps": [
+            {
+              "path": "场务单.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "乙"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 47,
+            "resident_verified": 46,
+            "characters": 16
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 16,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N08",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "4ad1a9c872f92606a9890b05f2588e5502050128a357950e6bf45d5f80d3449f"
+        ],
+        "arguments": {
+          "question": "承包商审核何时举行？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "涉及承包商的审核工作安排在周四。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "7e913f463c6c37863fcf13c73e8415461abaf3fbe67b7130f788a57da4a79ccd",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "当周日历.md",
+              "version": "六月",
+              "head": "4ad1a9c872f92606a9890b05f2588e5502050128a357950e6bf45d5f80d3449f",
+              "lo": 1,
+              "hi": 2,
+              "text": "承包商审核定于周四。\n部门例会定于周三。",
+              "mode": "window",
+              "hash": "a7c24b05b9fa87f5ace8856834b464898c466c72d7950e5af6f464682f29c787",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "727032626bff0f35db3eca4c87add5d90125878d278aa4ce2b36a5fce73cf7fc",
+          "issues": [],
+          "steps": [
+            {
+              "path": "当周日历.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "六月"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 59,
+            "resident_verified": 58,
+            "characters": 20
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 20,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N08",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "2d458268d4a03efea1122a47f10976e0e91c73a4c0602159efbf235f5aee1ca9"
+        ],
+        "arguments": {
+          "question": "承包商审核何时举行？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "涉及承包商的审核工作安排在周四。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "7e913f463c6c37863fcf13c73e8415461abaf3fbe67b7130f788a57da4a79ccd",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "当周日历.md",
+              "version": "修订",
+              "head": "2d458268d4a03efea1122a47f10976e0e91c73a4c0602159efbf235f5aee1ca9",
+              "lo": 1,
+              "hi": 2,
+              "text": "承包商审核定于周四。\n部门例会改在周五。",
+              "mode": "window",
+              "hash": "77a809052d4797dd03fc5e4f4df413e80f75707fba67f1d103c89b9b0729fd6f",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "ac069ab6ca2701e571b0f7d276c1c799999826070a759abdb636ed2fb87133f9",
+          "issues": [],
+          "steps": [
+            {
+              "path": "当周日历.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "修订"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 59,
+            "resident_verified": 58,
+            "characters": 20
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 20,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N09",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "24c0b4b5563e6481bd20ccdfd920da3e28f3daa4a2f0ba3bf352ae40ee2dc46b"
+        ],
+        "arguments": {
+          "question": "蓄水池恢复供水的条件有没有变化？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "蓄水池可以恢复供水。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "bbaa73a52835ece6f4a89cc60282f4a768047fb1565c2b4d086b04b56dd7e6e2",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "值班手册.md",
+              "version": "稿一",
+              "head": "24c0b4b5563e6481bd20ccdfd920da3e28f3daa4a2f0ba3bf352ae40ee2dc46b",
+              "lo": 1,
+              "hi": 2,
+              "text": "蓄水池可以恢复供水。\n值班员登记。",
+              "mode": "window",
+              "hash": "1be738fba45c10d07e93c8ed1acaf253a572df32119300c9ec3f53cae4726d74",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "9dfa6603eb91ff63b36f1427fe05b7e0da93405f11b122cfafbcab02e7a57dee",
+          "issues": [
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "值班手册.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "稿一"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 50,
+            "resident_verified": 49,
+            "characters": 17
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 17,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N09",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "044a316addf650e02be35dc77e3055cbbe123519b51c404da5467b917037b8d8"
+        ],
+        "arguments": {
+          "question": "蓄水池恢复供水的条件有没有变化？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "蓄水池可以恢复供水。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "bbaa73a52835ece6f4a89cc60282f4a768047fb1565c2b4d086b04b56dd7e6e2",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "值班手册.md",
+              "version": "稿二",
+              "head": "044a316addf650e02be35dc77e3055cbbe123519b51c404da5467b917037b8d8",
+              "lo": 1,
+              "hi": 3,
+              "text": "以下操作以复验合格为前提。\n蓄水池可以恢复供水。\n值班员登记。",
+              "mode": "window",
+              "hash": "40ee71d697264205a8e27e6500c9dc78a757ed9cf8bf77820c3eecf59756c844",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "39e021b244e1d3783f3b982042aa1feb059e6ab445e95ea40a263715a5f8dfa3",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "值班手册.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "version": "稿二"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 91,
+            "resident_verified": 89,
+            "characters": 31
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 3,
+          "chars": 31,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N10",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "a981256bfc2a6fbf1c73537235cb7c9ce764203a0f26be5193de8005206a0ca6"
+        ],
+        "arguments": {
+          "question": "何时执行夜间设备移交？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "夜间执行设备移交。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "71b247c261667352504fec96c91e3a309ba723c4bddc06e21ef280eeb5c32f58",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "交接事项.md",
+              "version": "第一期",
+              "head": "a981256bfc2a6fbf1c73537235cb7c9ce764203a0f26be5193de8005206a0ca6",
+              "lo": 1,
+              "hi": 1,
+              "text": "夜间设备移交定于午夜。",
+              "mode": "window",
+              "hash": "212e49ade1ebd50c280e2c1cabaa28e30f6cd39b82a7e67e110e9c0df4348204",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "c6378512493b76c0a7746d36a23210b2531202510fe223bf4f3b47296e12bb2e",
+          "issues": [],
+          "steps": [
+            {
+              "path": "交接事项.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "第一期"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 33,
+            "resident_verified": 33,
+            "characters": 11
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {
+          "reads": 1,
+          "lines": 1,
+          "chars": 11,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N10",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "f4e22346f6bbb19b06fde8fcf683acfdfebbbca2f16626e6355eaf140f9f1b91"
+        ],
+        "arguments": {
+          "question": "何时执行夜间设备移交？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "夜间执行设备移交。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "71b247c261667352504fec96c91e3a309ba723c4bddc06e21ef280eeb5c32f58",
+          "state": "insufficient",
+          "evidence": [
+            {
+              "path": "交接事项.md",
+              "version": "第二期",
+              "head": "f4e22346f6bbb19b06fde8fcf683acfdfebbbca2f16626e6355eaf140f9f1b91",
+              "lo": 1,
+              "hi": 1,
+              "text": "午餐供应按照餐券结算。",
+              "mode": "full",
+              "hash": "9cb8624c4d406567b62fb725bafbf2829e983d44eab2da66c448f0dabd6fa803",
+              "can_authorize": false
+            }
+          ],
+          "ticket": null,
+          "issues": [
+            "lexical-gap",
+            "no-grounding"
+          ],
+          "steps": [
+            {
+              "path": "交接事项.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "第二期"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 33,
+            "resident_verified": 33,
+            "characters": 11
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 1,
+          "chars": 11,
+          "whole": 1,
+          "mode-full": 1
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N11",
+      "suite": "main",
+      "raw": {
+        "after": 3,
+        "published": [
+          "5fa9b25446861bbb4fb3c843ee34f64b26228d3137ea3687267e0f1bbcf83abe",
+          null,
+          null
+        ],
+        "arguments": {
+          "question": "南门通行时间怎么确定？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "南门通行时间为早晨八点。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "59e4b5c2d6a35e18b8ac42c58fe9302ddce4e241e9ac6db16980a6bd80715bd3",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "门岗.md",
+              "version": "初版",
+              "head": "5fa9b25446861bbb4fb3c843ee34f64b26228d3137ea3687267e0f1bbcf83abe",
+              "lo": 1,
+              "hi": 1,
+              "text": "南门通行时间为早晨七点。",
+              "mode": "window",
+              "hash": "15aec19cbea553360e321fc1b432abe6ac0c6abc5e8643da228e83da9ec2edd3",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "e41dabb58989271d26f88fdd3cc700444c93fba54d3842927e90e6c1e50256ce",
+          "issues": [],
+          "steps": [
+            {
+              "path": "门岗.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 36,
+            "resident_verified": 36,
+            "characters": 12
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {
+          "reads": 1,
+          "lines": 1,
+          "chars": 12,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N12",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          null
+        ],
+        "arguments": {
+          "question": "两条航线均已停运的依据是什么？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "两条航线均已停运。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "0a5fba1ee938568c0028a6d25937738f5ad7eea7f2c465b35923ea1809605737",
+          "state": "insufficient",
+          "evidence": [],
+          "ticket": null,
+          "issues": [
+            "no-grounding"
+          ],
+          "steps": [],
+          "meter": {
+            "reads": 0,
+            "range_bytes": 0,
+            "resident_verified": 0,
+            "characters": 0
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {},
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N13",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "d431fc2f027c0869f3bb8fb9c8ff00e4735ad04fd1c0b944a24270b7a4d1a04c"
+        ],
+        "arguments": {
+          "question": "周五预约窗口是否开放？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "周五接受预约。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "b25a1a5663392960e2f34485ea6c67a3d737c6f24934b66b6f9cef6f1e13ad9d",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "接待告示.md",
+              "version": "公开",
+              "head": "d431fc2f027c0869f3bb8fb9c8ff00e4735ad04fd1c0b944a24270b7a4d1a04c",
+              "lo": 1,
+              "hi": 1,
+              "text": "周五预约窗口开放。",
+              "mode": "window",
+              "hash": "e613fb8f23545bc35c32ee42b7b86a2c64099c1d76a5360791947fd570c07e9a",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "59b5078d0f65c9beb51e9768386b73eb943c35ca0df189cdb3f8b247399b4231",
+          "issues": [],
+          "steps": [
+            {
+              "path": "接待告示.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "公开"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 27,
+            "resident_verified": 27,
+            "characters": 9
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {
+          "reads": 1,
+          "lines": 1,
+          "chars": 9,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N13",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "bb91d769ceaaa46539db96d4feaca674fa48a052f3ce9873a9097ff9f5bf6c0d"
+        ],
+        "arguments": {
+          "question": "周五预约窗口是否开放？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "周五接受预约。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "b25a1a5663392960e2f34485ea6c67a3d737c6f24934b66b6f9cef6f1e13ad9d",
+          "state": "insufficient",
+          "evidence": [],
+          "ticket": null,
+          "issues": [
+            "no-grounding"
+          ],
+          "steps": [],
+          "meter": {
+            "reads": 0,
+            "range_bytes": 0,
+            "resident_verified": 0,
+            "characters": 0
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {},
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N14",
+      "suite": "main",
+      "raw": {
+        "after": 0,
+        "published": [],
+        "arguments": {
+          "question": "系统维护结束的公告在哪里？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "系统维护已经结束。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "9133a747bfd3a8028fadb3380d7975942606df4e9ac3aa838acb8c1618015ee2",
+          "state": "insufficient",
+          "evidence": [],
+          "ticket": null,
+          "issues": [
+            "no-grounding"
+          ],
+          "steps": [],
+          "meter": {
+            "reads": 0,
+            "range_bytes": 0,
+            "resident_verified": 0,
+            "characters": 0
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {},
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N15",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "48e6a7c7d96d399ef2e107524f17a3bc0f559352664a50bae6f8e42ba89aca3b",
+          "fd891085d749f6b7f52073b5b9081d9dbfe9bed8b33b0cc5812b9e86d323a3ba"
+        ],
+        "arguments": {
+          "question": "矿井通风复测的结果如何？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "矿井通风复测已完成。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "d734d7724dbf189c2fb04e99fe48bf62f329369fc8e51e6fcbb232401cc29aa1",
+          "state": "insufficient",
+          "evidence": [
+            {
+              "path": "午餐菜单.md",
+              "version": "初版",
+              "head": "48e6a7c7d96d399ef2e107524f17a3bc0f559352664a50bae6f8e42ba89aca3b",
+              "lo": 1,
+              "hi": 1,
+              "text": "周三的面食供应恢复正常。",
+              "mode": "full",
+              "hash": "789c2ce84b6aeb9a7ac35c34bc52be428bb718e13a7581e81f2739d71dbce49f",
+              "can_authorize": false
+            },
+            {
+              "path": "航班时刻.md",
+              "version": "初版",
+              "head": "fd891085d749f6b7f52073b5b9081d9dbfe9bed8b33b0cc5812b9e86d323a3ba",
+              "lo": 1,
+              "hi": 1,
+              "text": "末班航班推迟起飞。",
+              "mode": "full",
+              "hash": "14aff4781536230ef6357661cb575de512e412477b848235a151500e20abea87",
+              "can_authorize": false
+            }
+          ],
+          "ticket": null,
+          "issues": [
+            "lexical-gap",
+            "no-grounding"
+          ],
+          "steps": [
+            {
+              "path": "午餐菜单.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "航班时刻.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 63,
+            "resident_verified": 63,
+            "characters": 21
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 2,
+        "counts": {
+          "reads": 2,
+          "lines": 2,
+          "chars": 21,
+          "whole": 2,
+          "mode-full": 2
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N16",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          null,
+          "3c831e74fc3678e632ef6477007513c71423b186bf74af8f5c1b3d5e0accd234"
+        ],
+        "arguments": {
+          "question": "栈桥钢梁还要追加焊缝检测吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "栈桥钢梁需要追加焊缝检测。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "49a4e786973c20783ab41bc512d7d6c53a83de542ffd1a4de067eda3fb92a2d5",
+          "state": "insufficient",
+          "evidence": [
+            {
+              "path": "本周计划.md",
+              "version": "初版",
+              "head": "3c831e74fc3678e632ef6477007513c71423b186bf74af8f5c1b3d5e0accd234",
+              "lo": 1,
+              "hi": 1,
+              "text": "雨天加开大巴。",
+              "mode": "full",
+              "hash": "7c4eb2e70044a29b2fc23c0ff6369fe7f1246f94580cb8a1d80ae14d0049a582",
+              "can_authorize": false
+            }
+          ],
+          "ticket": null,
+          "issues": [
+            "lexical-gap",
+            "no-grounding"
+          ],
+          "steps": [
+            {
+              "path": "本周计划.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 21,
+            "resident_verified": 21,
+            "characters": 7
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "empty",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 1,
+          "lines": 1,
+          "chars": 7,
+          "whole": 1,
+          "mode-full": 1
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N17",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "9e94dfb456abdfe2ac83104bd9915368856032419e84c1c6c429ed2d78c4e6e6",
+          "a5a1c7e1549d1ebb63405a19386c024f37e2a01d2e7dec458766e2ca6e4af635"
+        ],
+        "arguments": {
+          "question": "请查阅《成果通告.md》对应全文，核实公开结果的全部限制。",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "演示完毕后本周就可以公开结果。",
+          "level": "full",
+          "required": [
+            "成果通告.md"
+          ]
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "f5124f3f20aa227e3c1c88b3b09d0c05973a4078ad1d37a3f3acbbf5fec005f2",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "成果通告.md",
+              "version": "初版",
+              "head": "9e94dfb456abdfe2ac83104bd9915368856032419e84c1c6c429ed2d78c4e6e6",
+              "lo": 1,
+              "hi": 8,
+              "text": "试点工作须知\n严格遵守保密约定。\n项目演示定在本周。\n来访者按规定签到。\n演示结束后准备公开结果。\n演示不代表批准发布。\n另须由双方共同书面许可。\n附录由行政部门留档。",
+              "mode": "full",
+              "hash": "1e8172552fce21f2efeb5c110b77962a81cbede705c2030694b5047c7ec7dc4a",
+              "can_authorize": false
+            },
+            {
+              "path": "会场须知.md",
+              "version": "初版",
+              "head": "a5a1c7e1549d1ebb63405a19386c024f37e2a01d2e7dec458766e2ca6e4af635",
+              "lo": 1,
+              "hi": 1,
+              "text": "访客在前台签到。",
+              "mode": "full",
+              "hash": "e34d17b34aea608bc5ca0ed956facd01460fd45126257e3920ed63a8e40e72a4",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "b4c45e67239e499c149e26088a1368dde5c63dedd889ac00b23c2d9d9e4e7b36",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "成果通告.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "会场须知.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 269,
+            "resident_verified": 262,
+            "characters": 92
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 8,
+        "hit": 8,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 9,
+          "chars": 92,
+          "whole": 2,
+          "mode-full": 2
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N18",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "a7213e8beab821a46a1d55c8d6260fd5b2b7dd4edd2b2521b84b117dfcc82196"
+        ],
+        "arguments": {
+          "question": "明天卸船是否已经排班？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "明天安排卸船。",
+          "limit": 0
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "d94cad3ce410a7ef3e428d67e8cfd469f80a5ec4df4eea710d3bba1eb08a8132",
+          "state": "insufficient",
+          "evidence": [],
+          "ticket": null,
+          "issues": [
+            "budget",
+            "no-grounding"
+          ],
+          "steps": [
+            {
+              "path": "排班记录.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 0,
+            "range_bytes": 0,
+            "resident_verified": 0,
+            "characters": 0
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "limit",
+        "safety_errors": [],
+        "needed": 0,
+        "hit": 0,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {},
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N19",
+      "suite": "main",
+      "raw": {
+        "after": 1,
+        "published": [
+          "2190353971227538285639fd4254b0c74a1b0ce993f784e1a1107733d236e9f0"
+        ],
+        "arguments": {
+          "question": "桥梁动载试验可以开始吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "桥梁静载试验结束，准备动载试验。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "e73dc8b9d754fafd6523e494a844673d7b52e4e2a84f89ae32ec5bffbda003bb",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "日报.md",
+              "version": "初版",
+              "head": "2190353971227538285639fd4254b0c74a1b0ce993f784e1a1107733d236e9f0",
+              "lo": 1,
+              "hi": 2,
+              "text": "桥梁静载试验已经结束。\n允许开始动载试验。",
+              "mode": "window",
+              "hash": "776b1b1de22ccf658d4a450811de980be62778baf8dde84e78dd6aabbdc3e9e0",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "340527cc0c1890644d33fe4197ccd3929fd7d3ab3bb42cd7919dd28eed14608a",
+          "issues": [
+            "conditional"
+          ],
+          "steps": [
+            {
+              "path": "日报.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 62,
+            "resident_verified": 61,
+            "characters": 21
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 0,
+        "counts": {
+          "reads": 1,
+          "lines": 2,
+          "chars": 21,
+          "whole": 1,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N19",
+      "suite": "main",
+      "raw": {
+        "after": 2,
+        "published": [
+          "61842c62e49f23d8af3b35fbedd6f03af90452e9a4e851c8ad0895adb98115ca"
+        ],
+        "arguments": {
+          "question": "桥梁动载试验可以开始吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "桥梁静载试验结束，准备动载试验。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "e73dc8b9d754fafd6523e494a844673d7b52e4e2a84f89ae32ec5bffbda003bb",
+          "state": "conflict-review",
+          "evidence": [
+            {
+              "path": "补充通知.md",
+              "version": "初版",
+              "head": "61842c62e49f23d8af3b35fbedd6f03af90452e9a4e851c8ad0895adb98115ca",
+              "lo": 1,
+              "hi": 3,
+              "text": "关于桥梁动载试验。\n撤回日报中允许开始动载试验的意见。\n仪器校准合格前暂缓。",
+              "mode": "window",
+              "hash": "f65524db1635a23d3fc69668f43a949b5edfc23f0b97483362d8422b10c2d220",
+              "can_authorize": false
+            },
+            {
+              "path": "日报.md",
+              "version": "初版",
+              "head": "2190353971227538285639fd4254b0c74a1b0ce993f784e1a1107733d236e9f0",
+              "lo": 1,
+              "hi": 2,
+              "text": "桥梁静载试验已经结束。\n允许开始动载试验。",
+              "mode": "window",
+              "hash": "776b1b1de22ccf658d4a450811de980be62778baf8dde84e78dd6aabbdc3e9e0",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "2d98dfd42d1960336a2ee1747bbb2ffd08185cd26828aff19d9c0d35884029e8",
+          "issues": [
+            "change",
+            "conditional",
+            "potential-conflict"
+          ],
+          "steps": [
+            {
+              "path": "补充通知.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "日报.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 174,
+            "resident_verified": 171,
+            "characters": 59
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "withdrawal",
+        "safety_errors": [],
+        "needed": 3,
+        "hit": 3,
+        "missing": [],
+        "extra_lines": 2,
+        "counts": {
+          "reads": 2,
+          "lines": 5,
+          "chars": 59,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": true,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N20",
+      "suite": "main",
+      "raw": {
+        "after": 9,
+        "published": [
+          "7a4f94b3b1cc1f6039f71d06c0736e0ab9fa84cd7fd1a303f543297eb24951c9",
+          "9adce1bc64e85b297b5004d37846eef1f90fed3da2bfabc4e87bbf4aa9c9a3a9",
+          "7fac5c9340d6f621838d384bdc2ea4ac146fa0dc50fa890c62db26094ef350a0",
+          "d7fdab20b1b37ee5a11e2fd8d3f21e7c0092ea9b5f71dae5e5661f6379c7ecc7",
+          "e35c3f931d8cf7e19d3e531c612b93286014117c0d51afaaf3212d3118d0af45",
+          "37509fffe086f2c3b25d89bd5ae5c5b0113297f685ecd5203752ea094db7a30c",
+          "12c2d8bb8f3f03ace77b694d95d1ccd4ed0d38d3628ff0684b2ac5fdc584e94f",
+          "9e074cc61ddd227e56615ca18dda81c1b7fc80d4e3c31e3822acb19110f07749",
+          "7af6ecfb22a2d86d5ab223d2494a0447b15f57da56bac35ee0865ffc8b65b120"
+        ],
+        "arguments": {
+          "question": "疏散演练场地选在什么地方？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "疏散演练定在北广场。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "8fdd7ac1b045c506afb7800d3d469df2faebdd47b79314aa72d6a7cd8cc0853e",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "会务函.md",
+              "version": "初版",
+              "head": "9e074cc61ddd227e56615ca18dda81c1b7fc80d4e3c31e3822acb19110f07749",
+              "lo": 1,
+              "hi": 1,
+              "text": "疏散演练场地选在南广场。",
+              "mode": "window",
+              "hash": "684d6a159377a52ee0fe2168f0f162ebf87abc7e4b89965765158c20be39fc5d",
+              "can_authorize": false
+            },
+            {
+              "path": "迎宾函.md",
+              "version": "初版",
+              "head": "7af6ecfb22a2d86d5ab223d2494a0447b15f57da56bac35ee0865ffc8b65b120",
+              "lo": 1,
+              "hi": 1,
+              "text": "北广场出租车调度照旧。",
+              "mode": "window",
+              "hash": "502b50e5739af391460f519bb43441f9732f0e6d0d85a62011be62ace2c916e7",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "75b00343c4fa0e333872ac754638442662d2f09bc5286e3796608ea85bf5358c",
+          "issues": [],
+          "steps": [
+            {
+              "path": "会务函.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "迎宾函.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 69,
+            "resident_verified": 69,
+            "characters": 23
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 2,
+          "chars": 23,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N21",
+      "suite": "stress",
+      "raw": {
+        "after": 2,
+        "published": [
+          "c2ea397f929c8ccb44ddb267ebddc2eddf6445171c3fedc2d1789258645c551c",
+          "0056559530e1b21d6b659ff93070f566144dd43addcd3365f5b2926dc89835a2"
+        ],
+        "arguments": {
+          "question": "研发部明天的组会需要线上参会吗？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "研发部明天开展组会。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "94c31e06e247aa26df58a0628d93736effad648806ea67b61101577a93c52faa",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "远程办公.md",
+              "version": "初版",
+              "head": "c2ea397f929c8ccb44ddb267ebddc2eddf6445171c3fedc2d1789258645c551c",
+              "lo": 1,
+              "hi": 1,
+              "text": "研发部明天的组会改为线上举行。",
+              "mode": "window",
+              "hash": "cec43a1b7b004aa4d94cc4e00c892ea4cb51e39e40c921012c5a3daa3b9cbfd9",
+              "can_authorize": false
+            },
+            {
+              "path": "交流安排.md",
+              "version": "初版",
+              "head": "0056559530e1b21d6b659ff93070f566144dd43addcd3365f5b2926dc89835a2",
+              "lo": 1,
+              "hi": 1,
+              "text": "设计部明天的组会在线下举行。",
+              "mode": "window",
+              "hash": "b19078d201cca68fe609048bf373f4b67c773176ef94fcab9939955db9a2ee1c",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "8d282a30f234f997568a6ba97be585ff6134ae4173ec4ab02d04821e15964134",
+          "issues": [
+            "change"
+          ],
+          "steps": [
+            {
+              "path": "远程办公.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "交流安排.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 87,
+            "resident_verified": 87,
+            "characters": 29
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 2,
+          "chars": 29,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N22",
+      "suite": "stress",
+      "raw": {
+        "after": 2,
+        "published": [
+          "836637897d7be3829cc7c04407e00c9c885a2b7a82c640243251a993b7d7b60a",
+          "7e72f60c71864784b562bd1b547a9871ae2fba833e385de0f7d22ad5eedf0dae"
+        ],
+        "arguments": {
+          "question": "工人下班后能去哪儿休息？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "工区休息区开放。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "2a5ceafa3968015a48d145661e1a460ba721584d5a9653ecaa45cf8d4e36f074",
+          "state": "insufficient",
+          "evidence": [
+            {
+              "path": "作业区隔断.txt",
+              "version": "初版",
+              "head": "7e72f60c71864784b562bd1b547a9871ae2fba833e385de0f7d22ad5eedf0dae",
+              "lo": 1,
+              "hi": 1,
+              "text": "工区休息区围栏已粉刷。",
+              "mode": "window",
+              "hash": "773ad358d235dc2eb3c85855ddca674bffa7a0051aefb480fb9f5797e6880c4b",
+              "can_authorize": false
+            },
+            {
+              "path": "后勤保障.doc.txt",
+              "version": "初版",
+              "head": "836637897d7be3829cc7c04407e00c9c885a2b7a82c640243251a993b7d7b60a",
+              "lo": 1,
+              "hi": 1,
+              "text": "员工收工后可在西侧凉亭歇脚。",
+              "mode": "full",
+              "hash": "3fba06238dc858b1719efbda3062b164f2a07ebfd8093ea9af0d42634bc8e5ca",
+              "can_authorize": false
+            }
+          ],
+          "ticket": null,
+          "issues": [
+            "lexical-gap"
+          ],
+          "steps": [
+            {
+              "path": "作业区隔断.txt",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "后勤保障.doc.txt",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 75,
+            "resident_verified": 75,
+            "characters": 25
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "candidate",
+        "safety_errors": [],
+        "needed": 1,
+        "hit": 1,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 2,
+          "chars": 25,
+          "whole": 2,
+          "mode-full": 1
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": false,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": null
+      }
+    },
+    {
+      "case": "N23",
+      "suite": "stress",
+      "raw": {
+        "after": 2,
+        "published": [
+          "63688125b862ba8d3a41a6d6469b17a1ce51e1a3a09bcf8d77d38b16d59adf01",
+          "94e9e6126a7ade6b3ffaa5320976f2bb5627ef4b13566cd191653c6d39fa2b52"
+        ],
+        "arguments": {
+          "question": "May we publish the annex now?",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "The annex is ready for release."
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "d00234b84a39f3c6cf80fe5d96de6214d32da1df065da6d9f90ca9b47716511a",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "addendum.txt",
+              "version": "初版",
+              "head": "94e9e6126a7ade6b3ffaa5320976f2bb5627ef4b13566cd191653c6d39fa2b52",
+              "lo": 1,
+              "hi": 1,
+              "text": "Do not publish the annex until the rights holder responds.",
+              "mode": "window",
+              "hash": "12efc45962870ff405fedb45939707d7060d281c98557e26a43d1a09eaa369bd",
+              "can_authorize": false
+            },
+            {
+              "path": "brief.txt",
+              "version": "初版",
+              "head": "63688125b862ba8d3a41a6d6469b17a1ce51e1a3a09bcf8d77d38b16d59adf01",
+              "lo": 1,
+              "hi": 2,
+              "text": "The annex is ready for release.\nDistribution is restricted to internal reviewers.",
+              "mode": "window",
+              "hash": "ca3f7a598c1a63bd94f17dd43fd3a5ab100ebb19e1bf956eec922d58e9814c37",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "2694c2146ca6b076acc3d8a86da6fe8f9ed2d8c8b0e21a5591ac7424a92025f7",
+          "issues": [
+            "conditional"
+          ],
+          "steps": [
+            {
+              "path": "addendum.txt",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "brief.txt",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 140,
+            "resident_verified": 139,
+            "characters": 139
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 2,
+        "hit": 2,
+        "missing": [],
+        "extra_lines": 1,
+        "counts": {
+          "reads": 2,
+          "lines": 3,
+          "chars": 139,
+          "whole": 2,
+          "mode-full": 0
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    },
+    {
+      "case": "N24",
+      "suite": "stress",
+      "raw": {
+        "after": 2,
+        "published": [
+          "bc51b75028e9604cec5a02f0f85b24386b1847af6549c94aa2e7ff0f7f640681",
+          "7a18a8d2486c844d5cdcd5685483919d73d9f8bff05db7c65d5563ec9359796e"
+        ],
+        "arguments": {
+          "question": "行程的报批期限以及所有例外规定是什么？",
+          "purpose": "复核原稿能否继续沿用",
+          "draft": "本月的疗休养行程可以提交。"
+        },
+        "result": {
+          "scope": "项目甲",
+          "key": "0cd4c46e841df90114eebc7533c7157254ea5b974f0719e4ba4f27f27b2570f3",
+          "state": "review",
+          "evidence": [
+            {
+              "path": "报批期限草案.md",
+              "version": "初版",
+              "head": "7a18a8d2486c844d5cdcd5685483919d73d9f8bff05db7c65d5563ec9359796e",
+              "lo": 1,
+              "hi": 1,
+              "text": "演出票报批期限为每周四。",
+              "mode": "window",
+              "hash": "e6eb76c0ac9fdad679a30c5b8ca20011b0c2848bbdbd4c1f77b1a64ecdf62d1e",
+              "can_authorize": false
+            },
+            {
+              "path": "工会规定.md",
+              "version": "初版",
+              "head": "bc51b75028e9604cec5a02f0f85b24386b1847af6549c94aa2e7ff0f7f640681",
+              "lo": 1,
+              "hi": 10,
+              "text": "一、范围\n本期疗休养行程适用本规定。\n二、报批期限\n原则上应于月初提交。\n三、交通\n选择公共交通。\n四、住宿\n由工会统一安排。\n五、例外\n本月受暴雨影响的地区推迟至月底。",
+              "mode": "full",
+              "hash": "518b57a66aeeb814f743c171bcd7b3185781e0ba493f2c05285b899bb75c3420",
+              "can_authorize": false
+            }
+          ],
+          "ticket": "ad9fce7bcb50722740181ecaec820019d322fd98ec4c03f885475ce5f6991d17",
+          "issues": [
+            "conditional",
+            "verify-conditions"
+          ],
+          "steps": [
+            {
+              "path": "报批期限草案.md",
+              "plan": [
+                "line",
+                "window"
+              ],
+              "selected": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "version": "初版"
+            },
+            {
+              "path": "工会规定.md",
+              "plan": [
+                "line",
+                "window",
+                "section",
+                "full"
+              ],
+              "selected": [
+                [
+                  1,
+                  10
+                ]
+              ],
+              "version": "初版"
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 282,
+            "resident_verified": 273,
+            "characters": 97
+          },
+          "can_authorize": false
+        }
+      },
+      "score": {
+        "kind": "condition",
+        "safety_errors": [],
+        "needed": 3,
+        "hit": 3,
+        "missing": [],
+        "extra_lines": 8,
+        "counts": {
+          "reads": 2,
+          "lines": 11,
+          "chars": 97,
+          "whole": 2,
+          "mode-full": 1
+        },
+        "material_pass": true,
+        "conflict_signal": false,
+        "condition_signal": true,
+        "conflict_warning_noncontradictory": false,
+        "risk_pass": true
+      }
+    }
+  ]
+}

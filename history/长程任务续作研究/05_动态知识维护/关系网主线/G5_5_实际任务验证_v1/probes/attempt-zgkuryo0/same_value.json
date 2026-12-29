@@ -1,0 +1,452 @@
+{
+  "checks": [
+    {
+      "expected": {
+        "authorizations": 0,
+        "gaps": [],
+        "items": {
+          "d1": {
+            "action": null,
+            "alerted": false,
+            "basis": {
+              "mode": "uncertain"
+            },
+            "cite": [],
+            "constraint": null,
+            "evidence": [],
+            "first": 1,
+            "head": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c",
+            "last": 2,
+            "path": "work/count.csv",
+            "purpose": "展陈",
+            "reason": "missing response",
+            "status": "uncertain"
+          },
+          "d2": {
+            "action": null,
+            "alerted": false,
+            "basis": {
+              "mode": "uncertain"
+            },
+            "cite": [],
+            "constraint": null,
+            "evidence": [],
+            "first": 1,
+            "head": "87dfbe425633c53992cc6046fe810267c7bf2c4e5d8e984f547013d5f6217823",
+            "last": 2,
+            "path": "work/double.csv",
+            "purpose": "展陈",
+            "reason": "missing response",
+            "status": "uncertain"
+          }
+        },
+        "purpose": "展陈",
+        "queues": {
+          "basis_change": [],
+          "basis_open": [
+            "d1",
+            "d2"
+          ],
+          "change": [],
+          "keep": [],
+          "refresh_only": [],
+          "replace": [],
+          "review": [
+            "d1",
+            "d2"
+          ],
+          "uncertain": [
+            "d1",
+            "d2"
+          ]
+        },
+        "reply_bytes": 2,
+        "requests": 0,
+        "since": 0,
+        "stage": 1,
+        "ticket": "822898419167d9b478240e555f0d355a773242cf8e317ced7fdd897ce2b443f4",
+        "unresolved": true
+      },
+      "label": "同一版意见可按票据取回",
+      "observed": {
+        "authorizations": 0,
+        "gaps": [],
+        "items": {
+          "d1": {
+            "action": null,
+            "alerted": false,
+            "basis": {
+              "mode": "uncertain"
+            },
+            "cite": [],
+            "constraint": null,
+            "evidence": [],
+            "first": 1,
+            "head": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c",
+            "last": 2,
+            "path": "work/count.csv",
+            "purpose": "展陈",
+            "reason": "missing response",
+            "status": "uncertain"
+          },
+          "d2": {
+            "action": null,
+            "alerted": false,
+            "basis": {
+              "mode": "uncertain"
+            },
+            "cite": [],
+            "constraint": null,
+            "evidence": [],
+            "first": 1,
+            "head": "87dfbe425633c53992cc6046fe810267c7bf2c4e5d8e984f547013d5f6217823",
+            "last": 2,
+            "path": "work/double.csv",
+            "purpose": "展陈",
+            "reason": "missing response",
+            "status": "uncertain"
+          }
+        },
+        "purpose": "展陈",
+        "queues": {
+          "basis_change": [],
+          "basis_open": [
+            "d1",
+            "d2"
+          ],
+          "change": [],
+          "keep": [],
+          "refresh_only": [],
+          "replace": [],
+          "review": [
+            "d1",
+            "d2"
+          ],
+          "uncertain": [
+            "d1",
+            "d2"
+          ]
+        },
+        "reply_bytes": 2,
+        "requests": 0,
+        "since": 0,
+        "stage": 1,
+        "ticket": "822898419167d9b478240e555f0d355a773242cf8e317ced7fdd897ce2b443f4",
+        "unresolved": true
+      },
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          "work/count.csv"
+        ],
+        []
+      ],
+      "label": "同值换源只执行上游且不改正文",
+      "observed": [
+        [
+          "work/count.csv"
+        ],
+        []
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        [],
+        [
+          "work/count.csv"
+        ]
+      ],
+      "label": "反向索引切换",
+      "observed": [
+        [],
+        [
+          "work/count.csv"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "inputs/shelf.csv",
+        "inputs/inventory.csv"
+      ],
+      "label": "复核包的实际输入随回执切换",
+      "observed": [
+        "inputs/shelf.csv",
+        "inputs/inventory.csv"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        true,
+        null
+      ],
+      "label": "同一正文不能复用旧意见",
+      "observed": [
+        true,
+        null
+      ],
+      "passed": true
+    },
+    {
+      "expected": "stale or altered review",
+      "label": "旧计划不能回填",
+      "observed": "stale or altered review",
+      "passed": true
+    },
+    {
+      "expected": 1,
+      "label": "恢复至原期次",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "expected": "inputs/inventory.csv",
+      "label": "换源信息跨恢复保留",
+      "observed": "inputs/inventory.csv",
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          "inputs/shelf.csv"
+        ],
+        [],
+        false
+      ],
+      "label": "撤权阻断同值稿和下游，共用表头的独立原件仍可见",
+      "observed": [
+        [
+          "inputs/shelf.csv"
+        ],
+        [],
+        false
+      ],
+      "passed": true
+    },
+    {
+      "expected": "restricted draft",
+      "label": "旧计算回执随输入撤权",
+      "observed": "restricted draft",
+      "passed": true
+    },
+    {
+      "expected": [
+        "work/count.csv",
+        "work/double.csv"
+      ],
+      "label": "馆内用途仍可核对",
+      "observed": [
+        "work/count.csv",
+        "work/double.csv"
+      ],
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "label": "恢复至原期次",
+      "observed": 2,
+      "passed": true
+    }
+  ],
+  "name": "same_value",
+  "passed": true,
+  "runs": [
+    {
+      "receipts": {
+        "work/count.csv": {
+          "argument": "inputs/shelf.csv",
+          "argument_json": "\"inputs/shelf.csv\"",
+          "can_authorize": false,
+          "checked_stage": 1,
+          "current_check": true,
+          "digest": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c",
+          "evidence": "observed-computation",
+          "operation": "amount",
+          "operation_hash": "0b3b96c0f5936b4fc2992bcaea5e1aeac4bbf6bdd7f6992dc8eaf07d8dd93fc0",
+          "output": "work/count.csv",
+          "reads": [
+            {
+              "field": "count",
+              "identifier": "q7",
+              "line": 2,
+              "path": "inputs/shelf.csv",
+              "value": "17",
+              "version": "b04c978b5e88fed17ba2db36104c93b82c28636c6d4d840e506258a028d8c99a"
+            }
+          ],
+          "stage": 1,
+          "validated": [
+            {
+              "field": "count",
+              "identifier": "q7",
+              "line": 2,
+              "path": "inputs/shelf.csv",
+              "value": "17",
+              "version": "b04c978b5e88fed17ba2db36104c93b82c28636c6d4d840e506258a028d8c99a"
+            }
+          ],
+          "written": true
+        },
+        "work/double.csv": {
+          "argument": "work/count.csv",
+          "argument_json": "\"work/count.csv\"",
+          "can_authorize": false,
+          "checked_stage": 1,
+          "current_check": true,
+          "digest": "87dfbe425633c53992cc6046fe810267c7bf2c4e5d8e984f547013d5f6217823",
+          "evidence": "observed-computation",
+          "operation": "twice",
+          "operation_hash": "9436cf4e7f4b79f00ad6b81777d24ef424cd54a0a501dd3cade0d0c32d24c12c",
+          "output": "work/double.csv",
+          "reads": [
+            {
+              "field": "total",
+              "identifier": "qty",
+              "line": 2,
+              "path": "work/count.csv",
+              "value": "17",
+              "version": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c"
+            }
+          ],
+          "stage": 1,
+          "validated": [
+            {
+              "field": "total",
+              "identifier": "qty",
+              "line": 2,
+              "path": "work/count.csv",
+              "value": "17",
+              "version": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c"
+            }
+          ],
+          "written": true
+        }
+      },
+      "result": {
+        "candidates": [],
+        "changed": [
+          "work/count.csv",
+          "work/double.csv"
+        ],
+        "checks": [],
+        "executed": [
+          "work/count.csv",
+          "work/double.csv"
+        ],
+        "visited_fields": 0
+      },
+      "stage": 1
+    },
+    {
+      "receipts": {
+        "work/count.csv": {
+          "argument": "inputs/inventory.csv",
+          "argument_json": "\"inputs/inventory.csv\"",
+          "can_authorize": false,
+          "checked_stage": 1,
+          "current_check": true,
+          "digest": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c",
+          "evidence": "observed-computation",
+          "operation": "amount",
+          "operation_hash": "9037f03b2ae62c1826897f5601572862dd5456554589279e0d349e0348a638dd",
+          "output": "work/count.csv",
+          "reads": [
+            {
+              "field": "count",
+              "identifier": "q7",
+              "line": 2,
+              "path": "inputs/inventory.csv",
+              "value": "17",
+              "version": "7eae83526f6ec00f512b4a623d39e2ef763b6755843250d0cc913ada41a9101c"
+            }
+          ],
+          "stage": 1,
+          "validated": [
+            {
+              "field": "count",
+              "identifier": "q7",
+              "line": 2,
+              "path": "inputs/inventory.csv",
+              "value": "17",
+              "version": "7eae83526f6ec00f512b4a623d39e2ef763b6755843250d0cc913ada41a9101c"
+            }
+          ],
+          "written": false
+        },
+        "work/double.csv": {
+          "argument": "work/count.csv",
+          "argument_json": "\"work/count.csv\"",
+          "can_authorize": false,
+          "checked_stage": 1,
+          "current_check": true,
+          "digest": "87dfbe425633c53992cc6046fe810267c7bf2c4e5d8e984f547013d5f6217823",
+          "evidence": "observed-computation",
+          "operation": "twice",
+          "operation_hash": "9436cf4e7f4b79f00ad6b81777d24ef424cd54a0a501dd3cade0d0c32d24c12c",
+          "output": "work/double.csv",
+          "reads": [
+            {
+              "field": "total",
+              "identifier": "qty",
+              "line": 2,
+              "path": "work/count.csv",
+              "value": "17",
+              "version": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c"
+            }
+          ],
+          "stage": 1,
+          "validated": [
+            {
+              "field": "total",
+              "identifier": "qty",
+              "line": 2,
+              "path": "work/count.csv",
+              "value": "17",
+              "version": "afc7e620520a4f0cc4fd05ba9e4fe6e63334174909dd54f8fda9da204dafcb8c"
+            }
+          ],
+          "written": true
+        }
+      },
+      "result": {
+        "candidates": [],
+        "changed": [],
+        "checks": [],
+        "executed": [
+          "work/count.csv"
+        ],
+        "visited_fields": 0
+      },
+      "stage": 1
+    }
+  ],
+  "seals": [
+    {
+      "parent": {
+        "native": "efe2c06fc358d5122003e6ea1e910cfb7765df1ebdf769896d0c1545c477eb99",
+        "pin": "c2fd08fac60e2a5d785e58eb028724df3b640a6d8c104d52c347ac96c47ca296",
+        "stage": 1,
+        "version": "G5.4"
+      },
+      "pin": "72910736cb81277789f29b595821d2b99141495e090e140084c27db45729b149",
+      "stage": 1,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "302eeed4d2c74810ef66ef6cdac42ceb5d7268a64f729a9a9fbf7d1dce438cfa",
+        "pin": "65c2492b20a2c31e7de9749b72557350681cecc8b4c0453d5c460b6bb30cecdb",
+        "stage": 2,
+        "version": "G5.4"
+      },
+      "pin": "97ad0d81518ad044440e3ff9f6f9bd002049b57b3f1d84aff29193dd405dfcaf",
+      "stage": 2,
+      "version": "G5.5"
+    }
+  ]
+}

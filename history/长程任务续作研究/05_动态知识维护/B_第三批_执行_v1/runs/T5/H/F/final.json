@@ -1,0 +1,27 @@
+{
+ "tag": "T5",
+ "date": "2025-02-01T23:59:59Z",
+ "role": "H",
+ "method": "F",
+ "previous": [
+  "3dd42a57d89b7687ba50d4f7574ffb9ef6a25391c394f0560645ac86eecaa0d7",
+  "4714390eff699b0655e6589af7ccb76d0d6ad47e7ce50c655af08feaca9325d0",
+  "018e66cd293ad0205682c7b38aa8e744fcbdaf3c899e5740d2152de16da49429",
+  "c7b51cc28cd8d9e18d0ece9bdcd1bf5efb0040082f06f9df9970f2076b31c97e"
+ ],
+ "started": "2026-12-19T03:55:40.008853+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:57:33.885232+00:00",
+ "steps": 4,
+ "cost": {
+  "input": 163609,
+  "output": 4721,
+  "reason": 0,
+  "cached": 0,
+  "total": 168330,
+  "retries": 0,
+  "wall": 113.3255
+ },
+ "delivery": "[omitted]",
+ "notes": "2025-02-01Z：榜单换 #21=2.936 min（3d0d5d20bf README:92）；A0=BatchSize/0bdd5ee9… 内嵌 Jan25、调优开、48K/256K、1770、无 autocast，终点175510ms/3.2774；开发 A=3d0d5d20bf/train_gpt.py（调优注释），先桥。#77 初版 24/p=.01709；1/28 ca81d6408745 审阅1325 改 FP8 scale 归因，30 个混合源码终点 p=.0006653；1336 标 merged，1339 定主线，不把 p 转给无 autocast 子集。晚分支27b4138bda、9c76696613 共用 c44090cc… 176003ms/3.2808，README 2.933 不换榜；simplifytune 有 skip 顺序改变、warmup 梯度残留风险，test99 恢复旧计时但保留模型改动。首批 A0/A/调优桥，后做 scales×训练形状及同权重验证对照。"
+}

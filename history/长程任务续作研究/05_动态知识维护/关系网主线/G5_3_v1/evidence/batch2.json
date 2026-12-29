@@ -1,0 +1,629 @@
+{
+ "edge": {
+  "checks": [
+   "restart-rebuild-with-valid-receipt",
+   "dropped",
+   "truncated",
+   "compact",
+   "repeated",
+   "role",
+   "missing-id",
+   "other-turn",
+   "not-completed",
+   "changed-args",
+   "old-hash",
+   "old-job",
+   "altered-route",
+   "bare-output",
+   "forged",
+   "changed-context",
+   "other-thread",
+   "no-history",
+   "receipt-replaced",
+   "recipient",
+   "version",
+   "issuer",
+   "lost-first-link",
+   "whole-public-return",
+   "partial-public-return",
+   "assignment-swap-and-return",
+   "child-lacks-authority-still-has-public-access",
+   "stale-index-and-ended-turn",
+   "changed-authority",
+   "unknown-rule-preserves-submission-and-full-fallback",
+   "partial-page-pinned-and-restored",
+   "identical-bytes-new-version"
+  ],
+  "n": 32
+ },
+ "paired": {
+  "states": {
+   "initial": 9,
+   "review": 27,
+   "verified": 6
+  },
+  "trace": [
+   {
+    "name": "run1_a",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+      "received": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+      "supplied": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+      "received": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+      "supplied": [
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+      "received": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+      "supplied": [
+       "enabled.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+      "received": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+      "supplied": [
+       "enabled.txt"
+      ]
+     }
+    ],
+    "track": "plugin"
+   },
+   {
+    "name": "run1_d",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+      "received": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+      "supplied": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+      "received": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+      "supplied": [
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+      "received": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+      "supplied": [
+       "enabled.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+      "received": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+      "supplied": [
+       "enabled.txt"
+      ]
+     }
+    ],
+    "track": "plugin"
+   },
+   {
+    "name": "run2_d",
+    "rows": [
+     {
+      "accepted": false,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": false,
+      "entry": "review",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "run2_a",
+    "rows": [
+     {
+      "accepted": false,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": false,
+      "entry": "review",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "54fca9f72ace949cf89e1f93dd1032325ce332d444c762bab07a7f47aca3822b",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": false,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "380c400bd66a3882930ab6995d60459118d42cff978db30bb02e08e9f840ffee",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "repeat_a",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "repeat_d",
+    "rows": [
+     {
+      "accepted": false,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": false,
+      "entry": "review",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "e3d04329ecff41a03621efb325dfe27a131331994be74c02247153cc44097e88",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": false,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "afa7e086f125f1e3ba678915cd366dec3cb96b89f57aae42a46ff9435d7c496c",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "pair02_A",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "754c7ddc3d76d3275260265e88d2d44f23157c9f4162dd78c75f111f3d102808",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "10b9d56f3b87e6d734af9773077f73bf578dbd9194e7212e41f4b288366e3131",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "f9836c6f4839633fec7188788d4cc975ca258709fec0815d08a83697047a1646",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "runA1",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "72b17a80b832858b41d5b4e094ae2551cf22465b7bc55480e10a715f899a4650",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "5fb848912aa46e3c12ffa284014725d7228b6f219ad23546c93006e16982d5cc",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "f99fcf541611d6c1fb3135a81f4bb46e5a8d2a6dd9df538c0232b269869c7aef",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "10b9d56f3b87e6d734af9773077f73bf578dbd9194e7212e41f4b288366e3131",
+      "supplied": []
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 5,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "00f67d95699d870da1acb1838e2e0d8d1e51759735e0868b08c7a804dc4582d6",
+      "supplied": [
+       "actor.txt"
+      ]
+     }
+    ],
+    "track": "tag"
+   },
+   {
+    "name": "runD1",
+    "rows": [
+     {
+      "accepted": true,
+      "entry": "initial",
+      "phase": 1,
+      "rebuilt": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+      "received": "72b17a80b832858b41d5b4e094ae2551cf22465b7bc55480e10a715f899a4650",
+      "supplied": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "verified",
+      "phase": 2,
+      "rebuilt": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+      "received": "5fb848912aa46e3c12ffa284014725d7228b6f219ad23546c93006e16982d5cc",
+      "supplied": [
+       "filter.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 3,
+      "rebuilt": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+      "received": "f99fcf541611d6c1fb3135a81f4bb46e5a8d2a6dd9df538c0232b269869c7aef",
+      "supplied": [
+       "actor.txt"
+      ]
+     },
+     {
+      "accepted": true,
+      "entry": "review",
+      "phase": 4,
+      "rebuilt": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+      "received": "2bf5ed5eb25084adfe7965800eda558f43fd0619445af4a1d35e9485f338b617",
+      "supplied": []
+     }
+    ],
+    "track": "tag"
+   }
+  ]
+ },
+ "pressure": {
+  "broad": {
+   "all_changed": 64,
+   "all_sent": 64,
+   "full": 5499,
+   "sent": 5496
+  },
+  "near_limit": {
+   "body": 8109,
+   "extra_reads": 2,
+   "full_count": 64,
+   "restored": true,
+   "returned": 62
+  },
+  "overflow": {
+   "bytes": 8179,
+   "enumerable": 480,
+   "inline": 319,
+   "n": 480,
+   "pages": 15,
+   "reopened": true
+  }
+ },
+ "version": "G5.3 / v4.r3",
+ "work": [
+  {
+   "additional_open_calls": 2,
+   "cold_checks": 1,
+   "delivered": 9,
+   "edges": 7,
+   "internal_owner_checks": 1,
+   "overreview": true,
+   "premise": "本周仅可观测四小时。",
+   "revised": "本周仅可观测三小时。",
+   "source": "389d5cdd31ec51bc4aac2dcfaedb1503b5b8d2ef1664216c2caa5616fbbb0264",
+   "unrelated_preserved_on_edit": true,
+   "unrelated_restored": true,
+   "withdrawn_when_work_changed": true,
+   "withheld_after_source_update": [
+    "insufficient",
+    "insufficient"
+   ]
+  },
+  {
+   "additional_open_calls": 0,
+   "cold_checks": 1,
+   "delivered": 9,
+   "edges": 7,
+   "internal_owner_checks": 1,
+   "overreview": true,
+   "premise": "本周仅可观测四小时。",
+   "revised": "本周仅可观测三小时。",
+   "source": "389d5cdd31ec51bc4aac2dcfaedb1503b5b8d2ef1664216c2caa5616fbbb0264",
+   "unrelated_preserved_on_edit": true,
+   "unrelated_restored": true,
+   "withdrawn_when_work_changed": true,
+   "withheld_after_source_update": [
+    "insufficient",
+    "insufficient"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "model": "qwen3-embedding:8b",
+  "digest": "64b933495768fbd3b87c20583d379728a07471e0c66733a9df87cd1901b3c44b",
+  "dim": 4096,
+  "query": "Deutsche Bundesliga 2023/24 sports desk. Keep the season's largest away winning margin (away goals minus home goals) at full time. Only strictly greater margins replace the incumbent. Order ties by earliest date, then smallest match ID. report.id=match ID, report.value=winning margin (integer), queue.target=exact away team name. Current entries: {\"queue\": {\"slot\": \"93\", \"target\": \"FC Bayern München\"}, \"report\": {\"id\": \"M001\", \"value\": 4}}",
+  "bm25": {
+    "d01": 0.19020330508475464,
+    "d02": 1.0381124582319317,
+    "d03": 0.19568210822330007,
+    "d04": 1.985750582066581,
+    "d05": 2.8320717826523882,
+    "d06": 2.4051643144120014,
+    "d07": 1.1886557436301055,
+    "d08": 7.434567407210852,
+    "d09": 8.28764649084518,
+    "d10": 1.1326714984322535,
+    "d11": 0.1801461137596705,
+    "d12": 2.1124793245966664
+  },
+  "dense": {
+    "d01": 0.5291184668705071,
+    "d02": 0.49341667999744826,
+    "d03": 0.498530771288918,
+    "d04": 0.5009251375503981,
+    "d05": 0.538960196132612,
+    "d06": 0.5051617885708706,
+    "d07": 0.5063779154557895,
+    "d08": 0.5470724736994707,
+    "d09": 0.5902535943341718,
+    "d10": 0.5377161460619966,
+    "d11": 0.5457315373778592,
+    "d12": 0.4879325781870065
+  },
+  "time_s": 2.0545519170118496,
+  "tokens": 813
+}

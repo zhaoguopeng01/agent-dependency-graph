@@ -1,0 +1,72 @@
+start	decision	kind	status	prior	action	witness	note
+F22317	F22375	award	pass	-	PR #45266 当选	-	结果在后来两封投票主题回复前已公布
+F22401	F22515	change	pass	-	AIP-83 恢复逻辑日期唯一且可为空	-	引文列出两节细则的边界，生效说法与补发日期区分
+F22441	F22450	release	cancel	-	Celery 3.10.0rc1 取消	F22455	原文引用足以确认版本，下一轮另投
+F22455	F22464	release	pass	F22461	Celery 3.10.0rc2	F22465	结果只给批次和链接，不得沿用 rc1
+F22472	-	award	unresolved	-	一月月度 PR，年份存疑	-	主题为 2024，收到支持和致谢，未见明确获选
+F22528	F22596	release	pass	-	FAB 1.5.3rc1	F22598	结果重述版本
+F22531	F22615	release	pass	-	Airflow 2.10.5rc1	F22616	结果重述版本
+F22797	F22866	release	pass	F22807	2月21日批次 59 件	F22868	标题与正文日期不合且两个链接不一，须保留警告，以相符批次、票和候选原件复核
+F22828	F22894	award	pass	-	PR #46942 当选	-	结果重述
+F22954	F22972	release	partial	F22971	3月9日批次排除 Amazon 后 88 件	F22973	部分拒绝不波及余项，上一件先记排除
+F23107	F23156	award	pass	-	PR #47320 当选	-	结果重述
+F23129	F23176	release	partial	F23171	3月26日批次排除 Amazon 与 OpenLineage 后 27 件	F23177	结果将 openlineage 写成 openlinage，需候选唯一匹配，须保留拼写警告
+F23165	F23229	release	pass	F23228	Helm Chart 1.16.0rc1	F23231	主题与正文 1.0.1rc1 冲突，须保留警告
+A32983	A32989	release	replace	-	ADBC 16 RC0 拟重做	A32991	补丁后另发 RC1
+A32990	A33013	release	pass	-	Go 18.1.0 RC0	A33014	回复内先报
+A32991	A33007	release	replace	-	ADBC 16 RC1 拟重做	A33027	先保留后另约 RC2，先让 Arrow 19 进行
+A33008	A33024	release	pass	-	Arrow 19.0.0 RC0	A33051	先报后 A33025 重报
+A33022	A33037	release	pass	-	Rust 53.4.0 RC2	-	同函列可用产物
+A33027	A33031	release	replace	-	ADBC 16 RC2 拟重做	A33034	已获赞成后因变更日志另起 RC3
+A33034	A33040	release	pass	-	ADBC 16 RC3	A33041	引用组件分组
+A33058	A33079	release	pass	-	Rust 54.1.0 RC1	-	同函列可用产物
+A33101	A33116	release	pass	-	Java 18.2.0 RC5	A33147	题名含版本
+A33119	A33133	release	pass	-	Rust 54.2.0 RC1	-	同函列可用产物
+A33123	A33134	release	pass	-	Arrow 19.0.1 RC1	A33146	有报结论后到票
+A33163	A33168	release	pass	-	Rust 54.2.1 RC1	-	同函列可用产物
+A33170	A33212	release	pass	-	ADBC 17 RC0	A33214	引用组件分组
+A33182	A33218	release	pass	-	Rust 53.4.1 RC1	-	同函列可用产物
+A33187	A33195	release	replace	-	Rust Object Store 0.12.0 RC1 准备换候选	A33196	启动者另寻接手，接手人明确要换，不能预填新编号
+A33196	A33220	release	pass	-	Rust Object Store 0.12.0 RC2	-	同函列可用产物
+A33241	A33262	release	replace	-	Go 18.2.0 RC0 重做	A33267	已收多张赞成但明确要求再验
+A33267	A33291	release	pass	-	Go 18.2.0 RC1	A33292	新轮通过
+A33294	A33373	change	pass	-	拆出 C# 发布流程，库名待议	A33465	A33420 后定 arrow-dotnet，非直接沿用建议名称
+A33317	A33394	release	pass	-	Rust 54.3.0 RC1	-	同函列可用产物
+A33378	A33419	change	pass	-	11 个指定仓库开 Discussions，已有两仓除外	-	原提案全文在引述，不得只按通配符
+A33430	A33464	release	pass	-	Rust 54.3.1 RC1	-	同函列可用产物
+M143798	M143821	release	pass	-	Artifact Plugin 3.6.0	-	结果指明对象
+M143905	M143928	release	pass	-	Plugin Testing 4.0.0-beta-3	-	另有 beta-4，不能合并
+M143923	M143952	release	pass	-	Resolver Ant Tasks 1.5.2	M143953	结果指明对象
+M143954	M143992	release	pass	-	Resolver 2.0.6	M143993	结果指明对象
+M144050	M144071	release	pass	-	Clean Plugin 4.0.0-beta-2	M144073	并行版本
+M144051	M144070	release	pass	-	Clean Plugin 3.4.1	M144072	并行版本
+M144062	M144085	release	pass	-	Compiler Plugin 4.0.0-beta-2	M144087	并行版本
+M144063	M144086	release	pass	-	Compiler Plugin 3.14.0	M144088	并行版本
+M144089	M144140	change	pass	M144139	退役 PDF Plugin，先做最后一版再归档	M144215	M144172 另起投票，最后一版与退役同时成立
+M144109	M144141	release	pass	-	Project Info Reports Plugin 3.9.0	M144142	结果指明对象
+M144111	M144151	release	pass	-	Deploy Plugin 4.0.0-beta-2	M144153	并行版本
+M144112	M144143	release	pass	-	Deploy Plugin 3.1.4	M144144	并行版本
+M144116	M144152	release	pass	-	Install Plugin 4.0.0-beta-2	M144154	并行版本
+M144117	M144146	release	pass	-	Install Plugin 3.1.4	M144147	并行版本
+M144132	M144166	release	pass	-	Resolver 2.0.7	M144167	结果指明对象
+M144172	M144209	release	pass	-	PDF Plugin 1.6.2	M144215	具体版本可交接，是否最后一版是额外问题
+M144177	M144220	release	pass	-	Maven 4.0.0-rc-3	M144221	结果指明对象
+M144214	M144233	release	pass	-	Fluido Skin 2.1.0	M144234	结果指明对象
+M144222	M144237	release	pass	-	Daemon 2.0.0-rc-3	M144238	与主程序并非同一包
+M144241	M144316	release	pass	-	ASF Parent POM 34	M144317	两项父 POM 独立
+M144242	M144318	release	pass	-	Maven Project Parent POMs 44	M144319	两项父 POM 独立
+M144357	M144388	release	unclear	-	Plugin Testing 4.0.0-beta-4	-	只报收票与 6 个 +1，未说通过或发布，不按数额推定
+M144363	M144366	release	cancel	-	Surefire 3.5.3 首轮取消	M144370	回复中段明确取消
+M144370	M144390	release	pass	-	Surefire 3.5.3 第二轮	-	处理轮次明确，暂存源链接与目录序号冲突，不可据此直接选文件
+S37288	S37310	change	pass	S37309	默认纯文本，结构化框架保留并可显式开启	-	若只问默认值，结果足够
+S37469	S37532	change	pass	-	增加启用 Spark Connect 的分发包	-	是额外分发
+S37596	S37629	change	pass	-	3.5.5 弃用旧配置	S37646	S37630 重报，S37632 修正约束票数，弃用决定不变
+S37610	S37652	release	fail	-	Spark 4.0.0 RC1 未过	S37701	后有继续到件
+S37631	S37691	change	pass	S37682	通过 TIME(n) WITHOUT TIME ZONE 的 SPIP	-	若只问题名不问类型范围则足够
+S37646	S37698	release	pass	-	Spark 3.5.5 RC1	S37700	S37697 仅表示要收票
+S37701	S37736	release	fail	-	Spark 4.0.0 RC2 未过	S37958	S37716 撤回一份意见，其他反馈仍在
+S37748	S37823	change	pass	-	先宣布通过 4.0.x 保留配置迁移	S37831	当时的宣布，不保证可执行。后遇否决争议，发布负责人称等待，另投，S37954 改判理由和票数
+S37881	S37943	change	pass	S37924	4.0.x 迁移方案的否决技术理由不成立	S37954	题名省略对象范围，前四件没有完整 4.0.x 投票命题
+S37958	S38117	release	replace	-	Spark 4.0.0 RC3 计划等合入再切下一轮	S38180	未正式宣布失败
+S37963	S38081	change	pass	S38080	通过 DSv2 约束 SPIP，接入可选	-	提案人澄清，非强制全部连接器
+S38082	S38087	change	defer	-	纳秒时间戳 SPIP 暂缓	S38120	继续处理问题不等于已获批

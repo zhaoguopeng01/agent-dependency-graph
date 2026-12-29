@@ -1,0 +1,314 @@
+{
+  "n": 24,
+  "arms": {
+    "v1": {
+      "ok": 23,
+      "core": 24,
+      "latest": 24,
+      "latest_doc": 23,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 0,
+      "old_mistakes": 0,
+      "turns": 77,
+      "inp": 280948,
+      "out": 10102,
+      "median_files": 4.0,
+      "median_bytes": 600719.5,
+      "median_touched": 3.0,
+      "median_turns": 3.0,
+      "median_seconds": 20.2232
+    },
+    "v2": {
+      "ok": 23,
+      "core": 23,
+      "latest": 23,
+      "latest_doc": 24,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 1,
+      "old_mistakes": 0,
+      "turns": 104,
+      "inp": 902406,
+      "out": 19508,
+      "median_files": 10.0,
+      "median_bytes": 1305048.5,
+      "median_touched": 8.0,
+      "median_turns": 4.0,
+      "median_seconds": 33.08375
+    },
+    "short": {
+      "ok": 23,
+      "core": 23,
+      "latest": 24,
+      "latest_doc": 24,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 0,
+      "old_mistakes": 1,
+      "turns": 114,
+      "inp": 1248034,
+      "out": 23995,
+      "median_files": 33.5,
+      "median_bytes": 4200065.0,
+      "median_touched": 12.5,
+      "median_turns": 5.0,
+      "median_seconds": 38.69415
+    },
+    "full": {
+      "ok": 23,
+      "core": 23,
+      "latest": 24,
+      "latest_doc": 24,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 0,
+      "old_mistakes": 1,
+      "turns": 117,
+      "inp": 1090882,
+      "out": 23882,
+      "median_files": 186.0,
+      "median_bytes": 18110592.0,
+      "median_touched": 12.0,
+      "median_turns": 5.0,
+      "median_seconds": 38.99995
+    },
+    "repeat": {
+      "ok": 23,
+      "core": 23,
+      "latest": 24,
+      "latest_doc": 24,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 0,
+      "old_mistakes": 1,
+      "turns": 112,
+      "inp": 1016056,
+      "out": 23536,
+      "median_files": 186.0,
+      "median_bytes": 18110592.0,
+      "median_touched": 11.0,
+      "median_turns": 5.0,
+      "median_seconds": 38.4891
+    },
+    "evidence": {
+      "ok": 23,
+      "core": 23,
+      "latest": 24,
+      "latest_doc": 24,
+      "miss": 0,
+      "no_anchor": 0,
+      "no_section": 0,
+      "seen_wrong": 0,
+      "old_mistakes": 1,
+      "turns": 105,
+      "inp": 1071994,
+      "out": 24989,
+      "median_files": 186.0,
+      "median_bytes": 18110592.0,
+      "median_touched": 11.5,
+      "median_turns": 4.0,
+      "median_seconds": 39.53015
+    }
+  },
+  "evidence_vs_full": {
+    "ok": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "core": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "latest": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "miss": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "no_anchor": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    }
+  },
+  "repeat_vs_full": {
+    "ok": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "core": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "latest": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "miss": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "no_anchor": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    }
+  },
+  "full_vs_short": {
+    "ok": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "core": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "latest": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "miss": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "no_anchor": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    }
+  },
+  "evidence_vs_repeat": {
+    "ok": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "core": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "latest": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "miss": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    },
+    "no_anchor": {
+      "n": 24,
+      "wins": 0,
+      "losses": 0,
+      "ties": 24,
+      "delta": 0.0,
+      "p": 1.0
+    }
+  },
+  "final_meeting": {
+    "groups": 16,
+    "net": {
+      "2024-07": 0,
+      "2021-10": 0,
+      "2025-07": 0,
+      "2021-04": 0,
+      "2024-10": 0,
+      "2021-01": 0,
+      "2024-04": 0,
+      "2025-05": 0,
+      "2022-07": 0,
+      "2024-06": 0,
+      "2025-09": 0,
+      "2024-12": 0,
+      "2023-11": 0,
+      "2022-11": 0,
+      "2021-03": 0,
+      "2025-02": 0
+    },
+    "p": 1.0
+  },
+  "stable_ids": [],
+  "stable": false,
+  "stable_recovered": [],
+  "stable_mistake": [],
+  "significant": false
+}

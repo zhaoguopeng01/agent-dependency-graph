@@ -1,0 +1,44 @@
+{
+  "日期": "2026-12-20",
+  "上一登记": "登记快照_v2.json",
+  "开发候选": "G4-rc2",
+  "方法父本": "G4-rc1.r1",
+  "兼容父本": "G3.3-U",
+  "本次范围": "第 3 步，仅 T01 首次交接，第 1–8 版",
+  "起点": "04_第三阶段/开发实验_v3/runs/G/T01/I0/final.json",
+  "起点sha256": "0896cadfd69b1c767b96adfd8a031f1ed6ab4d18cc0e2c1ec1cd4e0214c397c2",
+  "组别": [
+    "G3.3-U",
+    "I+",
+    "K",
+    "G4-A+B",
+    "G4-A+B+C"
+  ],
+  "默认版本变更": false,
+  "模型": "gpt-6.2-sol medium",
+  "试验内独立会话": 14,
+  "试验内词元": 118771,
+  "判定": "同一交接点五组均通过，C 识别 1 处失效旧句，交付净救回 0，保留开关",
+  "待审": "是否精简交接并清查其他既有会务档案的自然依赖分布",
+  "未启动": [
+    "后续时点",
+    "扩样",
+    "Qwen"
+  ],
+  "核对": {
+    "登记快照_v2.json": "215ede67b59d324d937d4f9cd5d95d2a082497dcf247ff96916bb0a6c26fb26b",
+    "G4_集成_v1/core.py": "e485e67d201c72b1cef87da4e72f2f37820250ef88d51ba3c67c0a195b3c4ec6",
+    "G4_集成_v1/SHA256SUMS": "e51db6f2ca317c0dfc81d643a2e7549f426940039cb69e448e515bbfcf266453",
+    "G4_T01_v1/protocol.lock.json": "6a247dd2ff6899ac90060338692ff3be9bf6ec1ba799c8518d421bb03edddddc",
+    "G4_T01_v1/gate.json": "0e744fc596c17226771a40ecf173bd1c5094366f5f16ef97037b2ef31954b8cc",
+    "G4_T01_v1/visible.json": "514bccda4e521fd15b554e43a1b2da320d8901e7c463c079e23bb2dc68ba85b8",
+    "G4_T01_v1/relations.py": "b428e0e281fe9f8191d1638e9b8f9a479254c51d477d67039750af132a3a07aa",
+    "G4_T01_v1/domain.py": "c3337a9b6e1b91f3227a23c6acb58d0bbd15216d7fa70aecdf4e51578b8b00ec",
+    "G4_T01_v1/study.py": "9a2e549c6eb09afb769168b13ff7551f97e6248be338e834fac86c27fa32b6b5",
+    "G4_T01_v1/verify.py": "546d61b2f000dbc6eb76136c08402435f300d13eac75a08948baa4d8ed5c234e",
+    "G4_T01_v1/audit/verdict.json": "0b25bf84ff82031e8bbe827951957590933fdb1a5565e67deb74fcd728abaec1",
+    "G4_T01_v1/audit/cost.json": "7160216841b56af26c3fbcfb27156eaff7fbf2dcb0e215cf7195b6258faee740",
+    "G4_T01_v1/audit/postcheck.json": "49ee1226e920394ec0709262f53a5ed80a0bb7d9b91618c42c4dcf478dede888",
+    "G4_T01_v1/SHA256SUMS": "aabd033e518304ff6f0a3257cb533bc482dc087beb8ae3264385a09be246f375"
+  }
+}

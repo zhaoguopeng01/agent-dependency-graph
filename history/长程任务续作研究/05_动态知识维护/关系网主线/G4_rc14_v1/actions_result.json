@@ -1,0 +1,1939 @@
+{
+  "operational": {
+    "selected": 30,
+    "rc5": {
+      "must": 17,
+      "hit": 17,
+      "miss": 0,
+      "caution": 1,
+      "missing_unknown": 0,
+      "extra": 12
+    },
+    "rc7": {
+      "must": 20,
+      "hit": 20,
+      "miss": 0,
+      "caution": 0,
+      "missing_unknown": 0,
+      "extra": 10
+    },
+    "legacy_dst_hit": 1,
+    "impact_dst_hit": 21,
+    "impact_event_hit": 40,
+    "by_event": {
+      "9": {
+        "selected": 4,
+        "rc5": {
+          "must": 4,
+          "hit": 4,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 0
+        },
+        "rc7": {
+          "must": 3,
+          "hit": 3,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 2,
+        "impact_event_hit": 2
+      },
+      "13": {
+        "selected": 12,
+        "rc5": {
+          "must": 4,
+          "hit": 4,
+          "miss": 0,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "rc7": {
+          "must": 5,
+          "hit": 5,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "legacy_dst_hit": 1,
+        "impact_dst_hit": 5,
+        "impact_event_hit": 8
+      },
+      "wrong2": {
+        "selected": 7,
+        "rc5": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "rc7": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 7,
+        "impact_event_hit": 16
+      },
+      "wrong3": {
+        "selected": 7,
+        "rc5": {
+          "must": 3,
+          "hit": 3,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 4
+        },
+        "rc7": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 7,
+        "impact_event_hit": 14
+      }
+    },
+    "positions": {
+      "9": [
+        1,
+        6,
+        3,
+        4
+      ],
+      "wrong2": [
+        2,
+        4,
+        5,
+        3,
+        8,
+        9,
+        7
+      ],
+      "wrong3": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        3,
+        9
+      ],
+      "13": [
+        2,
+        13,
+        17,
+        18,
+        1,
+        10,
+        19,
+        22,
+        27,
+        23,
+        14,
+        26
+      ]
+    }
+  },
+  "calls": 14,
+  "charges": {
+    "targets/direct": {
+      "input": 17355,
+      "output": 4549,
+      "reason": 2108,
+      "cached": 0,
+      "total": 21904
+    },
+    "targets/action": {
+      "input": 17583,
+      "output": 4271,
+      "reason": 1809,
+      "cached": 0,
+      "total": 21854
+    },
+    "static/direct": {
+      "input": 4697,
+      "output": 2427,
+      "reason": 1117,
+      "cached": 0,
+      "total": 7124
+    },
+    "static/action": {
+      "input": 4862,
+      "output": 2585,
+      "reason": 1233,
+      "cached": 0,
+      "total": 7447
+    }
+  },
+  "total": 58329,
+  "details": {
+    "targets/9/direct": {
+      "picked": [
+        1,
+        6,
+        3,
+        4
+      ],
+      "hints": 3
+    },
+    "targets/9/action": {
+      "picked": [
+        1,
+        6,
+        3,
+        4
+      ],
+      "hints": 5
+    },
+    "targets/wrong2/direct": {
+      "picked": [
+        4,
+        5,
+        7
+      ],
+      "hints": 6
+    },
+    "targets/wrong2/action": {
+      "picked": [
+        2,
+        4,
+        5,
+        3,
+        8,
+        9
+      ],
+      "hints": 9
+    },
+    "targets/wrong3/direct": {
+      "picked": [
+        2,
+        4,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "hints": 11
+    },
+    "targets/wrong3/action": {
+      "picked": [
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "hints": 8
+    },
+    "targets/13/direct": {
+      "picked": [
+        1,
+        2,
+        13,
+        17,
+        18,
+        19,
+        22
+      ],
+      "hints": 13
+    },
+    "targets/13/action": {
+      "picked": [
+        2,
+        13,
+        17,
+        18,
+        1,
+        10,
+        19,
+        22,
+        27,
+        23
+      ],
+      "hints": 20
+    }
+  },
+  "preregistered": {
+    "budgets": {
+      "9": 2,
+      "13": 9,
+      "wrong2": 7,
+      "wrong3": 7
+    },
+    "old": {
+      "round": 1,
+      "reused_tokens": 7445,
+      "original_alerts": 53,
+      "masked_alerts": 53,
+      "original_positions": {
+        "9": [
+          4,
+          6
+        ],
+        "13": [
+          1,
+          2,
+          10,
+          13,
+          14,
+          17,
+          18,
+          26,
+          27
+        ],
+        "wrong2": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "wrong3": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ]
+      },
+      "added": 0,
+      "removed": 0
+    },
+    "reference": {
+      "capacity": {
+        "rc5": {
+          "by_event": {
+            "9": {
+              "must": 4,
+              "max_hit": 2,
+              "min_miss": 2,
+              "min_miss_including_unknown": 2
+            },
+            "13": {
+              "must": 4,
+              "max_hit": 4,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            },
+            "wrong2": {
+              "must": 6,
+              "max_hit": 6,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            },
+            "wrong3": {
+              "must": 3,
+              "max_hit": 3,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            }
+          },
+          "must": 17,
+          "max_hit": 15,
+          "min_miss": 2,
+          "min_miss_including_unknown": 2
+        },
+        "rc7": {
+          "by_event": {
+            "9": {
+              "must": 3,
+              "max_hit": 2,
+              "min_miss": 1,
+              "min_miss_including_unknown": 1
+            },
+            "13": {
+              "must": 5,
+              "max_hit": 5,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            },
+            "wrong2": {
+              "must": 6,
+              "max_hit": 6,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            },
+            "wrong3": {
+              "must": 6,
+              "max_hit": 6,
+              "min_miss": 0,
+              "min_miss_including_unknown": 0
+            }
+          },
+          "must": 20,
+          "max_hit": 19,
+          "min_miss": 1,
+          "min_miss_including_unknown": 1
+        }
+      },
+      "positions": [
+        {
+          "event": "9",
+          "number": 1,
+          "key": "2@0",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "9",
+          "number": 2,
+          "key": "2@57",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "9",
+          "number": 3,
+          "key": "2@115",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "9",
+          "number": 4,
+          "key": "2@216",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "9",
+          "number": 5,
+          "key": "2@249",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": true,
+          "impact_events": 0
+        },
+        {
+          "event": "9",
+          "number": 6,
+          "key": "2@263",
+          "rc5": "应复查",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "13",
+          "number": 1,
+          "key": "3@0",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "13",
+          "number": 2,
+          "key": "3@20",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 3,
+          "key": "3@60",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": true,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 4,
+          "key": "3@108",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 5,
+          "key": "3@221",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 6,
+          "key": "3@235",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 7,
+          "key": "3@254",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 8,
+          "key": "3@283",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 9,
+          "key": "3@335",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 10,
+          "key": "3@399",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 11,
+          "key": "3@424",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 12,
+          "key": "3@452",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 13,
+          "key": "3@489",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "13",
+          "number": 14,
+          "key": "3@512",
+          "rc5": "稳定可沿用",
+          "rc7": "应复查",
+          "legacy_dst": true,
+          "impact_events": 1
+        },
+        {
+          "event": "13",
+          "number": 15,
+          "key": "3@569",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 16,
+          "key": "3@577",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 17,
+          "key": "3@606",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "13",
+          "number": 18,
+          "key": "3@669",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "13",
+          "number": 19,
+          "key": "3@718",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 20,
+          "key": "3@748",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 21,
+          "key": "3@777",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 22,
+          "key": "3@825",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 23,
+          "key": "3@869",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 24,
+          "key": "3@886",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 25,
+          "key": "3@926",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 26,
+          "key": "3@989",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 27,
+          "key": "3@1015",
+          "rc5": "不确定",
+          "rc7": "脱离本期",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "13",
+          "number": 28,
+          "key": "3@1053",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong2",
+          "number": 1,
+          "key": "1@0",
+          "rc5": "脱离本期",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong2",
+          "number": 2,
+          "key": "1@28",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "wrong2",
+          "number": 3,
+          "key": "1@123",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "wrong2",
+          "number": 4,
+          "key": "1@145",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 4
+        },
+        {
+          "event": "wrong2",
+          "number": 5,
+          "key": "1@182",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "wrong2",
+          "number": 6,
+          "key": "1@242",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong2",
+          "number": 7,
+          "key": "1@340",
+          "rc5": "脱离本期",
+          "rc7": "脱离本期",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "wrong2",
+          "number": 8,
+          "key": "1@368",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 3
+        },
+        {
+          "event": "wrong2",
+          "number": 9,
+          "key": "1@438",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 3
+        },
+        {
+          "event": "wrong2",
+          "number": 10,
+          "key": "1@474",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong3",
+          "number": 1,
+          "key": "1@0",
+          "rc5": "脱离本期",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong3",
+          "number": 2,
+          "key": "1@28",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "wrong3",
+          "number": 3,
+          "key": "1@123",
+          "rc5": "稳定可沿用",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "wrong3",
+          "number": 4,
+          "key": "1@145",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 3
+        },
+        {
+          "event": "wrong3",
+          "number": 5,
+          "key": "1@182",
+          "rc5": "应复查",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "wrong3",
+          "number": 6,
+          "key": "1@242",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        },
+        {
+          "event": "wrong3",
+          "number": 7,
+          "key": "1@340",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 1
+        },
+        {
+          "event": "wrong3",
+          "number": 8,
+          "key": "1@368",
+          "rc5": "稳定可沿用",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 2
+        },
+        {
+          "event": "wrong3",
+          "number": 9,
+          "key": "1@438",
+          "rc5": "稳定可沿用",
+          "rc7": "应复查",
+          "legacy_dst": false,
+          "impact_events": 3
+        },
+        {
+          "event": "wrong3",
+          "number": 10,
+          "key": "1@474",
+          "rc5": "稳定可沿用",
+          "rc7": "稳定可沿用",
+          "legacy_dst": false,
+          "impact_events": 0
+        }
+      ],
+      "legacy_destinations": 3,
+      "impact_destinations": 21,
+      "impact_events": 40
+    },
+    "budgeted": {
+      "old": {
+        "selected": 25,
+        "rc5": {
+          "must": 17,
+          "hit": 15,
+          "miss": 2,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 9,
+          "avoidable_miss": 0
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 18,
+          "miss": 2,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 7,
+          "avoidable_miss": 1
+        },
+        "legacy_dst_hit": 1,
+        "impact_dst_hit": 21,
+        "impact_event_hit": 40,
+        "by_event": {
+          "9": {
+            "selected": 2,
+            "rc5": {
+              "must": 4,
+              "hit": 2,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 1,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 2,
+            "impact_event_hit": 2
+          },
+          "13": {
+            "selected": 9,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 0,
+              "extra": 4,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 5,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4,
+              "avoidable_miss": 0
+            },
+            "legacy_dst_hit": 1,
+            "impact_dst_hit": 5,
+            "impact_event_hit": 8
+          },
+          "wrong2": {
+            "selected": 7,
+            "rc5": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 0
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 16
+          },
+          "wrong3": {
+            "selected": 7,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 0
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 14
+          }
+        },
+        "positions": {
+          "9": [
+            4,
+            6
+          ],
+          "13": [
+            1,
+            2,
+            10,
+            13,
+            14,
+            17,
+            18,
+            26,
+            27
+          ],
+          "wrong2": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "wrong3": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "direct": {
+        "selected": 19,
+        "rc5": {
+          "must": 17,
+          "hit": 11,
+          "miss": 6,
+          "caution": 1,
+          "missing_unknown": 1,
+          "extra": 8,
+          "avoidable_miss": 4
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 13,
+          "miss": 7,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 6,
+          "avoidable_miss": 6
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 15,
+        "impact_event_hit": 29,
+        "by_event": {
+          "9": {
+            "selected": 2,
+            "rc5": {
+              "must": 4,
+              "hit": 2,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 1,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 1,
+            "impact_event_hit": 1
+          },
+          "13": {
+            "selected": 7,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 1,
+              "extra": 3,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 4,
+              "miss": 1,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 3,
+              "avoidable_miss": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 4,
+            "impact_event_hit": 7
+          },
+          "wrong2": {
+            "selected": 3,
+            "rc5": {
+              "must": 6,
+              "hit": 2,
+              "miss": 4,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 4
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 2,
+              "miss": 4,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 4
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 3,
+            "impact_event_hit": 7
+          },
+          "wrong3": {
+            "selected": 7,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 0
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 14
+          }
+        },
+        "positions": {
+          "9": [
+            1,
+            6
+          ],
+          "wrong2": [
+            4,
+            5,
+            7
+          ],
+          "wrong3": [
+            2,
+            4,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "13": [
+            1,
+            2,
+            13,
+            17,
+            18,
+            19,
+            22
+          ]
+        }
+      },
+      "action": {
+        "selected": 22,
+        "rc5": {
+          "must": 17,
+          "hit": 15,
+          "miss": 2,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 6,
+          "avoidable_miss": 0
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 15,
+          "miss": 5,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 7,
+          "avoidable_miss": 4
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 16,
+        "impact_event_hit": 33,
+        "by_event": {
+          "9": {
+            "selected": 2,
+            "rc5": {
+              "must": 4,
+              "hit": 2,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 1,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 1,
+            "impact_event_hit": 1
+          },
+          "13": {
+            "selected": 9,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 0,
+              "extra": 4,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 4,
+              "miss": 1,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 5,
+              "avoidable_miss": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 4,
+            "impact_event_hit": 7
+          },
+          "wrong2": {
+            "selected": 6,
+            "rc5": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0,
+              "avoidable_miss": 0
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 6,
+            "impact_event_hit": 15
+          },
+          "wrong3": {
+            "selected": 5,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 2,
+              "avoidable_miss": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 4,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1,
+              "avoidable_miss": 2
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 5,
+            "impact_event_hit": 10
+          }
+        },
+        "positions": {
+          "9": [
+            1,
+            6
+          ],
+          "wrong2": [
+            2,
+            4,
+            5,
+            3,
+            8,
+            9
+          ],
+          "wrong3": [
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          "13": [
+            2,
+            13,
+            17,
+            18,
+            1,
+            10,
+            19,
+            22,
+            27
+          ]
+        }
+      }
+    },
+    "full": {
+      "old": {
+        "selected": 25,
+        "rc5": {
+          "must": 17,
+          "hit": 15,
+          "miss": 2,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 9
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 18,
+          "miss": 2,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "legacy_dst_hit": 1,
+        "impact_dst_hit": 21,
+        "impact_event_hit": 40,
+        "by_event": {
+          "9": {
+            "selected": 2,
+            "rc5": {
+              "must": 4,
+              "hit": 2,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 1,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 2,
+            "impact_event_hit": 2
+          },
+          "13": {
+            "selected": 9,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 0,
+              "extra": 4
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 5,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4
+            },
+            "legacy_dst_hit": 1,
+            "impact_dst_hit": 5,
+            "impact_event_hit": 8
+          },
+          "wrong2": {
+            "selected": 7,
+            "rc5": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 16
+          },
+          "wrong3": {
+            "selected": 7,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 14
+          }
+        },
+        "positions": {
+          "9": [
+            4,
+            6
+          ],
+          "13": [
+            1,
+            2,
+            10,
+            13,
+            14,
+            17,
+            18,
+            26,
+            27
+          ],
+          "wrong2": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "wrong3": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "direct": {
+        "selected": 21,
+        "rc5": {
+          "must": 17,
+          "hit": 13,
+          "miss": 4,
+          "caution": 1,
+          "missing_unknown": 1,
+          "extra": 8
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 15,
+          "miss": 5,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 6
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 16,
+        "impact_event_hit": 30,
+        "by_event": {
+          "9": {
+            "selected": 4,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 2,
+            "impact_event_hit": 2
+          },
+          "13": {
+            "selected": 7,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 1,
+              "extra": 3
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 4,
+              "miss": 1,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 3
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 4,
+            "impact_event_hit": 7
+          },
+          "wrong2": {
+            "selected": 3,
+            "rc5": {
+              "must": 6,
+              "hit": 2,
+              "miss": 4,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 2,
+              "miss": 4,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 3,
+            "impact_event_hit": 7
+          },
+          "wrong3": {
+            "selected": 7,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 4
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 7,
+            "impact_event_hit": 14
+          }
+        },
+        "positions": {
+          "9": [
+            1,
+            6,
+            3,
+            4
+          ],
+          "wrong2": [
+            4,
+            5,
+            7
+          ],
+          "wrong3": [
+            2,
+            4,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "13": [
+            1,
+            2,
+            13,
+            17,
+            18,
+            19,
+            22
+          ]
+        }
+      },
+      "action": {
+        "selected": 25,
+        "rc5": {
+          "must": 17,
+          "hit": 17,
+          "miss": 0,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "rc7": {
+          "must": 20,
+          "hit": 17,
+          "miss": 3,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 8
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 17,
+        "impact_event_hit": 34,
+        "by_event": {
+          "9": {
+            "selected": 4,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0
+            },
+            "rc7": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 2,
+            "impact_event_hit": 2
+          },
+          "13": {
+            "selected": 10,
+            "rc5": {
+              "must": 4,
+              "hit": 4,
+              "miss": 0,
+              "caution": 1,
+              "missing_unknown": 0,
+              "extra": 5
+            },
+            "rc7": {
+              "must": 5,
+              "hit": 4,
+              "miss": 1,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 6
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 4,
+            "impact_event_hit": 7
+          },
+          "wrong2": {
+            "selected": 6,
+            "rc5": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 6,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 0
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 6,
+            "impact_event_hit": 15
+          },
+          "wrong3": {
+            "selected": 5,
+            "rc5": {
+              "must": 3,
+              "hit": 3,
+              "miss": 0,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 2
+            },
+            "rc7": {
+              "must": 6,
+              "hit": 4,
+              "miss": 2,
+              "caution": 0,
+              "missing_unknown": 0,
+              "extra": 1
+            },
+            "legacy_dst_hit": 0,
+            "impact_dst_hit": 5,
+            "impact_event_hit": 10
+          }
+        },
+        "positions": {
+          "9": [
+            1,
+            6,
+            3,
+            4
+          ],
+          "wrong2": [
+            2,
+            4,
+            5,
+            3,
+            8,
+            9
+          ],
+          "wrong3": [
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          "13": [
+            2,
+            13,
+            17,
+            18,
+            1,
+            10,
+            19,
+            22,
+            27,
+            23
+          ]
+        }
+      }
+    }
+  },
+  "posthoc_union": {
+    "selected": 30,
+    "rc5": {
+      "must": 17,
+      "hit": 17,
+      "miss": 0,
+      "caution": 1,
+      "missing_unknown": 0,
+      "extra": 12
+    },
+    "rc7": {
+      "must": 20,
+      "hit": 20,
+      "miss": 0,
+      "caution": 0,
+      "missing_unknown": 0,
+      "extra": 10
+    },
+    "legacy_dst_hit": 1,
+    "impact_dst_hit": 21,
+    "impact_event_hit": 40,
+    "by_event": {
+      "9": {
+        "selected": 4,
+        "rc5": {
+          "must": 4,
+          "hit": 4,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 0
+        },
+        "rc7": {
+          "must": 3,
+          "hit": 3,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 2,
+        "impact_event_hit": 2
+      },
+      "13": {
+        "selected": 12,
+        "rc5": {
+          "must": 4,
+          "hit": 4,
+          "miss": 0,
+          "caution": 1,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "rc7": {
+          "must": 5,
+          "hit": 5,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 7
+        },
+        "legacy_dst_hit": 1,
+        "impact_dst_hit": 5,
+        "impact_event_hit": 8
+      },
+      "wrong2": {
+        "selected": 7,
+        "rc5": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "rc7": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 7,
+        "impact_event_hit": 16
+      },
+      "wrong3": {
+        "selected": 7,
+        "rc5": {
+          "must": 3,
+          "hit": 3,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 4
+        },
+        "rc7": {
+          "must": 6,
+          "hit": 6,
+          "miss": 0,
+          "caution": 0,
+          "missing_unknown": 0,
+          "extra": 1
+        },
+        "legacy_dst_hit": 0,
+        "impact_dst_hit": 7,
+        "impact_event_hit": 14
+      }
+    },
+    "positions": {
+      "9": [
+        4,
+        6,
+        1,
+        3
+      ],
+      "13": [
+        1,
+        2,
+        10,
+        13,
+        14,
+        17,
+        18,
+        26,
+        27,
+        19,
+        22,
+        23
+      ],
+      "wrong2": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "wrong3": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

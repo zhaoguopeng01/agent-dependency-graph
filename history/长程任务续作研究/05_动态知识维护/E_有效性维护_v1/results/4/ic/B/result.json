@@ -1,0 +1,93 @@
+{
+ "answer": {
+  "handoff": "截至本班截止，目录内未见针对 240626A 的外部团队观测报告。IceCube 内部检验（36780）在以警报为中心的 1000 秒内，于 90% 空间包容区内未发现触发事件之外的轨迹型中微子；以警报为中心的两日检验 p=0.21，无显著超额。CASCADE 只表示合作组认定其为级联警报对象，不确认天体源。EP240626a 是独立的 X 射线瞬变，其光学上限只约束各自报告的 EP 观测范围；如拟关联，须先核实时间和定位是否相容，不能凭同日编号挂接。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "B",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 11105,
+   "events": 1,
+   "input": 4087,
+   "output": 436,
+   "part": "a909e27d0487633bfa6a997b375c10e071da70d8ef1755280016d6fe960a87cb",
+   "reason": 162,
+   "request_sha256": "a909e27d0487633bfa6a997b375c10e071da70d8ef1755280016d6fe960a87cb",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "ee9d2b64f3b26dcfbe2515dccbfd143c9961ed90b9281f19bf891b1524e95a9b",
+   "wall": 12.1971,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 3046,
+ "period": 4,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  },
+  "240626A": {
+   "period": 4,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 4523,
+ "trace": [
+  "a909e27d0487633bfa6a997b375c10e071da70d8ef1755280016d6fe960a87cb"
+ ]
+}

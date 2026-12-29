@@ -1,0 +1,825 @@
+{
+ "suite": "I5",
+ "version": "G5.3 / v4.r3",
+ "lock": "aeb1c9a91435b8eccdfb1189581448dfef305330280d52ec914817e87fb5531e",
+ "python": "3.12.2",
+ "stage": "offline-local-fixed",
+ "changes": {
+  "append": {
+   "source_version_changed": false,
+   "rows": {
+    "a": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 1,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "potential-conflict"
+     ]
+    },
+    "b": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding",
+      "potential-conflict"
+     ]
+    },
+    "c": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "potential-conflict"
+     ]
+    },
+    "d": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "potential-conflict"
+     ]
+    },
+    "e": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding",
+      "potential-conflict"
+     ]
+    },
+    "f": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "potential-conflict"
+     ]
+    },
+    "g": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding",
+      "potential-conflict"
+     ]
+    }
+   },
+   "previous_versions": 0,
+   "automatic_rechecks": 7,
+   "changed": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ]
+  },
+  "replace": {
+   "source_version_changed": true,
+   "rows": {
+    "a": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 1,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "superseded-draft"
+     ]
+    },
+    "b": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "c": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "d": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "e": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "f": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "g": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/lantern.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    }
+   },
+   "previous_versions": 2,
+   "automatic_rechecks": 7,
+   "changed": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ]
+  },
+  "irrelevant": {
+   "source_version_changed": false,
+   "rows": {
+    "a": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 1,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "b": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "c": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "d": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "e": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "f": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap"
+     ]
+    },
+    "g": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "lexical-gap",
+      "no-grounding"
+     ]
+    }
+   },
+   "previous_versions": 0,
+   "automatic_rechecks": 0,
+   "changed": []
+  },
+  "unnamed": {
+   "source_version_changed": false,
+   "rows": {
+    "a": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 1,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "b": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "c": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "d": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "e": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "changed",
+     "dirty": [
+      "notes/notice.md"
+     ],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "f": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "g": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding"
+     ]
+    }
+   },
+   "previous_versions": 0,
+   "automatic_rechecks": 1,
+   "changed": [
+    "e"
+   ]
+  },
+  "unnamed_digits": {
+   "source_version_changed": false,
+   "rows": {
+    "a": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 1,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "b": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "c": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "d": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "e": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding"
+     ]
+    },
+    "f": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap"
+     ]
+    },
+    "g": {
+     "initial_state": "review",
+     "links": [
+      "notes/lantern.md",
+      "notes/music.md",
+      "notes/seat.md"
+     ],
+     "explicit_anchors": 0,
+     "listing": "review",
+     "dirty": [],
+     "check": "insufficient",
+     "issues": [
+      "change",
+      "lexical-gap",
+      "no-grounding"
+     ]
+    }
+   },
+   "previous_versions": 0,
+   "automatic_rechecks": 0,
+   "changed": []
+  }
+ },
+ "lineage": {
+  "before_followup": 0,
+  "received": 2,
+  "changed": [
+   "work/t.md"
+  ],
+  "observations": {
+   "work/k.md": [],
+   "work/r.md": [
+    "observed"
+   ],
+   "work/s.md": [],
+   "work/t.md": [
+    "review"
+   ],
+   "work/b.md": [
+    "observed"
+   ],
+   "work/u.md": [
+    "observed",
+    "observed"
+   ]
+  },
+  "ordinary_read_obligation": false,
+  "already_present": "observed",
+  "source_deleted": true
+ },
+ "missing": {
+  "returned": 0,
+  "missed": [
+   {
+    "reason": "end before delivery",
+    "index": 1
+   },
+   {
+    "reason": "end before delivery",
+    "index": 3
+   }
+  ],
+  "next_phase_obligation": false
+ },
+ "window": {
+  "bases": [
+   null,
+   1,
+   null,
+   1,
+   null,
+   null,
+   null,
+   null
+  ],
+  "partial_bytes": 224,
+  "partial_pending": 1,
+  "open_pages": 3,
+  "open_chars": [
+   8192,
+   8192,
+   506
+  ],
+  "open_bytes": [
+   18758,
+   18036,
+   1096
+  ],
+  "reassembled_bytes_sha256": "91ddda40644b6c728c24a2ba3b6ccdd933daaa1e365ac7b474b6755493bfba4d",
+  "lossless": true
+ },
+ "pagination": {
+  "list_counts": [
+   32,
+   32,
+   4
+  ],
+  "unique_ids": 68,
+  "check_state": "insufficient",
+  "check_issues": [
+   "budget"
+  ],
+  "check_other_excerpts": 66,
+  "search_hit_long_line": false,
+  "open_restored_chars": 8805,
+  "oversized_history": {
+   "audit_only": true,
+   "versions": [],
+   "over": true,
+   "needed": 17610
+  }
+ },
+ "isolation": {
+  "rejections": {
+   "blank": "ValueError: UTF-8 text required",
+   "parent": "ValueError: expected a clean relative path",
+   "write_source": "ValueError: source and draft must be distinct",
+   "reserved": "ValueError: reserved publication tree",
+   "escape": "ValueError: expected a clean relative path",
+   "forbidden_op": "ValueError: not an authorized read operation",
+   "injected_reference": "ValueError: unknown argument",
+   "unknown_read": "ValueError: no such file",
+   "second_writer": "BlockingIOError: [Errno 35] Resource temporarily unavailable",
+   "foreign": "ValueError: foreign or changed audit record",
+   "altered": "ValueError: checkpoint identity mismatch",
+   "rollback": "ValueError: expected a fresh nonempty release",
+   "superseded": "ValueError: external root required or rolled back",
+   "unrecorded_change": "ValueError: changed file at checkpoint",
+   "side_write": "ValueError: work changed outside the local host"
+  },
+  "detached_snapshot": true,
+  "unpublished_read_blocked": true
+ },
+ "aggregate": {
+  "steps": 182,
+  "stages": 21
+ },
+ "runtime": {
+  "checked_manifests": 17,
+  "executed_sources": 70,
+  "exact_sources_before_after": true,
+  "private_stubs_or_import_facades": [
+   "act5",
+   "base4",
+   "business",
+   "common5",
+   "context5",
+   "controls6",
+   "fields5",
+   "freeze6",
+   "host",
+   "lab",
+   "lifecycle9",
+   "paged_s",
+   "roles4",
+   "run4",
+   "run6",
+   "shared_s",
+   "subprocess",
+   "sys",
+   "tiktoken",
+   "writer_s"
+  ],
+  "blocked_or_unexpected_events": [],
+  "audit_events": {
+   "lock": 2,
+   "pinned_sources_or_indexes": 174,
+   "stdlib": 32,
+   "private_work": 1806,
+   "sqlite3.connect": 32,
+   "relative_leaf": 2251
+  },
+  "sys_path_unchanged": true,
+  "environment_unchanged": true,
+  "subprocesses": 0,
+  "network": 0,
+  "model_requests": 0,
+  "product_attachments": 0,
+  "legacy_results_loaded": 0,
+  "model_delivery": null,
+  "wall_ns": 1567281292,
+  "process_cpu_ns": 1551164000
+ }
+}

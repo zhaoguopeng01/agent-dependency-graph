@@ -1,0 +1,48 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/zhoushuo119-creator/MemFSM/4bf195721890f1a3d4e31a5631838963586cdb08/code/eval/eval_validmem_fsm_v2.py",
+    "sha256": "a765c41cafc44533846e8bea01d3b8af32b10782eb0964320f2c3e4a4b83b057",
+    "result": {
+      "模块": "ValidMem v2",
+      "固定顺序的四状态分支": {
+        "A无管理": [
+          "A",
+          "S",
+          "E",
+          "R"
+        ],
+        "D": [
+          "A"
+        ],
+        "E_v2当前": [
+          "A"
+        ],
+        "E_v2历史": [
+          "A",
+          "S"
+        ]
+      },
+      "论文历史可见": [
+        "A",
+        "S",
+        "R"
+      ],
+      "历史缺失状态": [
+        "R"
+      ],
+      "get_halflife直接调用数": 0
+    }
+  },
+  {
+    "source": "https://raw.githubusercontent.com/zhoushuo119-creator/MemFSM/4bf195721890f1a3d4e31a5631838963586cdb08/code/eval/eval_longmemeval_fact_fsm.py",
+    "sha256": "b26f5d3012566422c8c97e7e307ecc6464a0cc7d50d01f59fb632414217d37be",
+    "result": {
+      "模块": "LongMemEval",
+      "半衰期14天，7/14/28天的乘数": [
+        1,
+        1,
+        0.7692307692307692
+      ]
+    }
+  }
+]

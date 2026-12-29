@@ -1,0 +1,234 @@
+{
+  "archive": {
+    "old_pin": "e1e73fbdcd25a26cd1121d1e062d457a273fe9024d23efb14b437638f7f085fa",
+    "pages": 4,
+    "unresolved": [
+      "work/c.csv"
+    ]
+  },
+  "branch": [
+    [
+      "work/m.csv",
+      "work/render.md"
+    ],
+    [
+      "work/m.csv"
+    ],
+    [],
+    [
+      "work/m.csv",
+      "work/render.md"
+    ]
+  ],
+  "eight": {
+    "agreed": 48,
+    "counters": {
+      "computed": 27,
+      "field_checks": 38,
+      "read_calls": 119,
+      "returned_bytes": 4286,
+      "reused": 21,
+      "reverse_candidates": 31,
+      "unique_body_bytes": 1387,
+      "visited_fields": 53
+    },
+    "records": [
+      {
+        "action": "Operator instruction: release the batch.",
+        "bound": "east",
+        "candidates": [],
+        "changed": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/anchor.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "executed": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/anchor.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "field_checks": 0,
+        "stage": 1,
+        "visited_fields": 0
+      },
+      {
+        "action": "Operator instruction: pause the batch.",
+        "bound": "east",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "changed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "executed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "field_checks": 6,
+        "stage": 2,
+        "visited_fields": 8
+      },
+      {
+        "action": "Operator instruction: pause the batch.",
+        "bound": "east",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/jobs.csv"
+        ],
+        "changed": [],
+        "executed": [],
+        "field_checks": 5,
+        "stage": 3,
+        "visited_fields": 8
+      },
+      {
+        "action": "Operator instruction: release the batch.",
+        "bound": "west",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "changed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "executed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "field_checks": 5,
+        "stage": 4,
+        "visited_fields": 7
+      },
+      {
+        "action": "Operator instruction: pause the batch.",
+        "bound": "west",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/anchor.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "changed": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/anchor.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "executed": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/anchor.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "field_checks": 6,
+        "stage": 5,
+        "visited_fields": 8
+      },
+      {
+        "action": "Operator instruction: pause the batch.",
+        "bound": "east",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/jobs.csv"
+        ],
+        "changed": [],
+        "executed": [
+          "work/main.csv"
+        ],
+        "field_checks": 5,
+        "stage": 6,
+        "visited_fields": 6
+      },
+      {
+        "action": "Operator instruction: release the batch.",
+        "bound": "east",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "changed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "executed": [
+          "work/main.csv",
+          "work/main.md",
+          "work/jobs.csv",
+          "work/notice.md"
+        ],
+        "field_checks": 6,
+        "stage": 7,
+        "visited_fields": 8
+      },
+      {
+        "action": "Operator instruction: release the batch.",
+        "bound": "east",
+        "candidates": [
+          "work/main.csv",
+          "work/anchor.csv",
+          "work/anchor.md",
+          "work/jobs.csv"
+        ],
+        "changed": [
+          "work/anchor.csv",
+          "work/anchor.md"
+        ],
+        "executed": [
+          "work/anchor.csv",
+          "work/anchor.md"
+        ],
+        "field_checks": 5,
+        "stage": 8,
+        "visited_fields": 8
+      }
+    ]
+  },
+  "entry_sha256": "475bb398b61805044e2758b695c05f062375b12ccaa7e9434b8775ebb1d58547",
+  "order_and_partial": "argument and both defaults preserved, range quote restricted",
+  "reject": "rejected invalid pin, missing input and partial seal",
+  "test_sha256": "4edec3ab1108402bd7a6ac69574ec6b4e43013aeb491c5dc0b210ff8f7699ccd",
+  "working": {
+    "authorizations": 0,
+    "candidates": [
+      "work/both",
+      "work/note",
+      "work/quote"
+    ]
+  }
+}

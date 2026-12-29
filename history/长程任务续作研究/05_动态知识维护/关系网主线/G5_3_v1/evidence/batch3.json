@@ -1,0 +1,166 @@
+{
+ "actual_cost": 0,
+ "common_dispatch_descriptors": "2386a1c2c3030e758672e514423df95130ede9a19404f569d05c09899cffaf9f",
+ "fifth_submission_generated": false,
+ "official_records_changed": false,
+ "offline": true,
+ "old_records_used_per_arm": 4,
+ "real_model_calls": 0,
+ "refused": [
+  "A-as-D",
+  "D-as-A",
+  "unequal-manifest"
+ ],
+ "simulated_ledger": {
+  "arms": {
+   "A": 66900000,
+   "D": 66900000
+  },
+  "attempts": 20,
+  "fault": null,
+  "halted": false,
+  "observed_unconfirmed_nanoUSD": null,
+  "simulated": true,
+  "total": 133800000,
+  "unit": "simulated_nanoUSD",
+  "unresolved": 0
+ },
+ "trace": [
+  {
+   "A": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "43dbd1c09b0b8dddcb2b31790ac1ac1212ee0ebf9e801cf1a0b3f7f35e8f4f74",
+    "items": 6,
+    "output": "3b95afeec8cc44d3f1481f165daffb910e44e1963e981734085eb5e4d99bf5fd",
+    "reserve": 57900000,
+    "returns": 1,
+    "snapshot": "9e38d6f9fa5e14a21b66b118c1d7838e2de3576918cacbb89fb78569d98b1e72",
+    "tools": "ecbab6021c981621ae3bef48ff6990fcb2697bb48c05af96e3fd21ba814fc606",
+    "wire": "c8bda9ff1dcc6afac6ebcb4d30ccb2ebd24f793004b5c47e6d712b7c674a90fd"
+   },
+   "D": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "b87d9e6d92b8d5f134f7206803c37e9364b21eaab909cf4a4e31915cb0a8eeca",
+    "items": 6,
+    "output": "a4e7234f6f9d961834e609f9dffb50f588b345886154069e9b611cc2eb6ee9c6",
+    "reserve": 57900000,
+    "returns": 1,
+    "snapshot": "9e38d6f9fa5e14a21b66b118c1d7838e2de3576918cacbb89fb78569d98b1e72",
+    "tools": "0053e14e69d0596fe6d2ac17a2c686f85d817c66149464b6f65320a33ac64f7d",
+    "wire": "17b1ca276f429a3bf3880afd8b4305dfb5dbb274fb353d45ff835f77f06f5c50"
+   },
+   "revision": 1
+  },
+  {
+   "A": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "dd9e0c0b48cb81a6692e3306fe075f58780ebef853e71ad3f101a9ed1d77addc",
+    "items": 10,
+    "output": "5bffa163c919a59dcb8204d6d17f689cc0f886f6b995e6a95d99b2d88672ba38",
+    "reserve": 57900000,
+    "returns": 3,
+    "snapshot": "eaa665a2a307092f5a83a7d93d5b17223eb0512db7a8399f204df94e8a393c29",
+    "tools": "ecbab6021c981621ae3bef48ff6990fcb2697bb48c05af96e3fd21ba814fc606",
+    "wire": "f42756c098d4ae8a8d6faec4fe10dad44aa4349d52d775f780b3cf588fe431ae"
+   },
+   "D": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "878defc2c690bdddb1932838bcfa8aaab8c7100404f7bfdbf20e487afd1c625a",
+    "items": 10,
+    "output": "cbb75f2a739f68e5f714c82c3db8d2203cc9dd8ed9c0200d6763c497aef9d5ba",
+    "reserve": 57900000,
+    "returns": 3,
+    "snapshot": "eaa665a2a307092f5a83a7d93d5b17223eb0512db7a8399f204df94e8a393c29",
+    "tools": "0053e14e69d0596fe6d2ac17a2c686f85d817c66149464b6f65320a33ac64f7d",
+    "wire": "dccd8325e083ab1051abb381c7e529f4508d2491abc570ac3ac58736b92794e4"
+   },
+   "revision": 2
+  },
+  {
+   "A": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "cb40ab5ab4e9aabfe544c1423e17959fd85140406a77d640b3f27cb4c7b8a472",
+    "items": 14,
+    "output": "4083e559c62ea42f8d3c67d34635e2ea7bf3ab8d522f6f97cb610b7e7cfe97cf",
+    "reserve": 57900000,
+    "returns": 5,
+    "snapshot": "184c875ff37af8c25842b736a2998156ca9e53c510b365451a11ed1bfe0be8d9",
+    "tools": "ecbab6021c981621ae3bef48ff6990fcb2697bb48c05af96e3fd21ba814fc606",
+    "wire": "d87f05f5be1b14d79a7ddfd95b6d9b66cb47f5ce74092d4d23a68743b2da4d8e"
+   },
+   "D": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "9086553d51d192fe03e340f265f79d816fe21698a9988283f9c8446895a493c4",
+    "items": 14,
+    "output": "447895a148f8544c24030afc86b4d8e73c0c1a972152dc8b18cc35de96ea7b0c",
+    "reserve": 57900000,
+    "returns": 5,
+    "snapshot": "184c875ff37af8c25842b736a2998156ca9e53c510b365451a11ed1bfe0be8d9",
+    "tools": "0053e14e69d0596fe6d2ac17a2c686f85d817c66149464b6f65320a33ac64f7d",
+    "wire": "06b99a016b9727df053f69428c5b9760094eae2f9b99b2b2c078825ccab74337"
+   },
+   "revision": 3
+  },
+  {
+   "A": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "40a41e5698c245f00708968a83d1453e03bf2e2b12e9abebd5e64f0f699bade6",
+    "items": 18,
+    "output": "4655dfd5a214312238fe60990ce40cac4b6f15e78015e3e74bf66f18fc956ff0",
+    "reserve": 57900000,
+    "returns": 7,
+    "snapshot": "c927cdf324a1ead97b0993b2f5ce0864585def6b8fd9410355ae645a7f0db33d",
+    "tools": "ecbab6021c981621ae3bef48ff6990fcb2697bb48c05af96e3fd21ba814fc606",
+    "wire": "42c47ebd69c67870d3d3a85b37733f918834a59279c5da3d7b4a6762e1ba1e3a"
+   },
+   "D": {
+    "first": 26000,
+    "incoming": 26000,
+    "input": "75f7970e925489d2290889e435dc2d3c2f9c8104936879adb1ba2efcbd3b86a0",
+    "items": 18,
+    "output": "fc65c687fe11930907ee020e3e0866f15a11ce5e6496c944553c94f57008d12e",
+    "reserve": 57900000,
+    "returns": 7,
+    "snapshot": "c927cdf324a1ead97b0993b2f5ce0864585def6b8fd9410355ae645a7f0db33d",
+    "tools": "0053e14e69d0596fe6d2ac17a2c686f85d817c66149464b6f65320a33ac64f7d",
+    "wire": "0ceb5bdb0b53c096d817d7ba618296c8f0a520d44e42d47cd803e6dcf3af176e"
+   },
+   "revision": 4
+  },
+  {
+   "A": {
+    "first": 26000,
+    "incoming": 190174,
+    "input": "7a58aaffb4cbc435d0c272335527882d196d62c129f99689973d4e8ffc1eb0ee",
+    "items": 22,
+    "output": "324558c2ea0aa79c2478408bc15f1f944a2b4d779e300f17f4e2c794823b3fbe",
+    "reserve": 181030500,
+    "returns": 9,
+    "snapshot": "184c875ff37af8c25842b736a2998156ca9e53c510b365451a11ed1bfe0be8d9",
+    "tools": "ecbab6021c981621ae3bef48ff6990fcb2697bb48c05af96e3fd21ba814fc606",
+    "wire": "eb0f018af345d7ed4f4214690dabf1c8bc92277ff357da80c1644ad88b170f20"
+   },
+   "D": {
+    "first": 26000,
+    "incoming": 190174,
+    "input": "867c05befe651b54c3f71a5580cfbfab4fda4619eb58f861fe42b9efbecf403e",
+    "items": 22,
+    "output": "8c1c06ecb64dd23a6362dbf6b1f6ef5c826f5572e384aa872661e787a4250976",
+    "reserve": 181030500,
+    "returns": 9,
+    "snapshot": "184c875ff37af8c25842b736a2998156ca9e53c510b365451a11ed1bfe0be8d9",
+    "tools": "0053e14e69d0596fe6d2ac17a2c686f85d817c66149464b6f65320a33ac64f7d",
+    "wire": "36ea95ac7fa7761cc89aab9ac9e82d310cc7da18cf72ea3954aa8b57eb33f3c7"
+   },
+   "revision": 5
+  }
+ ],
+ "version": "G5.3 / v4.r3"
+}

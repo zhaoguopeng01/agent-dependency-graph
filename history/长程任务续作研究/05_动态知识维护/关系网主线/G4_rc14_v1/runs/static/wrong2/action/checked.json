@@ -1,0 +1,62 @@
+{
+  "output": {
+    "e1": {
+      "verdict": "明确",
+      "reason": "第2句界定了第7句所说的不传采样参数的保存条件"
+    },
+    "e2": {
+      "verdict": "明确",
+      "reason": "第9句的“若失败”指第8句的保存或打开验证失败"
+    },
+    "e3": {
+      "verdict": "明确",
+      "reason": "第2句的试样要求是判定日常配置不适用的依据"
+    },
+    "e4": {
+      "verdict": "明确",
+      "reason": "试样单未指定采样值，是第2句不显式传参的依据"
+    },
+    "e5": {
+      "verdict": "排除",
+      "reason": "第8句按试样配置验证，不依赖日常配置"
+    },
+    "e6": {
+      "verdict": "排除",
+      "reason": "第8句从第2句取得试样配置，不直接依赖第3句"
+    },
+    "e7": {
+      "verdict": "排除",
+      "reason": "日常配置不适用，不能直接说明试样能否放行"
+    },
+    "e8": {
+      "verdict": "排除",
+      "reason": "失败后的排查不限定第8句的试编码"
+    },
+    "e9": {
+      "verdict": "排除",
+      "reason": "未指定采样值不等于未验证实际编码结果"
+    },
+    "e10": {
+      "verdict": "明确",
+      "reason": "第8句为第4句的放行判断设定生成和打开的验收条件"
+    },
+    "e11": {
+      "verdict": "排除",
+      "reason": "不外发只限定交接范围，不影响编码放行"
+    }
+  },
+  "usage": {
+    "input": 1358,
+    "output": 840,
+    "reason": 453,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 23.7481,
+    "retries": 0,
+    "request_sha256": "f31c28b2bf06dc7fdd480661c889be47cedf11bfbafffce172fab074f519f186",
+    "chars": 902,
+    "window": 475000,
+    "thread": "33320ea9bc50caf268fec2ba8b930da348246cb7db36e68c2a5b52aa550473f9",
+    "events": 1
+  }
+}

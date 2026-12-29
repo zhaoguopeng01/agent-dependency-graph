@@ -1,0 +1,38 @@
+{
+  "hashes": {
+    "g55.py": "9293b75da12222235026dbbc5f59b5d54b7833be67fdbec2f77c758aa6edfb28",
+    "semantic55.py": "2a95feaf52b4006d570250d0bf355ec7e419f5ec9609bb2958862a66c1df148d",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/anchor55.py": "957e8f6a42de38b5f0cb5744e974a0d4781faa8e71106bb9d7a06f81beec70c3",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 3,
+  "records": {
+    "inactive_delta": {
+      "ok": true,
+      "result": "hidden with gap"
+    },
+    "origin_before_cursor": {
+      "ok": true,
+      "result": {
+        "aliases": 2,
+        "since": 2
+      }
+    },
+    "replay_equal": {
+      "detail": "historical adoption promoted to active after withdrawal and republication",
+      "exception": "AssertionError",
+      "location": "probe55.py:11:if not cond: raise AssertionError(note)",
+      "ok": false
+    },
+    "same_stage_rewrite": {
+      "ok": true,
+      "result": [
+        12,
+        15
+      ]
+    }
+  },
+  "total": 4,
+  "unchanged": true
+}

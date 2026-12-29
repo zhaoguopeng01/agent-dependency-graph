@@ -1,0 +1,174 @@
+{
+  "pandas": "2.2.0",
+  "git": "fd3f57170aa1af588ba877e8e28c158a20a4886d",
+  "python": "3.12.2",
+  "platform": "arm64",
+  "numpy": "1.26.3",
+  "openpyxl": "3.1.2",
+  "xlsxwriter": "3.1.9",
+  "pyarrow": false,
+  "import_warnings": [
+    "datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).",
+    "Pyarrow will become a required dependency of pandas in the next major release of pandas (pandas 3.0),\n(to allow more performant data types, such as the Arrow string type, and better interoperability with other libraries)\nbut was not found to be installed on your system.\nIf this would cause problems for you,\nplease provide us feedback at https://github.com/pandas-dev/pandas/issues/54466"
+  ],
+  "synthetic_control": "customer,channel,time,amount\n0007,web,2023-12-31T23:30:00-05:00,12.10\n,store,2024-01-01T00:15:00+09:00,3.70\n0012,,2024-01-31T16:00:00+00:00,4.05\n0000,web,2024-01-31T15:00:00+00:00,invalid\n",
+  "months": [
+    "2024-01",
+    "2023-12",
+    "2024-02",
+    "2024-01"
+  ],
+  "excluded": [
+    3
+  ],
+  "counts": {
+    "web": 1,
+    "store": 1,
+    "empty": 0,
+    "nan": 1
+  },
+  "engines": [
+    {
+      "engine": "openpyxl",
+      "matrix": [
+        [
+          [
+            "A2",
+            "s",
+            "12.10"
+          ],
+          [
+            "B2",
+            "n",
+            "12.1"
+          ],
+          [
+            "C2",
+            "n",
+            "1210"
+          ]
+        ],
+        [
+          [
+            "A3",
+            "s",
+            "3.70"
+          ],
+          [
+            "B3",
+            "n",
+            "3.7"
+          ],
+          [
+            "C3",
+            "n",
+            "370"
+          ]
+        ],
+        [
+          [
+            "A4",
+            "s",
+            "4.05"
+          ],
+          [
+            "B4",
+            "n",
+            "4.05"
+          ],
+          [
+            "C4",
+            "n",
+            "405"
+          ]
+        ]
+      ],
+      "cell_xml_types": {
+        "A1": "inlineStr",
+        "B1": "inlineStr",
+        "C1": "inlineStr",
+        "A2": "inlineStr",
+        "B2": "n",
+        "C2": "n",
+        "A3": "inlineStr",
+        "B3": "n",
+        "C3": "n",
+        "A4": "inlineStr",
+        "B4": "n",
+        "C4": "n"
+      },
+      "sha256": "cb5776b1da6de783f12b9df63f38fcc407698b3054d9961a74eef56a87a27810"
+    },
+    {
+      "engine": "xlsxwriter",
+      "matrix": [
+        [
+          [
+            "A2",
+            "s",
+            "12.10"
+          ],
+          [
+            "B2",
+            "n",
+            "12.1"
+          ],
+          [
+            "C2",
+            "n",
+            "1210"
+          ]
+        ],
+        [
+          [
+            "A3",
+            "s",
+            "3.70"
+          ],
+          [
+            "B3",
+            "n",
+            "3.7"
+          ],
+          [
+            "C3",
+            "n",
+            "370"
+          ]
+        ],
+        [
+          [
+            "A4",
+            "s",
+            "4.05"
+          ],
+          [
+            "B4",
+            "n",
+            "4.05"
+          ],
+          [
+            "C4",
+            "n",
+            "405"
+          ]
+        ]
+      ],
+      "cell_xml_types": {
+        "A1": "s",
+        "B1": "s",
+        "C1": "s",
+        "A2": "s",
+        "B2": "n",
+        "C2": "n",
+        "A3": "s",
+        "B3": "n",
+        "C3": "n",
+        "A4": "s",
+        "B4": "n",
+        "C4": "n"
+      },
+      "sha256": "6909ac5915d868e495f8226ae06deb611113196065ae93a96311c7868d7fc19b"
+    }
+  ]
+}

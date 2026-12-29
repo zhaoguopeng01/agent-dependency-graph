@@ -1,0 +1,67 @@
+{
+  "maintenance": {
+    "2": {
+      "dropped": [
+        "hdo/宿主估计",
+        "hdr/档案q检出",
+        "hdr/GW排除",
+        "hdq/档案q日期",
+        "hdq/GW排除"
+      ],
+      "held": 16,
+      "states": {
+        "pending": 17,
+        "valid": 13
+      },
+      "newly_eligible": [
+        "hdo/宿主估计",
+        "hdq/GW排除",
+        "hdr/GW排除",
+        "hdr/档案q检出"
+      ]
+    },
+    "6": {
+      "dropped": [],
+      "held": 5,
+      "states": {
+        "valid": 22,
+        "pending": 6
+      },
+      "newly_eligible": []
+    }
+  },
+  "extraction": {
+    "old": {
+      "add": 26,
+      "drop": 9,
+      "retag": 14,
+      "detected": 49,
+      "unique_pending": 37,
+      "index_only_tokens": 2214
+    },
+    "new": {
+      "add": 24,
+      "drop": 27,
+      "retag": 25,
+      "detected": 76,
+      "unique_pending": 53,
+      "index_only_tokens": 2721
+    },
+    "focus": {
+      "add": 34,
+      "drop": 33,
+      "retag": 32,
+      "detected": 99,
+      "unique_pending": 66,
+      "index_only_tokens": 2983
+    },
+    "panel": {
+      "add": 14,
+      "drop": 12,
+      "retag": 21,
+      "detected": 47,
+      "unique_pending": 31,
+      "index_only_tokens": 1921
+    }
+  }
+}

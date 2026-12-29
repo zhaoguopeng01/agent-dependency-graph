@@ -1,0 +1,138 @@
+{
+ "trace": {
+  "t": 1,
+  "checks": "full unindexed proof reconstruction agrees",
+  "G_rows": 16,
+  "new_or_rechecked": 16,
+  "live_use_dependencies": 6,
+  "inherited_dependencies": 0,
+  "new_declared": 6,
+  "new_groups": {
+   "X61/关联核查": [
+    [
+     "X61/0422T235929-r",
+     "X61/0423T025526-z",
+     "X61/0423T031334-J"
+    ]
+   ],
+   "Magellan/两源DECam核查": [
+    [
+     "Mag075741/首夜i",
+     "Mag080604/首夜i",
+     "X61/位置"
+    ]
+   ]
+  },
+  "old_proofs_visited": [],
+  "additional_holds": {},
+  "scan_lines": 0,
+  "subscription_lines": 0,
+  "additional_lines": [],
+  "common_hits": [],
+  "same_input": true,
+  "same_raw": true,
+  "differences": [],
+  "flat_sim_tokens": 14491,
+  "actual_tokens": 14491,
+  "actual_GH_equal_material": true,
+  "actual_GH_equal_request": true,
+  "actual_GH_equal_files": true,
+  "bad_pins": []
+ },
+ "costs": {
+  "R": {
+   "t": 1,
+   "arm": "R",
+   "input": 38135,
+   "output": 2423,
+   "reason": 142,
+   "cached": 0,
+   "wall": 62.7216,
+   "retries": 0,
+   "calls": 3,
+   "write": 40558,
+   "total": 40558,
+   "opening": 4095,
+   "delivered": 6156,
+   "CPU": 1.08208,
+   "end_to_end": 63.32,
+   "state_bytes": 3,
+   "ledger_bytes": 2,
+   "tool_ops": 5,
+   "peak": 20437,
+   "raw_initial": {
+    "new": 6
+   },
+   "raw_initial_tokens": {
+    "new": 3174
+   }
+  },
+  "H": {
+   "t": 1,
+   "arm": "H",
+   "input": 60424,
+   "output": 5643,
+   "reason": 148,
+   "cached": 0,
+   "wall": 126.22449999999999,
+   "retries": 0,
+   "calls": 3,
+   "extract": 27028,
+   "write": 39039,
+   "total": 66067,
+   "opening": 14491,
+   "delivered": 6842,
+   "CPU": 1.20579,
+   "end_to_end": 126.9119,
+   "state_bytes": 9640,
+   "ledger_bytes": 9130,
+   "tool_ops": 3,
+   "peak": 27028,
+   "raw_initial": {
+    "new": 11
+   },
+   "raw_initial_tokens": {
+    "new": 11111
+   }
+  },
+  "G": {
+   "t": 1,
+   "arm": "G",
+   "input": 60424,
+   "output": 5643,
+   "reason": 148,
+   "cached": 0,
+   "wall": 126.22449999999999,
+   "retries": 0,
+   "calls": 3,
+   "extract": 27028,
+   "write": 39039,
+   "total": 66067,
+   "opening": 14491,
+   "delivered": 6842,
+   "CPU": 0.1756,
+   "end_to_end": 68.9635,
+   "state_bytes": 88831,
+   "ledger_bytes": 9130,
+   "tool_ops": 3,
+   "peak": 27028,
+   "raw_initial": {
+    "new": 11
+   },
+   "raw_initial_tokens": {
+    "new": 11111
+   }
+  }
+ },
+ "actual": {
+  "input": 98559,
+  "output": 8066,
+  "cached": 0,
+  "reason": 290,
+  "wall": 188.9461,
+  "retries": 0,
+  "count": 6,
+  "elapsed": 132.2056,
+  "total": 106625
+ }
+}

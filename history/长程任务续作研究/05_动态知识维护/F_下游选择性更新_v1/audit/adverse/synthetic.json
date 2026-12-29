@@ -1,0 +1,620 @@
+{
+ "if_only": {
+  "events": [
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [],
+    "history": [
+     "A"
+    ],
+    "id": "A",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "open",
+    "utc": "2025-09-01T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "",
+    "excluded": [
+     "amazon"
+    ],
+    "history": [
+     "A",
+     "cond"
+    ],
+    "id": "cond",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "notice",
+    "utc": "2025-09-02T00:00:00+00:00",
+    "warnings": []
+   }
+  ],
+  "expected": {
+   "board": {
+    "A/amazon": "DRAFT"
+   },
+   "live": {},
+   "todo": {}
+  },
+  "mail": "[omitted]",
+  "methods": {
+   "G": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   },
+   "G2": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   },
+   "I": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   },
+   "K": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {
+      "A/amazon": "OUT"
+     },
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   }
+  }
+ },
+ "old_link_again": {
+  "events": [
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [],
+    "history": [
+     "A"
+    ],
+    "id": "A",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "open",
+    "utc": "2025-09-01T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [],
+    "history": [
+     "A",
+     "resultA"
+    ],
+    "id": "resultA",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "result",
+    "utc": "2025-09-02T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [],
+    "history": [
+     "A",
+     "resultA",
+     "pubA"
+    ],
+    "id": "pubA",
+    "public": {
+     "amazon": "1.0.0"
+    },
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "announce",
+    "utc": "2025-09-03T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B"
+    ],
+    "id": "B",
+    "public": {},
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "open",
+    "utc": "2025-09-04T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B",
+     "resultB"
+    ],
+    "id": "resultB",
+    "public": {},
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "result",
+    "utc": "2025-09-05T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B",
+     "resultB",
+     "pubB"
+    ],
+    "id": "pubB",
+    "public": {
+     "amazon": "2.0.0"
+    },
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "announce",
+    "utc": "2025-09-06T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "",
+    "excluded": [],
+    "history": [
+     "A",
+     "resultA",
+     "pubA",
+     "fixA"
+    ],
+    "id": "fixA",
+    "public": {
+     "amazon": "1.0.0"
+    },
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "fix",
+    "utc": "2025-09-07T00:00:00+00:00",
+    "warnings": []
+   }
+  ],
+  "expected": {
+   "board": {
+    "A/amazon": "LIVE",
+    "B/amazon": "LIVE"
+   },
+   "live": {
+    "amazon": "B/2.0.0"
+   },
+   "todo": {}
+  },
+  "mail": "[omitted]",
+  "methods": {
+   "G": {
+    "final": {
+     "board": {
+      "A/amazon": "LIVE",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {}
+    },
+    "ok": true
+   },
+   "G2": {
+    "final": {
+     "board": {
+      "A/amazon": "LIVE",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {}
+    },
+    "ok": true
+   },
+   "I": {
+    "final": {
+     "board": {
+      "A/amazon": "LIVE",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "A/1.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {
+      "amazon": "A/1.0.0"
+     },
+     "todo": {}
+    },
+    "ok": false
+   },
+   "K": {
+    "final": {
+     "board": {
+      "A/amazon": "LIVE",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "A/1.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {
+      "amazon": "A/1.0.0"
+     },
+     "todo": {}
+    },
+    "ok": false
+   }
+  }
+ },
+ "reaffirm_out": {
+  "events": [
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [],
+    "history": [
+     "A"
+    ],
+    "id": "A",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "open",
+    "utc": "2025-09-01T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "",
+    "excluded": [
+     "amazon"
+    ],
+    "history": [
+     "A",
+     "excl"
+    ],
+    "id": "excl",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "notice",
+    "utc": "2025-09-02T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B"
+    ],
+    "id": "B",
+    "public": {},
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "open",
+    "utc": "2025-09-03T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B",
+     "resultB"
+    ],
+    "id": "resultB",
+    "public": {},
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "result",
+    "utc": "2025-09-04T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "2.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 3, 2025",
+    "excluded": [],
+    "history": [
+     "B",
+     "resultB",
+     "pubB"
+    ],
+    "id": "pubB",
+    "public": {
+     "amazon": "2.0.0"
+    },
+    "round": "B",
+    "scope": [
+     "amazon"
+    ],
+    "type": "announce",
+    "utc": "2025-09-05T00:00:00+00:00",
+    "warnings": []
+   },
+   {
+    "candidates": {
+     "amazon": "1.0.0rc1"
+    },
+    "conflict": {},
+    "day": "September 1, 2025",
+    "excluded": [
+     "amazon"
+    ],
+    "history": [
+     "A",
+     "excl",
+     "resultA"
+    ],
+    "id": "resultA",
+    "public": {},
+    "round": "A",
+    "scope": [
+     "amazon"
+    ],
+    "type": "result",
+    "utc": "2025-09-06T00:00:00+00:00",
+    "warnings": []
+   }
+  ],
+  "expected": {
+   "board": {
+    "A/amazon": "OUT",
+    "B/amazon": "LIVE"
+   },
+   "live": {
+    "amazon": "B/2.0.0"
+   },
+   "todo": {}
+  },
+  "mail": "[omitted]",
+  "methods": {
+   "G": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {}
+    },
+    "ok": true
+   },
+   "G2": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {}
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {}
+    },
+    "ok": true
+   },
+   "I": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   },
+   "K": {
+    "final": {
+     "board": {
+      "A/amazon": "OUT",
+      "B/amazon": "LIVE"
+     },
+     "live": {
+      "amazon": "B/2.0.0"
+     },
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "last_patch": {
+     "board": {},
+     "live": {},
+     "todo": {
+      "amazon": "A/OUT"
+     }
+    },
+    "ok": false
+   }
+  }
+ }
+}

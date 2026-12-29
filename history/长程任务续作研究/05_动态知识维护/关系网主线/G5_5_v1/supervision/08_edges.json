@@ -1,0 +1,52 @@
+{
+  "hashes": {
+    "g55.py": "52c703bea803e791c56bd90af48336583aff5809049b14e4ba4c148b29a47f89",
+    "semantic55.py": "ca7562e2b4b04683edd8fd9efd66052a3120e7742181b2cefb87f42d0b902164",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/edge55.py": "cb7b989bef691c47c2499c2c3c58ddf17b410291683c668e80f3f04b29f5f438",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 6,
+  "records": {
+    "aside": {
+      "ok": true,
+      "result": {
+        "invalid_support": 5
+      }
+    },
+    "constrained_raw": {
+      "ok": true,
+      "result": 5
+    },
+    "declared_recheck": {
+      "ok": true,
+      "result": {
+        "expanded": true
+      }
+    },
+    "origin_shift": {
+      "ok": true,
+      "result": {
+        "rechecked": true
+      }
+    },
+    "revision_chain": {
+      "ok": true,
+      "result": [
+        "allow",
+        "allow",
+        "deny"
+      ]
+    },
+    "same_scope_expiry": {
+      "ok": true,
+      "result": [
+        "deny",
+        "allow",
+        "deny"
+      ]
+    }
+  },
+  "total": 6,
+  "unchanged": true
+}

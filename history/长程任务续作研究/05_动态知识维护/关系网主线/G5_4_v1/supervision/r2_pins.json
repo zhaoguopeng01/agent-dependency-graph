@@ -1,0 +1,81 @@
+{
+  "cases": {
+    "changed_program": {
+      "ok": true,
+      "result": {
+        "manual": [
+          "work/measured.csv"
+        ],
+        "parameter": [
+          "work/action.csv",
+          "work/decision.md"
+        ]
+      }
+    },
+    "delayed_changes": {
+      "ok": true,
+      "result": {
+        "late_rebuilt": [
+          "work/measured.csv",
+          "work/action.csv",
+          "work/decision.md"
+        ]
+      }
+    },
+    "sparse": {
+      "ok": true,
+      "result": [
+        {
+          "executed": 9,
+          "selected": 0,
+          "visited": 0
+        },
+        {
+          "executed": 1,
+          "selected": 1,
+          "visited": 1
+        },
+        {
+          "executed": 0,
+          "selected": 0,
+          "visited": 0
+        },
+        {
+          "executed": 1,
+          "selected": 1,
+          "visited": 1
+        }
+      ]
+    },
+    "special_pin": {
+      "ok": true,
+      "result": {
+        "delete_line": "passed",
+        "duplicate": "passed",
+        "normal": "passed",
+        "shift": "passed",
+        "withdraw": "passed"
+      }
+    },
+    "subsets": {
+      "ok": true,
+      "result": {
+        "late_rebuilt": [
+          "work/action.csv",
+          "work/decision.md"
+        ]
+      }
+    },
+    "valid_query_after_bad_range": {
+      "ok": true,
+      "result": {
+        "duplicate_headers_kept_pending": true,
+        "invalid_ranges": 4
+      }
+    }
+  },
+  "passed": 6,
+  "source_digest": "abbc9c3a0d46e8e97628c5baadea398c76eaa03e7c1a90552aefd142c54a38b9",
+  "test_digest": "c50504de329dc0729cf792a7674bb58833a92f709a23091fcb7d35253af045bc",
+  "tested": 6
+}

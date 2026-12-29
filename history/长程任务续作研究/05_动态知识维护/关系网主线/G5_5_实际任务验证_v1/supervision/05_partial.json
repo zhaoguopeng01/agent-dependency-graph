@@ -1,0 +1,66 @@
+{
+  "R4": {
+    "stage": 4,
+    "arm": "R",
+    "sources": 72,
+    "new": 15,
+    "readers": [
+      {
+        "path": "run/live/R/4/write",
+        "reads": 11,
+        "visible_bytes": 121217,
+        "receipt": {
+          "answer": "585f58ebeedfb3f256c034b9ce241d31d1a22c81c3670fb7467b5d60fb133b9b",
+          "at": 1797960137.941097,
+          "input": "fdd03c33fe25dfad0316accd4f0d5442adbd78b4ac2ca52217b7746d6618e250",
+          "views": "10e19320d491da349535ad157a1e76f2c8786e07db829b50fa2d59e320185553"
+        },
+        "out_bytes": 15694,
+        "input_file_bytes": 246926
+      }
+    ],
+    "seconds": 188.5926411151886,
+    "cpu_seconds": 0.06825000000000002,
+    "lines": 56,
+    "labels": 56,
+    "direct_ranges": 143,
+    "nonblank_gaps": [],
+    "unlabelled_lines": [],
+    "cited_older": 92,
+    "opened_docs": 45,
+    "files": {
+      "run/live/R/4/draft.json": "e1d88d0b912f88059712643ca15900bf5545dbbcaec1e6faccb86cfc4337cc8a",
+      "run/live/R/4/end.json": "f96ad777c37b228be2f84fe21471e9aca42185206ef95d725171579d5a4751a1",
+      "run/live/R/4/record.md": "6622d416fb19ca67ee6241006345ca839a939cac6efa5c0ebbb8fa646a855365",
+      "run/live/R/4/scope.json": "443e70b66d348d502d0c549b1b7630d1a7387e03cab7034053aa747dd6b1fdf0",
+      "run/live/R/4/write/READY": "45d795cf0796b397c7a5f95829201792c8fe6b1616ff80bda19bbc589f773f63",
+      "run/live/R/4/write/answer.tsv": "585f58ebeedfb3f256c034b9ce241d31d1a22c81c3670fb7467b5d60fb133b9b",
+      "run/live/R/4/write/input.json": "fdd03c33fe25dfad0316accd4f0d5442adbd78b4ac2ca52217b7746d6618e250",
+      "run/live/R/4/write/reads.jsonl": "10e19320d491da349535ad157a1e76f2c8786e07db829b50fa2d59e320185553",
+      "run/live/R/4/write/receipt.json": "9109be78cfb1fbef87a28f12df4dc8a33ed415a423f8327a40030194b2db2711"
+    }
+  },
+  "G4": {
+    "action": {
+      "path": "run/live/G/4/action",
+      "reads": 10,
+      "visible_bytes": 191173,
+      "receipt": {
+        "answer": "6d879ea7012eadbf57b52f4845cf9119ecd7505a7ca12abdbeefc27bc8e336e2",
+        "at": 1797960277.088021,
+        "input": "dfbe67f8c5cd9467d9d2d8b76186a9a50cffb86a27052ae6bba827521f0ae9dd",
+        "views": "63d380f72081816f227379b2cb170ae1dfbeda7297ab2f0d48fc7001f2832b1b"
+      }
+    },
+    "items": 47,
+    "retained": 38,
+    "basis_input": "14aa0ae408813286f6da8cb1335b28af5513547aff5a2ed76450c11d89a76c19",
+    "basis_queries": 6,
+    "basis_read_pin": "976f8519c00c43e96ffb9c680bd8ffe10c5bd7385fe756c503fc4da54a0cee58",
+    "basis_has_receipt": false
+  },
+  "scopes": {
+    "sources": 72,
+    "new": 15
+  }
+}

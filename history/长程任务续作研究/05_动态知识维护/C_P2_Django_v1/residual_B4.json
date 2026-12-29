@@ -1,0 +1,150 @@
+{
+ "not_committed": true,
+ "parent": "28cf0c7bc5b674421c04fbfc22838a4b937b573838ef3ca6504465b24ed1d48f",
+ "before": 84646,
+ "after": 159845,
+ "last_part": "reread",
+ "read": [
+  "1F13",
+  "1F14",
+  "1D01a",
+  "1D02a",
+  "1D04a",
+  "1D05c",
+  "1D05d",
+  "1D05e",
+  "1D05f",
+  "1D06a",
+  "1D08a",
+  "1D09a",
+  "1D10a",
+  "1D10b",
+  "1D11a",
+  "1D12a",
+  "2F22",
+  "2F23",
+  "2D01a",
+  "2D02a",
+  "2D03a",
+  "2D04a",
+  "2D05a",
+  "2D06a",
+  "2D07a",
+  "2D08a",
+  "2D09a",
+  "2D11a",
+  "2D12c",
+  "2D12d",
+  "2D12f",
+  "2D13a",
+  "2D15a",
+  "2D16a",
+  "2D17a",
+  "2D17b",
+  "2D18a",
+  "2D19a",
+  "2D20a",
+  "2D21a"
+ ],
+ "selected": [
+  "1D06a",
+  "1D11a",
+  "2F22",
+  "2D01a",
+  "2D05a",
+  "2D06a",
+  "2D11a",
+  "2D12d",
+  "2D13a",
+  "2D15a",
+  "2D17a",
+  "2D18a",
+  "2D20a"
+ ],
+ "size": 17711,
+ "packet": {
+  "goal": "主站从 Django 4.2 升到 5.0，一部分客户还在 4.2 系列。请把给维护同事的中文迁移通知更新成能独立发送的一版，明确新旧分支分别怎么做。这套站点的上传和带清单的静态资源原来各自配置，业务代码按配置取存储类，测试会临时覆盖设置，还有 Django File.open 封装。交代现在仍有效的安排、迁移期限、此次变化和对留守分支有影响的相关补丁，讲清生产与测试的做法，区分必做与可选。编辑核对用的出处单列。",
+  "scope": "内部",
+  "note": "[omitted]",
+  "docs": [
+   {
+    "id": "1D06a",
+    "file": "4.2/docs/ref/files/file.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "1D11a",
+    "file": "4.2/docs/releases/4.2.txt#1",
+    "role": "一手材料",
+    "text": "L1-6\n========================\nDjango 4.2 release notes\n========================\n\n*April 3, 2023*\n\n\nL94-110\nIn-memory file storage\n----------------------\n\nThe new :class:`django.core.files.storage.InMemoryStorage` class provides a\nnon-persistent storage useful for speeding up tests by avoiding disk access.\n\nCustom file storages\n--------------------\n\nThe new :setting:`STORAGES` setting allows configuring multiple custom file\nstorage backends. It also controls storage engines for managing\n:doc:`files </topics/files>` (the ``\"default\"`` key) and :doc:`static files\n</ref/contrib/staticfiles>` (the ``\"staticfiles\"`` key).\n\nThe old ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings are\ndeprecated as of this release.\n\n\nL201-213\n:mod:`django.contrib.staticfiles`\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n* :class:`~django.contrib.staticfiles.storage.ManifestStaticFilesStorage` now\n  has experimental support for replacing paths to JavaScript modules in\n  ``import`` and ``export`` statements with their hashed counterparts. If you\n  want to try it, subclass ``ManifestStaticFilesStorage`` and set the\n  ``support_js_module_import_aggregation`` attribute to ``True``.\n\n* The new :attr:`.ManifestStaticFilesStorage.manifest_hash` attribute provides\n  a hash over all files in the manifest and changes whenever one of the files\n  changes.\n\n\nL602-603\n* The ``DEFAULT_FILE_STORAGE`` setting is deprecated in favor of\n  ``STORAGES[\"default\"]``.\n\nL605-606\n* The ``STATICFILES_STORAGE`` setting is deprecated in favor of\n  ``STORAGES[\"staticfiles\"]``.\n\nL608-608\n* The ``django.core.files.storage.get_storage_class()`` function is deprecated.\n"
+   },
+   {
+    "id": "2F22",
+    "file": "5.0/docs/topics/http/file-uploads.txt",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D01a",
+    "file": "5.0/docs/releases/4.2.1.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D05a",
+    "file": "5.0/docs/releases/4.2.5.txt#1",
+    "role": "一手材料",
+    "text": "L1-33\n==========================\nDjango 4.2.5 release notes\n==========================\n\n*September 4, 2023*\n\nDjango 4.2.5 fixes a security issue with severity \"moderate\" and several bugs\nin 4.2.4.\n\nCVE-2023-41164: Potential denial of service vulnerability in ``django.utils.encoding.uri_to_iri()``\n===================================================================================================\n\n``django.utils.encoding.uri_to_iri()`` was subject to potential denial of\nservice attack via certain inputs with a very large number of Unicode\ncharacters.\n\nBugfixes\n========\n\n* Fixed a regression in Django 4.2 that caused an incorrect validation of\n  ``CheckConstraints`` on ``__isnull`` lookups against ``JSONField``\n  (:ticket:`34754`).\n\n* Fixed a bug in Django 4.2 where the deprecated ``DEFAULT_FILE_STORAGE`` and\n  ``STATICFILES_STORAGE`` settings were not synced with ``STORAGES``\n  (:ticket:`34773`).\n\n* Fixed a regression in Django 4.2.2 that caused an unnecessary selection of a\n  non-nullable ``ManyToManyField`` without a natural key during serialization\n  (:ticket:`34779`).\n\n* Fixed a regression in Django 4.2 that caused a crash of a queryset when\n  filtering against deeply nested ``OuterRef()`` annotations (:ticket:`34803`).\n"
+   },
+   {
+    "id": "2D06a",
+    "file": "5.0/docs/releases/4.2.6.txt#1",
+    "role": "一手材料",
+    "text": "L1-50\n==========================\nDjango 4.2.6 release notes\n==========================\n\n*October 4, 2023*\n\nDjango 4.2.6 fixes a security issue with severity \"moderate\" and several bugs\nin 4.2.5.\n\nCVE-2023-43665: Denial-of-service possibility in ``django.utils.text.Truncator``\n================================================================================\n\nFollowing the fix for :cve:`2019-14232`, the regular expressions used in the\nimplementation of ``django.utils.text.Truncator``'s ``chars()`` and ``words()``\nmethods (with ``html=True``) were revised and improved. However, these regular\nexpressions still exhibited linear backtracking complexity, so when given a\nvery long, potentially malformed HTML input, the evaluation would still be\nslow, leading to a potential denial of service vulnerability.\n\nThe ``chars()`` and ``words()`` methods are used to implement the\n:tfilter:`truncatechars_html` and :tfilter:`truncatewords_html` template\nfilters, which were thus also vulnerable.\n\nThe input processed by ``Truncator``, when operating in HTML mode, has been\nlimited to the first five million characters in order to avoid potential\nperformance and memory issues.\n\nBugfixes\n========\n\n* Fixed a regression in Django 4.2.5 where overriding the deprecated\n  ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings in tests caused\n  the main ``STORAGES`` to mutate (:ticket:`34821`).\n\n* Fixed a regression in Django 4.2 that caused unnecessary casting of string\n  based fields (``CharField``, ``EmailField``, ``TextField``, ``CICharField``,\n  ``CIEmailField``, and ``CITextField``) used with the ``__isnull`` lookup on\n  PostgreSQL. As a consequence, indexes using an ``__isnull`` expression or\n  condition created before Django 4.2 wouldn't be used by the query planner,\n  leading to a performance regression (:ticket:`34840`).\n\n  You may need to recreate such indexes created in your database with Django\n  4.2 to 4.2.5, as they contain unnecessary ``::text`` casting. Find candidate\n  indexes with this query:\n\n  .. code-block:: sql\n\n        SELECT indexname, indexdef\n        FROM pg_indexes\n        WHERE indexdef LIKE '%::text IS %NULL';\n"
+   },
+   {
+    "id": "2D11a",
+    "file": "5.0/docs/internals/deprecation.txt#1",
+    "role": "一手材料",
+    "text": "L58-62\n.. _deprecation-removed-in-5.1:\n\n5.1\n---\n\nL96-97\n* The ``DEFAULT_FILE_STORAGE`` and ``STATICFILES_STORAGE`` settings will be\n  removed.\n\nL99-100\n* The ``django.core.files.storage.get_storage_class()`` function will be\n  removed.\n\nL207-211\n.. _deprecation-removed-in-4.1:\n\n4.1\n---\n\nL231-232\n* Support for the pre-Django 3.2 format of messages used by\n  ``django.contrib.messages.storage.cookie.CookieStorage`` will be removed.\n\nL234-238\n.. _deprecation-removed-in-4.0:\n\n4.0\n---\n\nL276-277\n* Support for the pre-Django 3.1 encoding format of cookies values used by\n  ``django.contrib.messages.storage.cookie.CookieStorage`` will be removed.\n\nL325-329\n.. _deprecation-removed-in-3.1:\n\n3.1\n---\n\nL344-345\n* ``django.contrib.staticfiles.storage.CachedStaticFilesStorage`` will be\n  removed.\n\nL353-357\n.. _deprecation-removed-in-3.0:\n\n3.0\n---\n\nL382-383\n* The ``staticfiles`` and ``admin_static`` template tag libraries will be\n  removed.\n\nL385-385\n* ``django.contrib.staticfiles.templatetags.static()`` will be removed.\n\nL437-441\n.. _deprecation-removed-in-2.0:\n\n2.0\n---\n\nL568-569\n* Support for the ``django.core.files.storage.Storage.accessed_time()``,\n  ``created_time()``, and ``modified_time()`` methods will be removed.\n\nL617-621\n.. _deprecation-removed-in-1.10:\n\n1.10\n----\n\nL767-769\n* The backwards compatibility shims to allow ``Storage.get_available_name()``\n  and ``Storage.save()`` to be defined without a ``max_length`` argument will\n  be removed.\n\nL1163-1167\n.. _deprecation-removed-in-1.5:\n\n1.5\n---\n\nL1196-1198\n* The ``django.core.servers.basehttp.AdminMediaHandler`` will be\n  removed.  In its place use\n  ``django.contrib.staticfiles.handlers.StaticFilesHandler``.\n\nL1200-1203\n* The template tags library ``adminmedia`` and the template tag ``{%\n  admin_media_prefix %}`` will be removed in favor of the generic static files\n  handling. (This is faster than the usual deprecation path; see the\n  :doc:`Django 1.4 release notes</releases/1.4>`.)\n\nL1252-1256\n.. _deprecation-removed-in-1.4:\n\n1.4\n---\n\nL1347-1348\n* The undocumented ``mixin`` parameter to the ``open()`` method of\n  ``django.core.files.storage.Storage`` (and subclasses) will be removed.\n"
+   },
+   {
+    "id": "2D12d",
+    "file": "5.0/docs/ref/contrib/staticfiles.txt#4",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D13a",
+    "file": "5.0/docs/ref/files/file.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D15a",
+    "file": "5.0/docs/ref/files/storage.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D17a",
+    "file": "5.0/docs/ref/settings.txt#1",
+    "role": "一手材料",
+    "text": "[omitted]"
+   },
+   {
+    "id": "2D18a",
+    "file": "5.0/docs/releases/4.2.8.txt#1",
+    "role": "一手材料",
+    "text": "L1-40\n==========================\nDjango 4.2.8 release notes\n==========================\n\n*December 4, 2023*\n\nDjango 4.2.8 fixes several bugs in 4.2.7 and adds compatibility with Python\n3.12.\n\nBugfixes\n========\n\n* Fixed a regression in Django 4.2 that caused :option:`makemigrations --check`\n  to stop displaying pending migrations (:ticket:`34457`).\n\n* Fixed a regression in Django 4.2 that caused a crash of\n  ``QuerySet.aggregate()`` with aggregates referencing other aggregates or\n  window functions through conditional expressions (:ticket:`34975`).\n\n* Fixed a regression in Django 4.2 that caused a crash when annotating a\n  ``QuerySet`` with a ``Window`` expressions composed of a ``partition_by``\n  clause mixing field types and aggregation expressions (:ticket:`34987`).\n\n* Fixed a regression in Django 4.2 where the admin's change list page had\n  misaligned pagination links and inputs when using ``list_editable``\n  (:ticket:`34991`).\n\n* Fixed a regression in Django 4.2 where checkboxes in the admin would be\n  centered on narrower screen widths (:ticket:`34994`).\n\n* Fixed a regression in Django 4.2 that caused a crash of querysets with\n  aggregations on MariaDB when the ``ONLY_FULL_GROUP_BY`` SQL mode was enabled\n  (:ticket:`34992`).\n\n* Fixed a regression in Django 4.2 where the admin's read-only password widget\n  and some help texts were incorrectly aligned at tablet widths\n  (:ticket:`34982`).\n\n* Fixed a regression in Django 4.2 that caused a migration crash on SQLite when\n  altering unsupported ``Meta.db_table_comment`` (:ticket:`35006`).\n"
+   },
+   {
+    "id": "2D20a",
+    "file": "5.0/docs/releases/5.0.txt#1",
+    "role": "一手材料",
+    "text": "L1-6\n========================\nDjango 5.0 release notes\n========================\n\n*December 4, 2023*\n\n\nL332-337\nFile Storage\n~~~~~~~~~~~~\n\n* :meth:`.File.open` now passes all positional (``*args``) and keyword\n  arguments (``**kwargs``) to Python's built-in :func:`python:open`.\n\n"
+   }
+  ]
+ }
+}

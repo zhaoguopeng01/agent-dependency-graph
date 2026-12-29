@@ -1,0 +1,180 @@
+{
+ "G": [
+  {
+   "roles": {
+    "write": {
+     "rows": 8,
+     "decl": 8,
+     "origins": 17,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 6,
+     "start": 1797959452.445478,
+     "finish": 1797959503.767252,
+     "sec": 51.32,
+     "input_file_bytes": 66519,
+     "input_file_tokens": 22237,
+     "read_bytes": 51127,
+     "read_tokens": 15608,
+     "query_tokens": 92,
+     "answer_tokens": 914,
+     "answer_bytes": 2393,
+     "visible": 16614
+    }
+   },
+   "visible": 16614,
+   "state_bytes": 834311,
+   "wall": 51.79,
+   "cpu": 0.4811,
+   "source_count": 23,
+   "deliver_bytes": 2210,
+   "plan": {
+    "delivered": 0,
+    "items": 0,
+    "outside": 0,
+    "packet_bytes": 0,
+    "packet_count": 0,
+    "role_bytes": 0,
+    "separate_bytes": 0,
+    "source_versions": 23
+   }
+  },
+  {
+   "roles": {
+    "action": {
+     "requests": 7,
+     "start": 1797959505.0082629,
+     "finish": 1797959572.4234638,
+     "sec": 67.42,
+     "input_file_bytes": 160491,
+     "input_file_tokens": 58838,
+     "read_bytes": 120325,
+     "read_tokens": 45988,
+     "query_tokens": 113,
+     "answer_tokens": 722,
+     "answer_bytes": 1831,
+     "visible": 46823
+    },
+    "basis": {
+     "requests": 4,
+     "start": 1797959572.4480152,
+     "finish": 1797959612.761185,
+     "sec": 40.31,
+     "input_file_bytes": 158149,
+     "input_file_tokens": 58045,
+     "read_bytes": 59613,
+     "read_tokens": 24030,
+     "query_tokens": 56,
+     "answer_tokens": 252,
+     "answer_bytes": 651,
+     "visible": 24338
+    },
+    "write": {
+     "rows": 29,
+     "decl": 29,
+     "origins": 95,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 6,
+     "start": 1797959613.3112488,
+     "finish": 1797959732.571629,
+     "sec": 119.26,
+     "input_file_bytes": 142503,
+     "input_file_tokens": 53387,
+     "read_bytes": 86769,
+     "read_tokens": 33304,
+     "query_tokens": 113,
+     "answer_tokens": 3745,
+     "answer_bytes": 9030,
+     "visible": 37162
+    }
+   },
+   "visible": 108323,
+   "state_bytes": 2269640,
+   "wall": 228.14,
+   "cpu": 1.2165,
+   "source_count": 44,
+   "deliver_bytes": 10161,
+   "plan": {
+    "delivered": 8,
+    "items": 8,
+    "outside": 0,
+    "packet_bytes": 159242,
+    "packet_count": 1,
+    "role_bytes": 1643,
+    "separate_bytes": 1237424,
+    "source_versions": 51
+   },
+   "queues": {
+    "basis_change": 0,
+    "basis_open": 0,
+    "change": 3,
+    "keep": 5,
+    "refresh_only": 1,
+    "replace": 0,
+    "review": 3,
+    "uncertain": 0
+   }
+  }
+ ],
+ "R": [
+  {
+   "roles": {
+    "write": {
+     "rows": 9,
+     "decl": 9,
+     "origins": 14,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 5,
+     "start": 1797959452.7501068,
+     "finish": 1797959500.1511738,
+     "sec": 47.4,
+     "input_file_bytes": 66519,
+     "input_file_tokens": 22237,
+     "read_bytes": 42568,
+     "read_tokens": 14884,
+     "query_tokens": 67,
+     "answer_tokens": 907,
+     "answer_bytes": 2318,
+     "visible": 15858
+    }
+   },
+   "visible": 15858,
+   "state_bytes": 0,
+   "wall": 47.4,
+   "cpu": 0.0195,
+   "source_count": 23,
+   "deliver_bytes": 2169
+  },
+  {
+   "roles": {
+    "write": {
+     "rows": 24,
+     "decl": 24,
+     "origins": 65,
+     "not_opened": [],
+     "unlinked": [],
+     "requests": 6,
+     "start": 1797959504.12692,
+     "finish": 1797959588.7383108,
+     "sec": 84.61,
+     "input_file_bytes": 140044,
+     "input_file_tokens": 52509,
+     "read_bytes": 59818,
+     "read_tokens": 21699,
+     "query_tokens": 71,
+     "answer_tokens": 2795,
+     "answer_bytes": 6751,
+     "visible": 24565
+    }
+   },
+   "visible": 24565,
+   "state_bytes": 0,
+   "wall": 84.62,
+   "cpu": 0.0349,
+   "source_count": 44,
+   "deliver_bytes": 8182
+  }
+ ]
+}

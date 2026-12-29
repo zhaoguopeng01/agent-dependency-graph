@@ -1,0 +1,2489 @@
+{
+  "algorithm": "7c17a08de5cc9bed6bf7ce3daf68b25d57a15dbaedaae35b0492904f5e3707a7",
+  "first_hash": "a87182f28d066a87a35a052412a608a61b1a8ed2fc0588f13e2ba97cd881de1d",
+  "adaptive": {
+    "prediction": "6b777651b2b0edcdcd6a1575326b91623fb5f8af9c99fd6a4172c8aea3ac8af0",
+    "docs": {
+      "9": {
+        "frames": 6,
+        "edges": 7,
+        "version": "d3fd4c30cf1aed5dc00d506395cd8fc8fd76a9fad61abc29f2c9c9efcfafcab3",
+        "original_tokens": 1185,
+        "same_hit": true,
+        "changed_rejected": true,
+        "permutation_equal": true
+      },
+      "13": {
+        "frames": 28,
+        "edges": 76,
+        "version": "61708c0e1fb54db90433f22c798ef4910ef7408ab7b9211aeb7f836fbad528aa",
+        "original_tokens": 4058,
+        "same_hit": true,
+        "changed_rejected": true,
+        "permutation_equal": true
+      },
+      "wrong2": {
+        "frames": 10,
+        "edges": 22,
+        "version": "1d6a9634c0cb43130ede33571db6a9634143827d6ac67f29a0de51c4d5269e18",
+        "original_tokens": 2050,
+        "same_hit": true,
+        "changed_rejected": true,
+        "permutation_equal": true
+      }
+    },
+    "lanes": {
+      "all": {
+        "directions": 105,
+        "confirmed_ref": 58,
+        "ambiguous_ref": 8,
+        "distant_ref": 37,
+        "checked": {
+          "明确": 75,
+          "模糊": 18,
+          "不成立": 12,
+          "未判": 0
+        },
+        "impact": {
+          "影响": 40,
+          "无影响": 71,
+          "关系不成立": 16
+        }
+      },
+      "reviewable": {
+        "directions": 97,
+        "confirmed_ref": 58,
+        "ambiguous_ref": 8,
+        "distant_ref": 37,
+        "checked": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5,
+          "未判": 0
+        },
+        "impact": {
+          "影响": 38,
+          "无影响": 70,
+          "关系不成立": 10
+        }
+      },
+      "without_semantic_reviewable": {
+        "directions": 36,
+        "confirmed_ref": 21,
+        "ambiguous_ref": 2,
+        "distant_ref": 6,
+        "checked": {
+          "明确": 25,
+          "模糊": 2,
+          "不成立": 9,
+          "未判": 0
+        },
+        "impact": {
+          "影响": 16,
+          "无影响": 20,
+          "关系不成立": 8
+        }
+      },
+      "priority": {
+        "directions": 15,
+        "confirmed_ref": 13,
+        "ambiguous_ref": 1,
+        "distant_ref": 4,
+        "checked": {
+          "明确": 14,
+          "模糊": 1,
+          "不成立": 0,
+          "未判": 0
+        },
+        "impact": {
+          "影响": 7,
+          "无影响": 13,
+          "关系不成立": 0
+        }
+      }
+    },
+    "events": {
+      "with_semantic": {
+        "n": 53,
+        "counts": {
+          "影响": 40,
+          "无影响": 12,
+          "关系不成立": 1
+        },
+        "background_only": [
+          [
+            "wrong2",
+            "1@182",
+            "1@145"
+          ],
+          [
+            "wrong3",
+            "1@182",
+            "1@145"
+          ]
+        ],
+        "old_rc7r1_symmetric_diff": 0
+      },
+      "without_semantic": {
+        "n": 18,
+        "counts": {
+          "影响": 14,
+          "无影响": 4
+        },
+        "background_only": [],
+        "old_rc7r1_symmetric_diff": 35
+      }
+    },
+    "event_details": {
+      "9": {
+        "version": "d3fd4c30cf1aed5dc00d506395cd8fc8fd76a9fad61abc29f2c9c9efcfafcab3",
+        "event": "4c0c0b0634ba5fc96f8f2d4929bff17d9e95d59f7624ab9fbc33e3c8566b0837",
+        "alerts": [
+          {
+            "src": "2@115",
+            "dst": "2@216",
+            "tier": "priority",
+            "channels": [
+              "依据",
+              "样本"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "2@115",
+            "dst": "2@263",
+            "tier": "priority",
+            "channels": [
+              "依据",
+              "样本",
+              "本次组合能否沿用"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "13": {
+        "version": "61708c0e1fb54db90433f22c798ef4910ef7408ab7b9211aeb7f836fbad528aa",
+        "event": "538a7882567807351f4068bf852b00d44cdaa3541e6bd1fe39ecba6b0c5b103d",
+        "alerts": [
+          {
+            "src": "3@0",
+            "dst": "3@20",
+            "tier": "priority",
+            "channels": [
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@0",
+            "dst": "3@606",
+            "tier": "review",
+            "channels": [
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@335",
+            "dst": "3@399",
+            "tier": "priority",
+            "channels": [
+              "依据"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@335",
+            "dst": "3@989",
+            "tier": "review",
+            "channels": [
+              "依据"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@399",
+            "dst": "3@606",
+            "tier": "review",
+            "channels": [
+              "依据"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@489",
+            "dst": "3@0",
+            "tier": "review",
+            "channels": [
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@489",
+            "dst": "3@512",
+            "tier": "review",
+            "channels": [
+              "是否仍需等待"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@489",
+            "dst": "3@606",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@489",
+            "dst": "3@669",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "资格",
+              "限制"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@606",
+            "dst": "3@0",
+            "tier": "review",
+            "channels": [
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@606",
+            "dst": "3@489",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@606",
+            "dst": "3@669",
+            "tier": "priority",
+            "channels": [
+              "依据",
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@669",
+            "dst": "3@489",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "资格",
+              "限制"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@825",
+            "dst": "3@886",
+            "tier": "review",
+            "channels": [
+              "限制"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@926",
+            "dst": "3@1015",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "限制"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@926",
+            "dst": "3@989",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "限制"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@989",
+            "dst": "3@1015",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "限制"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "wrong2": {
+        "version": "1d6a9634c0cb43130ede33571db6a9634143827d6ac67f29a0de51c4d5269e18",
+        "event": "86261754e1affb02efbad9956965e40f037df968807dd2459951dd514505debf",
+        "alerts": [
+          {
+            "src": "1@0",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@182",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@123",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@145",
+            "tier": "context",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@123",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@145",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@182",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@340",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@145",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@368",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@368",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "wrong3": {
+        "version": "1d6a9634c0cb43130ede33571db6a9634143827d6ac67f29a0de51c4d5269e18",
+        "event": "b30cc574e2c9ae0abc03f6eb0472cb4a423c18e2846d2f6404becd7dcf06e7f8",
+        "alerts": [
+          {
+            "src": "1@0",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@182",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@0",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@123",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@145",
+            "tier": "context",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@28",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@182",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@123",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@145",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@182",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@340",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@145",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@368",
+            "tier": "priority",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@368",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          }
+        ]
+      }
+    },
+    "event_rule_details": {
+      "9": {
+        "version": "729817093d0b1f3145691e423d2bba10249eab684b827f2cbc87f6f9c651303f",
+        "event": "4c0c0b0634ba5fc96f8f2d4929bff17d9e95d59f7624ab9fbc33e3c8566b0837",
+        "alerts": [
+          {
+            "src": "2@115",
+            "dst": "2@216",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "样本"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "2@115",
+            "dst": "2@263",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "样本",
+              "本次组合能否沿用"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "13": {
+        "version": "c47e35fa9d44196245d31030acce2d08702cf958c99576d5ed007010611a99bb",
+        "event": "538a7882567807351f4068bf852b00d44cdaa3541e6bd1fe39ecba6b0c5b103d",
+        "alerts": [
+          {
+            "src": "3@335",
+            "dst": "3@399",
+            "tier": "review",
+            "channels": [
+              "依据"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@606",
+            "dst": "3@0",
+            "tier": "review",
+            "channels": [
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@606",
+            "dst": "3@669",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "资格"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "3@989",
+            "dst": "3@1015",
+            "tier": "review",
+            "channels": [
+              "依据",
+              "限制"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "wrong2": {
+        "version": "788448f99b1ce10c43d5b6e4f3d2f007e926ca51539a4ef8b703bb77fb5f422b",
+        "event": "86261754e1affb02efbad9956965e40f037df968807dd2459951dd514505debf",
+        "alerts": [
+          {
+            "src": "1@182",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@123",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@368",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          }
+        ]
+      },
+      "wrong3": {
+        "version": "788448f99b1ce10c43d5b6e4f3d2f007e926ca51539a4ef8b703bb77fb5f422b",
+        "event": "b30cc574e2c9ae0abc03f6eb0472cb4a423c18e2846d2f6404becd7dcf06e7f8",
+        "alerts": [
+          {
+            "src": "1@182",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@123",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@28",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@145",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@340",
+            "dst": "1@368",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          },
+          {
+            "src": "1@368",
+            "dst": "1@438",
+            "tier": "review",
+            "channels": [
+              "配置"
+            ],
+            "can_authorize": false
+          }
+        ]
+      }
+    },
+    "changed_pairs": []
+  },
+  "prediction": "6b777651b2b0edcdcd6a1575326b91623fb5f8af9c99fd6a4172c8aea3ac8af0",
+  "sources": {
+    "G4_rc10_v1/edges10.py": "7c17a08de5cc9bed6bf7ce3daf68b25d57a15dbaedaae35b0492904f5e3707a7",
+    "G4_rc6_v1/prediction.lock.json": "2557474622f14fa2486794383998b01c0717d04941171bce703ad4e1c647b00b",
+    "G4_rc6_v1/relations6.py": "e1eb78ac09a1cd5b38aac08b2746e88e643520dd810459960a2aa1f5da8ebc3f",
+    "G4_rc6_v1/represent6.py": "5f510657dd03ff2345f9ac2adbd99c51146f48116a533ae0376146cd64d77ec3",
+    "G4_rc7_v1/impact7.py": "079a06638e8e1771c9c9b06de68414621d17340b6f9921a5a7d15bdb64ced511",
+    "G4_rc6_v1/semantic/9/use/request.json": "3989cafcbe20206e0eb3e34034699c2f452aba9e711d90e5cc772b1220a3d787",
+    "G4_rc6_v1/semantic/9/record.json": "d40cb33bb2d6ac2d8c001bf22297fe2075936777cb1807970b0717c0ec975e88",
+    "G4_rc6_v1/semantic/13/use/request.json": "e590b9164e19a430a919597261ac832fb57990475ba6a1baf1dc337da9dab027",
+    "G4_rc6_v1/semantic/13/record.json": "75274b38ba08913fcbbc30673d860ea160da3060097c25e87e9990273399b421",
+    "G4_rc6_v1/semantic/wrong2/use/request.json": "2859d49d5680f28844241369f59dd77f54b2e4b77a86714879c970c3ab50fbf3",
+    "G4_rc6_v1/semantic/wrong2/record.json": "0549dbc0b03c86060ff32aaa67add6c4e58755ff01d6f1f4488823a472f6e4b1",
+    "G4_rc7_v1/revise7.py": "29bc7d15e56b4f8871e3e8d92bc7be9a993fcb95f341612d02649ab9b8c699d5"
+  },
+  "marks": {
+    "G4_rc6_v1/scores.json": "3d1a831c2414783c8ab321d477b1ca6aee490434e6c835f4d4f7bd47b0109d33",
+    "G4_rc6_v1/pair_check/result.json": "268008ad07162933e06bbadeeadb62f36f44fe7ed1cdccfb67abdbf36afa6747",
+    "G4_rc7_v1/r1.scores.json": "572014a691088e1de242f07732d3bc5cdc32248f1d64b699a71fafa2fc68bab2"
+  },
+  "docs": {
+    "9": {
+      "frames": 6,
+      "edges": 7,
+      "version": "af5e9e4f32845ea1ce24b60e0df8c1ce121791acec42428ab1200a3abed4dc08",
+      "original_tokens": 1185,
+      "same_hit": true,
+      "changed_rejected": true,
+      "permutation_equal": true
+    },
+    "13": {
+      "frames": 28,
+      "edges": 76,
+      "version": "0bc5b2c4129a278e6ffa56875ea83ab7c7fb34421796b585b38f2b481f07f31a",
+      "original_tokens": 4058,
+      "same_hit": true,
+      "changed_rejected": true,
+      "permutation_equal": true
+    },
+    "wrong2": {
+      "frames": 10,
+      "edges": 22,
+      "version": "75d0f0de0df230773bcb911518dec63d16fc3f3adbc6c5bd814d8d6a957d74bf",
+      "original_tokens": 2050,
+      "same_hit": true,
+      "changed_rejected": true,
+      "permutation_equal": true
+    }
+  },
+  "reference": {
+    "confirmed": 64,
+    "ambiguous": 12,
+    "distant": 42,
+    "judged": 105,
+    "impact_events": 127,
+    "impact_labels": {
+      "影响": 40,
+      "无影响": 71,
+      "关系不成立": 16
+    }
+  },
+  "lanes": {
+    "rc6_rule": {
+      "directions": 36,
+      "confirmed_ref": 21,
+      "ambiguous_ref": 2,
+      "distant_ref": 6,
+      "checked": {
+        "明确": 25,
+        "模糊": 2,
+        "不成立": 9,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 16,
+        "无影响": 20,
+        "关系不成立": 8
+      }
+    },
+    "rc6_semantic": {
+      "directions": 93,
+      "confirmed_ref": 57,
+      "ambiguous_ref": 7,
+      "distant_ref": 36,
+      "checked": {
+        "明确": 73,
+        "模糊": 17,
+        "不成立": 3,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 37,
+        "无影响": 69,
+        "关系不成立": 8
+      }
+    },
+    "old_union": {
+      "directions": 105,
+      "confirmed_ref": 58,
+      "ambiguous_ref": 8,
+      "distant_ref": 37,
+      "checked": {
+        "明确": 75,
+        "模糊": 18,
+        "不成立": 12,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 40,
+        "无影响": 71,
+        "关系不成立": 16
+      }
+    },
+    "rc10_without_semantic_reviewable": {
+      "directions": 14,
+      "confirmed_ref": 11,
+      "ambiguous_ref": 1,
+      "distant_ref": 2,
+      "checked": {
+        "明确": 12,
+        "模糊": 0,
+        "不成立": 2,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 7,
+        "无影响": 7,
+        "关系不成立": 2
+      }
+    },
+    "priority": {
+      "directions": 15,
+      "confirmed_ref": 13,
+      "ambiguous_ref": 1,
+      "distant_ref": 4,
+      "checked": {
+        "明确": 14,
+        "模糊": 1,
+        "不成立": 0,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 7,
+        "无影响": 13,
+        "关系不成立": 0
+      }
+    },
+    "review": {
+      "directions": 82,
+      "confirmed_ref": 45,
+      "ambiguous_ref": 7,
+      "distant_ref": 33,
+      "checked": {
+        "明确": 61,
+        "模糊": 16,
+        "不成立": 5,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 31,
+        "无影响": 57,
+        "关系不成立": 10
+      }
+    },
+    "context": {
+      "directions": 8,
+      "confirmed_ref": 0,
+      "ambiguous_ref": 0,
+      "distant_ref": 0,
+      "checked": {
+        "明确": 0,
+        "模糊": 1,
+        "不成立": 7,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 2,
+        "无影响": 1,
+        "关系不成立": 6
+      }
+    },
+    "rc10_reviewable": {
+      "directions": 97,
+      "confirmed_ref": 58,
+      "ambiguous_ref": 8,
+      "distant_ref": 37,
+      "checked": {
+        "明确": 75,
+        "模糊": 17,
+        "不成立": 5,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 38,
+        "无影响": 70,
+        "关系不成立": 10
+      }
+    },
+    "all": {
+      "directions": 105,
+      "confirmed_ref": 58,
+      "ambiguous_ref": 8,
+      "distant_ref": 37,
+      "checked": {
+        "明确": 75,
+        "模糊": 18,
+        "不成立": 12,
+        "未判": 0
+      },
+      "impact": {
+        "影响": 40,
+        "无影响": 71,
+        "关系不成立": 16
+      }
+    }
+  },
+  "unrecovered": [
+    [
+      "13",
+      "3@399",
+      "3@989"
+    ],
+    [
+      "13",
+      "3@577",
+      "3@512"
+    ],
+    [
+      "13",
+      "3@869",
+      "3@60"
+    ],
+    [
+      "13",
+      "3@869",
+      "3@606"
+    ],
+    [
+      "9",
+      "2@216",
+      "2@249"
+    ],
+    [
+      "wrong2",
+      "1@145",
+      "1@368"
+    ]
+  ],
+  "details": [
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@1053",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "section"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@108",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@20",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@60",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "direction",
+        "section"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@0",
+      "dst": "3@869",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "section"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@1015",
+      "dst": "3@1053",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@108",
+      "dst": "3@452",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction",
+        "section"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@20",
+      "dst": "3@108",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "模糊",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@20",
+      "dst": "3@60",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@221",
+      "dst": "3@235",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@221",
+      "dst": "3@489",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@221",
+      "dst": "3@718",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@221",
+      "dst": "3@926",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@254",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@283",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@335",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@399",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@424",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@235",
+      "dst": "3@452",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@254",
+      "dst": "3@235",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@254",
+      "dst": "3@577",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "模糊",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@254",
+      "dst": "3@777",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@235",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@335",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@399",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@424",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@489",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@512",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@577",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@777",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@886",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@283",
+      "dst": "3@989",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@335",
+      "dst": "3@399",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@335",
+      "dst": "3@989",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@399",
+      "dst": "3@424",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@399",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "模糊",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@424",
+      "dst": "3@235",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@424",
+      "dst": "3@452",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "模糊",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@452",
+      "dst": "3@108",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction",
+        "section"
+      ],
+      "reference": "模糊",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@0",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "section"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@512",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@569",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@577",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "scope"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "模糊",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@489",
+      "dst": "3@669",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@512",
+      "dst": "3@569",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@569",
+      "dst": "3@489",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@569",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@577",
+      "dst": "3@606",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@60",
+      "dst": "3@108",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@606",
+      "dst": "3@0",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction",
+        "section"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@606",
+      "dst": "3@489",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@606",
+      "dst": "3@669",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@669",
+      "dst": "3@489",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@718",
+      "dst": "3@748",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@718",
+      "dst": "3@777",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@718",
+      "dst": "3@825",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@718",
+      "dst": "3@869",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@718",
+      "dst": "3@886",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@748",
+      "dst": "3@718",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@748",
+      "dst": "3@825",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@777",
+      "dst": "3@718",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@777",
+      "dst": "3@825",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@777",
+      "dst": "3@886",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@825",
+      "dst": "3@718",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@825",
+      "dst": "3@869",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@825",
+      "dst": "3@886",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "模糊"
+    },
+    {
+      "doc": "13",
+      "src": "3@869",
+      "dst": "3@718",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@869",
+      "dst": "3@886",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@886",
+      "dst": "3@718",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [
+        "conditional",
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "13",
+      "src": "3@926",
+      "dst": "3@1015",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@926",
+      "dst": "3@1053",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@926",
+      "dst": "3@989",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "scope"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "13",
+      "src": "3@989",
+      "dst": "3@1015",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "9",
+      "src": "2@115",
+      "dst": "2@216",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "9",
+      "src": "2@115",
+      "dst": "2@263",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "9",
+      "src": "2@249",
+      "dst": "2@216",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "9",
+      "src": "2@249",
+      "dst": "2@263",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "9",
+      "src": "2@249",
+      "dst": "2@57",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "模糊"
+    },
+    {
+      "doc": "9",
+      "src": "2@57",
+      "dst": "2@115",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "9",
+      "src": "2@57",
+      "dst": "2@263",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@0",
+      "dst": "1@145",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@0",
+      "dst": "1@182",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@0",
+      "dst": "1@28",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@0",
+      "dst": "1@368",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@0",
+      "dst": "1@474",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@123",
+      "dst": "1@28",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "未列",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@182",
+      "dst": "1@145",
+      "reasons": [
+        "rule"
+      ],
+      "tier": "context",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "不成立"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@182",
+      "dst": "1@28",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "模糊",
+      "judged": "模糊"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@182",
+      "dst": "1@438",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@242",
+      "dst": "1@145",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "未列",
+      "judged": "模糊"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@242",
+      "dst": "1@28",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@242",
+      "dst": "1@368",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "模糊",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@242",
+      "dst": "1@438",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@123",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@145",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@182",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "direction"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@340",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@368",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@28",
+      "dst": "1@438",
+      "reasons": [
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@340",
+      "dst": "1@145",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@340",
+      "dst": "1@368",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "priority",
+      "barrier": [],
+      "reference": "明确",
+      "judged": "明确"
+    },
+    {
+      "doc": "wrong2",
+      "src": "1@368",
+      "dst": "1@438",
+      "reasons": [
+        "rule",
+        "semantic"
+      ],
+      "tier": "review",
+      "barrier": [
+        "conditional"
+      ],
+      "reference": "明确",
+      "judged": "明确"
+    }
+  ]
+}

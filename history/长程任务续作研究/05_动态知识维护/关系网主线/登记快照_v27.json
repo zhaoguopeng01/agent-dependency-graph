@@ -1,0 +1,37 @@
+{
+ "上一登记": "登记快照_v26.json",
+ "封存条数": 7,
+ "工作范围": "原计量函数与跨账本额度的独立离线补验，原文件与 G 核心不变。",
+ "接入版本": "v4.r3",
+ "本次实验复核": "G5_3_v1/verify53.py",
+ "本轮实际计量_纳美元": 0,
+ "本轮客户端启动": 0,
+ "本轮真实请求": 0,
+ "核对": {
+  "G5_3_v1/SHA256SUMS": "206711f60c396b55374a5b16f381273ff54089aa4d1fbbb377ac1fd13fe8cba4",
+  "G5_3_v1/evidence/final.json": "b6e87b71fe45f27e01a62fba16a2af90171c5767d31eca565a790bd47e804983",
+  "G5_3_控制器原入口补验_v1/00_原入口与隔离验收.md": "a217f31b63be604bb13d6eaf3b90687312cf0f9bd0359c2f7173fcf6eef1ab73",
+  "G5_3_控制器原入口补验_v1/SHA256SUMS": "0f620419ed7c32739be2dd459702cdbf87035ed11f1e6b2a851e1cdb46ac345c",
+  "G5_3_控制器原入口补验_v1/fee_and_profile.patch": "e064dea1170a89f53e6aa813da4ca150b3ad152a0364a908d2b643413906c4f3",
+  "G5_3_控制器原入口补验_v1/matched_usage.py": "9de3011ec29890ed7a4e383c48ba86119d63f28e0024db64cc5437b927bdedda",
+  "G5_3_控制器原入口补验_v1/request_bound.py": "e9670b7f8e0615715195e92f60ee8a402d24b60fddecc2c41ba66edd5156f396",
+  "G5_3_控制器原入口补验_v1/result.json": "8c3a95ee6cd123a7bbc6ccdc8b6b4ce9968668b06899ddd52015b74c2581fcd8",
+  "G5_3_控制器原入口补验_v1/usage_check.json": "87ee4b80de316645d985a4fd8236c6645461d28b437b6a56799bd7e9333d2d6c",
+  "G5_3_控制器原入口补验_v1/verify_bridge.py": "7b02d9de1817eb982fe83fe729ee9f1a2bc5a681a0073bb84f777c980af12d7a",
+  "版本台账_G5.3_控制器补验.md": "14ad4c7190d70a6eeb5c10e6ab528768d8d94f2fb8ff8ff5d73e3950b52ce45d",
+  "登记快照_v26.json": "84e8983c55c23ddf350897d8625679e2c01493bdcfdb40eca7c5dc92ac6471b3"
+ },
+ "核心冻结": true,
+ "正式基准": false,
+ "版本": "G5.3",
+ "研究候选": "G5_3_v1/g53.py",
+ "研究入口": "G5_3_v1/entry53.py",
+ "累计计量_纳美元": 161980350,
+ "补验完整配对": false,
+ "补验程序": [
+  "G5_3_控制器原入口补验_v1/verify_bridge.py",
+  "G5_3_控制器原入口补验_v1/matched_usage.py"
+ ],
+ "评审": "G5_3_控制器原入口补验_v1/00_原入口与隔离验收.md",
+ "默认切换": false
+}

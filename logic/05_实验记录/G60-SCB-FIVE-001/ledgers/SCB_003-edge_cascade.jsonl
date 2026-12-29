@@ -1,0 +1,13 @@
+{"case_id":"SCB_003","event":"start","method":"edge_cascade","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"content_sha256":"2f6b55c65b60e7f018c1fb22564c36da42dfab6ad0ac03e61ee79534a980edb0","event":"request","reserve_nusd":129410750,"row":3,"seq":2,"stage":"write"}
+{"call":1,"cost":{"cached_tokens":0,"input_tokens":1283,"list_nusd":3491250,"output_tokens":89,"reasoning_tokens":0},"event":"reuse","row":4,"seq":3}
+{"call":1,"content_sha256":"912fa101770b33b1351d7611e8f40a618c449cde1b02e08d312da70b2c35ac54","event":"decoded","row":5,"seq":4,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"ACTION"}]}}
+{"call":2,"content_sha256":"614705af5bbcc7cda0c6730d677173709d6283ae5a6cc24e5153de44c571485a","event":"request","reserve_nusd":130236750,"row":6,"seq":5,"stage":"write"}
+{"call":2,"cost":{"cached_tokens":0,"input_tokens":1398,"list_nusd":5162500,"output_tokens":194,"reasoning_tokens":0},"event":"reuse","row":7,"seq":6}
+{"call":2,"content_sha256":"8775e293ac6e02343318ecf7f1a4756755e2d1c1bfe4bf3c16a45e69a70f7fa5","event":"decoded","row":8,"seq":7,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c1","relation":"DEPENDS_ON"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"FACT"}]}}
+{"call":3,"content_sha256":"5dee18161741337ebb17c2cb407fea13108516d8bc8ca95d8a08f4799ca08dd2","event":"request","reserve_nusd":131825750,"row":9,"seq":8,"stage":"write"}
+{"call":3,"cost":{"cached_tokens":0,"input_tokens":1604,"list_nusd":6251000,"output_tokens":246,"reasoning_tokens":0},"event":"reuse","row":10,"seq":9}
+{"call":3,"content_sha256":"8015b01efe0816eb5f036e7f7cb176815996b058339ba202e4d2780d1ec0fd29","event":"decoded","row":11,"seq":10,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c1","relation":"DEPENDS_ON"}]],"target":"c2","weak":[]}],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"},{"id":"c2","initial":"CURRENT","kind":"FACT"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":12,"seq":11,"stage":"write"}
+{"event":"finish","row":13,"seq":12}

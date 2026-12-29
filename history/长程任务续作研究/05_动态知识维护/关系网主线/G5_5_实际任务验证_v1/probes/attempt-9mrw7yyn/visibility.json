@@ -1,0 +1,140 @@
+{
+  "checks": [
+    {
+      "expected": 1,
+      "label": "恢复至原期次",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          "inputs/visit.md"
+        ],
+        [
+          "work/catalog.md"
+        ],
+        "",
+        []
+      ],
+      "label": "限制源、逐行副本和依读稿一并隐藏",
+      "observed": [
+        [
+          "inputs/visit.md"
+        ],
+        [
+          "work/catalog.md"
+        ],
+        "",
+        []
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "incomplete-constraints",
+        "incomplete-task",
+        "incomplete-visibility"
+      ],
+      "label": "资料范围缺口明确",
+      "observed": [
+        "incomplete-constraints",
+        "incomplete-task",
+        "incomplete-visibility"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [],
+      "label": "用途材料和回包不含受限正文、路径及副本",
+      "observed": [],
+      "passed": true
+    },
+    {
+      "expected": "restricted record",
+      "label": "历史原件受当前权限约束",
+      "observed": "restricted record",
+      "passed": true
+    },
+    {
+      "expected": "restricted draft",
+      "label": "旧稿受当前权限约束",
+      "observed": "restricted draft",
+      "passed": true
+    },
+    {
+      "expected": "借展柜编码 JQ-6798",
+      "label": "授权用途可读",
+      "observed": "借展柜编码 JQ-6798",
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "label": "恢复至原期次",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "expected": "新公开版到馆说明。",
+      "label": "新公开版本可见",
+      "observed": "新公开版到馆说明。",
+      "passed": true
+    },
+    {
+      "expected": "restricted record",
+      "label": "新授权不能追溯开放限制期版本",
+      "observed": "restricted record",
+      "passed": true
+    },
+    {
+      "expected": false,
+      "label": "历史隐藏行未从增量材料带出",
+      "observed": false,
+      "passed": true
+    },
+    {
+      "expected": 3,
+      "label": "恢复至原期次",
+      "observed": 3,
+      "passed": true
+    }
+  ],
+  "name": "visibility",
+  "passed": true,
+  "runs": [],
+  "seals": [
+    {
+      "parent": {
+        "native": "50b5eaf29915ebc42c6cf6eb1217659f1cf0686f2e093cfbe873049cf70e25b5",
+        "pin": "d49941993c5dfe8b3ecae57f6fd498db421df6afbb67e1464e44b0ea5c6642b6",
+        "stage": 1,
+        "version": "G5.4"
+      },
+      "pin": "a766064e0bd330d12682acd881d7839a4286b67882ded563f8284e43a326e0f5",
+      "stage": 1,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "f909c98f8fc63c6414265af13a19e8d3e66529a150e0fd5ac62adee54e723822",
+        "pin": "80fad9a48afd6096d77051e6ccb562600f1cad27c083e524d58326bc6f364e42",
+        "stage": 2,
+        "version": "G5.4"
+      },
+      "pin": "2a069c903a17d2630179705415ccde27df4278cce8387cb8f401729d8c53a442",
+      "stage": 2,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "66f1576b6407309388cec1d3e8b2ef4d14051ca6904ff03bc570225444fba629",
+        "pin": "39b4b3b771c0bb941b0256a2f59de7fc989130524b21b4de54006fb49450da0f",
+        "stage": 3,
+        "version": "G5.4"
+      },
+      "pin": "4df7e62c8b3dfd4af7cb8dc33ce377df3984cc5b23a9c02f4b6023ad05e2e6dd",
+      "stage": 3,
+      "version": "G5.5"
+    }
+  ]
+}

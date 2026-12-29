@@ -1,0 +1,93 @@
+{
+ "version": "2.2.0",
+ "ordinary": {
+  "type": "ok",
+  "dtype": "object",
+  "backend": null
+ },
+ "future_auto": {
+  "type": "ImportError",
+  "msg": "pyarrow>=10.0.1 is required for PyArrow backed StringArray."
+ },
+ "explicit_arrow": {
+  "type": "ImportError",
+  "msg": "pyarrow>=10.0.1 is required for PyArrow backed StringArray."
+ },
+ "python": {
+  "type": "ok",
+  "dtype": "string",
+  "backend": "python"
+ },
+ "groupby_and_writeback": [
+  {
+   "cow": false,
+   "default_group_columns": [
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "exclude": [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ]
+   ],
+   "chained": [
+    0,
+    0,
+    30
+   ],
+   "loc": [
+    2,
+    2,
+    30
+   ],
+   "warnings": [
+    "DeprecationWarning",
+    "FutureWarning"
+   ]
+  },
+  {
+   "cow": true,
+   "default_group_columns": [
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "exclude": [
+    [
+     "y"
+    ],
+    [
+     "y"
+    ]
+   ],
+   "chained": [
+    10,
+    20,
+    30
+   ],
+   "loc": [
+    2,
+    2,
+    30
+   ],
+   "warnings": [
+    "DeprecationWarning",
+    "ChainedAssignmentError"
+   ]
+  }
+ ]
+}

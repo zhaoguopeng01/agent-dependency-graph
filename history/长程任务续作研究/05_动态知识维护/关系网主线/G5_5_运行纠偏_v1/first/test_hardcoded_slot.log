@@ -1,0 +1,264 @@
+test_bad_reply (__main__.PathTesting.test_bad_reply) ... FAIL
+test_changed_commission_and_rule (__main__.PathTesting.test_changed_commission_and_rule) ... FAIL
+test_changed_seal (__main__.PathTesting.test_changed_seal) ... FAIL
+test_deferred_is_unknown_and_full_fallback (__main__.PathTesting.test_deferred_is_unknown_and_full_fallback) ... FAIL
+test_epoch_does_not_transfer (__main__.PathTesting.test_epoch_does_not_transfer) ... ok
+test_field_receipt_to_author (__main__.PathTesting.test_field_receipt_to_author) ... ok
+test_gate_precedes_work (__main__.PathTesting.test_gate_precedes_work) ... ok
+test_historical_instead_of_current (__main__.PathTesting.test_historical_instead_of_current) ... FAIL
+test_independent_reread (__main__.PathTesting.test_independent_reread) ... FAIL
+test_omitted_or_unseen_not_a_read (__main__.PathTesting.test_omitted_or_unseen_not_a_read) ... ok
+test_overflow (__main__.PathTesting.test_overflow) ... FAIL
+test_restricted_release (__main__.PathTesting.test_restricted_release) ... FAIL
+test_reuse_change_and_equal_value_switch (__main__.PathTesting.test_reuse_change_and_equal_value_switch) ... ok
+test_scope_expiry (__main__.PathTesting.test_scope_expiry) ... FAIL
+test_undeclared_unlinked_and_downstream (__main__.PathTesting.test_undeclared_unlinked_and_downstream) ... FAIL
+test_unregistered_calculation (__main__.PathTesting.test_unregistered_calculation) ... ok
+test_withdraw_and_reissue (__main__.PathTesting.test_withdraw_and_reissue) ... FAIL
+
+======================================================================
+FAIL: test_bad_reply (__main__.PathTesting.test_bad_reply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 135, in test_bad_reply
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_changed_commission_and_rule (__main__.PathTesting.test_changed_commission_and_rule)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 128, in test_changed_commission_and_rule
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_changed_seal (__main__.PathTesting.test_changed_seal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 141, in test_changed_seal
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_deferred_is_unknown_and_full_fallback (__main__.PathTesting.test_deferred_is_unknown_and_full_fallback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 81, in test_deferred_is_unknown_and_full_fallback
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_historical_instead_of_current (__main__.PathTesting.test_historical_instead_of_current)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 145, in test_historical_instead_of_current
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_independent_reread (__main__.PathTesting.test_independent_reread)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 108, in test_independent_reread
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_overflow (__main__.PathTesting.test_overflow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 132, in test_overflow
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_restricted_release (__main__.PathTesting.test_restricted_release)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 125, in test_restricted_release
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_scope_expiry (__main__.PathTesting.test_scope_expiry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 122, in test_scope_expiry
+    self.go(1,table(90,91),writer=self.simple,rules=[dict(RULE,end=1)])
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_undeclared_unlinked_and_downstream (__main__.PathTesting.test_undeclared_unlinked_and_downstream)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 68, in test_undeclared_unlinked_and_downstream
+    self.go(1,table(90,91),writer=self.simple,dest=W)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+======================================================================
+FAIL: test_withdraw_and_reissue (__main__.PathTesting.test_withdraw_and_reissue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_path.py", line 102, in test_withdraw_and_reissue
+    self.go(1,table(90,91),writer=self.simple)
+  File "test_path.py", line 36, in go
+    out=stage(self.root,'local-check','probe',t,task,files,prev=self.prev,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 180, in stage
+    obs,paper=_author(g,purpose,action,p,items,route,a,invoke,writer,dest,paths,guide)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 124, in _author
+    response=invoke(ctx,writer)
+             ^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 163, in invoke
+    reply=deepcopy(fn(ctx.request))
+                   ^^^^^^^^^^^^^^^
+  File "test_path.py", line 42, in simple
+    assert s['sources']['e1'][0]==A
+AssertionError
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.496s
+
+FAILED (failures=11)

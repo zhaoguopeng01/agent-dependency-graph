@@ -1,0 +1,16 @@
+{"case_id":"SCB_018","event":"start","method":"edge_cascade","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"content_sha256":"25c6ef5ee6083628397c0034337ce6a447495cb50bffd59657ee2419eb0bbb39","event":"request","reserve_nusd":129389750,"row":3,"seq":2,"stage":"write"}
+{"attempt":1,"call":1,"event":"dispatch","row":4,"seq":3}
+{"attempt":1,"call":1,"cost":{"cached_tokens":0,"input_tokens":1273,"list_nusd":3277750,"output_tokens":75,"reasoning_tokens":0},"event":"received","ms":1708,"row":5,"seq":4,"status":"completed"}
+{"call":1,"content_sha256":"cf13e57d0e10a91e3cfd1bc922c39086d990eb3ae1a39f11897f380ebf3b20b1","event":"decoded","row":6,"seq":5,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"}]}}
+{"call":2,"content_sha256":"4b4ebf991d44b4a982008f1736732b3c6aff2e39e278b52966b5cec395c2f873","event":"request","reserve_nusd":130156250,"row":7,"seq":6,"stage":"write"}
+{"attempt":1,"call":2,"event":"dispatch","row":8,"seq":7}
+{"attempt":1,"call":2,"cost":{"cached_tokens":0,"input_tokens":1375,"list_nusd":5696250,"output_tokens":235,"reasoning_tokens":0},"event":"received","ms":3315,"row":9,"seq":8,"status":"completed"}
+{"call":2,"content_sha256":"aaecd14d8106797ea727d3832715ac4932feb3257c8ad15ab14981d28b8a45ca","event":"decoded","row":10,"seq":9,"source":"actual","structure":{"archive":[],"bindings":[{"exhaustive":true,"routes":[[{"basis":"EXPLICIT","parent":"c3","relation":"DEPENDS_ON"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"FACT"},{"id":"c3","initial":"CURRENT","kind":"FACT"}]}}
+{"call":3,"content_sha256":"84a16329aa2489d33a1043e8d9d06a21b05c1cbcff879b2569c2debb8077fd54","event":"request","reserve_nusd":131999000,"row":11,"seq":10,"stage":"write"}
+{"attempt":1,"call":3,"event":"dispatch","row":12,"seq":11}
+{"attempt":1,"call":3,"cost":{"cached_tokens":0,"input_tokens":1626,"list_nusd":4091500,"output_tokens":89,"reasoning_tokens":0},"event":"received","ms":1810,"row":13,"seq":12,"status":"completed"}
+{"call":3,"content_sha256":"621cce0f4e6b63882944c1109cb2e2e8c77a20ffe46ce3c67d0e9df7237f80ef","event":"decoded","row":14,"seq":13,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"RULE"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":15,"seq":14,"stage":"write"}
+{"event":"finish","row":16,"seq":15}

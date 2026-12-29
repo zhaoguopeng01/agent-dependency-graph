@@ -1,0 +1,2349 @@
+{
+  "stats": {
+    "cases": 12,
+    "steps": 24,
+    "complete": 28,
+    "complete_GO": 20,
+    "same_value_and_action_new_sources": 2,
+    "complete_HOLD": 8
+  },
+  "rows": [
+    {
+      "case": "1a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "9de467244d55b71e72fc972095202079da7380ed1072d189677917639cb6ed97",
+      "result": {
+        "x": {
+          "value": 30,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "m@1"
+          ],
+          "rules": [
+            "gate@1"
+          ],
+          "supports": [
+            "a@1",
+            "b@1"
+          ]
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 30,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1",
+              "b@1",
+              "gate@1",
+              "m@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "a@1",
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "c@1",
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": [
+                  "a@1",
+                  "b@1"
+                ]
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "1a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "1a7025062d5f0c719a5537aa6a642046d942c6f24f734b871a452f3f1ee26734",
+      "result": {
+        "x": {
+          "value": 30,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "m@1"
+          ],
+          "rules": [
+            "gate@1"
+          ],
+          "supports": [
+            "c@1",
+            "d@1"
+          ]
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "qualification",
+            "before:a@1"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 30,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1",
+              "b@1",
+              "gate@1",
+              "m@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "a@1",
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "c@1",
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": [
+                  "a@1",
+                  "b@1"
+                ]
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 30,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "c@1",
+              "d@1",
+              "gate@1",
+              "m@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [
+                    "a"
+                  ],
+                  "valid": [
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "c@1",
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": [
+                  "c@1",
+                  "d@1"
+                ]
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "1a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "9de467244d55b71e72fc972095202079da7380ed1072d189677917639cb6ed97",
+      "result": {
+        "x": {
+          "value": 30,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "m@1"
+          ],
+          "rules": [
+            "gate@1"
+          ],
+          "supports": [
+            "a@1",
+            "b@1"
+          ]
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 30,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1",
+              "b@1",
+              "gate@1",
+              "m@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "a@1",
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "c@1",
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": [
+                  "a@1",
+                  "b@1"
+                ]
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "1a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "9e46d217ef3d4fca6d4b04665c0fe1df72e4e4efdeaaa0ea6d744ab2fbaa2329",
+      "result": {
+        "x": {
+          "value": 30,
+          "action": "HOLD",
+          "issues": [
+            "unsupported"
+          ],
+          "sources": [
+            "m@1"
+          ],
+          "rules": [
+            "gate@1"
+          ],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "qualification",
+            "before:a@1"
+          ],
+          [
+            "qualification",
+            "before:c@1"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 30,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1",
+              "b@1",
+              "gate@1",
+              "m@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "a@1",
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [],
+                  "valid": [
+                    "c@1",
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": [
+                  "a@1",
+                  "b@1"
+                ]
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 30,
+              "action": "HOLD",
+              "issues": [
+                "unsupported"
+              ]
+            },
+            "sources": [
+              "gate@1",
+              "m@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "a",
+                    "b"
+                  ],
+                  "missing": [
+                    "a"
+                  ],
+                  "valid": [
+                    "b@1"
+                  ]
+                },
+                {
+                  "rule": "gate@1",
+                  "group": [
+                    "c",
+                    "d"
+                  ],
+                  "missing": [
+                    "c"
+                  ],
+                  "valid": [
+                    "d@1"
+                  ]
+                }
+              ],
+              "parts": {
+                "sources": [
+                  "m@1"
+                ],
+                "rules": [
+                  "gate@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "2a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "2a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "290f2b267d435f9dfd075e4138c686494de0518b66b89cac57d7d72fa8baab43",
+      "result": {
+        "x": {
+          "value": null,
+          "action": "HOLD",
+          "issues": [
+            "conflict"
+          ],
+          "sources": [
+            "annex@1",
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "after:annex@1"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": null,
+              "action": "HOLD",
+              "issues": [
+                "conflict"
+              ]
+            },
+            "sources": [
+              "annex@1",
+              "book@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "annex@1",
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "2a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "2a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "d84b3e96f2f43dfbb2751db458e9726e45930335212e00b6011edff0cba9d86f",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": []
+      },
+      "patch": []
+    },
+    {
+      "case": "3a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "0d56a46ddd0789ae4e6aa5d54d5b32ff83fb0087483430c21e7b2a52fcb4854c",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@2"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "before:book@1"
+          ],
+          [
+            "facts",
+            "after:book@2"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@2"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@2"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "61cc78b0b49334296f8cf23d108c8b64a5a8dce1573579899a9de3bd3cff2501",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": []
+      },
+      "patch": []
+    },
+    {
+      "case": "4a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "3ba4eb3ebfdf474e61965224879296f9443c720b2bca8e35104f9164ef16dc1a",
+      "result": {
+        "x": {
+          "value": 71,
+          "action": "HOLD",
+          "issues": [
+            "banned"
+          ],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [
+            "n@1"
+          ],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 71,
+              "action": "HOLD",
+              "issues": [
+                "banned"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "n@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [
+                  "n@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "4a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "02664ab5a5089cc4577be55110020e402255d5d8663ce227b370f0170441a559",
+      "result": {
+        "x": {
+          "value": 71,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 71,
+              "action": "HOLD",
+              "issues": [
+                "banned"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "n@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [
+                  "n@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 71,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "release",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "4a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "5a9f7d0940f0ee3dbf8875ae91cf4aabc5efdd303413c71727242c276a981a22",
+      "result": {
+        "x": {
+          "value": 71,
+          "action": "HOLD",
+          "issues": [
+            "banned"
+          ],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [
+            "n@1"
+          ],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 71,
+              "action": "HOLD",
+              "issues": [
+                "banned"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "n@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [
+                  "n@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "4a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "02664ab5a5089cc4577be55110020e402255d5d8663ce227b370f0170441a559",
+      "result": {
+        "x": {
+          "value": 71,
+          "action": "HOLD",
+          "issues": [
+            "banned"
+          ],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [
+            "n@1"
+          ],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 71,
+              "action": "HOLD",
+              "issues": [
+                "banned"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "n@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [
+                  "n@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 71,
+              "action": "HOLD",
+              "issues": [
+                "banned"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "n@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "release",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [
+                  "n@1"
+                ],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "5a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "65d9275899c5b25c55630f274810fe6e15116ccdabff926386d01b2665640576",
+      "result": {
+        "x": {
+          "value": 4,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [],
+          "supports": []
+        },
+        "y": {
+          "value": 9,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "b@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ],
+        "y": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 4,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "y",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 9,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "b@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "b@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "5a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "01e9bab72ca4c3c67b6f931b0889a8c5ab0f0cbe460613c2a1dcd8c9172f3ca2",
+      "result": {
+        "x": {
+          "value": null,
+          "action": "HOLD",
+          "issues": [
+            "conflict"
+          ],
+          "sources": [
+            "a@1",
+            "c@1"
+          ],
+          "rules": [],
+          "supports": []
+        },
+        "y": {
+          "value": 9,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "b@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "after:c@1"
+          ]
+        ],
+        "y": []
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 4,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": null,
+              "action": "HOLD",
+              "issues": [
+                "conflict"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "c@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1",
+                  "c@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "5a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "65d9275899c5b25c55630f274810fe6e15116ccdabff926386d01b2665640576",
+      "result": {
+        "x": {
+          "value": 4,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "a@1"
+          ],
+          "rules": [],
+          "supports": []
+        },
+        "y": {
+          "value": 9,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "b@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ],
+        "y": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 4,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "y",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 9,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "b@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "b@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "5a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "2f94b51820f08c2818cf0df1dc0678333b2b4b9e6958f71316b921c72f26595a",
+      "result": {
+        "x": {
+          "value": null,
+          "action": "HOLD",
+          "issues": [
+            "conflict"
+          ],
+          "sources": [
+            "a@1",
+            "c@1"
+          ],
+          "rules": [],
+          "supports": []
+        },
+        "y": {
+          "value": 9,
+          "action": "HOLD",
+          "issues": [
+            "shared"
+          ],
+          "sources": [
+            "b@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "after:c@1"
+          ]
+        ],
+        "y": []
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 4,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "a@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": null,
+              "action": "HOLD",
+              "issues": [
+                "conflict"
+              ]
+            },
+            "sources": [
+              "a@1",
+              "c@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "a@1",
+                  "c@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "y",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 9,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "b@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "b@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 9,
+              "action": "HOLD",
+              "issues": [
+                "shared"
+              ]
+            },
+            "sources": [
+              "b@1"
+            ],
+            "status": "pending",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "b@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "6a0",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "6a0",
+      "t": 2,
+      "kind": "complete",
+      "input": "6d900422ca29d085874e92869b0585eb5feaafa9f2841995da1c2ce38d19abc0",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": []
+      },
+      "patch": []
+    },
+    {
+      "case": "6a1",
+      "t": 1,
+      "kind": "complete",
+      "input": "b3bbe1a81c9ce0deb761b83b319d407aa4f6112a7432b8a15547d3d139678f80",
+      "result": {
+        "x": {
+          "value": 67,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@1"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "new context"
+          ],
+          [
+            "policy",
+            "new context"
+          ],
+          [
+            "qualification",
+            "new context"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "6a1",
+      "t": 2,
+      "kind": "complete",
+      "input": "2c13dc5f497e9a1fbb696c4871800338902541a46b1000cb3c5c666dabc5b617",
+      "result": {
+        "x": {
+          "value": 12,
+          "action": "GO",
+          "issues": [],
+          "sources": [
+            "book@2"
+          ],
+          "rules": [],
+          "supports": []
+        }
+      },
+      "trigger": {
+        "x": [
+          [
+            "facts",
+            "before:book@1"
+          ],
+          [
+            "facts",
+            "after:book@2"
+          ]
+        ]
+      },
+      "patch": [
+        {
+          "key": [
+            "x",
+            "decision"
+          ],
+          "before": {
+            "value": {
+              "value": 67,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@1"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@1"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 1,
+            "event": "prefix-1"
+          },
+          "after": {
+            "value": {
+              "value": 12,
+              "action": "GO",
+              "issues": []
+            },
+            "sources": [
+              "book@2"
+            ],
+            "status": "valid",
+            "scope": {
+              "context": [
+                "draft",
+                "public"
+              ],
+              "alternatives": [],
+              "parts": {
+                "sources": [
+                  "book@2"
+                ],
+                "rules": [],
+                "supports": []
+              }
+            },
+            "time": 2,
+            "event": "prefix-2"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    }
+  ]
+}

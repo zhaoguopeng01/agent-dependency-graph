@@ -1,0 +1,200 @@
+{
+ "silent_empty": true,
+ "old_model_tools": [
+  "read_public",
+  "submit_revision"
+ ],
+ "v2_explicit_read": {
+  "A": true,
+  "D": false
+ },
+ "read_by_cache_hit": {
+  "True": 72,
+  "False": 72
+ },
+ "coverage": [
+  {
+   "case": "run1_d",
+   "period": 1,
+   "need": [
+    "002.txt",
+    "enabled.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run1_d",
+   "period": 2,
+   "need": [
+    "002.txt",
+    "enabled.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run1_d",
+   "period": 3,
+   "need": [
+    "001.txt",
+    "003-02.txt",
+    "enabled.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run1_d",
+   "period": 4,
+   "need": [
+    "002.txt",
+    "enabled.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run2_d",
+   "period": 1,
+   "need": [
+    "003-01.txt",
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": false
+  },
+  {
+   "case": "run2_d",
+   "period": 2,
+   "need": [
+    "003-01.txt",
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": false
+  },
+  {
+   "case": "run2_d",
+   "period": 3,
+   "need": [
+    "003-03.txt",
+    "actor.txt",
+    "filter.txt",
+    "counts.txt"
+   ],
+   "delivered": true,
+   "missing": [
+    "counts.txt"
+   ],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run2_d",
+   "period": 4,
+   "need": [
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "run2_d",
+   "period": 5,
+   "need": [
+    "003-03.txt",
+    "actor.txt",
+    "filter.txt",
+    "counts.txt"
+   ],
+   "delivered": true,
+   "missing": [
+    "counts.txt"
+   ],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "repeat_d",
+   "period": 1,
+   "need": [
+    "003-01.txt",
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": false
+  },
+  {
+   "case": "repeat_d",
+   "period": 2,
+   "need": [
+    "003-01.txt",
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": false
+  },
+  {
+   "case": "repeat_d",
+   "period": 3,
+   "need": [
+    "003-03.txt",
+    "actor.txt",
+    "filter.txt",
+    "counts.txt"
+   ],
+   "delivered": true,
+   "missing": [
+    "counts.txt"
+   ],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "repeat_d",
+   "period": 4,
+   "need": [
+    "actor.txt"
+   ],
+   "delivered": true,
+   "missing": [],
+   "cited": true,
+   "business": true
+  },
+  {
+   "case": "repeat_d",
+   "period": 5,
+   "need": [
+    "003-03.txt",
+    "actor.txt",
+    "filter.txt",
+    "counts.txt"
+   ],
+   "delivered": true,
+   "missing": [
+    "counts.txt"
+   ],
+   "cited": true,
+   "business": true
+  }
+ ]
+}

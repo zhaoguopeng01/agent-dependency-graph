@@ -1,0 +1,670 @@
+{
+  "trigger_diagnostic": [
+    {
+      "old_alert_destinations": 18,
+      "probed": 4,
+      "missing_destinations": [
+        [
+          "13",
+          "3@577",
+          "3@512"
+        ]
+      ]
+    },
+    {
+      "old_alert_destinations": 19,
+      "probed": 4,
+      "missing_destinations": [
+        [
+          "13",
+          "3@577",
+          "3@512"
+        ]
+      ]
+    },
+    {
+      "old_alert_destinations": 20,
+      "probed": 4,
+      "missing_destinations": [
+        [
+          "13",
+          "3@577",
+          "3@512"
+        ]
+      ]
+    }
+  ],
+  "calls": 9,
+  "cost": {
+    "input": 8235,
+    "output": 9239,
+    "reason": 3203,
+    "cached": 0,
+    "total": 17474
+  },
+  "by_round": [
+    {
+      "input": 2745,
+      "output": 3301,
+      "reason": 1258,
+      "cached": 0
+    },
+    {
+      "input": 2745,
+      "output": 2948,
+      "reason": 1027,
+      "cached": 0
+    },
+    {
+      "input": 2745,
+      "output": 2990,
+      "reason": 918,
+      "cached": 0
+    }
+  ],
+  "reused": 23117,
+  "targets": {
+    "9": [
+      5,
+      6
+    ],
+    "wrong2": [
+      4,
+      8
+    ],
+    "13": [
+      3,
+      12,
+      14,
+      21
+    ]
+  },
+  "before": {
+    "n": [
+      98,
+      110,
+      115
+    ],
+    "hit": [
+      58,
+      60,
+      61
+    ],
+    "stable_hit": 58,
+    "missing_all": [
+      [
+        "13",
+        "3@577",
+        "3@512"
+      ],
+      [
+        "13",
+        "3@869",
+        "3@60"
+      ],
+      [
+        "9",
+        "2@216",
+        "2@249"
+      ]
+    ]
+  },
+  "union": {
+    "n": [
+      122,
+      129,
+      132
+    ],
+    "hit": [
+      61,
+      63,
+      64
+    ],
+    "stable_hit": 61,
+    "missing_all": []
+  },
+  "reference": 64,
+  "event_ref": 40,
+  "events_before": {
+    "n": [
+      53,
+      61,
+      59
+    ],
+    "hit": [
+      39,
+      40,
+      39
+    ],
+    "stable_hit": 39,
+    "missing_all": []
+  },
+  "events_simulated": {
+    "n": [
+      67,
+      75,
+      71
+    ],
+    "hit": [
+      39,
+      40,
+      39
+    ],
+    "stable_hit": 39,
+    "missing_all": []
+  },
+  "added_events": [
+    14,
+    14,
+    12
+  ],
+  "checks": {
+    "不成立": 14,
+    "分歧": 4,
+    "明确": 7,
+    "模糊": 2
+  },
+  "primary": {
+    "不成立": 2
+  },
+  "prior_extra": {
+    "分歧": 2,
+    "明确": 7,
+    "模糊": 1
+  },
+  "blind_extra": {
+    "不成立": 12,
+    "分歧": 2,
+    "模糊": 1
+  },
+  "controls": {
+    "A_n": 8,
+    "A_match": 7,
+    "B_n": 8,
+    "B_match": 7
+  },
+  "all_new": 27,
+  "each": [
+    {
+      "不成立": 12,
+      "分歧": 3,
+      "明确": 7,
+      "模糊": 2
+    },
+    {
+      "不成立": 7,
+      "分歧": 4,
+      "明确": 6,
+      "模糊": 2
+    },
+    {
+      "不成立": 7,
+      "分歧": 3,
+      "明确": 5,
+      "模糊": 2
+    }
+  ],
+  "stable": {
+    "不成立": 6,
+    "分歧": 3,
+    "明确": 5,
+    "模糊": 2
+  },
+  "stable_missing_recovered": [
+    [
+      "13",
+      "3@577",
+      "3@512"
+    ],
+    [
+      "13",
+      "3@869",
+      "3@60"
+    ],
+    [
+      "9",
+      "2@216",
+      "2@249"
+    ]
+  ],
+  "stable_false": [
+    [
+      "13",
+      "3@748",
+      "3@777"
+    ],
+    [
+      "13",
+      "3@825",
+      "3@777"
+    ],
+    [
+      "13",
+      "3@886",
+      "3@777"
+    ],
+    [
+      "wrong2",
+      "1@123",
+      "1@145"
+    ],
+    [
+      "wrong2",
+      "1@182",
+      "1@145"
+    ],
+    [
+      "wrong2",
+      "1@182",
+      "1@368"
+    ]
+  ],
+  "still_wrong": [
+    [
+      "13",
+      "3@254",
+      "3@777"
+    ],
+    [
+      "13",
+      "3@424",
+      "3@452"
+    ],
+    [
+      "9",
+      "2@249",
+      "2@263"
+    ]
+  ],
+  "untouched_errors": [
+    3,
+    3,
+    3
+  ],
+  "additional": [
+    {
+      "pair": [
+        "13",
+        "3@1053",
+        "3@60"
+      ],
+      "label": "分歧",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@108",
+        "3@452"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "legacy"
+    },
+    {
+      "pair": [
+        "13",
+        "3@254",
+        "3@452"
+      ],
+      "label": "分歧",
+      "rounds": [
+        2
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "13",
+        "3@335",
+        "3@452"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@335",
+        "3@777"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@399",
+        "3@452"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@569",
+        "3@512"
+      ],
+      "label": "模糊",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@577",
+        "3@512"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": true,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "13",
+        "3@606",
+        "3@512"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@606",
+        "3@60"
+      ],
+      "label": "分歧",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@669",
+        "3@60"
+      ],
+      "label": "不成立",
+      "rounds": [
+        2
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@748",
+        "3@777"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@825",
+        "3@60"
+      ],
+      "label": "不成立",
+      "rounds": [
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@825",
+        "3@777"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@869",
+        "3@60"
+      ],
+      "label": "分歧",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": true,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "13",
+        "3@886",
+        "3@60"
+      ],
+      "label": "模糊",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "13",
+        "3@886",
+        "3@777"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "13",
+        "3@926",
+        "3@452"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "9",
+        "2@216",
+        "2@249"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": true,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "9",
+        "2@57",
+        "2@249"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@123",
+        "1@145"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@123",
+        "1@368"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@182",
+        "1@145"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "legacy"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@182",
+        "1@368"
+      ],
+      "label": "不成立",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "new"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@368",
+        "1@145"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@438",
+        "1@368"
+      ],
+      "label": "明确",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "reference": false,
+      "origin": "earlier"
+    },
+    {
+      "pair": [
+        "wrong2",
+        "1@474",
+        "1@145"
+      ],
+      "label": "明确",
+      "rounds": [
+        1
+      ],
+      "reference": false,
+      "origin": "earlier"
+    }
+  ]
+}

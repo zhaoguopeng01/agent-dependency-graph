@@ -1,0 +1,52 @@
+{
+  "日期": "2026-12-20",
+  "上一登记": "登记快照_v6.json",
+  "方法父本": "G4-rc5",
+  "开发候选": "G4-rc6",
+  "默认版本变更": false,
+  "兼容父本": "G3.3-U",
+  "范围": "原档内87项语义条件、54个原稿位置与80个同档补判位置、3份唯一原稿。4个定点接手，另2个历史授权回执复用。",
+  "修订": {
+    "G4-rc6.r1": "Sol 语义关系抽取，事后组件诊断与离线传播，未送写"
+  },
+  "新增独立会话": 10,
+  "新增词元": 35483,
+  "模型": "gpt-6.2-sol medium",
+  "未启动": [
+    "扩样",
+    "独立论文验证",
+    "默认升级",
+    "Qwen"
+  ],
+  "结论": "134 位置应查及未决无漏，字段与范围单独使用多查 47，加入规则传播多查 50。规则和语义分别命中 21 和 57 条明确有向对。局部交付 G 和 P 严格尺度均 4/4。",
+  "核对": {
+    "登记快照_v6.json": "845c8914385c891a8763fd9e3921ea7ea301b2c1be2ff28a947bb1324c08e424",
+    "G4_rc5_v1/SHA256SUMS": "c48ba7856d4d736689933c9f620a73e2bae3e4663ab86083400cd89ac1876b3d",
+    "G4_集成_v1/core.py": "e485e67d201c72b1cef87da4e72f2f37820250ef88d51ba3c67c0a195b3c4ec6",
+    "G4_rc6_v1/SHA256SUMS": "aabb60932fdb41d1f6af1da29aef97039145504d1b16c9b01fb57699c5a2a968",
+    "G4_rc6_v1/protocol.md": "a8917e1ee37db1a0d5d73c894feffdb930c83941da3370cb5498f5f8790d0a6c",
+    "G4_rc6_v1/represent6.py": "5f510657dd03ff2345f9ac2adbd99c51146f48116a533ae0376146cd64d77ec3",
+    "G4_rc6_v1/relations6.py": "e1eb78ac09a1cd5b38aac08b2746e88e643520dd810459960a2aa1f5da8ebc3f",
+    "G4_rc6_v1/controls6.py": "1e5e3137355dd52fb0113c13dc734f58340c87254d987650825e356cdf6b0d99",
+    "G4_rc6_v1/prediction.lock.json": "2557474622f14fa2486794383998b01c0717d04941171bce703ad4e1c647b00b",
+    "G4_rc6_v1/scores.json": "3d1a831c2414783c8ab321d477b1ca6aee490434e6c835f4d4f7bd47b0109d33",
+    "G4_rc6_v1/offline.gate.json": "83915be75c477c45fa86aa5b06f55c7e49f92ea1152d7ed3eaf1fcac5517d328",
+    "G4_rc6_v1/budget.json": "38dc96ebe6f586b1067fdee614fb4982849f1348570c67c6c802ab629d330893",
+    "G4_rc6_v1/binding.json": "fcdf0514170b1214b7756b62a6bf3c4ecf6562c9afb1d7bba3e5d3cd33b81682",
+    "G4_rc6_v1/contrast.json": "4e8685a30a9d9d5b1c1e9bfaacd62d8ac74679889ea1d685ce0c18cc10692286",
+    "G4_rc6_v1/timing.json": "17d87a5ffc8ffb965972412badd2344292cca84eee142e299fb357197cb1efaf",
+    "G4_rc6_v1/hidden/labels.json": "fa6484579638271be6be6f3394b50b3f13bf44db778514256eaceb5c438cbe19",
+    "G4_rc6_v1/edge_ref/edges.json": "7c344d88aaff1d1fffe9737da5ed3c865c1913aa02d6f1a51d10626a48b9e5df",
+    "G4_rc6_v1/extract6.py": "4b942c8159a9db715c43b0224e112be2672b699df3698d686d78364aede58fe8",
+    "G4_rc6_v1/impact6.py": "559604ffbb0fd9b36ed23966c875159160355f0000f3823879bc335e69578568",
+    "G4_rc6_v1/semantic/pin.json": "640a9f761783ee46ab791ed23bdb24a08beff21a4702f7f0f17dc162c150bb80",
+    "G4_rc6_v1/semantic/impact.json": "f91c3a44bce56e7825385ac047bf5b84575d777fad490cedd0585588bc95119d",
+    "G4_rc6_v1/pair_check/result.json": "268008ad07162933e06bbadeeadb62f36f44fe7ed1cdccfb67abdbf36afa6747",
+    "G4_rc6_v1/00_阶段把关.md": "00b2dad0d8da4888cd6558f5ef026fcdaef0649bc766ac98d6e8173b9cc1140c",
+    "G4_rc6_v1/01_实现与验收.md": "0fa602f974892440ba2e28a35317531ca957978e662acac436969aadba9d755b",
+    "G4_rc6_v1/02_逐项核查.md": "6be66931e77c57dd4f0a6ccde35eea410d8266f8f82c47bceb06d5bc46919902",
+    "G4_rc6_v1/03_关系判读.md": "1821d9f78c2c7b5cc625123fa3ce00c2f58c775a4dc16be441c30ff0bcf59b28",
+    "G4_rc6_v1/literature/README.md": "5979a67ff00bcdca016ed1887d4fb26db1a40c55c64d6a4fd44bb097cf41939c",
+    "G4_rc6_v1/verify6.py": "b6877ec55d17bd8eabd0c5db1b64b206a1347e1f8a46e3bfe023329d45ce04fc"
+  }
+}

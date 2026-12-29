@@ -1,0 +1,173 @@
+{
+  "pandas": "2.3.0",
+  "git": "2cc37625532045f4ac55b27176454bbbc9baf213",
+  "python": "3.12.2",
+  "platform": "arm64",
+  "numpy": "1.26.3",
+  "openpyxl": "3.1.2",
+  "xlsxwriter": "3.1.9",
+  "pyarrow": false,
+  "import_warnings": [
+    "datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC)."
+  ],
+  "synthetic_control": "customer,channel,time,amount\n0007,web,2023-12-31T23:30:00-05:00,12.10\n,store,2024-01-01T00:15:00+09:00,3.70\n0012,,2024-01-31T16:00:00+00:00,4.05\n0000,web,2024-01-31T15:00:00+00:00,invalid\n",
+  "months": [
+    "2024-01",
+    "2023-12",
+    "2024-02",
+    "2024-01"
+  ],
+  "excluded": [
+    3
+  ],
+  "counts": {
+    "web": 1,
+    "store": 1,
+    "empty": 0,
+    "nan": 1
+  },
+  "engines": [
+    {
+      "engine": "openpyxl",
+      "matrix": [
+        [
+          [
+            "A2",
+            "s",
+            "12.10"
+          ],
+          [
+            "B2",
+            "n",
+            "12.1"
+          ],
+          [
+            "C2",
+            "n",
+            "1210"
+          ]
+        ],
+        [
+          [
+            "A3",
+            "s",
+            "3.70"
+          ],
+          [
+            "B3",
+            "n",
+            "3.7"
+          ],
+          [
+            "C3",
+            "n",
+            "370"
+          ]
+        ],
+        [
+          [
+            "A4",
+            "s",
+            "4.05"
+          ],
+          [
+            "B4",
+            "n",
+            "4.05"
+          ],
+          [
+            "C4",
+            "n",
+            "405"
+          ]
+        ]
+      ],
+      "cell_xml_types": {
+        "A1": "inlineStr",
+        "B1": "inlineStr",
+        "C1": "inlineStr",
+        "A2": "inlineStr",
+        "B2": "n",
+        "C2": "n",
+        "A3": "inlineStr",
+        "B3": "n",
+        "C3": "n",
+        "A4": "inlineStr",
+        "B4": "n",
+        "C4": "n"
+      },
+      "sha256": "7babfd5eb727d90d393f676d0bc967b0eede22e5e0effbe059623aa844f4a2c6"
+    },
+    {
+      "engine": "xlsxwriter",
+      "matrix": [
+        [
+          [
+            "A2",
+            "s",
+            "12.10"
+          ],
+          [
+            "B2",
+            "n",
+            "12.1"
+          ],
+          [
+            "C2",
+            "n",
+            "1210"
+          ]
+        ],
+        [
+          [
+            "A3",
+            "s",
+            "3.70"
+          ],
+          [
+            "B3",
+            "n",
+            "3.7"
+          ],
+          [
+            "C3",
+            "n",
+            "370"
+          ]
+        ],
+        [
+          [
+            "A4",
+            "s",
+            "4.05"
+          ],
+          [
+            "B4",
+            "n",
+            "4.05"
+          ],
+          [
+            "C4",
+            "n",
+            "405"
+          ]
+        ]
+      ],
+      "cell_xml_types": {
+        "A1": "s",
+        "B1": "s",
+        "C1": "s",
+        "A2": "s",
+        "B2": "n",
+        "C2": "n",
+        "A3": "s",
+        "B3": "n",
+        "C3": "n",
+        "A4": "s",
+        "B4": "n",
+        "C4": "n"
+      },
+      "sha256": "4a138ca06cb71deeee3095ab190ae38212a732c8397b2f7303b76961a4806e5e"
+    }
+  ]
+}

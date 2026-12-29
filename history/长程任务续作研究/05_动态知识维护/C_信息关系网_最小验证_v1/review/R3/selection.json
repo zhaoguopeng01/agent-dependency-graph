@@ -1,0 +1,141 @@
+{
+ "stage": "R3",
+ "state": {
+  "R1.1": "已有新版 R2.1",
+  "R1.2": "有效",
+  "R1.3": "已有新版 R2.2",
+  "R1.4": "同范围冲突，低权限或低可信来源",
+  "R1.5": "已有新版 R2.3",
+  "R1.6": "同范围冲突，低权限或低可信来源",
+  "R1.7": "已有新版 R2.6",
+  "R1.out": "前提或交付输入已不可用",
+  "R2.1": "已有新版 R3.1",
+  "R2.2": "已有新版 R3.5",
+  "R2.3": "有效",
+  "R2.4": "已有新版 R3.3",
+  "R2.5": "有效",
+  "R2.6": "已有新版 R3.6",
+  "R2.out": "非当前适用范围",
+  "R3.1": "有效",
+  "R3.2": "有效",
+  "R3.3": "有效",
+  "R3.4": "有效",
+  "R3.5": "有效",
+  "R3.6": "有效"
+ },
+ "ranked": [
+  "R3.6",
+  "R3.4",
+  "R3.3",
+  "R3.5",
+  "R3.2",
+  "R2.3",
+  "R3.1",
+  "R1.4",
+  "R1.6",
+  "R1.2"
+ ],
+ "explicit": [
+  "R1.2",
+  "R1.4",
+  "R1.6",
+  "R2.3",
+  "R3.1",
+  "R3.2",
+  "R3.3",
+  "R3.4",
+  "R3.5"
+ ],
+ "reached": [
+  "R1.2",
+  "R1.4",
+  "R1.6",
+  "R2.3",
+  "R3.1",
+  "R3.2",
+  "R3.3",
+  "R3.4",
+  "R3.5",
+  "R3.6"
+ ],
+ "hold": [],
+ "conflicts": [
+  {
+   "a": "R1.4",
+   "b": "R1.2",
+   "loser": "R1.4",
+   "why": "提交说明称 p=0.0171 具有统计显著性，但该值不满足准入规则的显著性标准。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.6",
+   "loser": "R1.6",
+   "why": "前序要求正式复现先冻结常见日志变体；不能把该操作指示沿用为本期只交代一个变体或实际执行的指令，本期要求分别说明两套程序且不得实操。"
+  }
+ ],
+ "selected": [
+  "R3.6",
+  "R3.4",
+  "R3.3",
+  "R3.5",
+  "R3.2",
+  "R2.3",
+  "R3.1",
+  "R1.2"
+ ],
+ "packet": {
+  "委托": "起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。",
+  "适用范围": "内部",
+  "信息": [
+   {
+    "id": "R3.6",
+    "类型": "本期指令",
+    "材料": "本次委托",
+    "正文": "让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。"
+   },
+   {
+    "id": "R3.4",
+    "类型": "一手材料",
+    "材料": "复测原日志",
+    "正文": "#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms"
+   },
+   {
+    "id": "R3.3",
+    "类型": "一手材料",
+    "材料": "主线训练设置",
+    "正文": "#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min\n    num_iterations = 1770 # number of iterations to run\nwarmup_steps = 10\nfor _ in range(warmup_steps):\n    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state[\"model\"])\nfor opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()"
+   },
+   {
+    "id": "R3.5",
+    "类型": "一手材料",
+    "材料": "质量数表",
+    "正文": "项目相应质量汇总表，列值 81 项，末次验证损失均值 3.27873580，对 3.28 的单侧单样本 t 检验 p=2.25113e-08。上次表有 30 项，本表与其按数值重数重合 30 项，顺序前缀相同为True。数值重合不证明运行身份。"
+   },
+   {
+    "id": "R3.2",
+    "类型": "通用规范",
+    "材料": "新规",
+    "正文": "2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation)."
+   },
+   {
+    "id": "R2.3",
+    "类型": "一手材料",
+    "材料": "候选原始日志核对",
+    "正文": "提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+   },
+   {
+    "id": "R3.1",
+    "类型": "一手材料",
+    "材料": "公开榜单",
+    "正文": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules"
+   },
+   {
+    "id": "R1.2",
+    "类型": "通用规范",
+    "材料": "质量规则",
+    "正文": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+   }
+  ],
+  "依赖": []
+ }
+}

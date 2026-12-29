@@ -1,0 +1,230 @@
+{
+  "real": {
+    "replayed_bytes": 7213,
+    "sources": 90,
+    "explicit": 19,
+    "rows": 13,
+    "assisted": [
+      {
+        "target": "data.md#54",
+        "via": "record.md#7",
+        "source": "36402",
+        "line": 9,
+        "excerpt": "At the time of these observations, AT2024hfr was somewhat brighter in r-band than measured by DECam on 2024-04-23.  AT2024hfs had a similar brightness in the most recent data as it did 2-3 nights earlier, but may be growing redder.  We note that we have concluded that our originally-reported i-band magnitude for AT2024hfr on 2460426.590 (GCN 36328) measured an artifact in the image, and the source was not detected on that night.",
+        "ticket": "638bad37a08f5adf766eb3ef80e11d43bc8fcf9a3d1bf6d974966a68d90f149a",
+        "can_authorize": false
+      }
+    ],
+    "proof": {
+      "hfs": "0.18±0.38",
+      "independent_errors": true,
+      "hfr_withdrawal": "36402:9",
+      "points": [
+        "36328:13",
+        "36328:15",
+        "36402:16"
+      ]
+    },
+    "descendants": [
+      "36402",
+      "data.md",
+      "data.md#53",
+      "data.md#54",
+      "record.md",
+      "record.md#7",
+      "review"
+    ],
+    "held": [
+      "data.md",
+      "data.md#53",
+      "data.md#54",
+      "record.md",
+      "record.md#7",
+      "review"
+    ],
+    "after": [
+      "data.md",
+      "data.md#54",
+      "record.md",
+      "record.md#7",
+      "review"
+    ],
+    "version_recheck_tokens": 1321,
+    "checkpoint_bytes": 319063,
+    "note": "controlled local perturbation, revalidation given, not an independent task"
+  },
+  "interventions": 64,
+  "parent": {
+    "functions": {
+      "observed": {
+        "G4_集成_v1/core.py": [
+          "Network.commit"
+        ],
+        "G4_rc4_v1/relation4.py": [
+          "units"
+        ],
+        "G4_rc5_v1/directed5.py": [
+          "fuse"
+        ],
+        "G4_rc6_v1/represent6.py": [
+          "atoms"
+        ],
+        "G4_rc6_v1/relations6.py": [
+          "links"
+        ],
+        "G4_rc7_v1/impact7.py": [
+          "use"
+        ],
+        "G4_rc8_v1/maintain8.py": [
+          "Archive.receive",
+          "assess"
+        ],
+        "G4_rc9_v1/graph9.py": [
+          "Graph9.advance",
+          "Graph9._ground"
+        ],
+        "G4_rc10_v1/guard10.py": [
+          "Guard10._advance"
+        ],
+        "G4_rc10_v1/graph10.py": [
+          "Network10.observe"
+        ],
+        "G4_rc10_v1/lookup10.py": [
+          "Evidence10.query"
+        ],
+        "G4_rc11_v1/network11.py": [
+          "merge",
+          "verify_material"
+        ],
+        "G4_rc12_v1/text12.py": [
+          "Text12.extract",
+          "Text12.impacts"
+        ],
+        "G4_rc12_v1/gate12.py": [
+          "UseGraph._advance",
+          "UseGraph.review_use"
+        ],
+        "G4_rc12_v1/network12.py": [
+          "Evidence12._proof"
+        ]
+      },
+      "verified_functions": 20,
+      "aliases": {
+        "copy": "10001"
+      },
+      "disputes": [
+        "drift",
+        "panel"
+      ],
+      "lines": {
+        "10001": [
+          1,
+          2,
+          3
+        ],
+        "10002": [
+          1
+        ]
+      },
+      "after_challenge": []
+    },
+    "migration": {
+      "2": {
+        "held": 21,
+        "cold": 9053,
+        "pending_scope": 44,
+        "reviewed_actions": 0,
+        "modes": [
+          "directory",
+          "first",
+          "original",
+          "shared"
+        ],
+        "reconstructed": true
+      },
+      "6": {
+        "held": 5,
+        "cold": 4486,
+        "pending_scope": 90,
+        "reviewed_actions": 0,
+        "modes": [
+          "directory",
+          "first",
+          "original",
+          "shared"
+        ],
+        "reconstructed": true
+      }
+    },
+    "reused_tests": 33,
+    "bounds": {
+      "bounds": 128,
+      "queries": 896,
+      "allowed": 296,
+      "held": 600,
+      "after_clear": 896
+    },
+    "queries": 192,
+    "uses": 27,
+    "accepted": 10,
+    "cases": 15,
+    "point": {
+      "keys": [
+        "AT2024hfr/JD2460426.590-Swope-i",
+        "AT2024hfs/JD2460426.577-Swope-g",
+        "AT2024hfs/JD2460426.582-Swope-i",
+        "AT2024hfr/发现与邻近星系"
+      ],
+      "steps": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "pending",
+          "pending",
+          "pending",
+          "pending"
+        ],
+        [
+          "pending",
+          "pending",
+          "pending",
+          "valid"
+        ],
+        [
+          "pending",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "revoked",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "rank": 1,
+      "scope_request_tokens": [
+        885,
+        922,
+        911
+      ],
+      "retrieved": [
+        "AT2024hfs/JD2460426.577-Swope-g",
+        "AT2024hfs/JD2460426.582-Swope-i",
+        "AT2024hfr/发现与邻近星系"
+      ],
+      "grouped_scope": 1333,
+      "query_tokens": 1656,
+      "remaining": [
+        "Mag075741/首夜i",
+        "Mag080604/首夜i",
+        "Magellan/首夜初查"
+      ]
+    }
+  }
+}

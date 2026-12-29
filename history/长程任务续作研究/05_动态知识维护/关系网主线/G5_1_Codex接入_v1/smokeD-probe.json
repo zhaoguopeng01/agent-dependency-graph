@@ -1,0 +1,213 @@
+{
+ "arm": "D-probe",
+ "rpc": [
+  {
+   "t": 6912668166,
+   "method": "turn/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 6915734875,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 6915771958,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 6961706833,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 6961714500,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "completed",
+   "exit": 0
+  },
+  {
+   "t": 6961718583,
+   "method": "hook/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "running",
+   "exit": null
+  },
+  {
+   "t": 6985228500,
+   "method": "hook/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "completed",
+   "exit": null
+  },
+  {
+   "t": 6989339583,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 6989347500,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 6989893333,
+   "method": "turn/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "completed",
+   "exit": null
+  }
+ ],
+ "requests": [
+  {
+   "t": 6945412666,
+   "index": 0,
+   "body_digest": "5225b9ad6c4b40b5d838ffcff9f7ff51cca2f4d20d51df3e68343800c67d9b36",
+   "body_bytes": 37490,
+   "tool": "exec_command",
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "model": "gpt-5.4",
+   "user_messages": 2,
+   "items": 4,
+   "markers": [],
+   "outputs": [],
+   "marker_present": false,
+   "any_evidence": false
+  },
+  {
+   "t": 6988385041,
+   "index": 1,
+   "body_digest": "ec3c51f3c58ce4235abd01c51b8502e47cf1b1b99b32ad4dcfc0e36806b9296f",
+   "body_bytes": 38039,
+   "tool": "exec_command",
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "model": "gpt-5.4",
+   "user_messages": 2,
+   "items": 7,
+   "markers": [
+    {
+     "index": 5,
+     "hook": 0,
+     "role": "developer",
+     "type": "message"
+    }
+   ],
+   "outputs": [
+    {
+     "index": 6,
+     "call": "c_0",
+     "tail": "Chunk ID: a5ea09\nWall time: 0.0002 seconds\nProcess exited with code 0\nOriginal token count: 3\nOutput:\nready-one\n"
+    }
+   ],
+   "marker_present": true,
+   "any_evidence": true
+  }
+ ],
+ "hooks": [
+  {
+   "index": 0,
+   "t": 6984144958,
+   "type": "Bash",
+   "tool_id": "c_0",
+   "observed": "ready-one\n",
+   "returned": "G51_66d788433eb3db238b78e7f1",
+   "record": {},
+   "done": 6984167458
+  }
+ ],
+ "commands": [
+  "/bin/cat TASK_QUEUE.md"
+ ],
+ "auth": false,
+ "isolation": {
+  "binary": "dff4bebb18d09865a49a8175b4872cbeebeef752e60cdce0d061fa94ad5ab7bf",
+  "version": "0.179.0",
+  "write_inside": true,
+  "deny_sibling_read": true,
+  "deny_sibling_write": true,
+  "deny_user_read": true,
+  "deny_other_listener": true,
+  "clean_environment": [
+   "CFFIXED_USER_HOME",
+   "CODEX_HOME",
+   "DO_NOT_TRACK",
+   "GIT_CONFIG_GLOBAL",
+   "GIT_CONFIG_NOSYSTEM",
+   "HOME",
+   "LANG",
+   "LC_ALL",
+   "NO_PROXY",
+   "OTEL_SDK_DISABLED",
+   "PATH",
+   "SHELL",
+   "TERM",
+   "TMPDIR",
+   "XDG_CACHE_HOME",
+   "XDG_CONFIG_HOME",
+   "XDG_DATA_HOME",
+   "XDG_STATE_HOME"
+  ]
+ },
+ "started": 6787045375,
+ "source": {
+  "pilot.py": "b4baecffd1816a2dfd70b5e8fdae8d8099c7ef1bf3385f61b1d3c7b30dd39579",
+  "isolate.py": "d675a7c7140e25ee3fa1e5f53105018572f85427ffdf142c5a3cd895ff2e3ee6"
+ },
+ "hook_trust": {
+  "enabled": true,
+  "currentHash": "sha256:352b54f6a514fea32a0ac5f3aba3d770e6deeb6098ad9794d21d5fe6c66fcb16",
+  "trustStatus": "trusted"
+ },
+ "thread": "00000000-0000-0000-0000-000000000000",
+ "turn": "00000000-0000-0000-0000-000000000000",
+ "complete": 6989897375,
+ "subprocess_exit": 0,
+ "files_in_work": [
+  "TASK_QUEUE.md",
+  "ok"
+ ],
+ "auth_file_created": false,
+ "cleaned": true
+}

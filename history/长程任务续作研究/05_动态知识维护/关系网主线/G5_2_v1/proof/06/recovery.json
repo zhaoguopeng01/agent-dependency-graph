@@ -1,0 +1,363 @@
+{
+ "contact_model": false,
+ "checks": [
+  "large",
+  "damage-and-recover",
+  "damage-and-recover",
+  "damage-and-recover",
+  "damage-and-recover"
+ ],
+ "comparison": {
+  "values": {
+   "control": {
+    "blob_reads": 917,
+    "bytes_read": 385968,
+    "total": 61906917,
+    "audit": 5744249,
+    "run1_d": 26198000,
+    "run2_d": 35708917
+   },
+   "trial": {
+    "blob_reads": 691,
+    "bytes_read": 313391,
+    "total": 59833833,
+    "audit": 3446458,
+    "run1_d": 25521708,
+    "run2_d": 34312125
+   }
+  },
+  "ratios": {
+   "blob_reads": 0.753544,
+   "bytes_read": 0.811961,
+   "total": 0.966513,
+   "audit": 0.599984,
+   "run1_d": 0.974185,
+   "run2_d": 0.960884
+  },
+  "admit": false
+ },
+ "raw": [
+  {
+   "control": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 27250917,
+     "audit": 2570458,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 35225750,
+     "audit": 3133083,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    }
+   },
+   "trial": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25459458,
+     "audit": 1587375,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 33942000,
+     "audit": 1867791,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    }
+   }
+  },
+  {
+   "trial": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34312125,
+     "audit": 1896750,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25521708,
+     "audit": 1586208,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    }
+   },
+   "control": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 35708917,
+     "audit": 3152375,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 26198000,
+     "audit": 2889542,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    }
+   }
+  },
+  {
+   "control": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25728041,
+     "audit": 2541083,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 35669750,
+     "audit": 3157834,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    }
+   },
+   "trial": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25927666,
+     "audit": 1597125,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34692750,
+     "audit": 1863041,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    }
+   }
+  },
+  {
+   "trial": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34307334,
+     "audit": 1847958,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 24869375,
+     "audit": 1543250,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    }
+   },
+   "control": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 36293042,
+     "audit": 3240333,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 26345959,
+     "audit": 2890208,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    }
+   }
+  },
+  {
+   "control": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25843125,
+     "audit": 2570500,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 36383750,
+     "audit": 3176959,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    }
+   },
+   "trial": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25779375,
+     "audit": 1578708,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34148541,
+     "audit": 1845667,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    }
+   }
+  },
+  {
+   "trial": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34388792,
+     "audit": 1872958,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25026459,
+     "audit": 1573500,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    }
+   },
+   "control": {
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 35935250,
+     "audit": 3145416,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    },
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25772625,
+     "audit": 2598833,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    }
+   }
+  },
+  {
+   "control": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 26406625,
+     "audit": 2558958,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 379,
+     "bytes_read": 153781
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 35298292,
+     "audit": 3153458,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 538,
+     "bytes_read": 232187
+    }
+   },
+   "trial": {
+    "run1_d": {
+     "answers": "5c5e13440d5bbbcd65e6893234de3a40473a1d38be19ec95f8470e9faaa36671",
+     "total": 25679417,
+     "audit": 1570875,
+     "writes": 70,
+     "bytes_written": 42454,
+     "blob_reads": 280,
+     "bytes_read": 122893,
+     "same_transaction_hits": 169,
+     "high_water": 37974
+    },
+    "run2_d": {
+     "answers": "8b2d52a4c178bc5bc41160d29817bbcbcbcec9d9942454644e6df05ddb45fd2f",
+     "total": 34683292,
+     "audit": 1852417,
+     "writes": 93,
+     "bytes_written": 58528,
+     "blob_reads": 411,
+     "bytes_read": 190498,
+     "same_transaction_hits": 220,
+     "high_water": 52576
+    }
+   }
+  }
+ ]
+}

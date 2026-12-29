@@ -1,0 +1,314 @@
+{
+  "unaligned": {
+    "details": {
+      "9": {
+        "raw": 6,
+        "matched": true,
+        "history": [
+          {
+            "aligned": false,
+            "edits": 1,
+            "local": 3,
+            "pointers": 6,
+            "overlap": 2,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 2,
+            "local": 3,
+            "pointers": 6,
+            "overlap": 2,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 3,
+            "local": 3,
+            "pointers": 6,
+            "overlap": 2,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 12,
+          "alter": 6,
+          "duplicate": 6
+        }
+      },
+      "13": {
+        "raw": 28,
+        "matched": true,
+        "history": [
+          {
+            "aligned": false,
+            "edits": 1,
+            "local": 25,
+            "pointers": 66,
+            "overlap": 15,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 2,
+            "local": 25,
+            "pointers": 66,
+            "overlap": 15,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 3,
+            "local": 25,
+            "pointers": 66,
+            "overlap": 15,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 56,
+          "alter": 28,
+          "duplicate": 28
+        }
+      },
+      "wrong2": {
+        "raw": 10,
+        "matched": true,
+        "history": [
+          {
+            "aligned": false,
+            "edits": 1,
+            "local": 8,
+            "pointers": 21,
+            "overlap": 7,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 2,
+            "local": 8,
+            "pointers": 21,
+            "overlap": 7,
+            "expired": 0
+          },
+          {
+            "aligned": false,
+            "edits": 3,
+            "local": 8,
+            "pointers": 21,
+            "overlap": 7,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 20,
+          "alter": 10,
+          "duplicate": 10
+        }
+      }
+    },
+    "candidates": {
+      "original": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      },
+      "after1": {
+        "n": 105,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "不成立": 12,
+          "模糊": 18
+        }
+      },
+      "local": {
+        "n": 36,
+        "found": 21,
+        "labels": {
+          "明确": 25,
+          "不成立": 9,
+          "模糊": 2
+        }
+      },
+      "after2": {
+        "n": 105,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "不成立": 12,
+          "模糊": 18
+        }
+      },
+      "after3": {
+        "n": 105,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "不成立": 12,
+          "模糊": 18
+        }
+      }
+    }
+  },
+  "aligned": {
+    "details": {
+      "9": {
+        "raw": 6,
+        "matched": true,
+        "history": [
+          {
+            "aligned": true,
+            "edits": 1,
+            "local": 7,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 2,
+            "local": 7,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 3,
+            "local": 7,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 12,
+          "alter": 6,
+          "duplicate": 6
+        }
+      },
+      "13": {
+        "raw": 28,
+        "matched": true,
+        "history": [
+          {
+            "aligned": true,
+            "edits": 1,
+            "local": 69,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 2,
+            "local": 69,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 3,
+            "local": 69,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 56,
+          "alter": 28,
+          "duplicate": 28
+        }
+      },
+      "wrong2": {
+        "raw": 10,
+        "matched": true,
+        "history": [
+          {
+            "aligned": true,
+            "edits": 1,
+            "local": 21,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 2,
+            "local": 21,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          },
+          {
+            "aligned": true,
+            "edits": 3,
+            "local": 21,
+            "pointers": 0,
+            "overlap": 0,
+            "expired": 0
+          }
+        ],
+        "controls": {
+          "rejected": 20,
+          "alter": 10,
+          "duplicate": 10
+        }
+      }
+    },
+    "candidates": {
+      "original": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      },
+      "after1": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      },
+      "local": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      },
+      "after2": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      },
+      "after3": {
+        "n": 97,
+        "found": 58,
+        "labels": {
+          "明确": 75,
+          "模糊": 17,
+          "不成立": 5
+        }
+      }
+    }
+  }
+}

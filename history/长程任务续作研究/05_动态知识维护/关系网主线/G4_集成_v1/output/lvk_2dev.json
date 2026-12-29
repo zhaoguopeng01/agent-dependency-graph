@@ -1,0 +1,1170 @@
+{
+  "gate": "dev",
+  "counts": {
+    "initial": 3,
+    "keep": 1
+  },
+  "receipts": [
+    {
+      "source": "35480",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240104bl",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "35480"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-04T17:32:19.437Z",
+            "event": "maps/35480"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35481",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240104bl",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "35480"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-04T17:32:19.437Z",
+            "event": "maps/35480"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "35481"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-05T01:00:31.335Z",
+            "event": "maps/35481"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35493",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240107b",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "35493"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-07T03:40:11.634Z",
+            "event": "maps/35493"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35496",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240107b",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "35493"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-07T03:40:11.634Z",
+            "event": "maps/35493"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.offline0.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "35496"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-08T06:13:28.995Z",
+            "event": "maps/35496"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35500",
+      "checked": [
+        "35500"
+      ],
+      "patch": [
+        {
+          "key": [
+            "35500",
+            "measurement"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "role": "bat",
+              "event": "S240104bl",
+              "id": "35500",
+              "utc": "2024-01-09T02:22:02.686Z",
+              "map": "Bilby.multiorder.fits",
+              "version": null,
+              "coverage": "69.2%",
+              "number_of_mentions": 1,
+              "coverage_text": "observing 69.2%"
+            },
+            "sources": [
+              "35500"
+            ],
+            "status": "valid",
+            "scope": "historical-measurement",
+            "time": "2024-01-09T02:22:02.686Z",
+            "event": "maps/35500"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "35500",
+            "routing"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "same_name": true,
+              "version_alert": false
+            },
+            "sources": [
+              "35481",
+              "35500"
+            ],
+            "status": "valid",
+            "scope": "filename-clue",
+            "time": "2024-01-09T02:22:02.686Z",
+            "event": "maps/35500"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35502",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240109a",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "35502"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-09T05:32:47.681Z",
+            "event": "maps/35502"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35509",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240109a",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "35502"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-09T05:32:47.681Z",
+            "event": "maps/35502"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "35509"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-01-09T15:18:48.718Z",
+            "event": "maps/35509"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "35550",
+      "checked": [
+        "35550"
+      ],
+      "patch": [
+        {
+          "key": [
+            "35550",
+            "measurement"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "role": "bat",
+              "event": "S240109a",
+              "id": "35550",
+              "utc": "2024-01-17T03:20:27.972Z",
+              "map": "bayestar.multiorder.fits",
+              "version": null,
+              "coverage": "67.5%",
+              "number_of_mentions": 1,
+              "coverage_text": "observing 67.5%"
+            },
+            "sources": [
+              "35550"
+            ],
+            "status": "valid",
+            "scope": "historical-measurement",
+            "time": "2024-01-17T03:20:27.972Z",
+            "event": "maps/35550"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "35550",
+            "routing"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "same_name": false,
+              "version_alert": false
+            },
+            "sources": [
+              "35509",
+              "35550"
+            ],
+            "status": "pending",
+            "scope": "filename-clue",
+            "time": "2024-01-17T03:20:27.972Z",
+            "event": "maps/35550"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36075",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240413p",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36075"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-13T03:13:04.672Z",
+            "event": "maps/36075"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36082",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240413p",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36075"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-13T03:13:04.672Z",
+            "event": "maps/36075"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.offline0.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36082"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-13T21:19:18.197Z",
+            "event": "maps/36082"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36190",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240420aw",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": null,
+            "sources": [
+              "36190"
+            ],
+            "status": "revoked",
+            "scope": "official-map",
+            "time": "2024-04-20T05:17:10.339Z",
+            "event": "maps/36190"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36205",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240421ar",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "cwb.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36205"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-21T06:48:28.123Z",
+            "event": "maps/36205"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36236",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240422ed",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36236"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-22T22:48:20.322Z",
+            "event": "maps/36236"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36239",
+      "checked": [
+        "36239"
+      ],
+      "patch": [
+        {
+          "key": [
+            "36239",
+            "measurement"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "role": "bat",
+              "event": "S240421ar",
+              "id": "36239",
+              "utc": "2024-04-23T02:19:57.137Z",
+              "map": "bayestar.multiorder.fits",
+              "version": null,
+              "coverage": "60.4%",
+              "number_of_mentions": 1,
+              "coverage_text": "observing 60.4%"
+            },
+            "sources": [
+              "36239"
+            ],
+            "status": "valid",
+            "scope": "historical-measurement",
+            "time": "2024-04-23T02:19:57.137Z",
+            "event": "maps/36239"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "36239",
+            "routing"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "same_name": false,
+              "version_alert": false
+            },
+            "sources": [
+              "36205",
+              "36239"
+            ],
+            "status": "pending",
+            "scope": "filename-clue",
+            "time": "2024-04-23T02:19:57.137Z",
+            "event": "maps/36239"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36240",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240422ed",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36236"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-22T22:48:20.322Z",
+            "event": "maps/36236"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.offline0.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36240"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-23T02:59:52.156Z",
+            "event": "maps/36240"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36252",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240423br",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": null,
+            "sources": [
+              "36252"
+            ],
+            "status": "revoked",
+            "scope": "official-map",
+            "time": "2024-04-23T11:54:40.148Z",
+            "event": "maps/36252"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36260",
+      "checked": [
+        "36239"
+      ],
+      "patch": [
+        {
+          "key": [
+            "S240421ar",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "cwb.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36205"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-21T06:48:28.123Z",
+            "event": "maps/36205"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.offline0.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36260"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-23T18:41:46.251Z",
+            "event": "maps/36260"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        },
+        {
+          "key": [
+            "36239",
+            "routing"
+          ],
+          "before": {
+            "value": {
+              "same_name": false,
+              "version_alert": false
+            },
+            "sources": [
+              "36205",
+              "36239"
+            ],
+            "status": "pending",
+            "scope": "filename-clue",
+            "time": "2024-04-23T02:19:57.137Z",
+            "event": "maps/36239"
+          },
+          "after": {
+            "value": {
+              "same_name": false,
+              "version_alert": false
+            },
+            "sources": [
+              "36239",
+              "36260"
+            ],
+            "status": "pending",
+            "scope": "filename-clue",
+            "time": "2024-04-23T18:41:46.251Z",
+            "event": "maps/36260"
+          },
+          "changes": [
+            "sources"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36312",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240426s",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36312"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-26T03:51:46.393Z",
+            "event": "maps/36312"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36321",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240426dl",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "cwb.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36321"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-26T16:29:40.852Z",
+            "event": "maps/36321"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36340",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240428dr",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36340"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-29T00:21:43.243Z",
+            "event": "maps/36340"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36342",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240429an",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": null,
+            "sources": [
+              "36342"
+            ],
+            "status": "revoked",
+            "scope": "official-map",
+            "time": "2024-04-29T06:18:54.972Z",
+            "event": "maps/36342"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36344",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240428dr",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36340"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-29T00:21:43.243Z",
+            "event": "maps/36340"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36344"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-29T13:30:56.002Z",
+            "event": "maps/36344"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36346",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240426dl",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "cwb.multiorder.fits",
+              "version": "1"
+            },
+            "sources": [
+              "36321"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-26T16:29:40.852Z",
+            "event": "maps/36321"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36346"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-29T17:52:44.392Z",
+            "event": "maps/36346"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36348",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240426s",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36312"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-26T03:51:46.393Z",
+            "event": "maps/36312"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.offline0.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36348"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-29T18:28:27.385Z",
+            "event": "maps/36348"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36353",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240430ca",
+            "official-map"
+          ],
+          "before": null,
+          "after": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36353"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-30T10:45:07.032Z",
+            "event": "maps/36353"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "36354",
+      "checked": [],
+      "patch": [
+        {
+          "key": [
+            "S240430ca",
+            "official-map"
+          ],
+          "before": {
+            "value": {
+              "map": "bayestar.multiorder.fits",
+              "version": "2"
+            },
+            "sources": [
+              "36353"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-30T10:45:07.032Z",
+            "event": "maps/36353"
+          },
+          "after": {
+            "value": {
+              "map": "Bilby.multiorder.fits",
+              "version": "0"
+            },
+            "sources": [
+              "36354"
+            ],
+            "status": "valid",
+            "scope": "official-map",
+            "time": "2024-04-30T12:31:30.557Z",
+            "event": "maps/36354"
+          },
+          "changes": [
+            "sources",
+            "value"
+          ]
+        }
+      ]
+    }
+  ],
+  "inspected": [
+    {
+      "report": "35500",
+      "trigger": "35500",
+      "kind": "initial",
+      "matched": true,
+      "event": "S240104bl",
+      "official": "35481",
+      "version_alert": false
+    },
+    {
+      "report": "35550",
+      "trigger": "35550",
+      "kind": "initial",
+      "matched": false,
+      "event": "S240109a",
+      "official": "35509",
+      "version_alert": false
+    },
+    {
+      "report": "36239",
+      "trigger": "36239",
+      "kind": "initial",
+      "matched": false,
+      "event": "S240421ar",
+      "official": "36205",
+      "version_alert": false
+    },
+    {
+      "report": "36239",
+      "trigger": "36260",
+      "kind": "keep",
+      "matched": false,
+      "event": "S240421ar",
+      "official": "36260",
+      "version_alert": false
+    }
+  ],
+  "final": {
+    "current": {
+      "35500": {
+        "event": "S240104bl",
+        "official": "35481",
+        "version_alert": false
+      }
+    },
+    "review": {
+      "35550": {
+        "event": "S240109a",
+        "official": "35509",
+        "version_alert": false
+      },
+      "36239": {
+        "event": "S240421ar",
+        "official": "36260",
+        "version_alert": false
+      }
+    },
+    "history": {
+      "35500": {
+        "role": "bat",
+        "event": "S240104bl",
+        "id": "35500",
+        "utc": "2024-01-09T02:22:02.686Z",
+        "map": "Bilby.multiorder.fits",
+        "version": null,
+        "coverage": "69.2%",
+        "number_of_mentions": 1,
+        "coverage_text": "observing 69.2%"
+      },
+      "35550": {
+        "role": "bat",
+        "event": "S240109a",
+        "id": "35550",
+        "utc": "2024-01-17T03:20:27.972Z",
+        "map": "bayestar.multiorder.fits",
+        "version": null,
+        "coverage": "67.5%",
+        "number_of_mentions": 1,
+        "coverage_text": "observing 67.5%"
+      },
+      "36239": {
+        "role": "bat",
+        "event": "S240421ar",
+        "id": "36239",
+        "utc": "2024-04-23T02:19:57.137Z",
+        "map": "bayestar.multiorder.fits",
+        "version": null,
+        "coverage": "60.4%",
+        "number_of_mentions": 1,
+        "coverage_text": "observing 60.4%"
+      }
+    }
+  }
+}

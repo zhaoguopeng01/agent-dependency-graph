@@ -1,0 +1,89 @@
+{
+  "usage": {
+    "meetings": {
+      "input": 5610320,
+      "output": 126012,
+      "cached": 102656,
+      "seconds": 5319.2562,
+      "calls": 629
+    },
+    "revision": {
+      "input": 108538,
+      "output": 19012,
+      "cached": 0,
+      "seconds": 604.507,
+      "calls": 48
+    },
+    "T03": {
+      "input": 230478,
+      "output": 3130,
+      "cached": 0,
+      "seconds": 122.3907,
+      "calls": 17
+    },
+    "enterprise": {
+      "input": 2666893,
+      "output": 168415,
+      "cached": 17408,
+      "seconds": 5016.0177,
+      "calls": 447
+    },
+    "reminder": {
+      "input": 897372,
+      "output": 35982,
+      "cached": 0,
+      "seconds": 1097.9916,
+      "calls": 103
+    },
+    "review": {
+      "input": 672460,
+      "output": 95890,
+      "cached": 0,
+      "seconds": 3064.4425,
+      "calls": 324
+    },
+    "reminder_review": {
+      "input": 121739,
+      "output": 15647,
+      "cached": 0,
+      "seconds": 501.4149,
+      "calls": 54
+    },
+    "subjects": {
+      "input": 9513601,
+      "output": 352551,
+      "cached": 120064,
+      "seconds": 12160.1632,
+      "calls": 1244
+    },
+    "assessors": {
+      "input": 794199,
+      "output": 111537,
+      "cached": 0,
+      "seconds": 3565.8574,
+      "calls": 378
+    },
+    "total": {
+      "input": 10307800,
+      "output": 464088,
+      "cached": 120064,
+      "seconds": 15726.0206,
+      "calls": 1622
+    }
+  },
+  "locked": {
+    "tc.lock.json": "2bca58f152c6e7dc91f6e31f88ba47a850aa1acc13f6f913a99b5c2f151fb4e1",
+    "revisions.lock.json": "a047da50a8fcb5df01227bf3216a3a3529ccc7355df83051857f4b760388d329",
+    "enterprise/experiment.lock.json": "14b012ca10593d800879a28ba4eb4c21df7311457d12eee9c3501f4bfad361cb",
+    "enterprise/reminder/lock.json": "756c5acb0c02c172704bb5819e5203bc906c3c3f499e60e465a815d0c144796a"
+  },
+  "call_manifest": "8557ca3f15c4f3a1046320f3a718ab64ffba79740a85f35831752c09e8b409f4",
+  "cli_sha256": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5",
+  "power_prechecks": {
+    "review": 324,
+    "actor": 57,
+    "reminder": 157
+  },
+  "enterprise_dispatches": 28,
+  "technical_zero_request_pauses": 1
+}

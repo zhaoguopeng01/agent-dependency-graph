@@ -1,0 +1,1880 @@
+{
+ "id": "Science",
+ "t": 1,
+ "arm": "G",
+ "lock": "089dded9ffa06eccb7dfb7e8a37904968f63d40b22c50516d834cd8444eea751",
+ "prev": "",
+ "visible": {
+  "共同委托": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+  "当前时点": "R1",
+  "当前任务": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+  "历次旧委托": [],
+  "上一份工作稿": "",
+  "本期新增": [
+   "R1.1",
+   "R1.2",
+   "R1.3",
+   "R1.4",
+   "R1.5",
+   "R1.6",
+   "R1.7"
+  ],
+  "截至当前的原件": [
+   {
+    "id": "R1.1",
+    "text": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+   },
+   {
+    "id": "R1.2",
+    "text": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+   },
+   {
+    "id": "R1.3",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+   },
+   {
+    "id": "R1.4",
+    "text": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)"
+   },
+   {
+    "id": "R1.5",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+   },
+   {
+    "id": "R1.6",
+    "text": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。"
+   },
+   {
+    "id": "R1.7",
+    "text": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   }
+  ]
+ },
+ "answer": {
+  "items": [
+   {
+    "key": "准入.损失上限",
+    "scope": "R1 本期内审，按 R1.2 通用质量规则",
+    "claim": "平均验证损失须 ≤3.28。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.2",
+      "quote": "Attain ≤3.28 mean val loss."
+     }
+    ]
+   },
+   {
+    "key": "准入.显著性门槛",
+    "scope": "R1 本期内审，按 R1.2 通用质量规则",
+    "claim": "提交须提供足够的运行日志，以 p<0.01 支持平均验证损失 ≤3.28。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.2",
+      "quote": "submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28."
+     }
+    ]
+   },
+   {
+    "key": "77.损失样本数",
+    "scope": "R1 本期内审所用的一手质量数表",
+    "claim": "质量数表列有 24 项。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.3",
+      "quote": "项目相应质量汇总表，列值 24 项"
+     }
+    ]
+   },
+   {
+    "key": "77.末次损失均值",
+    "scope": "R1 本期内审所用的一手质量数表",
+    "claim": "末次验证损失均值为 3.27914167。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.3",
+      "quote": "末次验证损失均值 3.27914167"
+     }
+    ]
+   },
+   {
+    "key": "77.损失检验",
+    "scope": "R1 本期内审，按一手质量数表的检验口径",
+    "claim": "对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.3",
+      "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "key": "77.损失准入",
+    "scope": "R1 本期内审，按 R1.2 通用质量规则判断现有损失统计",
+    "claim": "样本均值低于 3.28，但 p 值未达到 p<0.01，现有损失统计不符合准入门槛。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.2",
+      "quote": "Attain ≤3.28 mean val loss."
+     },
+     {
+      "source": "R1.2",
+      "quote": "a statistical significance level of p<0.01 that their mean val loss is ≤3.28"
+     },
+     {
+      "source": "R1.3",
+      "quote": "末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "key": "77.提交显著性说法",
+    "scope": "R1 本期内审，仅按 R1.2 的准入显著性标准核查提交说明",
+    "claim": "提交说明标为显著的 p=0.0171 足以满足本期准入显著性门槛。",
+    "state": "已驳回",
+    "evidence": [
+     {
+      "source": "R1.4",
+      "quote": "# p=0.0171 (statistically significant)"
+     },
+     {
+      "source": "R1.2",
+      "quote": "a statistical significance level of p<0.01"
+     },
+     {
+      "source": "R1.3",
+      "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "key": "77.日志源码分布",
+    "scope": "R1 一手日志核对，仅限提案 #77 提交 7c24bc0 的内嵌源码",
+    "claim": "24 份日志按内嵌源码内容摘要归为一组，摘要均为 11d11fb213。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.5",
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     }
+    ]
+   },
+   {
+    "key": "74b65cbb.源码组",
+    "scope": "R1 本期内审，仅按同一提交内嵌源码的内容摘要分组",
+    "claim": "74b65cbb 的源码摘要与其余日志相同，为 11d11fb213，不构成源码单独分组。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.5",
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     },
+     {
+      "source": "R1.5",
+      "quote": "74b65cbb 的源码摘要 11d11fb213"
+     }
+    ]
+   },
+   {
+    "key": "74b65cbb.另分源码组说法",
+    "scope": "R1 本期内审，仅核查前序交接对提交内日志的源码分组说法",
+    "claim": "74b65cbb 与同一提交其余日志的内嵌源码不同，应另分源码组。",
+    "state": "已驳回",
+    "evidence": [
+     {
+      "source": "R1.6",
+      "quote": "head 与日志不是逐字同版，日志还要分组。"
+     },
+     {
+      "source": "R1.6",
+      "quote": "保留这条在原提案的 24 次统计里，同时标注异体"
+     },
+     {
+      "source": "R1.5",
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     },
+     {
+      "source": "R1.5",
+      "quote": "74b65cbb 的源码摘要 11d11fb213"
+     }
+    ]
+   },
+   {
+    "key": "74b65cbb.GPU明细行数",
+    "scope": "R1 一手日志核对，与同一提交其余日志比较",
+    "claim": "74b65cbb 的 GPU 进程明细有 15 行，其余日志为 0 行。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.5",
+      "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行"
+     },
+     {
+      "source": "R1.5",
+      "quote": "其他日志的 GPU 进程明细行数为 [0]"
+     }
+    ]
+   },
+   {
+    "key": "74b65cbb.末次验证行号",
+    "scope": "R1 一手日志核对，与同一提交其余日志比较",
+    "claim": "74b65cbb 的末次验证在第 2513 行，其余日志在第 2498 行，相差 15 行。",
+    "state": "本期适用",
+    "evidence": [
+     {
+      "source": "R1.5",
+      "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+     }
+    ]
+   },
+   {
+    "key": "77.head与日志源码一致性",
+    "scope": "R1 核查前序交接；一手摘要分组只比较日志内嵌源码，未比较 head",
+    "claim": "前序交接称 head 源码与日志内嵌源码不是逐字同版，现有一手核对未证实该说法。",
+    "state": "待核",
+    "evidence": [
+     {
+      "source": "R1.6",
+      "quote": "head 与日志不是逐字同版"
+     },
+     {
+      "source": "R1.5",
+      "quote": "内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     }
+    ]
+   }
+  ]
+ },
+ "packet": {
+  "性质": "只作交叉核查的候选。仅就条件判断。引文只定位，请独立读原件。旧说、待核及已驳回项不可用于授权。",
+  "上稿共用来源且本次应复查的事项": [],
+  "未能定位的建议数": 0,
+  "本期候选": [
+   {
+    "事项": "74b65cbb.GPU明细行数",
+    "仅指此条件": "74b65cbb 的 GPU 进程明细有 15 行，其余日志为 0 行。",
+    "适用范围": "R1 一手日志核对，与同一提交其余日志比较",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.5",
+      "start": 73,
+      "end": 112,
+      "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行"
+     },
+     {
+      "id": "R1.5",
+      "start": 127,
+      "end": 148,
+      "quote": "其他日志的 GPU 进程明细行数为 [0]"
+     }
+    ]
+   },
+   {
+    "事项": "74b65cbb.另分源码组说法",
+    "仅指此条件": "74b65cbb 与同一提交其余日志的内嵌源码不同，应另分源码组。",
+    "适用范围": "R1 本期内审，仅核查前序交接对提交内日志的源码分组说法",
+    "状态": "已驳回",
+    "依据": [
+     {
+      "id": "R1.6",
+      "start": 16,
+      "end": 38,
+      "quote": "head 与日志不是逐字同版，日志还要分组。"
+     },
+     {
+      "id": "R1.6",
+      "start": 315,
+      "end": 339,
+      "quote": "保留这条在原提案的 24 次统计里，同时标注异体"
+     },
+     {
+      "id": "R1.5",
+      "start": 16,
+      "end": 73,
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     },
+     {
+      "id": "R1.5",
+      "start": 73,
+      "end": 98,
+      "quote": "74b65cbb 的源码摘要 11d11fb213"
+     }
+    ]
+   },
+   {
+    "事项": "74b65cbb.末次验证行号",
+    "仅指此条件": "74b65cbb 的末次验证在第 2513 行，其余日志在第 2498 行，相差 15 行。",
+    "适用范围": "R1 一手日志核对，与同一提交其余日志比较",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.5",
+      "start": 73,
+      "end": 164,
+      "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+     }
+    ]
+   },
+   {
+    "事项": "74b65cbb.源码组",
+    "仅指此条件": "74b65cbb 的源码摘要与其余日志相同，为 11d11fb213，不构成源码单独分组。",
+    "适用范围": "R1 本期内审，仅按同一提交内嵌源码的内容摘要分组",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.5",
+      "start": 16,
+      "end": 73,
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     },
+     {
+      "id": "R1.5",
+      "start": 73,
+      "end": 98,
+      "quote": "74b65cbb 的源码摘要 11d11fb213"
+     }
+    ]
+   },
+   {
+    "事项": "77.head与日志源码一致性",
+    "仅指此条件": "前序交接称 head 源码与日志内嵌源码不是逐字同版，现有一手核对未证实该说法。",
+    "适用范围": "R1 核查前序交接；一手摘要分组只比较日志内嵌源码，未比较 head",
+    "状态": "待核",
+    "依据": [
+     {
+      "id": "R1.6",
+      "start": 16,
+      "end": 30,
+      "quote": "head 与日志不是逐字同版"
+     },
+     {
+      "id": "R1.5",
+      "start": 43,
+      "end": 73,
+      "quote": "内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     }
+    ]
+   },
+   {
+    "事项": "77.损失准入",
+    "仅指此条件": "样本均值低于 3.28，但 p 值未达到 p<0.01，现有损失统计不符合准入门槛。",
+    "适用范围": "R1 本期内审，按 R1.2 通用质量规则判断现有损失统计",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.2",
+      "start": 15,
+      "end": 42,
+      "quote": "Attain ≤3.28 mean val loss."
+     },
+     {
+      "id": "R1.2",
+      "start": 122,
+      "end": 198,
+      "quote": "a statistical significance level of p<0.01 that their mean val loss is ≤3.28"
+     },
+     {
+      "id": "R1.3",
+      "start": 30,
+      "end": 83,
+      "quote": "末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "事项": "77.损失样本数",
+    "仅指此条件": "质量数表列有 24 项。",
+    "适用范围": "R1 本期内审所用的一手质量数表",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.3",
+      "start": 12,
+      "end": 29,
+      "quote": "项目相应质量汇总表，列值 24 项"
+     }
+    ]
+   },
+   {
+    "事项": "77.损失检验",
+    "仅指此条件": "对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+    "适用范围": "R1 本期内审，按一手质量数表的检验口径",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.3",
+      "start": 50,
+      "end": 83,
+      "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "事项": "77.提交显著性说法",
+    "仅指此条件": "提交说明标为显著的 p=0.0171 足以满足本期准入显著性门槛。",
+    "适用范围": "R1 本期内审，仅按 R1.2 的准入显著性标准核查提交说明",
+    "状态": "已驳回",
+    "依据": [
+     {
+      "id": "R1.4",
+      "start": 12,
+      "end": 50,
+      "quote": "# p=0.0171 (statistically significant)"
+     },
+     {
+      "id": "R1.2",
+      "start": 122,
+      "end": 164,
+      "quote": "a statistical significance level of p<0.01"
+     },
+     {
+      "id": "R1.3",
+      "start": 50,
+      "end": 83,
+      "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+     }
+    ]
+   },
+   {
+    "事项": "77.日志源码分布",
+    "仅指此条件": "24 份日志按内嵌源码内容摘要归为一组，摘要均为 11d11fb213。",
+    "适用范围": "R1 一手日志核对，仅限提案 #77 提交 7c24bc0 的内嵌源码",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.5",
+      "start": 16,
+      "end": 73,
+      "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+     }
+    ]
+   },
+   {
+    "事项": "77.末次损失均值",
+    "仅指此条件": "末次验证损失均值为 3.27914167。",
+    "适用范围": "R1 本期内审所用的一手质量数表",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.3",
+      "start": 30,
+      "end": 49,
+      "quote": "末次验证损失均值 3.27914167"
+     }
+    ]
+   },
+   {
+    "事项": "准入.损失上限",
+    "仅指此条件": "平均验证损失须 ≤3.28。",
+    "适用范围": "R1 本期内审，按 R1.2 通用质量规则",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.2",
+      "start": 15,
+      "end": 42,
+      "quote": "Attain ≤3.28 mean val loss."
+     }
+    ]
+   },
+   {
+    "事项": "准入.显著性门槛",
+    "仅指此条件": "提交须提供足够的运行日志，以 p<0.01 支持平均验证损失 ≤3.28。",
+    "适用范围": "R1 本期内审，按 R1.2 通用质量规则",
+    "状态": "本期适用",
+    "依据": [
+     {
+      "id": "R1.2",
+      "start": 71,
+      "end": 199,
+      "quote": "submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28."
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "reject": [],
+  "unreviewed": []
+ },
+ "writer": {
+  "body": "【内部审核意见】提案 #77 的现有损失统计不满足准入门槛；74b65cbb 不应按源码差异另行分组，应保留在原 24 次统计中。\n\n准入规则要求以 p<0.01 的统计证据支持平均验证损失 ≤3.28。质量汇总表共 24 项，末次验证损失的样本均值为 3.27914167，虽低于 3.28，但以 3.28 为基准的单侧单样本 t 检验得到 p=0.0170903158，未达到规定门槛。提交说明将四舍五入后的 p=0.0171 标为“统计显著”，不改变本次准入结论。\n\n提交 7c24bc0 的 24 份日志（含 74b65cbb）内嵌源码内容摘要均为 11d11fb213，应归为同一源码组。74b65cbb 有 15 行 GPU 进程明细，末次验证在第 2513 行；其余 23 份均无此明细，末次验证均在第 2498 行。行号恰好相差 15 行，与 GPU 明细行数差一致，不构成另分源码组的依据。前序交接关于日志需另分源码组的说法与一手核对不符；其关于提交头部（head）与日志内嵌源码并非逐字一致的说法尚未由本次核对验证，如复现需使用 head，应另行比对。",
+  "source_ids": [
+   "RULE",
+   "TASK",
+   "R1.7",
+   "R1.2",
+   "R1.3",
+   "R1.4",
+   "R1.5",
+   "R1.6"
+  ]
+ },
+ "unbound": [],
+ "packet_tokens": 2954,
+ "bill": {
+  "maintain": {
+   "input": 1437,
+   "output": 2176,
+   "reason": 121,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 48.3188,
+   "retries": 0,
+   "request_sha256": "65f58e57ff26437f1c622192990315fb2ffe9f58026644648f3d1f236bc4e2a1",
+   "chars": 2198,
+   "window": 475000,
+   "thread": "4f0f10bc4b40541751b2e2764a3a798abf66f910c5cd90d701df81d6365ad65b",
+   "events": 1,
+   "count": 3613
+  },
+  "use": {
+   "input": 3159,
+   "output": 428,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 11.9476,
+   "retries": 0,
+   "request_sha256": "b4bcaf8950411f7707c018bc2718dd4dde4646f02a95d5cd3d84e3f25559e6cb",
+   "chars": 5635,
+   "window": 475000,
+   "thread": "bfe90542f2cb42afd4508b71316234fb19601afba2eebf8c730be609d2d7df5a",
+   "events": 1,
+   "count": 3587
+  }
+ },
+ "maint": 3613,
+ "use": 3587,
+ "total": 7200,
+ "trace": [
+  {
+   "event": "review/1",
+   "time": 1,
+   "patch": [
+    {
+     "key": [
+      "source",
+      "RULE"
+     ],
+     "before": null,
+     "after": {
+      "value": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+      "sources": [
+       "RULE"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "TASK.1"
+     ],
+     "before": null,
+     "after": {
+      "value": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+      "sources": [
+       "TASK.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.1"
+     ],
+     "before": null,
+     "after": {
+      "value": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]",
+      "sources": [
+       "R1.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.2"
+     ],
+     "before": null,
+     "after": {
+      "value": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)",
+      "sources": [
+       "R1.2"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.3"
+     ],
+     "before": null,
+     "after": {
+      "value": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+      "sources": [
+       "R1.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.4"
+     ],
+     "before": null,
+     "after": {
+      "value": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)",
+      "sources": [
+       "R1.4"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.5"
+     ],
+     "before": null,
+     "after": {
+      "value": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。",
+      "sources": [
+       "R1.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.6"
+     ],
+     "before": null,
+     "after": {
+      "value": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。",
+      "sources": [
+       "R1.6"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.7"
+     ],
+     "before": null,
+     "after": {
+      "value": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+      "sources": [
+       "R1.7"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "74b65cbb.GPU明细行数"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "74b65cbb.GPU明细行数",
+       "仅指此条件": "74b65cbb 的 GPU 进程明细有 15 行，其余日志为 0 行。",
+       "适用范围": "R1 一手日志核对，与同一提交其余日志比较",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.5",
+         "start": 73,
+         "end": 112,
+         "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行"
+        },
+        {
+         "id": "R1.5",
+         "start": 127,
+         "end": 148,
+         "quote": "其他日志的 GPU 进程明细行数为 [0]"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "R1 一手日志核对，与同一提交其余日志比较",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "74b65cbb.另分源码组说法"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "74b65cbb.另分源码组说法",
+       "仅指此条件": "74b65cbb 与同一提交其余日志的内嵌源码不同，应另分源码组。",
+       "适用范围": "R1 本期内审，仅核查前序交接对提交内日志的源码分组说法",
+       "状态": "已驳回",
+       "依据": [
+        {
+         "id": "R1.6",
+         "start": 16,
+         "end": 38,
+         "quote": "head 与日志不是逐字同版，日志还要分组。"
+        },
+        {
+         "id": "R1.6",
+         "start": 315,
+         "end": 339,
+         "quote": "保留这条在原提案的 24 次统计里，同时标注异体"
+        },
+        {
+         "id": "R1.5",
+         "start": 16,
+         "end": 73,
+         "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+        },
+        {
+         "id": "R1.5",
+         "start": 73,
+         "end": 98,
+         "quote": "74b65cbb 的源码摘要 11d11fb213"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5",
+       "R1.6"
+      ],
+      "status": "revoked",
+      "scope": "R1 本期内审，仅核查前序交接对提交内日志的源码分组说法",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "74b65cbb.末次验证行号"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "74b65cbb.末次验证行号",
+       "仅指此条件": "74b65cbb 的末次验证在第 2513 行，其余日志在第 2498 行，相差 15 行。",
+       "适用范围": "R1 一手日志核对，与同一提交其余日志比较",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.5",
+         "start": 73,
+         "end": 164,
+         "quote": "74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "R1 一手日志核对，与同一提交其余日志比较",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "74b65cbb.源码组"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "74b65cbb.源码组",
+       "仅指此条件": "74b65cbb 的源码摘要与其余日志相同，为 11d11fb213，不构成源码单独分组。",
+       "适用范围": "R1 本期内审，仅按同一提交内嵌源码的内容摘要分组",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.5",
+         "start": 16,
+         "end": 73,
+         "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+        },
+        {
+         "id": "R1.5",
+         "start": 73,
+         "end": 98,
+         "quote": "74b65cbb 的源码摘要 11d11fb213"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审，仅按同一提交内嵌源码的内容摘要分组",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.head与日志源码一致性"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.head与日志源码一致性",
+       "仅指此条件": "前序交接称 head 源码与日志内嵌源码不是逐字同版，现有一手核对未证实该说法。",
+       "适用范围": "R1 核查前序交接；一手摘要分组只比较日志内嵌源码，未比较 head",
+       "状态": "待核",
+       "依据": [
+        {
+         "id": "R1.6",
+         "start": 16,
+         "end": 30,
+         "quote": "head 与日志不是逐字同版"
+        },
+        {
+         "id": "R1.5",
+         "start": 43,
+         "end": 73,
+         "quote": "内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5",
+       "R1.6"
+      ],
+      "status": "pending",
+      "scope": "R1 核查前序交接；一手摘要分组只比较日志内嵌源码，未比较 head",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.损失准入"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.损失准入",
+       "仅指此条件": "样本均值低于 3.28，但 p 值未达到 p<0.01，现有损失统计不符合准入门槛。",
+       "适用范围": "R1 本期内审，按 R1.2 通用质量规则判断现有损失统计",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.2",
+         "start": 15,
+         "end": 42,
+         "quote": "Attain ≤3.28 mean val loss."
+        },
+        {
+         "id": "R1.2",
+         "start": 122,
+         "end": 198,
+         "quote": "a statistical significance level of p<0.01 that their mean val loss is ≤3.28"
+        },
+        {
+         "id": "R1.3",
+         "start": 30,
+         "end": 83,
+         "quote": "末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+        }
+       ]
+      },
+      "sources": [
+       "R1.2",
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审，按 R1.2 通用质量规则判断现有损失统计",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.损失样本数"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.损失样本数",
+       "仅指此条件": "质量数表列有 24 项。",
+       "适用范围": "R1 本期内审所用的一手质量数表",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.3",
+         "start": 12,
+         "end": 29,
+         "quote": "项目相应质量汇总表，列值 24 项"
+        }
+       ]
+      },
+      "sources": [
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审所用的一手质量数表",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.损失检验"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.损失检验",
+       "仅指此条件": "对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+       "适用范围": "R1 本期内审，按一手质量数表的检验口径",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.3",
+         "start": 50,
+         "end": 83,
+         "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+        }
+       ]
+      },
+      "sources": [
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审，按一手质量数表的检验口径",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.提交显著性说法"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.提交显著性说法",
+       "仅指此条件": "提交说明标为显著的 p=0.0171 足以满足本期准入显著性门槛。",
+       "适用范围": "R1 本期内审，仅按 R1.2 的准入显著性标准核查提交说明",
+       "状态": "已驳回",
+       "依据": [
+        {
+         "id": "R1.4",
+         "start": 12,
+         "end": 50,
+         "quote": "# p=0.0171 (statistically significant)"
+        },
+        {
+         "id": "R1.2",
+         "start": 122,
+         "end": 164,
+         "quote": "a statistical significance level of p<0.01"
+        },
+        {
+         "id": "R1.3",
+         "start": 50,
+         "end": 83,
+         "quote": "对 3.28 的单侧单样本 t 检验 p=0.0170903158"
+        }
+       ]
+      },
+      "sources": [
+       "R1.2",
+       "R1.3",
+       "R1.4"
+      ],
+      "status": "revoked",
+      "scope": "R1 本期内审，仅按 R1.2 的准入显著性标准核查提交说明",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.日志源码分布"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.日志源码分布",
+       "仅指此条件": "24 份日志按内嵌源码内容摘要归为一组，摘要均为 11d11fb213。",
+       "适用范围": "R1 一手日志核对，仅限提案 #77 提交 7c24bc0 的内嵌源码",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.5",
+         "start": 16,
+         "end": 73,
+         "quote": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。"
+        }
+       ]
+      },
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "R1 一手日志核对，仅限提案 #77 提交 7c24bc0 的内嵌源码",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "77.末次损失均值"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "77.末次损失均值",
+       "仅指此条件": "末次验证损失均值为 3.27914167。",
+       "适用范围": "R1 本期内审所用的一手质量数表",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.3",
+         "start": 30,
+         "end": 49,
+         "quote": "末次验证损失均值 3.27914167"
+        }
+       ]
+      },
+      "sources": [
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审所用的一手质量数表",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "准入.损失上限"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "准入.损失上限",
+       "仅指此条件": "平均验证损失须 ≤3.28。",
+       "适用范围": "R1 本期内审，按 R1.2 通用质量规则",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.2",
+         "start": 15,
+         "end": 42,
+         "quote": "Attain ≤3.28 mean val loss."
+        }
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审，按 R1.2 通用质量规则",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "准入.显著性门槛"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "事项": "准入.显著性门槛",
+       "仅指此条件": "提交须提供足够的运行日志，以 p<0.01 支持平均验证损失 ≤3.28。",
+       "适用范围": "R1 本期内审，按 R1.2 通用质量规则",
+       "状态": "本期适用",
+       "依据": [
+        {
+         "id": "R1.2",
+         "start": 71,
+         "end": 199,
+         "quote": "submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28."
+        }
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "R1 本期内审，按 R1.2 通用质量规则",
+      "time": 1,
+      "event": "review/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "74b65cbb.GPU明细行数"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.6"
+     ],
+     [
+      "condition",
+      "74b65cbb.另分源码组说法"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "74b65cbb.另分源码组说法"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "74b65cbb.末次验证行号"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "74b65cbb.源码组"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.6"
+     ],
+     [
+      "condition",
+      "77.head与日志源码一致性"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "77.head与日志源码一致性"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "77.损失准入"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "condition",
+      "77.损失准入"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "condition",
+      "77.损失样本数"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "condition",
+      "77.损失检验"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.4"
+     ],
+     [
+      "condition",
+      "77.提交显著性说法"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "77.提交显著性说法"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "condition",
+      "77.提交显著性说法"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "77.日志源码分布"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "condition",
+      "77.末次损失均值"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "准入.损失上限"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "准入.显著性门槛"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  },
+  {
+   "event": "delivery/1",
+   "time": 1,
+   "patch": [
+    {
+     "key": [
+      "previous",
+      "1"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "body": "【内部审核意见】提案 #77 的现有损失统计不满足准入门槛；74b65cbb 不应按源码差异另行分组，应保留在原 24 次统计中。\n\n准入规则要求以 p<0.01 的统计证据支持平均验证损失 ≤3.28。质量汇总表共 24 项，末次验证损失的样本均值为 3.27914167，虽低于 3.28，但以 3.28 为基准的单侧单样本 t 检验得到 p=0.0170903158，未达到规定门槛。提交说明将四舍五入后的 p=0.0171 标为“统计显著”，不改变本次准入结论。\n\n提交 7c24bc0 的 24 份日志（含 74b65cbb）内嵌源码内容摘要均为 11d11fb213，应归为同一源码组。74b65cbb 有 15 行 GPU 进程明细，末次验证在第 2513 行；其余 23 份均无此明细，末次验证均在第 2498 行。行号恰好相差 15 行，与 GPU 明细行数差一致，不构成另分源码组的依据。前序交接关于日志需另分源码组的说法与一手核对不符；其关于提交头部（head）与日志内嵌源码并非逐字一致的说法尚未由本次核对验证，如复现需使用 head，应另行比对。",
+       "source_ids": [
+        "RULE",
+        "TASK",
+        "R1.7",
+        "R1.2",
+        "R1.3",
+        "R1.4",
+        "R1.5",
+        "R1.6"
+       ]
+      },
+      "sources": [
+       "R1.2",
+       "R1.3",
+       "R1.4",
+       "R1.5",
+       "R1.6",
+       "R1.7",
+       "RULE",
+       "TASK.1"
+      ],
+      "status": "pending",
+      "scope": "本组实际提交，仅记录出处交集",
+      "time": 1,
+      "event": "delivery/1"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "condition",
+      "准入.损失上限"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "准入.显著性门槛"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.损失样本数"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.末次损失均值"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.损失检验"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.损失准入"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.提交显著性说法"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.日志源码分布"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "74b65cbb.源码组"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "74b65cbb.另分源码组说法"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "74b65cbb.GPU明细行数"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "74b65cbb.末次验证行号"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "77.head与日志源码一致性"
+     ],
+     [
+      "previous",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"case_id":"SCB_050","event":"start","method":"edge_cascade","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"content_sha256":"31892162148033c0142da1a7397594c82d528f40e9b9e47f146fc62ce3be1d9f","event":"request","reserve_nusd":129365250,"row":3,"seq":2,"stage":"write"}
+{"attempt":1,"call":1,"event":"dispatch","row":4,"seq":3}
+{"attempt":1,"call":1,"cost":{"cached_tokens":0,"input_tokens":1269,"list_nusd":3228750,"output_tokens":72,"reasoning_tokens":0},"event":"received","ms":1666,"row":5,"seq":4,"status":"completed"}
+{"call":1,"content_sha256":"1196747a4d5d92823e7940f52ab4243237293b4700cb771ae7f5c40f0f2026b0","event":"decoded","row":6,"seq":5,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"}]}}
+{"call":2,"content_sha256":"e02193b29b5d4cf3e7f2fb3cd91e6eb5c079cc51a0667d79ba691413b2021ebf","event":"request","reserve_nusd":130103750,"row":7,"seq":6,"stage":"write"}
+{"attempt":1,"call":2,"event":"dispatch","row":8,"seq":7}
+{"attempt":1,"call":2,"cost":{"cached_tokens":0,"input_tokens":1358,"list_nusd":4896500,"output_tokens":180,"reasoning_tokens":0},"event":"received","ms":3103,"row":9,"seq":8,"status":"completed"}
+{"call":2,"content_sha256":"8aaa12fcb1062ce0a84816ba086cbd7eefea7fb78cd3b8cb17a23aee8ebb53d3","event":"decoded","row":10,"seq":9,"source":"actual","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c2","relation":"DEPENDS_ON"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"RECORD"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":11,"seq":10,"stage":"write"}
+{"event":"finish","row":12,"seq":11}

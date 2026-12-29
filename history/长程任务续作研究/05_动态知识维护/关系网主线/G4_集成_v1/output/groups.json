@@ -1,0 +1,111 @@
+{
+  "legacy": {
+    "failed": {
+      "old": 13,
+      "now": 0,
+      "source_complete": 0
+    },
+    "identity": {
+      "old": 13,
+      "now": 11,
+      "source_complete": 11
+    },
+    "U": {
+      "old": 13,
+      "now": 11,
+      "source_complete": 11
+    }
+  },
+  "mixed": {
+    "groups": [
+      {
+        "group": [
+          "A",
+          "E"
+        ],
+        "missing": [
+          "A"
+        ]
+      }
+    ],
+    "missing_policy": [],
+    "context": [],
+    "selected": null,
+    "complete": false
+  },
+  "narrowing": [
+    {
+      "event": "1",
+      "time": 1,
+      "patch": [
+        {
+          "key": [
+            "published",
+            "value"
+          ],
+          "before": null,
+          "after": {
+            "value": 85,
+            "sources": [
+              "original"
+            ],
+            "status": "valid",
+            "scope": "all",
+            "time": 1,
+            "event": "1"
+          },
+          "changes": [
+            "scope",
+            "sources",
+            "status",
+            "value"
+          ]
+        }
+      ],
+      "sources": [],
+      "references": [],
+      "resolved": [],
+      "links": []
+    },
+    {
+      "event": "2",
+      "time": 2,
+      "patch": [
+        {
+          "key": [
+            "published",
+            "value"
+          ],
+          "before": {
+            "value": 85,
+            "sources": [
+              "original"
+            ],
+            "status": "valid",
+            "scope": "all",
+            "time": 1,
+            "event": "1"
+          },
+          "after": {
+            "value": 85,
+            "sources": [
+              "remaining"
+            ],
+            "status": "valid",
+            "scope": "A",
+            "time": 2,
+            "event": "2"
+          },
+          "changes": [
+            "scope",
+            "sources"
+          ]
+        }
+      ],
+      "sources": [],
+      "references": [],
+      "resolved": [],
+      "links": []
+    }
+  ]
+}

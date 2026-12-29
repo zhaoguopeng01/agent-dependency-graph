@@ -1,0 +1,156 @@
+{
+  "archive": 4062,
+  "elapsed_seconds_max": 222875,
+  "explicit_status": {
+    "partial": 2,
+    "pass": 12,
+    "replace": 1
+  },
+  "future": {
+    "action": 6,
+    "announced": 33,
+    "next_candidate": 10
+  },
+  "matched_quarter": 809,
+  "n_rows": 71,
+  "projects": {
+    "airflow": {
+      "affirmed": 8,
+      "dep": {
+        "current": 7,
+        "none": 1,
+        "previous": 5
+      },
+      "explicit_three": 7,
+      "kind": {
+        "award": 4,
+        "change": 1,
+        "release": 8
+      },
+      "n": 13,
+      "release": 8,
+      "status": {
+        "cancel": 1,
+        "partial": 2,
+        "pass": 9,
+        "unresolved": 1
+      }
+    },
+    "all": {
+      "affirmed": 49,
+      "dep": {
+        "current": 60,
+        "earlier": 1,
+        "none": 1,
+        "previous": 8,
+        "unknown": 1
+      },
+      "explicit_three": 15,
+      "kind": {
+        "award": 4,
+        "change": 12,
+        "release": 55
+      },
+      "n": 71,
+      "release": 55,
+      "status": {
+        "cancel": 2,
+        "defer": 1,
+        "fail": 2,
+        "partial": 2,
+        "pass": 56,
+        "replace": 6,
+        "unclear": 1,
+        "unresolved": 1
+      }
+    },
+    "arrow": {
+      "affirmed": 13,
+      "dep": {
+        "current": 22
+      },
+      "explicit_three": 8,
+      "kind": {
+        "change": 2,
+        "release": 20
+      },
+      "n": 22,
+      "release": 20,
+      "status": {
+        "pass": 17,
+        "replace": 5
+      }
+    },
+    "maven": {
+      "affirmed": 20,
+      "dep": {
+        "current": 22,
+        "previous": 1,
+        "unknown": 1
+      },
+      "explicit_three": 0,
+      "kind": {
+        "change": 1,
+        "release": 23
+      },
+      "n": 24,
+      "release": 23,
+      "status": {
+        "cancel": 1,
+        "pass": 22,
+        "unclear": 1
+      }
+    },
+    "spark": {
+      "affirmed": 8,
+      "dep": {
+        "current": 9,
+        "earlier": 1,
+        "previous": 2
+      },
+      "explicit_three": 0,
+      "kind": {
+        "change": 8,
+        "release": 4
+      },
+      "n": 12,
+      "release": 4,
+      "status": {
+        "defer": 1,
+        "fail": 2,
+        "pass": 8,
+        "replace": 1
+      }
+    }
+  },
+  "quarter": 2932,
+  "totals": {
+    "core": {
+      "current": 60,
+      "earlier": 1,
+      "none": 1,
+      "previous": 8,
+      "unknown": 1
+    },
+    "head_scope_only": {
+      "current": 63,
+      "earlier": 1,
+      "none": 1,
+      "previous": 5,
+      "unknown": 1
+    },
+    "stricter": {
+      "current": 59,
+      "earlier": 1,
+      "none": 1,
+      "previous": 9,
+      "unknown": 1
+    }
+  },
+  "unique_next": 48,
+  "versions": {
+    "announced": 176,
+    "canceled": 1,
+    "excluded": 3
+  }
+}

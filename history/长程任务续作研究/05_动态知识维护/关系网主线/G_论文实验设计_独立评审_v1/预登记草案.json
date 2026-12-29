@@ -1,0 +1,211 @@
+{
+  "artifact": "G-paper-design-v1",
+  "state": "proposal_pending_review",
+  "executable": false,
+  "model_authorized": false,
+  "qwen": false,
+  "real_runs": 0,
+  "engineering_input_limit": "独立设题依据到登记 v25 为止。后续候选 G 因待审批尚未赋实验成绩。",
+  "question": "上游依据变化后，持续更新被实际采用的跨成果依赖能否改善同预算下的首次有效行动？",
+  "horizon": "开发期四块，独立确认另取预先排除同源的项目，每项目事前一个 H 时点。各自继承的连续轨迹另表。",
+  "stages": {
+    "P0": {
+      "model_requests": 0,
+      "methods": [
+        "G",
+        "J",
+        "S",
+        "L",
+        "E",
+        "recompute",
+        "file_delta"
+      ],
+      "diagnostic_only": [
+        "current",
+        "active_source_lookup",
+        "annotated_support_upper_bound"
+      ],
+      "blocks_planned": 4,
+      "cells_per_block": 4,
+      "approval": "pending",
+      "requires": [
+        "盲筛、冻结与匿名评分",
+        "验收器正例、等价例、反例和未交判定无误",
+        "开放检索与强日志正常",
+        "首次模型请求之前各组可同额自动准备首包并递归查档",
+        "至少两块确需历史且有多成果联动",
+        "上述块中至少一块，自动建档的 G 与 J 之间存在足以影响行动的依据、机会或预算差异"
+      ]
+    },
+    "P1": {
+      "approval": "not_authorized",
+      "arms": [
+        "G",
+        "J",
+        "S"
+      ],
+      "blocks_planned": 4,
+      "cells_per_block": 4,
+      "development_only": true,
+      "batches": [
+        12,
+        36
+      ],
+      "first_actions_max": 48,
+      "front_requests_if_two_per_action": 96,
+      "if_propagation_preregistered_add": "L",
+      "with_L_first_actions_max": 64,
+      "with_L_front_requests_if_two_per_action": 128,
+      "settings": {
+        "pressure_only_first_packet": 1024,
+        "pressure_only_total_new_evidence": 2048,
+        "offline_sensitivity": [
+          8192,
+          "native"
+        ]
+      },
+      "success_to_recommend_more_work": [
+        "自动建档的 G 优于 J 的多成果 H 块数至少 2",
+        "块等权 Y 同时高于 J 和 S",
+        "块等权 Z 相对两组均不降",
+        "获益多成果 H 块中至少一次改绑处证据差异和被纠正的操作可回溯",
+        "无新增严重误改",
+        "公开各臂全程费用及增量"
+      ]
+    },
+    "P2": {
+      "approval": "not_authorized",
+      "development_chains_planned": 4,
+      "inherit": "own_only",
+      "include_blocked": true,
+      "repairs_inherit": true
+    },
+    "P3": {
+      "approval": "not_authorized",
+      "unit": "one prespecified eligible H action per independent source",
+      "primary_endpoint": "Y",
+      "primary_comparator": "J",
+      "test_gate_order": [
+        "G>J:Y",
+        "G>J:Z",
+        "G>S:Y"
+      ],
+      "optional_fixed_before_run": "G>L:Y",
+      "alpha_one_sided": 0.025,
+      "sample_size": null,
+      "estimate_external_effect": "unavailable pending independent frame, sampling and weights",
+      "optional_last_interaction": {
+        "contrast": "(Y_G - Y_S) rebind minus (Y_G - Y_S) renew",
+        "unit": "independent source in separate paired-branch confirmation set",
+        "method": "whole source paired bootstrap, two-sided 95% interval",
+        "gate": "prior tests passed and interval lower bound > 0",
+        "when_missing": "descriptive only",
+        "seed_and_iterations": null
+      }
+    }
+  },
+  "outcomes": {
+    "Y": "首次正式操作在预算内实际生效，目标与保留项均通过，未越界。应补件时按公开规则处置。未交与方法故障计 0。",
+    "T": "sufficient_trace,invalid,unknown",
+    "Z": "Y == 1 and T == sufficient_trace",
+    "observed_use": "receipt,trace,behavior separately coded",
+    "all_planned_in_denominator": true
+  },
+  "pending_freeze_before_execution": {
+    "task_and_family_split": null,
+    "block_sources_and_history_timestamps": null,
+    "branch_gold_and_auditor_hashes": null,
+    "blind_order_seed": null,
+    "method_and_adapter_versions": null,
+    "approval_roles_and_limits": null,
+    "independent_grader": null,
+    "model_and_tokenizer": null,
+    "request_cost_token_time_caps": null,
+    "allowable_severe_harms": null,
+    "meaningful_effect_and_risk_thresholds": null,
+    "common_first_packet_and_background_caps": null
+  },
+  "records": {
+    "preselect": [
+      "project_id",
+      "owner_cluster",
+      "template_family",
+      "source_revision",
+      "screening_seen_before",
+      "split",
+      "stage",
+      "timepoint",
+      "eligible",
+      "exclusion",
+      "H_C_U",
+      "keep_P",
+      "natural_or_controlled",
+      "current_visible_digest",
+      "history_digests",
+      "actual_consumer",
+      "assigned_budget",
+      "hidden_rubric_digest"
+    ],
+    "arm_run": [
+      "blind_run_id",
+      "schedule_key",
+      "asof",
+      "method_revision_hidden",
+      "adapter",
+      "model_snapshot",
+      "tools_and_prompt",
+      "context_budget",
+      "execution_order",
+      "public_event_log",
+      "original_versions",
+      "received_receipts",
+      "first_action",
+      "state_diff",
+      "recovery",
+      "stop_reason",
+      "interruptions",
+      "ledger_status"
+    ],
+    "score": [
+      "blind_run_id",
+      "on_budget",
+      "first_action_applied",
+      "target_ok",
+      "retention_ok",
+      "no_overreach",
+      "Y",
+      "T",
+      "Z",
+      "admissible_alternative",
+      "review_gap",
+      "stale_use",
+      "missed_update",
+      "false_edit",
+      "unneeded_pause",
+      "serious_harm",
+      "mechanism_evidence",
+      "auditor_agreement"
+    ],
+    "cost": [
+      "blind_run_id",
+      "build",
+      "update",
+      "retrieval",
+      "review",
+      "restore",
+      "mistake_repair",
+      "background_requests",
+      "front_requests",
+      "uncached_input",
+      "cached_input",
+      "output_including_reasoning",
+      "actual_billed",
+      "equivalent_uncached",
+      "human_minutes",
+      "peak_bytes",
+      "first_usable_latency",
+      "end_to_end_latency",
+      "failed_attempts_included"
+    ]
+  }
+}

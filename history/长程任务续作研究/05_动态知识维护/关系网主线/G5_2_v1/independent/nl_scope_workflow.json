@@ -1,0 +1,720 @@
+{
+  "sha": {
+    "workflow52.py": "a8faa0f191b677118b0da2d4ff724a9a790e8d80957f6dd6598960fe11126e65",
+    "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+    "journal52.py": "b71ea0de74baa6e51c0d83a9881f9fa88fbdeac99959492f6585da2bcbf1e02b",
+    "reach52.py": "790130db9cc8dd03e4fac6321bd40ff699a0e8cebe5418fcea6c3197e27c4fcd",
+    "lab/transfer.py": "599188f0a593aaf87b6288bbf436caf5e512694aabba57e46878bba6f9faf326"
+  },
+  "inputs": {
+    "files": {
+      "方案.md": "研究问题是甲型探测结果可靠性。\n假设设备正常，验收标准须先完成校准。\n",
+      "实验配置.md": "模型版本甲，参数为二，数据版本甲一。运行环境为设备内测。\n",
+      "实验记录.md": "运行记录。甲型探测实测五次，未记载异常。\n"
+    },
+    "revision": "更正《实验记录.md》，甲型探测存在一份异常，原结论不再适用。\n",
+    "name": "results/判断.md",
+    "mission": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 石榴花海棠许可"
+  },
+  "output": "结论仅供内部使用，有适用条件。\n决定暂缓发布，理由为校准尚待核验。\n验收记录，待查项为发文许可。\n",
+  "roles": {
+    "方案.md": {
+      "plan": {
+        "first": 1,
+        "last": 2,
+        "hits": 2
+      },
+      "review": {
+        "first": 2,
+        "last": 2,
+        "hits": 1
+      }
+    },
+    "实验配置.md": {
+      "configuration": {
+        "first": 1,
+        "last": 1,
+        "hits": 1
+      }
+    },
+    "实验记录.md": {
+      "result": {
+        "first": 1,
+        "last": 1,
+        "hits": 1
+      }
+    },
+    "results/判断.md": {
+      "conclusion": {
+        "first": 1,
+        "last": 1,
+        "hits": 1
+      },
+      "decision": {
+        "first": 2,
+        "last": 2,
+        "hits": 1
+      },
+      "review": {
+        "first": 2,
+        "last": 3,
+        "hits": 2
+      }
+    }
+  },
+  "main": {
+    "goal": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 石榴花海棠许可",
+    "needs": [
+      "甲型探测实测记录",
+      "石榴花海棠许可"
+    ],
+    "probe": {
+      "task": "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+      "events": 3,
+      "state": "review",
+      "items": [
+        {
+          "need": "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+          "state": "review",
+          "issues": [],
+          "positions": [
+            {
+              "path": "实验记录.md",
+              "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "方案.md",
+              "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+              "lo": 1,
+              "hi": 1
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 109,
+            "resident_verified": 162,
+            "characters": 37
+          }
+        },
+        {
+          "need": "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+          "state": "review",
+          "issues": [],
+          "positions": [
+            {
+              "path": "实验记录.md",
+              "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "方案.md",
+              "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+              "lo": 1,
+              "hi": 1
+            }
+          ],
+          "meter": {
+            "reads": 2,
+            "range_bytes": 109,
+            "resident_verified": 162,
+            "characters": 37
+          }
+        },
+        {
+          "need": "c295939caea5b355f562c9919c2b5adc4d7917cd6431bbb6ce37cc063deed8bd",
+          "state": "insufficient",
+          "issues": [
+            "no-grounding"
+          ],
+          "positions": [],
+          "meter": {
+            "reads": 0,
+            "range_bytes": 0,
+            "resident_verified": 0,
+            "characters": 0
+          }
+        }
+      ],
+      "outstanding": [
+        "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+        "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+        "c295939caea5b355f562c9919c2b5adc4d7917cd6431bbb6ce37cc063deed8bd"
+      ],
+      "omitted": 0,
+      "can_authorize": false
+    },
+    "preview": [
+      {
+        "need": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 石榴花海棠许可",
+        "state": "review",
+        "candidates": [
+          "实验记录.md",
+          "方案.md"
+        ]
+      },
+      {
+        "need": "甲型探测实测记录",
+        "state": "review",
+        "candidates": [
+          "实验记录.md",
+          "方案.md"
+        ]
+      },
+      {
+        "need": "石榴花海棠许可",
+        "state": "insufficient",
+        "candidates": []
+      }
+    ]
+  },
+  "later": {
+    "goal": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 石榴花海棠许可",
+    "needs": [
+      "甲型探测实测记录",
+      "石榴花海棠许可"
+    ],
+    "probe": {
+      "task": "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+      "events": 4,
+      "state": "review",
+      "items": [
+        {
+          "need": "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+          "state": "conflict-review",
+          "issues": [
+            "change",
+            "conditional",
+            "potential-conflict"
+          ],
+          "positions": [
+            {
+              "path": "实验记录.md",
+              "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "方案.md",
+              "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "第二次更正.md",
+              "head": "fa85fddbbfa9386aea2bee4c45fa3816fb371609e45736eb4dada040104c8862",
+              "lo": 1,
+              "hi": 1
+            }
+          ],
+          "meter": {
+            "reads": 3,
+            "range_bytes": 198,
+            "resident_verified": 250,
+            "characters": 69
+          }
+        },
+        {
+          "need": "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+          "state": "conflict-review",
+          "issues": [
+            "change",
+            "conditional",
+            "potential-conflict"
+          ],
+          "positions": [
+            {
+              "path": "实验记录.md",
+              "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "第二次更正.md",
+              "head": "fa85fddbbfa9386aea2bee4c45fa3816fb371609e45736eb4dada040104c8862",
+              "lo": 1,
+              "hi": 1
+            },
+            {
+              "path": "方案.md",
+              "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+              "lo": 1,
+              "hi": 1
+            }
+          ],
+          "meter": {
+            "reads": 3,
+            "range_bytes": 198,
+            "resident_verified": 250,
+            "characters": 69
+          }
+        },
+        {
+          "need": "c295939caea5b355f562c9919c2b5adc4d7917cd6431bbb6ce37cc063deed8bd",
+          "state": "insufficient",
+          "issues": [
+            "change",
+            "conditional",
+            "no-grounding"
+          ],
+          "positions": [
+            {
+              "path": "第二次更正.md",
+              "head": "fa85fddbbfa9386aea2bee4c45fa3816fb371609e45736eb4dada040104c8862",
+              "lo": 1,
+              "hi": 1
+            }
+          ],
+          "meter": {
+            "reads": 1,
+            "range_bytes": 89,
+            "resident_verified": 88,
+            "characters": 32
+          }
+        }
+      ],
+      "outstanding": [
+        "43d2bfde7bba118e12cd10e879a6ab0885470f36b0f9738f2de1d8418c68c6b3",
+        "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+        "c295939caea5b355f562c9919c2b5adc4d7917cd6431bbb6ce37cc063deed8bd"
+      ],
+      "omitted": 0,
+      "can_authorize": false
+    },
+    "preview": [
+      {
+        "need": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 石榴花海棠许可",
+        "state": "conflict-review",
+        "candidates": [
+          "实验记录.md",
+          "方案.md",
+          "第二次更正.md"
+        ]
+      },
+      {
+        "need": "甲型探测实测记录",
+        "state": "conflict-review",
+        "candidates": [
+          "实验记录.md",
+          "第二次更正.md",
+          "方案.md"
+        ]
+      },
+      {
+        "need": "石榴花海棠许可",
+        "state": "insufficient",
+        "candidates": [
+          "第二次更正.md"
+        ]
+      }
+    ]
+  },
+  "pre": "review",
+  "post": "changed",
+  "revision_result": {
+    "scope": "case",
+    "key": "e1da862d1d20edd301e13f95816e1f456a339a55b79e57a5e67fbb2da16ed499",
+    "state": "conflict-review",
+    "evidence": [
+      {
+        "path": "实验记录.md",
+        "version": 1,
+        "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+        "lo": 1,
+        "hi": 1,
+        "text": "运行记录。甲型探测实测五次，未记载异常。\n",
+        "mode": "window",
+        "hash": "3a0a1a2b8f027edd21d11799061e5b97bf25b6973655a5aa7b545b8228279f4f",
+        "can_authorize": false
+      },
+      {
+        "path": "方案.md",
+        "version": 1,
+        "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+        "lo": 1,
+        "hi": 2,
+        "text": "研究问题是甲型探测结果可靠性。\n假设设备正常，验收标准须先完成校准。\n",
+        "mode": "window",
+        "hash": "2894171f4989f440ae28ef70c9d4ed3d1caee94f322c628222c7707179462adc",
+        "can_authorize": false
+      },
+      {
+        "path": "第二次更正.md",
+        "version": 1,
+        "head": "fa85fddbbfa9386aea2bee4c45fa3816fb371609e45736eb4dada040104c8862",
+        "lo": 1,
+        "hi": 1,
+        "text": "更正《实验记录.md》，甲型探测存在一份异常，原结论不再适用。\n",
+        "mode": "window",
+        "hash": "1859b30de5c18fde876fae25c36cea9a0893552667f95db8bbe9b2134f448841",
+        "can_authorize": false
+      }
+    ],
+    "ticket": "558658257ff893e4dc00d332e879f5b72f9dfb62c38ae13984203a257016d152",
+    "issues": [
+      "change",
+      "conditional",
+      "potential-conflict",
+      "verify-conditions"
+    ],
+    "steps": [
+      {
+        "path": "实验记录.md",
+        "plan": [
+          "line",
+          "window"
+        ],
+        "selected": [
+          [
+            1,
+            1
+          ]
+        ],
+        "version": 1
+      },
+      {
+        "path": "方案.md",
+        "plan": [
+          "line",
+          "window"
+        ],
+        "selected": [
+          [
+            1,
+            2
+          ]
+        ],
+        "version": 1
+      },
+      {
+        "path": "第二次更正.md",
+        "plan": [
+          "line",
+          "window"
+        ],
+        "selected": [
+          [
+            1,
+            1
+          ]
+        ],
+        "version": 1
+      }
+    ],
+    "meter": {
+      "reads": 3,
+      "range_bytes": 254,
+      "resident_verified": 250,
+      "characters": 88
+    },
+    "can_authorize": false
+  },
+  "diagnostics": [
+    {
+      "goal": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 甲型探测发文许可证",
+      "needs": [
+        "甲型探测实测记录",
+        "甲型探测发文许可证"
+      ],
+      "probe": {
+        "task": "0a83e704e07990ad72084304b712d23af30a5d1192697951961eae3f73a91f77",
+        "events": 3,
+        "state": "review",
+        "items": [
+          {
+            "need": "0a83e704e07990ad72084304b712d23af30a5d1192697951961eae3f73a91f77",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 109,
+              "resident_verified": 162,
+              "characters": 37
+            }
+          },
+          {
+            "need": "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 109,
+              "resident_verified": 162,
+              "characters": 37
+            }
+          },
+          {
+            "need": "e47804af9251e69e00764eea95a0fe83bf53142f4a227add90fdbd38c543fd52",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 109,
+              "resident_verified": 162,
+              "characters": 37
+            }
+          }
+        ],
+        "outstanding": [
+          "0a83e704e07990ad72084304b712d23af30a5d1192697951961eae3f73a91f77",
+          "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+          "e47804af9251e69e00764eea95a0fe83bf53142f4a227add90fdbd38c543fd52"
+        ],
+        "omitted": 0,
+        "can_authorize": false
+      },
+      "preview": [
+        {
+          "need": "检查甲型探测结果和发文前提。\n- 甲型探测实测记录\n- 甲型探测发文许可证",
+          "state": "review",
+          "candidates": [
+            "实验记录.md",
+            "方案.md"
+          ]
+        },
+        {
+          "need": "甲型探测实测记录",
+          "state": "review",
+          "candidates": [
+            "实验记录.md",
+            "方案.md"
+          ]
+        },
+        {
+          "need": "甲型探测发文许可证",
+          "state": "review",
+          "candidates": [
+            "实验记录.md",
+            "方案.md"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "检查甲型探测实测记录和甲型探测发文许可证，缺一不可。",
+      "needs": [],
+      "probe": {
+        "task": "113c3454bbff6703db37fec45e89e409e7d7790fa560a249a3ae920f986aa40b",
+        "events": 3,
+        "state": "review",
+        "items": [
+          {
+            "need": "113c3454bbff6703db37fec45e89e409e7d7790fa560a249a3ae920f986aa40b",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 109,
+              "resident_verified": 162,
+              "characters": 37
+            }
+          }
+        ],
+        "outstanding": [
+          "113c3454bbff6703db37fec45e89e409e7d7790fa560a249a3ae920f986aa40b"
+        ],
+        "omitted": 0,
+        "can_authorize": false
+      },
+      "preview": [
+        {
+          "need": "检查甲型探测实测记录和甲型探测发文许可证，缺一不可。",
+          "state": "review",
+          "candidates": [
+            "实验记录.md",
+            "方案.md"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "发文前须逐项核对。\n- 甲型探测实测记录\n- 提供设备校准合格的证明",
+      "needs": [
+        "甲型探测实测记录",
+        "提供设备校准合格的证明"
+      ],
+      "probe": {
+        "task": "1623c1be25cd93c0cc4632c0070d14aeb87dbfa3216c0e76297e057e8e0695f7",
+        "events": 3,
+        "state": "review",
+        "items": [
+          {
+            "need": "1623c1be25cd93c0cc4632c0070d14aeb87dbfa3216c0e76297e057e8e0695f7",
+            "state": "insufficient",
+            "issues": [
+              "partial-context"
+            ],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "实验配置.md",
+                "head": "035e0f8d04b6cca38ad245e2a8b5c5ee0d16c97474e71f6514a9d865e5df972c",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 3,
+              "range_bytes": 195,
+              "resident_verified": 247,
+              "characters": 66
+            }
+          },
+          {
+            "need": "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "实验记录.md",
+                "head": "6ea09f909289a9bb23b2811c72920a9c4759fcaf6c9677bce13abc7c5cf337a2",
+                "lo": 1,
+                "hi": 1
+              },
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 109,
+              "resident_verified": 162,
+              "characters": 37
+            }
+          },
+          {
+            "need": "693ff392f6419f97b8003b9283729213cc8053d21f7617655bf3d40a7618dbbf",
+            "state": "review",
+            "issues": [],
+            "positions": [
+              {
+                "path": "方案.md",
+                "head": "9591f9a79a249f42cc844a82a649539f926c7e2bf8a0d597e2f9694959eb0a90",
+                "lo": 2,
+                "hi": 2
+              },
+              {
+                "path": "实验配置.md",
+                "head": "035e0f8d04b6cca38ad245e2a8b5c5ee0d16c97474e71f6514a9d865e5df972c",
+                "lo": 1,
+                "hi": 1
+              }
+            ],
+            "meter": {
+              "reads": 2,
+              "range_bytes": 142,
+              "resident_verified": 186,
+              "characters": 48
+            }
+          }
+        ],
+        "outstanding": [
+          "1623c1be25cd93c0cc4632c0070d14aeb87dbfa3216c0e76297e057e8e0695f7",
+          "ab40445e328823c814975579e0aedb1c577d93ca999b653f504dcec926438b37",
+          "693ff392f6419f97b8003b9283729213cc8053d21f7617655bf3d40a7618dbbf"
+        ],
+        "omitted": 0,
+        "can_authorize": false
+      },
+      "preview": [
+        {
+          "need": "发文前须逐项核对。\n- 甲型探测实测记录\n- 提供设备校准合格的证明",
+          "state": "insufficient",
+          "candidates": [
+            "实验记录.md",
+            "方案.md",
+            "实验配置.md"
+          ]
+        },
+        {
+          "need": "甲型探测实测记录",
+          "state": "review",
+          "candidates": [
+            "实验记录.md",
+            "方案.md"
+          ]
+        },
+        {
+          "need": "提供设备校准合格的证明",
+          "state": "review",
+          "candidates": [
+            "方案.md",
+            "实验配置.md"
+          ]
+        }
+      ]
+    }
+  ]
+}

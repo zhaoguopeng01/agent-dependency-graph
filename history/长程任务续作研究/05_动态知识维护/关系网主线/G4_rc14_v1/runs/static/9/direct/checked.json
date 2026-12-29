@@ -1,0 +1,42 @@
+{
+  "output": {
+    "e1": {
+      "verdict": "排除",
+      "reason": "摘要判据不依赖日志增补结果。"
+    },
+    "e2": {
+      "verdict": "排除",
+      "reason": "检验使用质量表数值，不靠日志清点。"
+    },
+    "e3": {
+      "verdict": "明确",
+      "reason": "第2句按第5句的完整文件摘要判据核对。"
+    },
+    "e4": {
+      "verdict": "排除",
+      "reason": "分组用内嵌源码摘要，而非完整文件摘要。"
+    },
+    "e5": {
+      "verdict": "明确",
+      "reason": "第6句的30份日志沿用第2句界定的范围。"
+    },
+    "e6": {
+      "verdict": "排除",
+      "reason": "数值重合的局限不构成摘要判据的依据。"
+    }
+  },
+  "usage": {
+    "input": 853,
+    "output": 593,
+    "reason": 385,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 15.5608,
+    "retries": 0,
+    "request_sha256": "292f3f4f93062d42240e0225624c3e9156c4498c397f076937040b497182348c",
+    "chars": 602,
+    "window": 475000,
+    "thread": "70c31e9b5c3d9bbd386b263fbeb6f088f0cc2751f7dcc4a487e7c3cce0a846ab",
+    "events": 1
+  }
+}

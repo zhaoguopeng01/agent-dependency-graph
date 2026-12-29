@@ -1,0 +1,2097 @@
+{
+  "config": {
+    "files": {
+      "cheap3.py": "6fd60292985d8de07c128d78c68a99a15267fcc3a236fc4ca26bfdeed52bd93d",
+      "dispatch3.py": "357a955a88c2bd6f546850ebb9cbedfa2434d404cccc45064391f4fbf9f7cf6f",
+      "protocols/02_行动验收.md": "b9ac04e672b815f8b1da39fad388913bfd2b62718c067d13069f22344eca2d48",
+      "protocols/03.lock.json": "aa3417949a74fa7e5967548c71d13868a3d469c54e057f1ef236fefe2637d892",
+      "protocols/03_时段与岗位.md": "eefd5a01bbc7fcaafe505782d1e45d86bbb924123b1e0634528d24b0ba5865e9",
+      "reader.py": "94cd3526dbe4e06afd91979235949482b52486f1aa88c33c784abf38d5d92a3f",
+      "results/batch3/a/routes.csv": "7ac91c45efc86966542fdff01a49c923b468b6211ad7a7d8213cb591b0f37b7f",
+      "results/batch3/a/support.json": "89717f3b8953bc5e453672d1a84e139668fa7b20e4da907ef7559fc19d7e74b3",
+      "results/batch3/a/tasks.json": "e41859dc80974f5c0ac257e04330c6730ee16d35a247ae7764bf45861c4e5407"
+    },
+    "jobs": [
+      {
+        "code": "68C33B864",
+        "event": "F22464",
+        "method": "O",
+        "packet": 1253,
+        "phase": 1,
+        "prior": [
+          "F22461"
+        ],
+        "receipt": "results/batch2/sol/F22464/O",
+        "sha": "50fd23d0507737a3713566b6d51aaa63a37336802043f21fd77037988722961a",
+        "source": "old"
+      },
+      {
+        "code": "8B77AB6D4",
+        "event": "F22615",
+        "method": "B",
+        "packet": 16358,
+        "phase": 1,
+        "prior": [
+          "F22614",
+          "F22613",
+          "F22611",
+          "F22607",
+          "F22247",
+          "F22250",
+          "F22591"
+        ],
+        "receipt": "results/batch2/sol/F22615/B",
+        "sha": "dc44ea3e3acd2e1ed3306178d7a5e9e437370f7048345e5d5e718c89101f9a23",
+        "source": "old"
+      },
+      {
+        "code": "30AE69146B",
+        "event": "M144237",
+        "method": "Pair",
+        "packet": 1584,
+        "phase": 1,
+        "prior": [
+          "M144222",
+          "M144236"
+        ],
+        "receipt": "results/batch3/a/sol/M144237/Pair",
+        "sha": "5303322c7350a9f19025aa814035e53769cd26434bbbbd72596095afcd6a5d46",
+        "source": "new"
+      },
+      {
+        "code": "0A516338A5",
+        "event": "S37691",
+        "method": "Root",
+        "packet": 514,
+        "phase": 1,
+        "prior": [
+          "S37631"
+        ],
+        "receipt": "results/batch3/a/sol/S37691/Root",
+        "sha": "647987b1aa616b574d56a1b49aacfd8c58dd33cf6bbf06f05f0d2bdf5411d00d",
+        "source": "new"
+      },
+      {
+        "code": "4F518CA7C",
+        "event": "S37691",
+        "method": "B",
+        "packet": 16357,
+        "phase": 1,
+        "prior": [
+          "S37676",
+          "S37666",
+          "S37665",
+          "S37662",
+          "S37657",
+          "S37655",
+          "S37654",
+          "S37653",
+          "S37650",
+          "S37645",
+          "S37682",
+          "S37644",
+          "S37680",
+          "S37635",
+          "S37643",
+          "S37639",
+          "S37633",
+          "S37640",
+          "S37638",
+          "S37637",
+          "S37679",
+          "S37636",
+          "S37631",
+          "S37559",
+          "S37565",
+          "S37557",
+          "S37556",
+          "S37555",
+          "S37554",
+          "S37277"
+        ],
+        "receipt": "results/batch2/sol/S37691/B",
+        "sha": "b767c0b18f2f2c4bcd8bf609934c67ba60c0425728a16d84c86a664c1c929ecf",
+        "source": "old"
+      },
+      {
+        "code": "9D71DF84D",
+        "event": "S37698",
+        "method": "B",
+        "packet": 16378,
+        "phase": 1,
+        "prior": [
+          "S37697",
+          "S37695",
+          "S37694",
+          "S37693",
+          "S37692",
+          "S37686",
+          "S37670",
+          "S37683",
+          "S37255"
+        ],
+        "receipt": "results/batch2/sol/S37698/B",
+        "sha": "b63ba15b0ab9c03c4e4b2d864e3c8fe4931edd9cf81c9f6f940773a268f34008",
+        "source": "old"
+      },
+      {
+        "code": "E0102BB0D7",
+        "event": "F22615",
+        "method": "Root",
+        "packet": 1620,
+        "phase": 1,
+        "prior": [
+          "F22531"
+        ],
+        "receipt": "results/batch3/a/sol/F22615/Root",
+        "sha": "8e9faa2f5b75213c4030c97b3a1931ae34f649023020f8457d6b9ebb891081a6",
+        "source": "new"
+      },
+      {
+        "code": "D7D8B0773B",
+        "event": "F22464",
+        "method": "Pair",
+        "packet": 1873,
+        "phase": 1,
+        "prior": [
+          "F22455",
+          "F22461"
+        ],
+        "receipt": "results/batch3/a/sol/F22464/Pair",
+        "sha": "e9cf6e444719b00ddd1059ea74ff074ad7323b69eb4f2ad5b209faf3525c1129",
+        "source": "new"
+      },
+      {
+        "code": "D7D8B0773B",
+        "event": "F22464",
+        "method": "Sparse",
+        "packet": 1873,
+        "phase": 1,
+        "prior": [
+          "F22455",
+          "F22461"
+        ],
+        "receipt": "results/batch3/a/sol/F22464/Pair",
+        "sha": "e9cf6e444719b00ddd1059ea74ff074ad7323b69eb4f2ad5b209faf3525c1129",
+        "source": "shared"
+      },
+      {
+        "code": "48436E367B",
+        "event": "S37698",
+        "method": "Pair",
+        "packet": 3900,
+        "phase": 1,
+        "prior": [
+          "S37646",
+          "S37697"
+        ],
+        "receipt": "results/batch3/a/sol/S37698/Pair",
+        "sha": "241104f6e3e7b8756331d550e2403b799c0e8646c9b16a20e4e6831fbdda81fa",
+        "source": "new"
+      },
+      {
+        "code": "48436E367B",
+        "event": "S37698",
+        "method": "Sparse",
+        "packet": 3900,
+        "phase": 1,
+        "prior": [
+          "S37646",
+          "S37697"
+        ],
+        "receipt": "results/batch3/a/sol/S37698/Pair",
+        "sha": "241104f6e3e7b8756331d550e2403b799c0e8646c9b16a20e4e6831fbdda81fa",
+        "source": "shared"
+      },
+      {
+        "code": "79C373B180",
+        "event": "M144237",
+        "method": "Root",
+        "packet": 1039,
+        "phase": 1,
+        "prior": [
+          "M144222"
+        ],
+        "receipt": "results/batch3/a/sol/M144237/Root",
+        "sha": "0ee372b010daae254334f7738b96c64deba02a9f5db5999f7b5a1d7b6c06c130",
+        "source": "new"
+      },
+      {
+        "code": "21AF8C57D",
+        "event": "A33013",
+        "method": "B",
+        "packet": 16348,
+        "phase": 1,
+        "prior": [
+          "A33004",
+          "A33002",
+          "A32995",
+          "A32993",
+          "A32998",
+          "A33001",
+          "A32992",
+          "A32990",
+          "A32902",
+          "A32960",
+          "A32953",
+          "A32884",
+          "A32952",
+          "A32947",
+          "A32951",
+          "A32948",
+          "A32945",
+          "A32883",
+          "A33005",
+          "A33011",
+          "A32881",
+          "A32882",
+          "A33010",
+          "A32997",
+          "A32987"
+        ],
+        "receipt": "results/batch2/sol/A33013/B",
+        "sha": "57e6ed2c2ec50174ab40c7b287b94978f8fcf6c5f02adb92b1edd71f87597c96",
+        "source": "old"
+      },
+      {
+        "code": "241A15712",
+        "event": "M144140",
+        "method": "B",
+        "packet": 16334,
+        "phase": 1,
+        "prior": [
+          "M144049",
+          "M144047",
+          "M144048",
+          "M144046",
+          "M143579",
+          "M144091",
+          "M144092",
+          "M144106",
+          "M144098",
+          "M144103",
+          "M144099",
+          "M144090",
+          "M144139",
+          "M144089",
+          "M143552",
+          "M143538",
+          "M143539",
+          "M143551",
+          "M143529",
+          "M143531",
+          "M143537",
+          "M143578",
+          "M143560",
+          "M143527",
+          "M143528",
+          "M143530",
+          "M143526",
+          "M143626",
+          "M144086",
+          "M144085",
+          "M144070",
+          "M143821",
+          "M144071",
+          "M143705",
+          "M143525",
+          "M143707",
+          "M143706",
+          "M143576",
+          "M143596",
+          "M143491",
+          "M144019"
+        ],
+        "receipt": "results/batch2/sol/M144140/B",
+        "sha": "6fb8516fb4c037ac5c0265f7593bffc3dfcdee3591da620e4d484ffc5c82d709",
+        "source": "old"
+      },
+      {
+        "code": "9A4FE8C65",
+        "event": "F22615",
+        "method": "C",
+        "packet": 232,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22615/C",
+        "sha": "1b0b5345d889274ac583082dcf15b09a81828975584e3bcc4080027afaff4a10",
+        "source": "old"
+      },
+      {
+        "code": "9A4FE8C65",
+        "event": "F22615",
+        "method": "O",
+        "packet": 232,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22615/C",
+        "sha": "1b0b5345d889274ac583082dcf15b09a81828975584e3bcc4080027afaff4a10",
+        "source": "old"
+      },
+      {
+        "code": "73421DEECC",
+        "event": "S37691",
+        "method": "Pair",
+        "packet": 865,
+        "phase": 1,
+        "prior": [
+          "S37631",
+          "S37682"
+        ],
+        "receipt": "results/batch3/a/sol/S37691/Pair",
+        "sha": "2de4db35910bc917e00eb9dd6494f02e9428f844cc79df860a88de3f170db5a6",
+        "source": "new"
+      },
+      {
+        "code": "73421DEECC",
+        "event": "S37691",
+        "method": "Sparse",
+        "packet": 865,
+        "phase": 1,
+        "prior": [
+          "S37631",
+          "S37682"
+        ],
+        "receipt": "results/batch3/a/sol/S37691/Pair",
+        "sha": "2de4db35910bc917e00eb9dd6494f02e9428f844cc79df860a88de3f170db5a6",
+        "source": "shared"
+      },
+      {
+        "code": "222441A611",
+        "event": "A33013",
+        "method": "Pair",
+        "packet": 1495,
+        "phase": 1,
+        "prior": [
+          "A32990",
+          "A33004"
+        ],
+        "receipt": "results/batch3/a/sol/A33013/Pair",
+        "sha": "57658bc3d4d4182314f6c81e32c80e59ceef593224e455b645d5cbd43a12a034",
+        "source": "new"
+      },
+      {
+        "code": "689335097",
+        "event": "S37691",
+        "method": "O",
+        "packet": 635,
+        "phase": 1,
+        "prior": [
+          "S37682"
+        ],
+        "receipt": "results/batch2/sol/S37691/O",
+        "sha": "3cc0778cae4bc6d91aecbc330d9c6471ab32eaf3beefa35120003a7991cb9709",
+        "source": "old"
+      },
+      {
+        "code": "2A28905CB",
+        "event": "F22464",
+        "method": "C",
+        "packet": 180,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22464/C",
+        "sha": "14df552c0d43b8aa86ac74fff0c1cf0563071079ead39ed7f4f95ca0245b1f3a",
+        "source": "old"
+      },
+      {
+        "code": "951F2C5E1C",
+        "event": "S37698",
+        "method": "Root",
+        "packet": 945,
+        "phase": 1,
+        "prior": [
+          "S37646"
+        ],
+        "receipt": "results/batch3/a/sol/S37698/Root",
+        "sha": "0f52308aae85bef164d3f0304a6964a1db3f5a1607de7633fed68a228663a98c",
+        "source": "new"
+      },
+      {
+        "code": "6A102B1AD",
+        "event": "M144140",
+        "method": "O",
+        "packet": 582,
+        "phase": 1,
+        "prior": [
+          "M144139"
+        ],
+        "receipt": "results/batch2/sol/M144140/O",
+        "sha": "38808a7de07141e3265eb79f9740e7d0bdafa0ebb9a21392167ef81e551b1f81",
+        "source": "old"
+      },
+      {
+        "code": "6CEE9F307C",
+        "event": "M144140",
+        "method": "Root",
+        "packet": 494,
+        "phase": 1,
+        "prior": [
+          "M144089"
+        ],
+        "receipt": "results/batch3/a/sol/M144140/Root",
+        "sha": "074d4a76f99c8c2c1dcd3d42ee5a896847b39fb685d5ff12ac68e9eef0e863f4",
+        "source": "new"
+      },
+      {
+        "code": "8F27B474E0",
+        "event": "F22464",
+        "method": "Root",
+        "packet": 801,
+        "phase": 1,
+        "prior": [
+          "F22455"
+        ],
+        "receipt": "results/batch3/a/sol/F22464/Root",
+        "sha": "ff4416078cfa2d0265c99daab235157228ffc4de95fff8ce4b2f8facaaf7ef07",
+        "source": "new"
+      },
+      {
+        "code": "1D4A3078B",
+        "event": "M144237",
+        "method": "B",
+        "packet": 16324,
+        "phase": 1,
+        "prior": [
+          "M144236",
+          "M144225",
+          "M144222",
+          "M144223",
+          "M144229",
+          "M144224",
+          "M143478",
+          "M143486",
+          "M143619",
+          "M143651",
+          "M144220",
+          "M143629",
+          "M143650",
+          "M143627",
+          "M143648",
+          "M143644",
+          "M143649",
+          "M143640",
+          "M143645",
+          "M143636",
+          "M143635",
+          "M143624",
+          "M143637",
+          "M143617",
+          "M144219"
+        ],
+        "receipt": "results/batch2/sol/M144237/B",
+        "sha": "21a274fefc39a89cc87c8ad25cc4d38ca916972b32be7c82969f2a85270f20ed",
+        "source": "old"
+      },
+      {
+        "code": "D91390BA7F",
+        "event": "F22615",
+        "method": "Pair",
+        "packet": 6109,
+        "phase": 1,
+        "prior": [
+          "F22531",
+          "F22614"
+        ],
+        "receipt": "results/batch3/a/sol/F22615/Pair",
+        "sha": "5e97ae9a4915079c8315ee618a1995061e5c0d2537933a6ad55aa46ae674ccc5",
+        "source": "new"
+      },
+      {
+        "code": "D91390BA7F",
+        "event": "F22615",
+        "method": "Sparse",
+        "packet": 6109,
+        "phase": 1,
+        "prior": [
+          "F22531",
+          "F22614"
+        ],
+        "receipt": "results/batch3/a/sol/F22615/Pair",
+        "sha": "5e97ae9a4915079c8315ee618a1995061e5c0d2537933a6ad55aa46ae674ccc5",
+        "source": "shared"
+      },
+      {
+        "code": "E0F85FC9F",
+        "event": "M144140",
+        "method": "C",
+        "packet": 185,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144140/C",
+        "sha": "fafec5634c356bd2349bb34f2559d567c75cfac76366e5c704096d081ddce1c0",
+        "source": "old"
+      },
+      {
+        "code": "97459590A",
+        "event": "S37691",
+        "method": "C",
+        "packet": 283,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37691/C",
+        "sha": "77a23b7e05327b6241855f54757273af12602ae471894db3de31d67a8ab3ab04",
+        "source": "old"
+      },
+      {
+        "code": "62F85E9F5",
+        "event": "F22464",
+        "method": "B",
+        "packet": 16335,
+        "phase": 1,
+        "prior": [
+          "F22459",
+          "F22461",
+          "F22458",
+          "F22460",
+          "F22456",
+          "F22455",
+          "F22284",
+          "F22450",
+          "F22449",
+          "F22447",
+          "F22441",
+          "F22309",
+          "F22247",
+          "F22250",
+          "F22248",
+          "F22193",
+          "F22326",
+          "F22438",
+          "F22237",
+          "F22340",
+          "F22310"
+        ],
+        "receipt": "results/batch2/sol/F22464/B",
+        "sha": "835b0c9ea5cfe0f185101810cb24aef518701a65c499ef5579b996052ad6fcee",
+        "source": "old"
+      },
+      {
+        "code": "C2E40D370A",
+        "event": "M144140",
+        "method": "Pair",
+        "packet": 890,
+        "phase": 1,
+        "prior": [
+          "M144089",
+          "M144139"
+        ],
+        "receipt": "results/batch3/a/sol/M144140/Pair",
+        "sha": "5c62923e14563c6eb7de1d43b1cbbc2927c622e372ced8e716a0d60afc8f3cba",
+        "source": "new"
+      },
+      {
+        "code": "C2E40D370A",
+        "event": "M144140",
+        "method": "Sparse",
+        "packet": 890,
+        "phase": 1,
+        "prior": [
+          "M144089",
+          "M144139"
+        ],
+        "receipt": "results/batch3/a/sol/M144140/Pair",
+        "sha": "5c62923e14563c6eb7de1d43b1cbbc2927c622e372ced8e716a0d60afc8f3cba",
+        "source": "shared"
+      },
+      {
+        "code": "FDF8F783A6",
+        "event": "A33013",
+        "method": "Root",
+        "packet": 976,
+        "phase": 1,
+        "prior": [
+          "A32990"
+        ],
+        "receipt": "results/batch3/a/sol/A33013/Root",
+        "sha": "b89953843854293119aa782e31dc2ec5e74654f78b12fdd70ef54f5990a7e07a",
+        "source": "new"
+      },
+      {
+        "code": "E33F0738E",
+        "event": "S37698",
+        "method": "C",
+        "packet": 184,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37698/C",
+        "sha": "a26c4418536548c3dbfe11b38b6e9d8da45a6569208364dda2e81a03779c4272",
+        "source": "old"
+      },
+      {
+        "code": "E33F0738E",
+        "event": "S37698",
+        "method": "O",
+        "packet": 184,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37698/C",
+        "sha": "a26c4418536548c3dbfe11b38b6e9d8da45a6569208364dda2e81a03779c4272",
+        "source": "old"
+      },
+      {
+        "code": "2D9232999",
+        "event": "M144237",
+        "method": "C",
+        "packet": 569,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144237/C",
+        "sha": "b7716e936691ad0aaded7274309f685f62b558dd281ba1accf74dde0b248d243",
+        "source": "old"
+      },
+      {
+        "code": "2D9232999",
+        "event": "M144237",
+        "method": "O",
+        "packet": 569,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144237/C",
+        "sha": "b7716e936691ad0aaded7274309f685f62b558dd281ba1accf74dde0b248d243",
+        "source": "old"
+      },
+      {
+        "code": "2D9232999",
+        "event": "M144237",
+        "method": "Sparse",
+        "packet": 569,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144237/C",
+        "sha": "b7716e936691ad0aaded7274309f685f62b558dd281ba1accf74dde0b248d243",
+        "source": "old"
+      },
+      {
+        "code": "BF559364D",
+        "event": "A33013",
+        "method": "C",
+        "packet": 655,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33013/C",
+        "sha": "70b164ae56475ca1b81d02dd54efec6c9efdf85edb4a5215f45aad981b45249f",
+        "source": "old"
+      },
+      {
+        "code": "BF559364D",
+        "event": "A33013",
+        "method": "O",
+        "packet": 655,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33013/C",
+        "sha": "70b164ae56475ca1b81d02dd54efec6c9efdf85edb4a5215f45aad981b45249f",
+        "source": "old"
+      },
+      {
+        "code": "BF559364D",
+        "event": "A33013",
+        "method": "Sparse",
+        "packet": 655,
+        "phase": 1,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33013/C",
+        "sha": "70b164ae56475ca1b81d02dd54efec6c9efdf85edb4a5215f45aad981b45249f",
+        "source": "old"
+      },
+      {
+        "code": "DA23978D7",
+        "event": "F22866",
+        "method": "C",
+        "packet": 223,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22866/C",
+        "sha": "aa711ab64067d3999e72d31d826841c5126ab8ba067feb597528c42d75f198f2",
+        "source": "old"
+      },
+      {
+        "code": "3229FB2FE",
+        "event": "F23176",
+        "method": "C",
+        "packet": 243,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/F23176/C",
+        "sha": "04e1d58b330ae6c8b082a1cc07938b0819928147024c0536bc4d9ab137fc1c90",
+        "source": "old"
+      },
+      {
+        "code": "9E70B89650",
+        "event": "F22972",
+        "method": "Root",
+        "packet": 2993,
+        "phase": 2,
+        "prior": [
+          "F22954"
+        ],
+        "receipt": "results/batch3/a/sol/F22972/Root",
+        "sha": "cb1b01c3fa5f62f8dd7eac96eecb69e31f86e92f952753de39eb2b926f609322",
+        "source": "new"
+      },
+      {
+        "code": "6E44A928E5",
+        "event": "F22866",
+        "method": "Root",
+        "packet": 2216,
+        "phase": 2,
+        "prior": [
+          "F22797"
+        ],
+        "receipt": "results/batch3/a/sol/F22866/Root",
+        "sha": "f4466972d821ff07b1d47393ee3388a87d8f29608f9d9d3d9034e64bd3918a27",
+        "source": "new"
+      },
+      {
+        "code": "0E443B042",
+        "event": "F22866",
+        "method": "O",
+        "packet": 3613,
+        "phase": 2,
+        "prior": [
+          "F22807"
+        ],
+        "receipt": "results/batch2/sol/F22866/O",
+        "sha": "feabefa692bc5abb0e4733bab5eb04200898de08f8fbe87fafe0fee19286952e",
+        "source": "old"
+      },
+      {
+        "code": "14A66FEEA4",
+        "event": "S38081",
+        "method": "Root",
+        "packet": 481,
+        "phase": 2,
+        "prior": [
+          "S37963"
+        ],
+        "receipt": "results/batch3/a/sol/S38081/Root",
+        "sha": "42de84b1ef51e328dbb72eadea9694da6db49ae2d403402d8f3af0ff6f01bb6f",
+        "source": "new"
+      },
+      {
+        "code": "4793827447",
+        "event": "S37943",
+        "method": "Root",
+        "packet": 1319,
+        "phase": 2,
+        "prior": [
+          "S37881"
+        ],
+        "receipt": "results/batch3/a/sol/S37943/Root",
+        "sha": "41ef94e8382adc8c91dfec723c2fa7338f02eb999e7280d6d279e7060d92e253",
+        "source": "new"
+      },
+      {
+        "code": "69CFF1561A",
+        "event": "S37943",
+        "method": "Pair",
+        "packet": 2661,
+        "phase": 2,
+        "prior": [
+          "S37881",
+          "S37941"
+        ],
+        "receipt": "results/batch3/a/sol/S37943/Pair",
+        "sha": "c80fac387a015d00bf4906e420a1a9cb4b8b99bab4edcff8e29916f99dbe5e36",
+        "source": "new"
+      },
+      {
+        "code": "69CFF1561A",
+        "event": "S37943",
+        "method": "Sparse",
+        "packet": 2661,
+        "phase": 2,
+        "prior": [
+          "S37881",
+          "S37941"
+        ],
+        "receipt": "results/batch3/a/sol/S37943/Pair",
+        "sha": "c80fac387a015d00bf4906e420a1a9cb4b8b99bab4edcff8e29916f99dbe5e36",
+        "source": "shared"
+      },
+      {
+        "code": "4E5073FA1",
+        "event": "S37943",
+        "method": "B",
+        "packet": 16351,
+        "phase": 2,
+        "prior": [
+          "S37941",
+          "S37924",
+          "S37923",
+          "S37921",
+          "S37915",
+          "S37925"
+        ],
+        "receipt": "results/batch2/sol/S37943/B",
+        "sha": "5ceda3f7daca2d1a53ed89453efef5f0edc34fb4623fff7098bf72c52274f3fb",
+        "source": "old"
+      },
+      {
+        "code": "CCF0B0F10A",
+        "event": "F22866",
+        "method": "Pair",
+        "packet": 5605,
+        "phase": 2,
+        "prior": [
+          "F22797",
+          "F22807"
+        ],
+        "receipt": "results/batch3/a/sol/F22866/Pair",
+        "sha": "0b1e454744e52ae5188d5718e7b89a7da427da7db40885438d2cc70bda9d92d7",
+        "source": "new"
+      },
+      {
+        "code": "CCF0B0F10A",
+        "event": "F22866",
+        "method": "Sparse",
+        "packet": 5605,
+        "phase": 2,
+        "prior": [
+          "F22797",
+          "F22807"
+        ],
+        "receipt": "results/batch3/a/sol/F22866/Pair",
+        "sha": "0b1e454744e52ae5188d5718e7b89a7da427da7db40885438d2cc70bda9d92d7",
+        "source": "shared"
+      },
+      {
+        "code": "04D02C895",
+        "event": "S38081",
+        "method": "C",
+        "packet": 232,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/S38081/C",
+        "sha": "5322a38ec7ec86f0697dfc946e302eb25d85b01e36d52bf7c730caf703f3e39f",
+        "source": "old"
+      },
+      {
+        "code": "43CC7A4E26",
+        "event": "F23176",
+        "method": "Pair",
+        "packet": 4900,
+        "phase": 2,
+        "prior": [
+          "F23129",
+          "F23171"
+        ],
+        "receipt": "results/batch3/a/sol/F23176/Pair",
+        "sha": "e8ce58982d8f51ae73b0e7b4b6967be2221a1bd85ed23fc96f010795be574ee4",
+        "source": "new"
+      },
+      {
+        "code": "43CC7A4E26",
+        "event": "F23176",
+        "method": "Sparse",
+        "packet": 4900,
+        "phase": 2,
+        "prior": [
+          "F23129",
+          "F23171"
+        ],
+        "receipt": "results/batch3/a/sol/F23176/Pair",
+        "sha": "e8ce58982d8f51ae73b0e7b4b6967be2221a1bd85ed23fc96f010795be574ee4",
+        "source": "shared"
+      },
+      {
+        "code": "B6A77BCD5",
+        "event": "F22972",
+        "method": "C",
+        "packet": 241,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22972/C",
+        "sha": "e4a2baa5d9f977d254f256af2945d1133c4d4e51ca1f4d39cd7e7f3fb65f1cb9",
+        "source": "old"
+      },
+      {
+        "code": "B307B7637",
+        "event": "S37943",
+        "method": "O",
+        "packet": 4612,
+        "phase": 2,
+        "prior": [
+          "S37924"
+        ],
+        "receipt": "results/batch2/sol/S37943/O",
+        "sha": "990453762bbeccc80a0e33c1840d114dd4ea98b964b13b8a81c191b132467edb",
+        "source": "old"
+      },
+      {
+        "code": "0E6627041",
+        "event": "F23176",
+        "method": "O",
+        "packet": 3635,
+        "phase": 2,
+        "prior": [
+          "F23171"
+        ],
+        "receipt": "results/batch2/sol/F23176/O",
+        "sha": "1969199a5c2c69b58169f2ff34e9e9240fee3987f07202d020163475315c57e5",
+        "source": "old"
+      },
+      {
+        "code": "D91A724FB8",
+        "event": "F23229",
+        "method": "Pair",
+        "packet": 2539,
+        "phase": 2,
+        "prior": [
+          "F23165",
+          "F23228"
+        ],
+        "receipt": "results/batch3/a/sol/F23229/Pair",
+        "sha": "cb3e71b8467bcaa49e81c7e5c9031f8b508111640b22f13ff6046e774ac0400f",
+        "source": "new"
+      },
+      {
+        "code": "D91A724FB8",
+        "event": "F23229",
+        "method": "Sparse",
+        "packet": 2539,
+        "phase": 2,
+        "prior": [
+          "F23165",
+          "F23228"
+        ],
+        "receipt": "results/batch3/a/sol/F23229/Pair",
+        "sha": "cb3e71b8467bcaa49e81c7e5c9031f8b508111640b22f13ff6046e774ac0400f",
+        "source": "shared"
+      },
+      {
+        "code": "4F3AC58FB",
+        "event": "S38081",
+        "method": "O",
+        "packet": 2164,
+        "phase": 2,
+        "prior": [
+          "S38080"
+        ],
+        "receipt": "results/batch2/sol/S38081/O",
+        "sha": "c32986da369e834874a57eaa9720c65945c8244d2512b857e24f9c4a54c0e6b9",
+        "source": "old"
+      },
+      {
+        "code": "9BCF2EF3B5",
+        "event": "S38081",
+        "method": "Pair",
+        "packet": 2412,
+        "phase": 2,
+        "prior": [
+          "S37963",
+          "S38080"
+        ],
+        "receipt": "results/batch3/a/sol/S38081/Pair",
+        "sha": "2f134a6f49356623daa5d7638f6167b314d1cc44eeac27566cfee3d5672d6450",
+        "source": "new"
+      },
+      {
+        "code": "9BCF2EF3B5",
+        "event": "S38081",
+        "method": "Sparse",
+        "packet": 2412,
+        "phase": 2,
+        "prior": [
+          "S37963",
+          "S38080"
+        ],
+        "receipt": "results/batch3/a/sol/S38081/Pair",
+        "sha": "2f134a6f49356623daa5d7638f6167b314d1cc44eeac27566cfee3d5672d6450",
+        "source": "shared"
+      },
+      {
+        "code": "FB7BCED72",
+        "event": "F22972",
+        "method": "O",
+        "packet": 15146,
+        "phase": 2,
+        "prior": [
+          "F22971"
+        ],
+        "receipt": "results/batch2/sol/F22972/O",
+        "sha": "01959ef30813232b14231fc2d860d971612c9db3d61f7b8c830d7efa7786a1bd",
+        "source": "old"
+      },
+      {
+        "code": "5E4FE61487",
+        "event": "F23229",
+        "method": "Root",
+        "packet": 1028,
+        "phase": 2,
+        "prior": [
+          "F23165"
+        ],
+        "receipt": "results/batch3/a/sol/F23229/Root",
+        "sha": "76f0b8aabe44777ace5dbc2f9eebdc5afd11c2b37df2c6d92188c4cab208c0a6",
+        "source": "new"
+      },
+      {
+        "code": "8FEA02A65",
+        "event": "F23229",
+        "method": "O",
+        "packet": 1766,
+        "phase": 2,
+        "prior": [
+          "F23228"
+        ],
+        "receipt": "results/batch2/sol/F23229/O",
+        "sha": "8ac97220b4566ab1d3939d0dd4dfd0d43e45cedb0b2904606afaad47fd2e60ec",
+        "source": "old"
+      },
+      {
+        "code": "EF6BD3364",
+        "event": "F23229",
+        "method": "C",
+        "packet": 254,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/F23229/C",
+        "sha": "4c9bf6ba214aaeb160debd94f78c02159f377d765988d26c90e3613b63418fbe",
+        "source": "old"
+      },
+      {
+        "code": "FB233471C",
+        "event": "F22972",
+        "method": "B",
+        "packet": 16333,
+        "phase": 2,
+        "prior": [
+          "F22963",
+          "F22964",
+          "F22959",
+          "F22852"
+        ],
+        "receipt": "results/batch2/sol/F22972/B",
+        "sha": "aa54b94ad29aee8091ce40d07a17e4dcdb14fbca5460e541d4bdb01628d04718",
+        "source": "old"
+      },
+      {
+        "code": "7072B6964",
+        "event": "F23176",
+        "method": "B",
+        "packet": 16367,
+        "phase": 2,
+        "prior": [
+          "F23171",
+          "F23150",
+          "F23133",
+          "F23134",
+          "F23129",
+          "F22972",
+          "F22464",
+          "F22461",
+          "F22458",
+          "F22460",
+          "F22459",
+          "F22852"
+        ],
+        "receipt": "results/batch2/sol/F23176/B",
+        "sha": "ab3fc3145ab0d3a518dbdd9f9641f15289b766ea56f97a654aa743ebcffba9ab",
+        "source": "old"
+      },
+      {
+        "code": "C1BEABAE65",
+        "event": "F23176",
+        "method": "Root",
+        "packet": 1509,
+        "phase": 2,
+        "prior": [
+          "F23129"
+        ],
+        "receipt": "results/batch3/a/sol/F23176/Root",
+        "sha": "70f2e157d60a92efc4ff51c90e49ff91feb372a5e059c43ce4c2d5b22397af4c",
+        "source": "new"
+      },
+      {
+        "code": "05C20DF9D",
+        "event": "S38081",
+        "method": "B",
+        "packet": 16352,
+        "phase": 2,
+        "prior": [
+          "S37979",
+          "S37978",
+          "S37977",
+          "S37974",
+          "S38080",
+          "S38055",
+          "S37972",
+          "S38075",
+          "S38047",
+          "S38049",
+          "S38053",
+          "S37999",
+          "S37792"
+        ],
+        "receipt": "results/batch2/sol/S38081/B",
+        "sha": "92d093c610b3d0fcc1ddcb0480e666c33ae9dd89380a362720e0af7d1937002a",
+        "source": "old"
+      },
+      {
+        "code": "95AE1BE19",
+        "event": "F23229",
+        "method": "B",
+        "packet": 16337,
+        "phase": 2,
+        "prior": [
+          "F23228",
+          "F23213",
+          "F23167",
+          "F23166",
+          "F23165",
+          "F22250",
+          "F22248",
+          "F22247",
+          "F22615",
+          "F22246",
+          "F22245",
+          "F22238"
+        ],
+        "receipt": "results/batch2/sol/F23229/B",
+        "sha": "acf0eab0a6cfc8f5a26cb2458c586254dc42ee5a8029de416a1fc6c08c0a748f",
+        "source": "old"
+      },
+      {
+        "code": "027DBD312",
+        "event": "F22866",
+        "method": "B",
+        "packet": 16356,
+        "phase": 2,
+        "prior": [
+          "F22807",
+          "F22803",
+          "F22802",
+          "F22800",
+          "F22797",
+          "F22596",
+          "F22556",
+          "F22555",
+          "F22528"
+        ],
+        "receipt": "results/batch2/sol/F22866/B",
+        "sha": "470bb2854f5d9924e22f8b50907acd25d9820afb74749f24f726313a5900378c",
+        "source": "old"
+      },
+      {
+        "code": "5693830B0",
+        "event": "S37943",
+        "method": "C",
+        "packet": 177,
+        "phase": 2,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37943/C",
+        "sha": "0a8e8af82d0e8d8c7ad665e4535d7a8efd70924d5beb494f280dc173fb7470c3",
+        "source": "old"
+      },
+      {
+        "code": "796411553F",
+        "event": "F22972",
+        "method": "Pair",
+        "packet": 16091,
+        "phase": 2,
+        "prior": [
+          "F22954",
+          "F22965"
+        ],
+        "receipt": "results/batch3/a/sol/F22972/Pair",
+        "sha": "618390e20c4da793a69a6754ebbfb1dec03171d2ed074564b5307a8061dd4c8d",
+        "source": "new"
+      },
+      {
+        "code": "796411553F",
+        "event": "F22972",
+        "method": "Sparse",
+        "packet": 16091,
+        "phase": 2,
+        "prior": [
+          "F22954",
+          "F22965"
+        ],
+        "receipt": "results/batch3/a/sol/F22972/Pair",
+        "sha": "618390e20c4da793a69a6754ebbfb1dec03171d2ed074564b5307a8061dd4c8d",
+        "source": "shared"
+      },
+      {
+        "code": "1327C62FE",
+        "event": "S37736",
+        "method": "C",
+        "packet": 1891,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37736/C",
+        "sha": "db7b61ca673c3a9c5035a83bb8292500713ffd590656924c29b2eccdf5895f44",
+        "source": "old"
+      },
+      {
+        "code": "1327C62FE",
+        "event": "S37736",
+        "method": "O",
+        "packet": 1891,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37736/C",
+        "sha": "db7b61ca673c3a9c5035a83bb8292500713ffd590656924c29b2eccdf5895f44",
+        "source": "old"
+      },
+      {
+        "code": "1327C62FE",
+        "event": "S37736",
+        "method": "Sparse",
+        "packet": 1891,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37736/C",
+        "sha": "db7b61ca673c3a9c5035a83bb8292500713ffd590656924c29b2eccdf5895f44",
+        "source": "old"
+      },
+      {
+        "code": "5C7DB533EF",
+        "event": "S37652",
+        "method": "Root",
+        "packet": 2003,
+        "phase": 3,
+        "prior": [
+          "S37610"
+        ],
+        "receipt": "results/batch3/a/sol/S37652/Root",
+        "sha": "fce5f4315144664bf7b2de3b7fdc0c494363ebf3c3e1fa226863bf8defaa85e6",
+        "source": "new"
+      },
+      {
+        "code": "84B8816530",
+        "event": "F22515",
+        "method": "Root",
+        "packet": 3047,
+        "phase": 3,
+        "prior": [
+          "F22401"
+        ],
+        "receipt": "results/batch3/a/sol/F22515/Root",
+        "sha": "9b91a761b6e811a4035ed5b81aee17b2426c0487808f537ec202997f51bb41b8",
+        "source": "new"
+      },
+      {
+        "code": "C48A37108C",
+        "event": "M144316",
+        "method": "Root",
+        "packet": 645,
+        "phase": 3,
+        "prior": [
+          "M144241"
+        ],
+        "receipt": "results/batch3/a/sol/M144316/Root",
+        "sha": "cbcd107d3c42e76ca97eb505dcba6d1110e8b06d15f4fc9bf9ad701844cb0830",
+        "source": "new"
+      },
+      {
+        "code": "803864A14",
+        "event": "M144152",
+        "method": "C",
+        "packet": 184,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144152/C",
+        "sha": "068d621604bfa57c1d4747c15a8fba944b7fc862bfe5dd128c423e3e673693e0",
+        "source": "old"
+      },
+      {
+        "code": "803864A14",
+        "event": "M144152",
+        "method": "O",
+        "packet": 184,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144152/C",
+        "sha": "068d621604bfa57c1d4747c15a8fba944b7fc862bfe5dd128c423e3e673693e0",
+        "source": "old"
+      },
+      {
+        "code": "1550F434B7",
+        "event": "S37652",
+        "method": "Pair",
+        "packet": 3382,
+        "phase": 3,
+        "prior": [
+          "S37610",
+          "S37627"
+        ],
+        "receipt": "results/batch3/a/sol/S37652/Pair",
+        "sha": "a45f153ce292c1a89115a3eba8d93df8926faed5d9b742aa90d9907e49fa818e",
+        "source": "new"
+      },
+      {
+        "code": "AE0FC743B",
+        "event": "F22515",
+        "method": "C",
+        "packet": 2647,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22515/C",
+        "sha": "ad0637ffac9e4d6af6e497cb04877e547cebb37e7a505d189d130946c35040b5",
+        "source": "old"
+      },
+      {
+        "code": "AE0FC743B",
+        "event": "F22515",
+        "method": "O",
+        "packet": 2647,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22515/C",
+        "sha": "ad0637ffac9e4d6af6e497cb04877e547cebb37e7a505d189d130946c35040b5",
+        "source": "old"
+      },
+      {
+        "code": "AE0FC743B",
+        "event": "F22515",
+        "method": "Sparse",
+        "packet": 2647,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22515/C",
+        "sha": "ad0637ffac9e4d6af6e497cb04877e547cebb37e7a505d189d130946c35040b5",
+        "source": "old"
+      },
+      {
+        "code": "422405D6D3",
+        "event": "A33464",
+        "method": "Pair",
+        "packet": 1604,
+        "phase": 3,
+        "prior": [
+          "A33430",
+          "A33463"
+        ],
+        "receipt": "results/batch3/a/sol/A33464/Pair",
+        "sha": "916ac7ff1ada907df101d546e4703105c34c3fd3e8c8c0400535cea48325e21e",
+        "source": "new"
+      },
+      {
+        "code": "BDD86ED5C6",
+        "event": "A33464",
+        "method": "Root",
+        "packet": 1092,
+        "phase": 3,
+        "prior": [
+          "A33430"
+        ],
+        "receipt": "results/batch3/a/sol/A33464/Root",
+        "sha": "a9660d553d05cc9054f2a6bd18b9a2a940b46cce3a24622e8b3e0212b427de3b",
+        "source": "new"
+      },
+      {
+        "code": "F404A3830",
+        "event": "M144388",
+        "method": "C",
+        "packet": 553,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144388/C",
+        "sha": "66142e010d98eb1951327beb875db63875c5e48f65e2ffde28c881e0456b81f2",
+        "source": "old"
+      },
+      {
+        "code": "F404A3830",
+        "event": "M144388",
+        "method": "O",
+        "packet": 553,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144388/C",
+        "sha": "66142e010d98eb1951327beb875db63875c5e48f65e2ffde28c881e0456b81f2",
+        "source": "old"
+      },
+      {
+        "code": "F404A3830",
+        "event": "M144388",
+        "method": "Sparse",
+        "packet": 553,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144388/C",
+        "sha": "66142e010d98eb1951327beb875db63875c5e48f65e2ffde28c881e0456b81f2",
+        "source": "old"
+      },
+      {
+        "code": "2233242084",
+        "event": "M144388",
+        "method": "Root",
+        "packet": 996,
+        "phase": 3,
+        "prior": [
+          "M144357"
+        ],
+        "receipt": "results/batch3/a/sol/M144388/Root",
+        "sha": "fe12be91d82213d5fae7529e14c99ddc44336e23595b0e1be4c39e2b1c8ba1bf",
+        "source": "new"
+      },
+      {
+        "code": "FF218D94F0",
+        "event": "M144152",
+        "method": "Root",
+        "packet": 713,
+        "phase": 3,
+        "prior": [
+          "M144116"
+        ],
+        "receipt": "results/batch3/a/sol/M144152/Root",
+        "sha": "cbb2bb46d4bed7e05d3abc71170879916304e46f579c140dd1896ccc8e0884d7",
+        "source": "new"
+      },
+      {
+        "code": "8CF101E21E",
+        "event": "F22375",
+        "method": "Pair",
+        "packet": 2335,
+        "phase": 3,
+        "prior": [
+          "F22317",
+          "F22371"
+        ],
+        "receipt": "results/batch3/a/sol/F22375/Pair",
+        "sha": "7d2043a1406171e6c6d3a9cbe93af253b3643f33f6e5f912aae15468c3e3af16",
+        "source": "new"
+      },
+      {
+        "code": "8CF101E21E",
+        "event": "F22375",
+        "method": "Sparse",
+        "packet": 2335,
+        "phase": 3,
+        "prior": [
+          "F22317",
+          "F22371"
+        ],
+        "receipt": "results/batch3/a/sol/F22375/Pair",
+        "sha": "7d2043a1406171e6c6d3a9cbe93af253b3643f33f6e5f912aae15468c3e3af16",
+        "source": "shared"
+      },
+      {
+        "code": "25CF5E6EF",
+        "event": "S37736",
+        "method": "B",
+        "packet": 16334,
+        "phase": 3,
+        "prior": [
+          "S37732",
+          "S37715",
+          "S37716",
+          "S37714",
+          "S37704",
+          "S37703",
+          "S37702",
+          "S37701",
+          "S37244",
+          "S37245",
+          "S37242",
+          "S37243",
+          "S37241",
+          "S37622",
+          "S37610"
+        ],
+        "receipt": "results/batch2/sol/S37736/B",
+        "sha": "ecacee9690a753aa130597823ccb0fd08b0672671b4efa3580699e1baa5158b4",
+        "source": "old"
+      },
+      {
+        "code": "63B8C0FFE",
+        "event": "S37652",
+        "method": "C",
+        "packet": 1443,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37652/C",
+        "sha": "fa8b58c68c69ae1ced4d30c1ed1c1b176e2ac98421f8abaead09b960c5cec5d8",
+        "source": "old"
+      },
+      {
+        "code": "63B8C0FFE",
+        "event": "S37652",
+        "method": "O",
+        "packet": 1443,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37652/C",
+        "sha": "fa8b58c68c69ae1ced4d30c1ed1c1b176e2ac98421f8abaead09b960c5cec5d8",
+        "source": "old"
+      },
+      {
+        "code": "63B8C0FFE",
+        "event": "S37652",
+        "method": "Sparse",
+        "packet": 1443,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/S37652/C",
+        "sha": "fa8b58c68c69ae1ced4d30c1ed1c1b176e2ac98421f8abaead09b960c5cec5d8",
+        "source": "old"
+      },
+      {
+        "code": "C1260260F6",
+        "event": "M144316",
+        "method": "Pair",
+        "packet": 1190,
+        "phase": 3,
+        "prior": [
+          "M144241",
+          "M144314"
+        ],
+        "receipt": "results/batch3/a/sol/M144316/Pair",
+        "sha": "de3730e40eb04b4e80d9557a0b1463f6f8f2aa01d289a17deeefbd827b54eb22",
+        "source": "new"
+      },
+      {
+        "code": "C1260260F6",
+        "event": "M144316",
+        "method": "Sparse",
+        "packet": 1190,
+        "phase": 3,
+        "prior": [
+          "M144241",
+          "M144314"
+        ],
+        "receipt": "results/batch3/a/sol/M144316/Pair",
+        "sha": "de3730e40eb04b4e80d9557a0b1463f6f8f2aa01d289a17deeefbd827b54eb22",
+        "source": "shared"
+      },
+      {
+        "code": "D883E38553",
+        "event": "F22515",
+        "method": "Pair",
+        "packet": 5339,
+        "phase": 3,
+        "prior": [
+          "F22401",
+          "F22437"
+        ],
+        "receipt": "results/batch3/a/sol/F22515/Pair",
+        "sha": "3d0cc552b3452df92098011ff30a87bda8e55e39086851af2ce55ce38ac01219",
+        "source": "new"
+      },
+      {
+        "code": "20009AE86",
+        "event": "M144316",
+        "method": "B",
+        "packet": 16378,
+        "phase": 3,
+        "prior": [
+          "M144267",
+          "M144314",
+          "M144261",
+          "M144297",
+          "M144241",
+          "M144245",
+          "M144086",
+          "M144070",
+          "M144233",
+          "M144146",
+          "M144143",
+          "M143626",
+          "M144071",
+          "M144209",
+          "M144152",
+          "M144151",
+          "M144085",
+          "M144141",
+          "M143708",
+          "M144176",
+          "M143821",
+          "M143705",
+          "M143707",
+          "M143706",
+          "M143576",
+          "M144266",
+          "M144171",
+          "M144315",
+          "M144262",
+          "M144296",
+          "M144242",
+          "M144260",
+          "M144170",
+          "M143593",
+          "M144166",
+          "M143646",
+          "M143952",
+          "M143992",
+          "M144174",
+          "M143691",
+          "M144173",
+          "M144195",
+          "M144190",
+          "M143589",
+          "M144009"
+        ],
+        "receipt": "results/batch2/sol/M144316/B",
+        "sha": "279d6d3819bd09277b528be8f30fdba08c9f0eaae6c398b74be3f997b4932e3f",
+        "source": "old"
+      },
+      {
+        "code": "C77F4D0E47",
+        "event": "M144388",
+        "method": "Pair",
+        "packet": 1532,
+        "phase": 3,
+        "prior": [
+          "M144357",
+          "M144387"
+        ],
+        "receipt": "results/batch3/a/sol/M144388/Pair",
+        "sha": "27428940295d899c3715d89d965de1e415ee683bc92c3a313e2fb0a06a238619",
+        "source": "new"
+      },
+      {
+        "code": "206445034",
+        "event": "A32989",
+        "method": "C",
+        "packet": 947,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A32989/C",
+        "sha": "7049516c02d4629302ec0d49915fab93804627d396ea567c251c91d787b353db",
+        "source": "old"
+      },
+      {
+        "code": "206445034",
+        "event": "A32989",
+        "method": "O",
+        "packet": 947,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A32989/C",
+        "sha": "7049516c02d4629302ec0d49915fab93804627d396ea567c251c91d787b353db",
+        "source": "old"
+      },
+      {
+        "code": "206445034",
+        "event": "A32989",
+        "method": "Sparse",
+        "packet": 947,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A32989/C",
+        "sha": "7049516c02d4629302ec0d49915fab93804627d396ea567c251c91d787b353db",
+        "source": "old"
+      },
+      {
+        "code": "D5F15EDA7",
+        "event": "F22375",
+        "method": "B",
+        "packet": 16365,
+        "phase": 3,
+        "prior": [
+          "F22369",
+          "F22370",
+          "F22371",
+          "F22337",
+          "F22335",
+          "F22334",
+          "F22344",
+          "F22194",
+          "F22317",
+          "F22309",
+          "F22284",
+          "F22278",
+          "F22303",
+          "F22208",
+          "F22264"
+        ],
+        "receipt": "results/batch2/sol/F22375/B",
+        "sha": "86be3a2ae4286251cfff8eb1dec18e485da6e39272653d8400db3214c642eb91",
+        "source": "old"
+      },
+      {
+        "code": "62CB59533",
+        "event": "F22375",
+        "method": "C",
+        "packet": 182,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22375/C",
+        "sha": "0f75daa85e8c13666952e3a424573c89c50c9a2f88fd472afef15faa4f470a83",
+        "source": "old"
+      },
+      {
+        "code": "62CB59533",
+        "event": "F22375",
+        "method": "O",
+        "packet": 182,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/F22375/C",
+        "sha": "0f75daa85e8c13666952e3a424573c89c50c9a2f88fd472afef15faa4f470a83",
+        "source": "old"
+      },
+      {
+        "code": "02BDAED01",
+        "event": "S37652",
+        "method": "B",
+        "packet": 16344,
+        "phase": 3,
+        "prior": [
+          "S37627",
+          "S37624",
+          "S37622",
+          "S37620",
+          "S37619",
+          "S37611",
+          "S37610",
+          "S37229",
+          "S37230",
+          "S37227",
+          "S37228",
+          "S37231",
+          "S37226",
+          "S37232",
+          "S37260"
+        ],
+        "receipt": "results/batch2/sol/S37652/B",
+        "sha": "7ba7e452775c8efa7b2c832ba3a4b3fc6e2cfea860d06db945d7da4994aabe1b",
+        "source": "old"
+      },
+      {
+        "code": "70DE5BDC77",
+        "event": "M144152",
+        "method": "Pair",
+        "packet": 1363,
+        "phase": 3,
+        "prior": [
+          "M144116",
+          "M144150"
+        ],
+        "receipt": "results/batch3/a/sol/M144152/Pair",
+        "sha": "dc2ddd73297010f8b40f03664d71153fcefd029565f6887ad9d183bd5c3c23f5",
+        "source": "new"
+      },
+      {
+        "code": "70DE5BDC77",
+        "event": "M144152",
+        "method": "Sparse",
+        "packet": 1363,
+        "phase": 3,
+        "prior": [
+          "M144116",
+          "M144150"
+        ],
+        "receipt": "results/batch3/a/sol/M144152/Pair",
+        "sha": "dc2ddd73297010f8b40f03664d71153fcefd029565f6887ad9d183bd5c3c23f5",
+        "source": "shared"
+      },
+      {
+        "code": "D9B4A8B44",
+        "event": "M144388",
+        "method": "B",
+        "packet": 16382,
+        "phase": 3,
+        "prior": [
+          "M144387",
+          "M144361",
+          "M144362",
+          "M144357",
+          "M144360",
+          "M144359",
+          "M144358",
+          "M143928",
+          "M143927",
+          "M143907",
+          "M143910",
+          "M143914",
+          "M143908",
+          "M143905",
+          "M143912",
+          "M143913",
+          "M143906",
+          "M144164",
+          "M144059",
+          "M144163",
+          "M144161",
+          "M144116",
+          "M144136",
+          "M144125",
+          "M144130",
+          "M144050"
+        ],
+        "receipt": "results/batch2/sol/M144388/B",
+        "sha": "736fc98da25aebab219be9461cfaa876991efbe777d4dfcf2e57f78a136fa6e2",
+        "source": "old"
+      },
+      {
+        "code": "61D6E6650",
+        "event": "A33464",
+        "method": "C",
+        "packet": 681,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33464/C",
+        "sha": "a4c80829cec3825489c472a3d350f1a2a62c4a79280e1271e6766bb289320bca",
+        "source": "old"
+      },
+      {
+        "code": "61D6E6650",
+        "event": "A33464",
+        "method": "O",
+        "packet": 681,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33464/C",
+        "sha": "a4c80829cec3825489c472a3d350f1a2a62c4a79280e1271e6766bb289320bca",
+        "source": "old"
+      },
+      {
+        "code": "61D6E6650",
+        "event": "A33464",
+        "method": "Sparse",
+        "packet": 681,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/A33464/C",
+        "sha": "a4c80829cec3825489c472a3d350f1a2a62c4a79280e1271e6766bb289320bca",
+        "source": "old"
+      },
+      {
+        "code": "202B09A3B3",
+        "event": "S37736",
+        "method": "Root",
+        "packet": 2446,
+        "phase": 3,
+        "prior": [
+          "S37701"
+        ],
+        "receipt": "results/batch3/a/sol/S37736/Root",
+        "sha": "d93926307c113c83ad1810c98c6c75596bccc7270c4cc558b7ef42879112a52e",
+        "source": "new"
+      },
+      {
+        "code": "0BFB9602D",
+        "event": "F22515",
+        "method": "B",
+        "packet": 16375,
+        "phase": 3,
+        "prior": [
+          "F22437",
+          "F22422",
+          "F22420",
+          "F22417",
+          "F22416",
+          "F22413",
+          "F22411",
+          "F22410",
+          "F22405",
+          "F22404",
+          "F22321",
+          "F22475"
+        ],
+        "receipt": "results/batch2/sol/F22515/B",
+        "sha": "0f078932411b595149fc21606b8a38c4dc37568fed258aa24332a3caa01aaf3a",
+        "source": "old"
+      },
+      {
+        "code": "8260A18113",
+        "event": "S37736",
+        "method": "Pair",
+        "packet": 4229,
+        "phase": 3,
+        "prior": [
+          "S37701",
+          "S37732"
+        ],
+        "receipt": "results/batch3/a/sol/S37736/Pair",
+        "sha": "52378afede44686132dd357d9a4798911788c7e8d245472fd3c55734b009bd63",
+        "source": "new"
+      },
+      {
+        "code": "7CF0FC4204",
+        "event": "F22375",
+        "method": "Root",
+        "packet": 580,
+        "phase": 3,
+        "prior": [
+          "F22317"
+        ],
+        "receipt": "results/batch3/a/sol/F22375/Root",
+        "sha": "1295a0bbf57def5930d5a8e62f38d1ac8ab9ed99e90c108240d475aa58586def",
+        "source": "new"
+      },
+      {
+        "code": "16A704B5E",
+        "event": "M144316",
+        "method": "C",
+        "packet": 189,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144316/C",
+        "sha": "d0ad3476882fad037a5d5ac86a9f9769ae272baa56cc48d008448f838255e192",
+        "source": "old"
+      },
+      {
+        "code": "16A704B5E",
+        "event": "M144316",
+        "method": "O",
+        "packet": 189,
+        "phase": 3,
+        "prior": [],
+        "receipt": "results/batch2/sol/M144316/C",
+        "sha": "d0ad3476882fad037a5d5ac86a9f9769ae272baa56cc48d008448f838255e192",
+        "source": "old"
+      },
+      {
+        "code": "B6D013A5A",
+        "event": "M144152",
+        "method": "B",
+        "packet": 16351,
+        "phase": 3,
+        "prior": [
+          "M144151",
+          "M144085",
+          "M144125",
+          "M144150",
+          "M144130",
+          "M144116",
+          "M144136",
+          "M144071",
+          "M144146",
+          "M144065",
+          "M144079",
+          "M144082",
+          "M144068",
+          "M144127",
+          "M144056",
+          "M144053",
+          "M144059",
+          "M144149",
+          "M144131",
+          "M144074",
+          "M144062",
+          "M144050",
+          "M144111",
+          "M144066",
+          "M144137",
+          "M144078",
+          "M144077",
+          "M144076",
+          "M144133",
+          "M143707",
+          "M144117"
+        ],
+        "receipt": "results/batch2/sol/M144152/B",
+        "sha": "012f580bb4e5365ceafae942ce87a61abdbe7a7e05bc3d7892628e9f36c37803",
+        "source": "old"
+      },
+      {
+        "code": "4B9B398E10",
+        "event": "A32989",
+        "method": "Root",
+        "packet": 1629,
+        "phase": 3,
+        "prior": [
+          "A32983"
+        ],
+        "receipt": "results/batch3/a/sol/A32989/Root",
+        "sha": "426cc137e795361757e01f13f933e8c29d6533634e03a56cc4ff84bfeace0758",
+        "source": "new"
+      },
+      {
+        "code": "9AB9FE00D",
+        "event": "A33464",
+        "method": "B",
+        "packet": 16339,
+        "phase": 3,
+        "prior": [
+          "A33463",
+          "A33432",
+          "A33431",
+          "A33433",
+          "A33434",
+          "A33435",
+          "A33430",
+          "A33394",
+          "A33322",
+          "A33320",
+          "A33319",
+          "A33321",
+          "A33328",
+          "A33317",
+          "A33168",
+          "A33079",
+          "A33063",
+          "A33167",
+          "A33166",
+          "A33164",
+          "A33165",
+          "A33078",
+          "A33163",
+          "A33058",
+          "A33133",
+          "A33122"
+        ],
+        "receipt": "results/batch2/sol/A33464/B",
+        "sha": "ce714db91b7d3b765ef61ea1691c379077b146eebadf3474e2ca0020ee47a84a",
+        "source": "old"
+      },
+      {
+        "code": "E0FC4BA4EE",
+        "event": "A32989",
+        "method": "Pair",
+        "packet": 2484,
+        "phase": 3,
+        "prior": [
+          "A32983",
+          "A32988"
+        ],
+        "receipt": "results/batch3/a/sol/A32989/Pair",
+        "sha": "4a6b69416228c656a05d338631703507f7d0bda51591c766bb13b103d6fc206c",
+        "source": "new"
+      },
+      {
+        "code": "6520EC5D0",
+        "event": "A32989",
+        "method": "B",
+        "packet": 16332,
+        "phase": 3,
+        "prior": [
+          "A32988",
+          "A32983",
+          "A32985",
+          "A32986",
+          "A32960",
+          "A32947",
+          "A32952",
+          "A32953",
+          "A32948",
+          "A32951",
+          "A32945",
+          "A32915",
+          "A32914",
+          "A32913",
+          "A32908",
+          "A32884",
+          "A32882",
+          "A32920",
+          "A32907",
+          "A32883",
+          "A32881",
+          "A32885",
+          "A32906",
+          "A32880",
+          "A32955",
+          "A32954"
+        ],
+        "receipt": "results/batch2/sol/A32989/B",
+        "sha": "84c642e38079d7cab97862c59d7bc00bfa6d36c36387d2ffe698cd9557d703c0",
+        "source": "old"
+      }
+    ],
+    "limits": [
+      128000,
+      16384,
+      4096
+    ],
+    "model": {
+      "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5",
+      "effort": "medium",
+      "name": "gpt-6.2-sol"
+    }
+  },
+  "utc": "2026-12-19T17:27:27.519739+00:00"
+}

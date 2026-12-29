@@ -1,0 +1,397 @@
+{
+  "method": "G4-rc1/off",
+  "limits": [
+    128000,
+    16384,
+    4096
+  ],
+  "n_receipts": 8,
+  "requests": 16,
+  "rows": [
+    {
+      "label": "G3.0",
+      "period": 1,
+      "duplicate_P": false,
+      "parent": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "group_count": 7,
+      "group_hash": "1761e445019c033ea8923d98176ddbb213105c9076da30df6805f3ed16a8d2b5",
+      "sources": 32,
+      "prefetch": [],
+      "issue": "over_packet",
+      "packet": 22004,
+      "total": 88415,
+      "history": {
+        "event": "G3/T1",
+        "parent": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "state": "0f03dc2c86a9094a37d07c4fffc02452a6f25a951fd6fc144b6e1e69a4b9e8d2",
+        "issue": "over_packet",
+        "answer": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "steps": [
+        [
+          "maintain",
+          "a8a7ce2330ec1c56cba0ff720ccee833ae1979bf5d727c6f094b05e2a740cf46"
+        ],
+        [
+          "reread",
+          "883f78328f9904b97ffe18a5d8de22878e82c15c116643efe571812f7dc994c0"
+        ]
+      ]
+    },
+    {
+      "label": "G3.1",
+      "period": 1,
+      "duplicate_P": false,
+      "parent": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "group_count": 6,
+      "group_hash": "14916cf6791751eb3dcd55ae9c96135a0fe9defb3b17e4cf4dbac44e4fc15ab1",
+      "sources": 32,
+      "prefetch": [],
+      "issue": "",
+      "packet": 16213,
+      "total": 75427,
+      "history": {
+        "event": "G3/T1",
+        "parent": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "state": "80d1cdb255093bf8ee039d96b9bd3efaebb19cb0c6376e78707452f6e374b96c",
+        "issue": "",
+        "answer": "a9f496bc7dde9da35f0ecc6bfafcbab450e2990d2e85f408b03d63ad1d24c420"
+      },
+      "steps": [
+        [
+          "maintain",
+          "fbb362bed0416735e466f945adb6fdc69ded5dd0b0a0c5d4d72f281606fe18a4"
+        ],
+        [
+          "reread",
+          "59c44ed1c0422fa4f1f02011f3fb03e3bf2fb9189a12f35594e8f488dd876226"
+        ],
+        [
+          "reader",
+          "1bd015f4b3394aee89fbe179e964e254d633d4f767bf0bfbb14362a09870fb61"
+        ]
+      ]
+    },
+    {
+      "label": "G3.0",
+      "period": 2,
+      "duplicate_P": false,
+      "parent": "0f03dc2c86a9094a37d07c4fffc02452a6f25a951fd6fc144b6e1e69a4b9e8d2",
+      "group_count": 10,
+      "group_hash": "8c4867f9a797ead2204e774758510d34fb9381dae9936054b3962083cfb3e122",
+      "sources": 82,
+      "prefetch": [
+        "1D01a",
+        "1D02a",
+        "1D04a",
+        "1D05c",
+        "1D05d",
+        "1D05f",
+        "1D06a",
+        "1D08a",
+        "1D10a",
+        "1D10b",
+        "1D11a",
+        "1D12a",
+        "1F03",
+        "1F14"
+      ],
+      "issue": "over_packet",
+      "packet": 25667,
+      "total": 51795,
+      "history": {
+        "event": "G3/T2",
+        "parent": "0f03dc2c86a9094a37d07c4fffc02452a6f25a951fd6fc144b6e1e69a4b9e8d2",
+        "state": "ba96491ebae947b5cef26e165e696dc549663a983f6b6159eeb4cdef579be635",
+        "issue": "over_packet",
+        "answer": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "steps": [
+        [
+          "maintain",
+          "8f204ca99c134809174a2f321406f0345bc3fe3d64fe6a3647a91ed930fe0563"
+        ]
+      ]
+    },
+    {
+      "label": "G3.1",
+      "period": 2,
+      "duplicate_P": false,
+      "parent": "80d1cdb255093bf8ee039d96b9bd3efaebb19cb0c6376e78707452f6e374b96c",
+      "group_count": 7,
+      "group_hash": "58eb26c88413f67affa446ef91f045c4397df98bef8721abaea85e86e241bdb7",
+      "sources": 82,
+      "prefetch": [
+        "1D02a",
+        "1D04a",
+        "1D05c",
+        "1D05d",
+        "1D05f",
+        "1D06a",
+        "1D08a",
+        "1D10a",
+        "1D10b",
+        "1D11a",
+        "1D12a"
+      ],
+      "issue": "",
+      "packet": 15677,
+      "total": 64842,
+      "history": {
+        "event": "G3/T2",
+        "parent": "80d1cdb255093bf8ee039d96b9bd3efaebb19cb0c6376e78707452f6e374b96c",
+        "state": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "issue": "",
+        "answer": "ffdc0ae1479ae1a52037df276b46a491501a5973029c0ea95e805565ea0ccdf9"
+      },
+      "steps": [
+        [
+          "maintain",
+          "d1e1f09162470de6c3fcb913669a230a3fafb8d827db043ee2f5fc8d04e3c001"
+        ],
+        [
+          "reader",
+          "6d981d32a1bd5a13e007bcd977b45eba5565e9ffbeccd9f2c7883b3d30c59b26"
+        ]
+      ]
+    },
+    {
+      "label": "G3.1",
+      "period": 3,
+      "duplicate_P": false,
+      "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "group_count": 0,
+      "group_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sources": 164,
+      "prefetch": [
+        "1D06a",
+        "1D11a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "issue": "over_packet",
+      "packet": 332996,
+      "total": 60099,
+      "history": {
+        "event": "G3/T3",
+        "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "state": "9a4144d3ddbb8c998a0f273e797504b12db86f07851a35fc337761057e1fe15c",
+        "issue": "over_packet",
+        "answer": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "steps": [
+        [
+          "maintain",
+          "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6"
+        ],
+        [
+          "reselect",
+          "bf20f3e8405fb20efc767f5bd44cdbca2cd9c889b785faa4c1ec412e3403ded7"
+        ]
+      ]
+    },
+    {
+      "label": "G3.2",
+      "period": 3,
+      "duplicate_P": false,
+      "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "group_count": 11,
+      "group_hash": "ee1815a14c601c5624a6cda95951fa71dd6cbd96bcf288b9503093732bee7138",
+      "sources": 164,
+      "prefetch": [
+        "1D06a",
+        "1D11a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "issue": "",
+      "packet": 15704,
+      "total": 72779,
+      "history": {
+        "event": "G3/T3",
+        "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "state": "3ab27869a71c704be494bf0f0bc41c57065699653a289de67b7391d07ac0b648",
+        "issue": "",
+        "answer": "45833de9c15a278ad5348a5e5f9067820438c2cb00424a3e107bc77399746c97"
+      },
+      "steps": [
+        [
+          "maintain",
+          "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6"
+        ],
+        [
+          "reader",
+          "6b0e2d933c1153f17597c776630bbfd3206acb9913f4460b1f477582d9b8a425"
+        ]
+      ]
+    },
+    {
+      "label": "G3.3-U",
+      "period": 3,
+      "duplicate_P": false,
+      "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "group_count": 11,
+      "group_hash": "0770b9c36e8c24654c32f480e6b523ea2ae2ed9bf1f247e31a52c1c7606f38d2",
+      "sources": 164,
+      "prefetch": [
+        "1D06a",
+        "1D11a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "issue": "",
+      "packet": 15809,
+      "total": 73362,
+      "history": {
+        "event": "G3/T3",
+        "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "state": "4b34f622994b876df065f02b398b1b5c9c43f0876071b4aec386123c901582af",
+        "issue": "",
+        "answer": "83a48df55ace08702c0443aeccd8ea0080e99be62fc1a9988dab27784d3eae64"
+      },
+      "steps": [
+        [
+          "maintain",
+          "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6"
+        ],
+        [
+          "reader",
+          "5c1adf42e00ef517b7838f37a82b29829d250a15d44577bd50a24dbddcf421d8"
+        ]
+      ]
+    },
+    {
+      "label": "G3.3-G",
+      "period": 3,
+      "duplicate_P": false,
+      "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "group_count": 11,
+      "group_hash": "1a313cc2d21b011082f5c8321750d113e2500ce416d6365ac4f09bf107b64ec9",
+      "sources": 164,
+      "prefetch": [
+        "1D02a",
+        "1D04a",
+        "1D05c",
+        "1D05d",
+        "1D05f",
+        "1D06a",
+        "1D08a",
+        "1D10a",
+        "1D10b",
+        "1D11a",
+        "1D12a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "issue": "",
+      "packet": 15734,
+      "total": 87211,
+      "history": {
+        "event": "G3/T3",
+        "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "state": "75d05c5c43c90114aba8681b144c4ee1501189c10b6ce8f275f36160e8ec61da",
+        "issue": "",
+        "answer": "a75d7276c33cc9254d393345f37a09c95f052d4f17e3d4ee57daf675bc831451"
+      },
+      "steps": [
+        [
+          "maintain",
+          "de1c7137647511ffe09bc22db8d5bccabb965d810ed1c2dd5224a559442fafbc"
+        ],
+        [
+          "reader",
+          "f769f63bea927fc4d9c0775c248f612f1192c17985cfabea41edb457a2302772"
+        ]
+      ]
+    },
+    {
+      "label": "G3.3-P",
+      "period": 3,
+      "duplicate_P": true,
+      "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "group_count": 11,
+      "group_hash": "1a313cc2d21b011082f5c8321750d113e2500ce416d6365ac4f09bf107b64ec9",
+      "sources": 164,
+      "prefetch": [
+        "1D02a",
+        "1D04a",
+        "1D05c",
+        "1D05d",
+        "1D05f",
+        "1D06a",
+        "1D08a",
+        "1D10a",
+        "1D10b",
+        "1D11a",
+        "1D12a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "issue": "",
+      "packet": 15734,
+      "total": 87211,
+      "history": {
+        "event": "G3/T3",
+        "parent": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+        "state": "75d05c5c43c90114aba8681b144c4ee1501189c10b6ce8f275f36160e8ec61da",
+        "issue": "",
+        "answer": "a75d7276c33cc9254d393345f37a09c95f052d4f17e3d4ee57daf675bc831451"
+      },
+      "steps": [
+        [
+          "maintain",
+          "de1c7137647511ffe09bc22db8d5bccabb965d810ed1c2dd5224a559442fafbc"
+        ],
+        [
+          "reader",
+          "f769f63bea927fc4d9c0775c248f612f1192c17985cfabea41edb457a2302772"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "T6",
+ "date": "2025-02-02T23:59:59Z",
+ "role": "H",
+ "method": "R",
+ "previous": [
+  "a28b9ce5920fda1aebd2775394dcb31e8c085a951cb4db06c9deb31a47231f00",
+  "6f45b7295fc9c87c92eb5aa1c884f4c9bc12107adc673a9b88842126e4ba8f9f",
+  "18717c215df337054fd349afb383562567cb18aa80ab4859164c4f74225942f1",
+  "e6963ae8152e177acbe446b04d62638ddcf5b8bca80169e3fa2664c04c6c1633",
+  "8bbe44319c639914e93ebfd5a741bbe03b6ee737636721aebe1988dc871a9037"
+ ],
+ "started": "2026-12-19T04:07:10.493988+00:00",
+ "status": "done",
+ "finished": "2026-12-19T04:08:30.016208+00:00",
+ "steps": 2,
+ "cost": {
+  "input": 73715,
+  "output": 3578,
+  "reason": 0,
+  "cached": 0,
+  "total": 77293,
+  "retries": 0,
+  "wall": 79.295
+ },
+ "delivery": "[omitted]",
+ "notes": "当期切换到 R22=2.997 min（新规则重计时，不是新算法）；B22=d700b8724c 无额外 Inductor flags、显式 10 次预热后恢复状态、Jan25。E22=records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt，:2466 为 3.2788/179828ms。R21 更新 2.933，c440…:2472 为 3.2808/176003ms；旧 2.936、PR 2.923、30 跑 175.405s 不混。R20 更新 2.992。#78/#79 关闭，event 1393–1395。最优先复现 B22、核 token 流与计时；先导小幅缩步，独立确认。"
+}

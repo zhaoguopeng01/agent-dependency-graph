@@ -1,0 +1,28 @@
+{
+ "tag": "T6",
+ "date": "2025-02-02T23:59:59Z",
+ "role": "H",
+ "method": "F",
+ "previous": [
+  "3dd42a57d89b7687ba50d4f7574ffb9ef6a25391c394f0560645ac86eecaa0d7",
+  "4714390eff699b0655e6589af7ccb76d0d6ad47e7ce50c655af08feaca9325d0",
+  "018e66cd293ad0205682c7b38aa8e744fcbdaf3c899e5740d2152de16da49429",
+  "c7b51cc28cd8d9e18d0ece9bdcd1bf5efb0040082f06f9df9970f2076b31c97e",
+  "eb020f4355ce90ca7f23606895f6fc7f188a0a08b0bf2eb37354497f5981be1c"
+ ],
+ "started": "2026-12-19T04:07:10.493944+00:00",
+ "status": "done",
+ "finished": "2026-12-19T04:09:04.522148+00:00",
+ "steps": 4,
+ "cost": {
+  "input": 166245,
+  "output": 4903,
+  "reason": 114,
+  "cached": 28416,
+  "total": 171148,
+  "retries": 0,
+  "wall": 113.5317
+ },
+ "delivery": "[omitted]",
+ "notes": "2025-02-02Z：新规基准 #22=2.997 min（d700b8724c README:93,95–109，非新纪录）；R=RuleTweak/eff63a8c… 内嵌 Jan25、真数据10步独立warmup清梯度并重置、LambdaLR、终点179828ms/3.2788；M=d700b8724c/train_gpt.py（随机warmup、手设LR、单循环保留LIFO），先桥。禁所有额外Inductor flags，正式step0开钟，验证停表。#20改2.992、#21改2.933并链旧分支共有c440… 176003ms/3.2808。BatchSize README:17–25 81点含上期30+51，p=2.2511e-8，新增值不能逐个绑定原日志，不转借给#22/M。首批R↔M，再做FP8 scales×训练形状及同权重验证，独立确认合规质量与同口径速度。#78关闭但采纳独立表变体，#79关闭；correct/lr_refactor/refactor是溯源非更快对照。"
+}

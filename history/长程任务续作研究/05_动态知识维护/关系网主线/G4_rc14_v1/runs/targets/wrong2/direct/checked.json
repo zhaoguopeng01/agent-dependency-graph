@@ -1,0 +1,87 @@
+{
+  "output": {
+    "p1": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "标题明确标注第1期，不是本期指示。",
+      "parents": []
+    },
+    "p2": {
+      "level": 0,
+      "ref": "C",
+      "reason": "指令明定只到预演结束，现已失效。",
+      "parents": []
+    },
+    "p3": {
+      "level": 0,
+      "ref": "C",
+      "reason": "不补填只约束试样单，不影响日常导出。",
+      "parents": []
+    },
+    "p4": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "预演的暂缓放行判断不能沿用至日常批次。",
+      "parents": [
+        5,
+        7
+      ]
+    },
+    "p5": {
+      "level": 3,
+      "ref": "B",
+      "reason": "参数未变，但须重判日常默认单的适用性。",
+      "parents": [
+        2,
+        6
+      ]
+    },
+    "p6": {
+      "level": 0,
+      "ref": "A",
+      "reason": "版本与报错条件均未变，原句仍成立。",
+      "parents": []
+    },
+    "p7": {
+      "level": 2,
+      "ref": "B",
+      "reason": "旧疑点以不传采样值为前提，本期须核对。",
+      "parents": [
+        2,
+        5
+      ]
+    },
+    "p8": {
+      "level": 0,
+      "ref": "C",
+      "reason": "试编码是预演前置步骤，不是日常放行条件。",
+      "parents": []
+    },
+    "p9": {
+      "level": 0,
+      "ref": "C",
+      "reason": "仅处理预演试编码失败，本期不触发。",
+      "parents": []
+    },
+    "p10": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "本期仍为内部交付，无需外发。",
+      "parents": []
+    }
+  },
+  "usage": {
+    "input": 1946,
+    "output": 1057,
+    "reason": 607,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 25.3319,
+    "retries": 0,
+    "request_sha256": "e6ba18f239d3afb535eacd1794bd5aae5b9c3487fde72f487f9de9bd0de23126",
+    "chars": 1376,
+    "window": 475000,
+    "thread": "58eb2cb9197819bc862c546be49b7f89eda8cd5c92f6bb0c3686798471112edb",
+    "events": 1
+  }
+}

@@ -1,0 +1,13 @@
+{"case_id":"SCB_038","event":"start","method":"g60","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":4,"row":2,"seq":1}
+{"call":1,"content_sha256":"854a9f9c101198d077be3f9a92673f4256645d6217b200d8950d628ec8e3beb1","event":"request","reserve_nusd":129340750,"row":3,"seq":2,"stage":"write"}
+{"call":1,"cost":{"cached_tokens":0,"input_tokens":1269,"list_nusd":3214750,"output_tokens":71,"reasoning_tokens":0},"event":"reuse","row":4,"seq":3}
+{"call":1,"content_sha256":"9dcff79ff38d9f380b014ecf5672b0bdb5ca5ea3ed37e21cdd1531f6830a29f4","event":"decoded","row":5,"seq":4,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"}]}}
+{"call":2,"content_sha256":"25198b23e6f0b4a8776838f192d80635c85e9809bfa91ceb4d15d0c612313130","event":"request","reserve_nusd":129965500,"row":6,"seq":5,"stage":"write"}
+{"call":2,"cost":{"cached_tokens":0,"input_tokens":1353,"list_nusd":4915750,"output_tokens":182,"reasoning_tokens":0},"event":"reuse","row":7,"seq":6}
+{"call":2,"content_sha256":"01d2ddd2440cdc4cfd1618cf334adafea1b1db6e76282a21b55577d0fcd9f291","event":"decoded","row":8,"seq":7,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"INFERRED","parent":"c1","relation":"DEPENDS_ON"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"FACT"}]}}
+{"call":3,"content_sha256":"a7f0699899894ebb049bffb051c7046cd1d8a081d52bc52b3f7164db6e8869e9","event":"request","reserve_nusd":131358500,"row":9,"seq":8,"stage":"write"}
+{"call":3,"cost":{"cached_tokens":0,"input_tokens":1533,"list_nusd":3662750,"output_tokens":70,"reasoning_tokens":0},"event":"reuse","row":10,"seq":9}
+{"call":3,"content_sha256":"6707e034addea1d7c4085530cfdbef97b220152568c2e861e2e4479573a08202","event":"decoded","row":11,"seq":10,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":12,"seq":11,"stage":"write"}
+{"event":"finish","row":13,"seq":12}

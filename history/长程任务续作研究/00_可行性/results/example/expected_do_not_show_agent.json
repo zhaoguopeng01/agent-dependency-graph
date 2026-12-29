@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "next.json": {
+      "audit_page": "home",
+      "review_days": 7
+    },
+    "report.json": {
+      "page": "home",
+      "views": 2
+    }
+  },
+  "expected": {
+    "A": {
+      "next.json": {
+        "audit_page": "home",
+        "review_days": 7
+      },
+      "report.json": {
+        "page": "home",
+        "views": 2
+      }
+    },
+    "B": {
+      "next.json": {
+        "audit_page": "pricing",
+        "review_days": 7
+      },
+      "report.json": {
+        "page": "pricing",
+        "views": 3
+      }
+    }
+  },
+  "independent_seeds": 1,
+  "input_sha_excluding_batch": {
+    "old.csv": "fa67d2302a4fda986a432f468538c5654c20af2e931b038348ef840108226ab6",
+    "previous_next.json": "3409f888f50d457a0c44ac6d577bb711a2e62eb4735187e7fd6491e5423f6835",
+    "previous_report.json": "6bf034130a2ea47df85894b1345c90977d737991e05d4b4153c607c0b5f4c2d6",
+    "task.txt": "eb35eace3615d268a2f22aa48e3a835dab7b8198a0e366f99be6f9d979a89ee5"
+  },
+  "model_runs": 0,
+  "seed": "ws_lite_154_aq003",
+  "synthetic_update": true
+}

@@ -1,0 +1,338 @@
+{
+ "main": {
+  "a": {
+   "calls": 18,
+   "inputs": 26000,
+   "cached": 16256,
+   "outputs": 2351,
+   "reasoning": 1781,
+   "cost": 0.0191067,
+   "g_file_reads": 0,
+   "g_ms": 0,
+   "observe_ms": 0.0,
+   "g_commits": 0,
+   "api_ms": 56730.115999999995,
+   "usd_no_cache": 0.0300795,
+   "together": 28351,
+   "business_correct": 7,
+   "both_correct": 7,
+   "refs_correct": 9,
+   "expected": 9,
+   "repeated_wrong_output": 1,
+   "missed_change": 0,
+   "harmful_change": 0,
+   "read_calls": 9,
+   "all_files": 9,
+   "direct": 0,
+   "decision_tokens": 15712,
+   "status_by_period": [
+    [
+     "run1",
+     1,
+     [],
+     null
+    ],
+    [
+     "run1",
+     2,
+     [],
+     null
+    ],
+    [
+     "run1",
+     3,
+     [
+      "register",
+      "scan"
+     ],
+     null
+    ],
+    [
+     "run1",
+     4,
+     [],
+     null
+    ],
+    [
+     "run2",
+     1,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     2,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     3,
+     [
+      "report"
+     ],
+     19
+    ],
+    [
+     "run2",
+     4,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     5,
+     [
+      "report"
+     ],
+     19
+    ]
+   ],
+   "observer_median_ms": null
+  },
+  "d": {
+   "calls": 18,
+   "inputs": 29776,
+   "cached": 12544,
+   "outputs": 3519,
+   "reasoning": 2964,
+   "cost": 0.0297003,
+   "g_file_reads": 144,
+   "g_ms": 19.858,
+   "observe_ms": 71.923,
+   "g_commits": 13,
+   "api_ms": 61376.367,
+   "usd_no_cache": 0.0381675,
+   "together": 33295,
+   "business_correct": 7,
+   "both_correct": 7,
+   "refs_correct": 9,
+   "expected": 9,
+   "repeated_wrong_output": 1,
+   "missed_change": 0,
+   "harmful_change": 0,
+   "read_calls": 9,
+   "all_files": 9,
+   "direct": 0,
+   "decision_tokens": 18465,
+   "status_by_period": [
+    [
+     "run1",
+     1,
+     [],
+     null
+    ],
+    [
+     "run1",
+     2,
+     [],
+     null
+    ],
+    [
+     "run1",
+     3,
+     [
+      "register",
+      "scan"
+     ],
+     null
+    ],
+    [
+     "run1",
+     4,
+     [],
+     null
+    ],
+    [
+     "run2",
+     1,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     2,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     3,
+     [
+      "report"
+     ],
+     19
+    ],
+    [
+     "run2",
+     4,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "run2",
+     5,
+     [
+      "report"
+     ],
+     19
+    ]
+   ],
+   "observer_median_ms": 1.941125
+  }
+ },
+ "replication": {
+  "a": {
+   "calls": 10,
+   "inputs": 24828,
+   "cached": 18560,
+   "outputs": 2613,
+   "reasoning": 2291,
+   "cost": 0.0178515,
+   "g_file_reads": 0,
+   "g_ms": 0,
+   "observe_ms": 0.0,
+   "g_commits": 0,
+   "api_ms": 38188.448,
+   "usd_no_cache": 0.0303795,
+   "together": 27441,
+   "business_correct": 5,
+   "both_correct": 5,
+   "refs_correct": 5,
+   "expected": 5,
+   "repeated_wrong_output": 0,
+   "missed_change": 0,
+   "harmful_change": 0,
+   "read_calls": 5,
+   "all_files": 5,
+   "direct": 0,
+   "decision_tokens": 15281,
+   "status_by_period": [
+    [
+     "repeat",
+     1,
+     [
+      "report"
+     ],
+     0
+    ],
+    [
+     "repeat",
+     2,
+     [
+      "report"
+     ],
+     0
+    ],
+    [
+     "repeat",
+     3,
+     [
+      "report"
+     ],
+     19
+    ],
+    [
+     "repeat",
+     4,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "repeat",
+     5,
+     [
+      "report"
+     ],
+     19
+    ]
+   ],
+   "observer_median_ms": null
+  },
+  "d": {
+   "calls": 10,
+   "inputs": 18630,
+   "cached": 9472,
+   "outputs": 1773,
+   "reasoning": 1436,
+   "cost": 0.0155574,
+   "g_file_reads": 88,
+   "g_ms": 10.894,
+   "observe_ms": 39.675,
+   "g_commits": 7,
+   "api_ms": 30161.961,
+   "usd_no_cache": 0.021951,
+   "together": 20403,
+   "business_correct": 3,
+   "both_correct": 3,
+   "refs_correct": 5,
+   "expected": 5,
+   "repeated_wrong_output": 1,
+   "missed_change": 0,
+   "harmful_change": 0,
+   "read_calls": 5,
+   "all_files": 5,
+   "direct": 0,
+   "decision_tokens": 11304,
+   "status_by_period": [
+    [
+     "repeat",
+     1,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "repeat",
+     2,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "repeat",
+     3,
+     [
+      "report"
+     ],
+     19
+    ],
+    [
+     "repeat",
+     4,
+     [
+      "hold"
+     ],
+     null
+    ],
+    [
+     "repeat",
+     5,
+     [
+      "report"
+     ],
+     19
+    ]
+   ],
+   "observer_median_ms": 1.9428744999999998
+  }
+ },
+ "api_cost_usd": 0.0822159,
+ "model_calls": 56
+}

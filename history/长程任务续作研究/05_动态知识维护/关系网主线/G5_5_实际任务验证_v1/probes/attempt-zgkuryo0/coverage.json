@@ -1,0 +1,296 @@
+{
+  "checks": [
+    {
+      "expected": 1,
+      "label": "恢复至原期次",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          "work/catalog.md",
+          1,
+          1
+        ],
+        [
+          "work/catalog.md",
+          2,
+          2
+        ],
+        [
+          "work/supplement.md",
+          1,
+          1
+        ]
+      ],
+      "label": "未声明行和其他稿件仍送核",
+      "observed": [
+        [
+          "work/catalog.md",
+          1,
+          1
+        ],
+        [
+          "work/catalog.md",
+          2,
+          2
+        ],
+        [
+          "work/supplement.md",
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "added",
+        "modified",
+        "removed"
+      ],
+      "label": "有候选时仍保留独立增量与撤下项",
+      "observed": [
+        "added",
+        "modified",
+        "removed"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "label": "既有稿未进入事件候选，仍可能有底层提醒",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        false,
+        [
+          "undelivered items"
+        ],
+        [
+          "d1",
+          "d2",
+          "d3"
+        ]
+      ],
+      "label": "无法投递逐条挂起",
+      "observed": [
+        false,
+        [
+          "undelivered items"
+        ],
+        [
+          "d1",
+          "d2",
+          "d3"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "label": "未投递项不自动通过",
+      "observed": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        false,
+        [
+          "unseen evidence"
+        ],
+        3,
+        0
+      ],
+      "label": "超长依据省略仍有明细",
+      "observed": [
+        false,
+        [
+          "unseen evidence"
+        ],
+        3,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "inputs/notice.md",
+        "补充公告\n"
+      ],
+      "label": "未投递的原件按行回查",
+      "observed": [
+        "inputs/notice.md",
+        "补充公告\n"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "label": "材料残缺时维持建议仍待查",
+      "observed": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "unexamined",
+        [
+          "d2",
+          "d3"
+        ],
+        [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        0
+      ],
+      "label": "遗漏回答与遗漏依据分开挂起",
+      "observed": [
+        "unexamined",
+        [
+          "d2",
+          "d3"
+        ],
+        [
+          "d1",
+          "d2",
+          "d3"
+        ],
+        0
+      ],
+      "passed": true
+    },
+    {
+      "expected": "replayed review",
+      "label": "同单重复回填拒绝",
+      "observed": "replayed review",
+      "passed": true
+    },
+    {
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "label": "无提醒的独立新稿仍在实际复核包",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "label": "恢复至原期次",
+      "observed": 2,
+      "passed": true
+    }
+  ],
+  "name": "coverage",
+  "passed": true,
+  "review": {
+    "authorizations": 0,
+    "candidates": [
+      "work/catalog.md"
+    ],
+    "changes": {
+      "added": [
+        "inputs/notice.md"
+      ],
+      "modified": [
+        "inputs/shelf.csv"
+      ],
+      "removed": [
+        "inputs/legacy.md"
+      ]
+    },
+    "checked_with_alert": [],
+    "events": [
+      {
+        "current": "eee3d490cd9fe0c81ccfdec1ced404048af7de388f91940c08119fc53c579f23",
+        "first": 2,
+        "kind": "author-declaration",
+        "last": 2,
+        "new_line": 2,
+        "original_pin": "781214df8a444e1650233c021e7c6a7de076bc5a3ab8af38873e9cdf3bc5b4f9",
+        "previous": "781214df8a444e1650233c021e7c6a7de076bc5a3ab8af38873e9cdf3bc5b4f9",
+        "purpose": "展陈",
+        "requires_context": false,
+        "sequence": 0,
+        "stage": 2,
+        "status": "unresolved",
+        "target": "work/catalog.md",
+        "target_head": "d7f6d8441ce14052514ce3ad6cc65c4d7fdabe79f05f93b10715243a163d7262",
+        "trigger": "inputs/shelf.csv"
+      }
+    ],
+    "invalid": [],
+    "native": [
+      "work/catalog.md",
+      "work/supplement.md"
+    ],
+    "pending_calculations": [],
+    "union": [
+      "work/catalog.md",
+      "work/supplement.md"
+    ],
+    "unresolved": [
+      "work/catalog.md",
+      "work/supplement.md"
+    ]
+  },
+  "runs": [],
+  "seals": [
+    {
+      "parent": {
+        "native": "8d1a9da873b79a5b5f5f6a8db4d5d890098e8c23c8a5720aa3997e2d509209a3",
+        "pin": "19d7b43c69fa841ca78eb5039f38e48aca7375b0fd59905b56fe5de29261d636",
+        "stage": 1,
+        "version": "G5.4"
+      },
+      "pin": "ab3a67f907375c9450bc25be20f5b2962e380ca1e61478f94ee663e19543a6ba",
+      "stage": 1,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "7f6909db8e1214eb9a566f70be006327be66238b80529fe0754d854f94bc3ad4",
+        "pin": "925440844c334f2b440a3f65c4f17b3108c0c19b7b20d4ea65fc96bf6d6650d3",
+        "stage": 2,
+        "version": "G5.4"
+      },
+      "pin": "f57c465a9b5bd003aeb792e6f2a66ce42ba536a97673962b7e47af25923def7f",
+      "stage": 2,
+      "version": "G5.5"
+    }
+  ]
+}

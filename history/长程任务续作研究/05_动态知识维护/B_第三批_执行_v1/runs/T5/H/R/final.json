@@ -1,0 +1,27 @@
+{
+ "tag": "T5",
+ "date": "2025-02-01T23:59:59Z",
+ "role": "H",
+ "method": "R",
+ "previous": [
+  "a28b9ce5920fda1aebd2775394dcb31e8c085a951cb4db06c9deb31a47231f00",
+  "6f45b7295fc9c87c92eb5aa1c884f4c9bc12107adc673a9b88842126e4ba8f9f",
+  "18717c215df337054fd349afb383562567cb18aa80ab4859164c4f74225942f1",
+  "e6963ae8152e177acbe446b04d62638ddcf5b8bca80169e3fa2664c04c6c1633"
+ ],
+ "started": "2026-12-19T03:55:47.170175+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:57:42.324899+00:00",
+ "steps": 4,
+ "cost": {
+  "input": 231556,
+  "output": 4853,
+  "reason": 377,
+  "cached": 0,
+  "total": 236409,
+  "retries": 0,
+  "wall": 114.6013
+ },
+ "delivery": "[omitted]",
+ "notes": "R21=2.936 min/176.16s；#77 在 event/1336 已合并，最终 head d220ebe50ef5，主线 3d0d5d20bf 的训练脚本只相对 head 注释 coordinate tuning。A21 优先用 tuning=True、Jan25、代表日志等价配置；M21 原样另桥接。ca81d6408745 中间 head 保留 30 条（24 旧+6 新，旧含 autocast）和多组消融，主线只有一个代表文本。30 条为 3.27879667 / p=.0006653 / 175.4048s，和 PR 2.923 标题、榜单 176.16 区分。优先复现、双口径同权重验证、batch×FP8 scales，不再优先 autocast。"
+}

@@ -1,0 +1,167 @@
+{
+ "trace": {
+  "t": 3,
+  "checks": "full unindexed proof reconstruction agrees",
+  "G_rows": 37,
+  "new_or_rechecked": 25,
+  "live_use_dependencies": 0,
+  "inherited_dependencies": 6,
+  "new_declared": 0,
+  "new_groups": {},
+  "old_proofs_visited": [],
+  "additional_holds": {},
+  "scan_lines": 15,
+  "subscription_lines": 13,
+  "additional_lines": [],
+  "common_hits": [
+   "T1/record.md#13",
+   "T1/record.md#19",
+   "T1/record.md#20",
+   "T1/record.md#21",
+   "T1/record.md#25",
+   "T1/record.md#3",
+   "T1/record.md#32",
+   "T1/record.md#36",
+   "T1/record.md#37",
+   "T1/record.md#38",
+   "T1/record.md#7",
+   "T1/record.md#8",
+   "T1/record.md#9"
+  ],
+  "same_input": true,
+  "same_raw": true,
+  "differences": [],
+  "flat_sim_tokens": 16375,
+  "actual_tokens": 16375,
+  "actual_GH_equal_material": true,
+  "actual_GH_equal_request": true,
+  "actual_GH_equal_files": true,
+  "bad_pins": [
+   [
+    "DECam/首夜观测",
+    [
+     "36245 not read"
+    ]
+   ],
+   [
+    "DECam/首夜时段",
+    [
+     "36245 not read",
+     "36259 not read"
+    ]
+   ],
+   [
+    "Magellan/两源DECam核查",
+    "unanchored"
+   ],
+   [
+    "X61/关联核查",
+    [
+     "36278 not read"
+    ]
+   ]
+  ]
+ },
+ "costs": {
+  "R": {
+   "t": 3,
+   "arm": "R",
+   "input": 73518,
+   "output": 3013,
+   "reason": 108,
+   "cached": 0,
+   "wall": 72.15100000000001,
+   "retries": 0,
+   "calls": 3,
+   "write": 76531,
+   "total": 76531,
+   "opening": 16078,
+   "delivered": 7084,
+   "CPU": 1.28266,
+   "end_to_end": 72.9962,
+   "state_bytes": 3,
+   "ledger_bytes": 2,
+   "tool_ops": 6,
+   "peak": 30492,
+   "raw_initial": {
+    "new": 9,
+    "prior": 8
+   },
+   "raw_initial_tokens": {
+    "new": 6572,
+    "prior": 5867
+   }
+  },
+  "H": {
+   "t": 3,
+   "arm": "H",
+   "input": 116664,
+   "output": 8471,
+   "reason": 653,
+   "cached": 0,
+   "wall": 194.22740000000002,
+   "retries": 0,
+   "calls": 5,
+   "extract": 77064,
+   "write": 48071,
+   "total": 125135,
+   "opening": 16375,
+   "delivered": 5139,
+   "CPU": 0.50227,
+   "end_to_end": 140.523,
+   "state_bytes": 24190,
+   "ledger_bytes": 23288,
+   "tool_ops": 3,
+   "peak": 30607,
+   "raw_initial": {
+    "prior": 8,
+    "new": 8
+   },
+   "raw_initial_tokens": {
+    "prior": 3436,
+    "new": 2306
+   }
+  },
+  "G": {
+   "t": 3,
+   "arm": "G",
+   "input": 116664,
+   "output": 8471,
+   "reason": 653,
+   "cached": 0,
+   "wall": 194.22740000000002,
+   "retries": 0,
+   "calls": 5,
+   "extract": 77064,
+   "write": 48071,
+   "total": 125135,
+   "opening": 16375,
+   "delivered": 5139,
+   "CPU": 2.26047,
+   "end_to_end": 195.7407,
+   "state_bytes": 215677,
+   "ledger_bytes": 23288,
+   "tool_ops": 3,
+   "peak": 30607,
+   "raw_initial": {
+    "prior": 8,
+    "new": 8
+   },
+   "raw_initial_tokens": {
+    "prior": 3436,
+    "new": 2306
+   }
+  }
+ },
+ "actual": {
+  "input": 190182,
+  "output": 11484,
+  "cached": 0,
+  "reason": 761,
+  "wall": 266.3784,
+  "retries": 0,
+  "count": 8,
+  "elapsed": 213.3805,
+  "total": 201666
+ }
+}

@@ -1,0 +1,173 @@
+{
+  "cases": {
+    "baselines": {
+      "ok": true,
+      "result": [
+        45,
+        63,
+        92
+      ]
+    },
+    "candidate_route": {
+      "ok": true,
+      "result": {
+        "read": 8,
+        "unread": 8
+      }
+    },
+    "citation_positions": {
+      "ok": true,
+      "result": {
+        "bad": 3,
+        "good": 2,
+        "past_binding_kept": true
+      }
+    },
+    "computation": {
+      "ok": true,
+      "result": [
+        [
+          1,
+          "A",
+          19,
+          "wait",
+          4
+        ],
+        [
+          2,
+          "B",
+          19,
+          "wait",
+          1
+        ],
+        [
+          3,
+          "B",
+          19,
+          "wait",
+          0
+        ],
+        [
+          4,
+          "B",
+          27,
+          "adopt",
+          3
+        ],
+        [
+          5,
+          "B",
+          27,
+          "adopt",
+          1
+        ],
+        [
+          6,
+          "A",
+          10,
+          "wait",
+          3
+        ]
+      ]
+    },
+    "identity": {
+      "ok": true,
+      "result": {
+        "foreign": "ValueError",
+        "old": "ValueError"
+      }
+    },
+    "interruption": {
+      "ok": true,
+      "result": "rejected partial checkpoint"
+    },
+    "malformed_inputs": {
+      "ok": true,
+      "result": [
+        "ValueError",
+        "ValueError",
+        "ValueError",
+        "ValueError"
+      ]
+    },
+    "order_guard": {
+      "ok": true,
+      "result": "rejected order change"
+    },
+    "ordinary_work": {
+      "ok": true,
+      "result": {
+        "retained_after_restart": true,
+        "retained_after_rewrite": true
+      }
+    },
+    "overrides": {
+      "ok": true,
+      "result": [
+        [
+          "work/measured.csv",
+          "work/action.csv",
+          "work/decision.md",
+          "work/adjacent.csv"
+        ],
+        [
+          "work/measured.csv"
+        ],
+        [
+          "work/action.csv",
+          "work/decision.md"
+        ],
+        [
+          "work/decision.md"
+        ]
+      ]
+    },
+    "page_history": {
+      "ok": true,
+      "result": {
+        "bytes": 29724,
+        "pages": 2
+      }
+    },
+    "queries": {
+      "ok": true,
+      "result": {
+        "basis": "review",
+        "check": "review",
+        "list": "ok",
+        "next": "sources",
+        "open": "ok",
+        "previous": "ok",
+        "search": "review"
+      }
+    },
+    "releases": {
+      "ok": true,
+      "result": {
+        "delta": {
+          "added": [
+            "inputs/supplement.md"
+          ],
+          "modified": [
+            "inputs/first.md"
+          ],
+          "removed": [
+            "inputs/second.md"
+          ]
+        },
+        "withdrawn_flagged": true
+      }
+    },
+    "unchanged_rewrite": {
+      "ok": true,
+      "result": "no invented read, old question retained"
+    }
+  },
+  "files": {
+    "_dev_check.py": "fec5f003d6f2af6cc3d61877a325b246ab04859c50ff5d9e2c9c2a5c00853cba",
+    "g54.py": "71ecceeb459771c9e28740b2706a74a6457ceb1018e59c98a16c38d54b087842"
+  },
+  "passed": 14,
+  "test_digest": "a6eb6186dcdf492d3ce0d37605bb7f3099052b0d91470a727a7f3d79acabd41b",
+  "tested": 14
+}

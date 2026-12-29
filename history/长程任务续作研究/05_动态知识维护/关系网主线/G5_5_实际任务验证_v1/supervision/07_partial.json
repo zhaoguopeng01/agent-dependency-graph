@@ -1,0 +1,387 @@
+{
+ "5": {
+  "invalid": [
+   "work/record.md"
+  ],
+  "native": [
+   "work/record.md"
+  ],
+  "count": 72,
+  "record": {
+   "action": "assess",
+   "constraint": "allow",
+   "declared": [
+    {
+     "declared": true,
+     "evidence": "e102",
+     "first": 1,
+     "last": 6,
+     "path": "inputs/36315.txt",
+     "read": true,
+     "same_text_now": true,
+     "stage": 4
+    },
+    {
+     "declared": true,
+     "evidence": "e100",
+     "first": 4,
+     "last": 4,
+     "path": "inputs/36313.txt",
+     "read": true,
+     "same_text_now": true,
+     "stage": 4
+    }
+   ],
+   "id": "d24",
+   "lines": [
+    24,
+    24
+   ],
+   "path": "work/record.md",
+   "text": "4月26日 GMG 2.4米自12:37:20 起在 EP 误差圈内未见光学对应体，初限 i>18.7，未列显著性。GCN 36315 正文写 EP 2406026a，按标题和引文暂归 EP240426a，待核（参见 GCN 36313）。\n"
+  },
+  "reply": "d24|keep|e62,e60|保留GMG初限及正文编号疑误，按标题和所引发现报告暂归EP240426a。（e62[1-6],e60[4-4]）",
+  "basis_visible": true,
+  "basis": {
+   "mode": "stable"
+  }
+ },
+ "6": {
+  "invalid": [
+   "work/record.md"
+  ],
+  "native": [
+   "work/record.md"
+  ],
+  "count": 95,
+  "record": {
+   "action": "assess",
+   "constraint": "allow",
+   "declared": [
+    {
+     "declared": true,
+     "evidence": "e117",
+     "first": 1,
+     "last": 6,
+     "path": "inputs/36315.txt",
+     "read": true,
+     "same_text_now": true,
+     "stage": 5
+    },
+    {
+     "declared": true,
+     "evidence": "e111",
+     "first": 4,
+     "last": 4,
+     "path": "inputs/36313.txt",
+     "read": true,
+     "same_text_now": true,
+     "stage": 5
+    }
+   ],
+   "id": "d43",
+   "lines": [
+    43,
+    43
+   ],
+   "path": "work/record.md",
+   "text": "4月26日 GMG 2.4米自12:37:20 起在 EP 误差圈内未见光学对应体，初限 i>18.7，未列显著性。GCN 36315 正文写 EP 2406026a，按标题和引文暂归 EP240426a，待核（参见 GCN 36313）。\n"
+  },
+  "reply": "d43|keep|e62,e60|e62[1-6]正文异名，标题与所引e60[4-4]支持暂归a，保留初限和待核标记。",
+  "basis_visible": true
+ },
+ "R6": {
+  "stage": 6,
+  "arm": "R",
+  "sources": 90,
+  "new": 4,
+  "readers": [
+   {
+    "path": "run/live/R/6/write",
+    "reads": 12,
+    "visible_bytes": 140565,
+    "receipt": {
+     "answer": "f6f16a69167f61603e24a3aeac6fcfae8faf1b9be5e31ce8d6cb9687c605f7cc",
+     "at": 1797961494.989828,
+     "input": "a9f5e9b310fc1a9489039960ba850b0c44d70c0047bed4cda6fe1434742402bf",
+     "views": "ed7c8765e8a093bf7d6dd217ce0236873fe730054746ffde618dac5d1d1b6167"
+    },
+    "out_bytes": 18888,
+    "input_file_bytes": 315992
+   }
+  ],
+  "seconds": 231.51031112670898,
+  "cpu_seconds": 0.09134299999999998,
+  "lines": 70,
+  "labels": 69,
+  "direct_ranges": 163,
+  "nonblank_gaps": [
+   [
+    66,
+    "36314:4-8",
+    [
+     6
+    ]
+   ]
+  ],
+  "unlabelled_lines": [
+   70
+  ],
+  "cited_older": 131,
+  "opened_docs": 48,
+  "files": {
+   "run/live/R/6/draft.json": "88134437c1576c7661e8a2e237df2c102896211e453419f8b7dfc8e4366e3b3a",
+   "run/live/R/6/end.json": "2f63096f5ba04638e305db69d41bd21334082a6cba88b626e960ab2d2bd5aaab",
+   "run/live/R/6/record.md": "225a3ca6f73bd4590252485d5bb3b08edaa8e1c9fe3d9a318a5e11055657e57e",
+   "run/live/R/6/scope.json": "35e2a7268f8ffc790427fd58f3c9e0cd187339f22915d7c1966409ed7c0a24ab",
+   "run/live/R/6/write/READY": "94401f661b3fe363f22b44bec522cb0a965127270aca9b8155d1a51e54f5de46",
+   "run/live/R/6/write/answer.tsv": "f6f16a69167f61603e24a3aeac6fcfae8faf1b9be5e31ce8d6cb9687c605f7cc",
+   "run/live/R/6/write/input.json": "a9f5e9b310fc1a9489039960ba850b0c44d70c0047bed4cda6fe1434742402bf",
+   "run/live/R/6/write/reads.jsonl": "ed7c8765e8a093bf7d6dd217ce0236873fe730054746ffde618dac5d1d1b6167",
+   "run/live/R/6/write/receipt.json": "1086a7537b3928f2a6a85125d7c885969796c80cb785464bc77b1bc2d87cdf6d"
+  }
+ },
+ "A6": {
+  "path": "run/live/G/6/action",
+  "reads": 27,
+  "visible_bytes": 386486,
+  "receipt": {
+   "answer": "7261174c1dc0ed94780274b990474b32d825de75caf59101568aa489a94ca72e",
+   "at": 1797961633.030369,
+   "input": "fb8d7eff60f61c600c64758438bfd59a06baf74c7921527818d506cf7f85f32d",
+   "views": "33c0a871df8f0b71f3c52f3f4460a60eabbe66bb5f8724eb613a5637ede1ca7d"
+  }
+ },
+ "identical_doc_pairs": [
+  [
+   "e93",
+   "e3",
+   "inputs/36236.txt"
+  ],
+  [
+   "e94",
+   "e6",
+   "inputs/36240.txt"
+  ],
+  [
+   "e95",
+   "e11",
+   "inputs/36245.txt"
+  ],
+  [
+   "e96",
+   "e19",
+   "inputs/36259.txt"
+  ],
+  [
+   "e122",
+   "e20",
+   "inputs/36262.txt"
+  ],
+  [
+   "e125",
+   "e21",
+   "inputs/36263.txt"
+  ],
+  [
+   "e127",
+   "e25",
+   "inputs/36267.txt"
+  ],
+  [
+   "e121",
+   "e26",
+   "inputs/36270.txt"
+  ],
+  [
+   "e123",
+   "e27",
+   "inputs/36271.txt"
+  ],
+  [
+   "e126",
+   "e28",
+   "inputs/36272.txt"
+  ],
+  [
+   "e87",
+   "e29",
+   "inputs/36273.txt"
+  ],
+  [
+   "e128",
+   "e30",
+   "inputs/36274.txt"
+  ],
+  [
+   "e129",
+   "e31",
+   "inputs/36275.txt"
+  ],
+  [
+   "e118",
+   "e34",
+   "inputs/36278.txt"
+  ],
+  [
+   "e110",
+   "e35",
+   "inputs/36279.txt"
+  ],
+  [
+   "e112",
+   "e36",
+   "inputs/36280.txt"
+  ],
+  [
+   "e111",
+   "e37",
+   "inputs/36281.txt"
+  ],
+  [
+   "e114",
+   "e38",
+   "inputs/36282.txt"
+  ],
+  [
+   "e88",
+   "e40",
+   "inputs/36285.txt"
+  ],
+  [
+   "e113",
+   "e43",
+   "inputs/36289.txt"
+  ],
+  [
+   "e120",
+   "e44",
+   "inputs/36293.txt"
+  ],
+  [
+   "e89",
+   "e45",
+   "inputs/36296.txt"
+  ],
+  [
+   "e108",
+   "e46",
+   "inputs/36297.txt"
+  ],
+  [
+   "e90",
+   "e47",
+   "inputs/36298.txt"
+  ],
+  [
+   "e116",
+   "e48",
+   "inputs/36299.txt"
+  ],
+  [
+   "e115",
+   "e50",
+   "inputs/36301.txt"
+  ],
+  [
+   "e117",
+   "e51",
+   "inputs/36302.txt"
+  ],
+  [
+   "e106",
+   "e52",
+   "inputs/36303.txt"
+  ],
+  [
+   "e132",
+   "e53",
+   "inputs/36304.txt"
+  ],
+  [
+   "e130",
+   "e56",
+   "inputs/36307.txt"
+  ],
+  [
+   "e131",
+   "e57",
+   "inputs/36308.txt"
+  ],
+  [
+   "e107",
+   "e58",
+   "inputs/36310.txt"
+  ],
+  [
+   "e124",
+   "e59",
+   "inputs/36311.txt"
+  ],
+  [
+   "e100",
+   "e60",
+   "inputs/36313.txt"
+  ],
+  [
+   "e119",
+   "e61",
+   "inputs/36314.txt"
+  ],
+  [
+   "e102",
+   "e62",
+   "inputs/36315.txt"
+  ],
+  [
+   "e109",
+   "e63",
+   "inputs/36316.txt"
+  ],
+  [
+   "e97",
+   "e64",
+   "inputs/36317.txt"
+  ],
+  [
+   "e91",
+   "e65",
+   "inputs/36319.txt"
+  ],
+  [
+   "e104",
+   "e66",
+   "inputs/36320.txt"
+  ],
+  [
+   "e101",
+   "e67",
+   "inputs/36322.txt"
+  ],
+  [
+   "e103",
+   "e68",
+   "inputs/36323.txt"
+  ],
+  [
+   "e98",
+   "e69",
+   "inputs/36325.txt"
+  ],
+  [
+   "e105",
+   "e70",
+   "inputs/36327.txt"
+  ],
+  [
+   "e92",
+   "e71",
+   "inputs/36328.txt"
+  ],
+  [
+   "e99",
+   "e72",
+   "inputs/36329.txt"
+  ]
+ ]
+}

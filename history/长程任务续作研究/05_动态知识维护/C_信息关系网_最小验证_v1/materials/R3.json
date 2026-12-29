@@ -1,0 +1,258 @@
+{
+ "id": "R3",
+ "scope": "内部",
+ "goal": "起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。",
+ "incoming": [
+  {
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules",
+   "location": "T6 @ README.md L92,93",
+   "backing": [
+    {
+     "window": "T6",
+     "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
+     "path": "README.md",
+     "blob": "f9ab8a150fbd2ac967ec90bc8c2c5f044d517559",
+     "lines": [
+      {
+       "row": 92,
+       "raw": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+      },
+      {
+       "row": 93,
+       "raw": "22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "新规",
+   "role": "通用规范",
+   "text": "2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation).",
+   "location": "T6 @ README.md L101,109",
+   "backing": [
+    {
+     "window": "T6",
+     "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
+     "path": "README.md",
+     "blob": "f9ab8a150fbd2ac967ec90bc8c2c5f044d517559",
+     "lines": [
+      {
+       "row": 101,
+       "raw": "2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)"
+      },
+      {
+       "row": 109,
+       "raw": "After the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "主线训练设置",
+   "role": "一手材料",
+   "text": "#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min\n    num_iterations = 1770 # number of iterations to run\nwarmup_steps = 10\nfor _ in range(warmup_steps):\n    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state[\"model\"])\nfor opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()",
+   "location": "T6 @ train_gpt.py L20,447,554,557,558,564,565,566,567,574,577,578",
+   "backing": [
+    {
+     "window": "T6",
+     "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
+     "path": "train_gpt.py",
+     "blob": "9cb96b96c6ec8bd2c220857eb5ec1a79379b33aa",
+     "lines": [
+      {
+       "row": 20,
+       "raw": "#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min"
+      },
+      {
+       "row": 447,
+       "raw": "    num_iterations = 1770 # number of iterations to run"
+      },
+      {
+       "row": 554,
+       "raw": "warmup_steps = 10"
+      },
+      {
+       "row": 557,
+       "raw": "for _ in range(warmup_steps):"
+      },
+      {
+       "row": 558,
+       "raw": "    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")"
+      },
+      {
+       "row": 564,
+       "raw": "    model.zero_grad(set_to_none=True)"
+      },
+      {
+       "row": 565,
+       "raw": "model.load_state_dict(initial_state[\"model\"])"
+      },
+      {
+       "row": 566,
+       "raw": "for opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):"
+      },
+      {
+       "row": 567,
+       "raw": "    opt.load_state_dict(opt_state)"
+      },
+      {
+       "row": 574,
+       "raw": "train_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)"
+      },
+      {
+       "row": 577,
+       "raw": "torch.cuda.synchronize()"
+      },
+      {
+       "row": 578,
+       "raw": "t0 = time.perf_counter()"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "复测原日志",
+   "role": "一手材料",
+   "text": "#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms",
+   "location": "T6 @ records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt L20,540,543,544,545,551,552,553,554,557,560,561,2466",
+   "backing": [
+    {
+     "window": "T6",
+     "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
+     "path": "records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "23b2895a8820c655aac32cc0bed35061693955eb",
+     "lines": [
+      {
+       "row": 20,
+       "raw": "#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)"
+      },
+      {
+       "row": 540,
+       "raw": "warmup_steps = 10"
+      },
+      {
+       "row": 543,
+       "raw": "train_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)"
+      },
+      {
+       "row": 544,
+       "raw": "for _ in range(warmup_steps):"
+      },
+      {
+       "row": 545,
+       "raw": "    inputs, targets = next(train_loader)"
+      },
+      {
+       "row": 551,
+       "raw": "    model.zero_grad(set_to_none=True)"
+      },
+      {
+       "row": 552,
+       "raw": "model.load_state_dict(initial_state['model'])"
+      },
+      {
+       "row": 553,
+       "raw": "for opt, opt_state in zip(optimizers, initial_state['optimizers']):"
+      },
+      {
+       "row": 554,
+       "raw": "    opt.load_state_dict(opt_state)"
+      },
+      {
+       "row": 557,
+       "raw": "train_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)"
+      },
+      {
+       "row": 560,
+       "raw": "torch.cuda.synchronize()"
+      },
+      {
+       "row": 561,
+       "raw": "t0 = time.perf_counter()"
+      },
+      {
+       "row": 2466,
+       "raw": "step:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 81 项，末次验证损失均值 3.27873580，对 3.28 的单侧单样本 t 检验 p=2.25113e-08。上次表有 30 项，本表与其按数值重数重合 30 项，顺序前缀相同为True。数值重合不证明运行身份。",
+   "location": "T6 @ records/012625_BatchSize/README.md L17–25，按公开数值复算",
+   "backing": [
+    {
+     "window": "T6",
+     "commit": "d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd",
+     "path": "records/012625_BatchSize/README.md",
+     "blob": "66b5104bc7dd68e570925de71b7c725cb8509770",
+     "lines": [
+      {
+       "row": 17,
+       "raw": "accs = [3.2806, 3.2771, 3.2829, 3.2813, 3.2789, 3.2774, 3.2798, 3.2759, 3.2794,"
+      },
+      {
+       "row": 18,
+       "raw": "        3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.2770, 3.2775, 3.2784,"
+      },
+      {
+       "row": 19,
+       "raw": "        3.2782, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2789, 3.2759,"
+      },
+      {
+       "row": 20,
+       "raw": "        3.2803, 3.2780, 3.2782, 3.2744, 3.2819, 3.2801, 3.2782, 3.2771, 3.2782,"
+      },
+      {
+       "row": 21,
+       "raw": "        3.2792, 3.2778, 3.2774, 3.2798, 3.2799, 3.2768, 3.2814, 3.2816, 3.2785,"
+      },
+      {
+       "row": 22,
+       "raw": "        3.2817, 3.2801, 3.2755, 3.2780, 3.2774, 3.2797, 3.2789, 3.2843, 3.2777,"
+      },
+      {
+       "row": 23,
+       "raw": "        3.2777, 3.2768, 3.2763, 3.2773, 3.2792, 3.2819, 3.2778, 3.2792, 3.2782,"
+      },
+      {
+       "row": 24,
+       "raw": "        3.2776, 3.2752, 3.2792, 3.2786, 3.2793, 3.2773, 3.2804, 3.2802, 3.2779,"
+      },
+      {
+       "row": 25,
+       "raw": "        3.2780, 3.2779, 3.2801, 3.2773, 3.2802, 3.2770, 3.2785, 3.2772, 3.2818]"
+      }
+     ]
+    },
+    {
+     "window": "T5",
+     "commit": "3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a",
+     "path": "records/012625_BatchSize/README.md",
+     "blob": "cc342619003f2ff51be4d6bad78a6396cdd5937e",
+     "lines": [
+      {
+       "row": 17,
+       "raw": "accs = [3.2806, 3.2771, 3.2829, 3.2813, 3.2789, 3.2774, 3.2798, 3.2759, 3.2794, 3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.277, 3.2775, 3.2784, 3.2782, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2789, 3.2759, 3.2803, 3.278, 3.2782]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。",
+   "location": "实验工作委托，研究者拟定",
+   "backing": []
+  }
+ ]
+}

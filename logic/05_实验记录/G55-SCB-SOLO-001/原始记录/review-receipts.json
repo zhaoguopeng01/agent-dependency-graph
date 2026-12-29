@@ -1,0 +1,55 @@
+{
+  "primary": {
+    "seal_sha256": "eae77c71e254b7afa2aa1a1741cf19aa142e612dbfbbfe8f22eba1a0207d3339",
+    "cases": 50,
+    "halted": false,
+    "predictions": 4,
+    "list_nusd": 1988043750
+  },
+  "continuation": {
+    "seal_sha256": "a62d353303b958af8880e3b6476bddbe6d62e882953c7ed9faf7c1ddf6d451a7",
+    "cases": 50,
+    "predictions": 9
+  },
+  "readout": {
+    "pin": "8d83ee5240366a10f70da8dc13b7dc7fe5b55718339c87fdc9dd644b7076bda3",
+    "primary": {
+      "attempts": 725,
+      "logical": 725,
+      "list_nusd": 1988043750,
+      "input_tokens": 767977,
+      "cached_tokens": 4096,
+      "output_tokens": 46006,
+      "reasoning_tokens": 0,
+      "unconfirmed_nusd": 0
+    },
+    "extra": {
+      "attempts": 377,
+      "logical": 377,
+      "list_nusd": 1239871500,
+      "input_tokens": 452426,
+      "cached_tokens": 1152,
+      "output_tokens": 32009,
+      "reasoning_tokens": 0,
+      "unconfirmed_nusd": 0
+    },
+    "n": {
+      "strict": 4,
+      "native": 9,
+      "explicit_text": 25
+    },
+    "all_requests": 1102,
+    "failures": {
+      "null": 25,
+      "contradictory status": 8,
+      "the author did not receive the claimed evidence interval": 1,
+      "Incomplete final report": 1,
+      "Invalid or out-of-scope reader message": 2,
+      "bad source range": 7,
+      "No current observation anchor": 1,
+      "Missing validated response text": 2,
+      "Wrong or ambiguous outcome anchor": 2,
+      "Unparsed final syntax": 1
+    }
+  }
+}

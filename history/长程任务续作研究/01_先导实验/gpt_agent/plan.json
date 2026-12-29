@@ -1,0 +1,83 @@
+{
+  "utc": "2026-12-17T14:12:48.317910+00:00",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "blocks": [
+    [
+      "a838351402cc",
+      "e4a779d9070d",
+      "599333ce1b6a",
+      "a222ef725b29",
+      "5580b08b9367",
+      "66bcbc445cac"
+    ],
+    [
+      "7f9c4c7e1903",
+      "c20502935253",
+      "257553744861",
+      "743f7314e167",
+      "31f158a9c164",
+      "9c52e53e20a5"
+    ],
+    [
+      "54a53dba5ef7",
+      "6cf1df43779e",
+      "cbbcf71bef60",
+      "e07788b23abc",
+      "0da9fdd46a53",
+      "36d5511d2710"
+    ],
+    [
+      "085b34b8c8f8",
+      "b38e99ebb717",
+      "68d309ed8c83",
+      "7d64afa1d980",
+      "2e8d0034760a",
+      "115e7d751264"
+    ],
+    [
+      "7691a7d0c222",
+      "a0775bf83bdd",
+      "8ce4ecebba21",
+      "dd1fa3ba3615",
+      "c391a9553af8",
+      "ecc7120d679d"
+    ],
+    [
+      "59471746653e",
+      "9b8c7bb20562",
+      "f526e38159ad",
+      "702a5a4f2fec",
+      "f74c29926a86",
+      "0cfde2abf5f0"
+    ],
+    [
+      "22d93bea577f",
+      "0d02b0c4eccc",
+      "195a6b7d5456",
+      "b54b85d1f768",
+      "743f0ccab702",
+      "200fa1f9b9c0"
+    ],
+    [
+      "bf5ccf1986ea",
+      "0ee2f084509d",
+      "c7a38d5749f2",
+      "7521dc54b937",
+      "9804f534e5be",
+      "d94583f9120c"
+    ]
+  ],
+  "order": 0,
+  "purpose": "Additional cross-agent replication after C1. Same 24 sources, not a new sample. Never replace S1 primary or count as independent replication on new projects.",
+  "comparison": "One directory selection using S1 display order 0 per case. A5 selects 5; E5 replaces #5 if necessary; F12 sees all. Same full-file checker. Two checkpoints must pass per source. No A4 or rank-only reader in this extension.",
+  "analytic": "Report project-level discordance, descriptive exact McNemar and errors. No additional confirmatory claims. No early stopping by accuracy. No C1 or S1 output reuse. A5 and E5 share one response when user-visible messages are identical.",
+  "cap": "Check displayed subscription usage before each 3-project block. Pause further requests if 34% or more of the week is used, if any external tool event appears, or on request error. At most 192 calls (48 selectors, 48 A5, <=48 nonidentical E5, 48 F12); no external API key.",
+  "code": {
+    "runner.py": "bc77b6b2b9c3265df3f3f99da5ad7adf85c7a9f6fa7d19a1621a39bf92b35a46",
+    "analysis.py": "b96e4afabe68aa1fc4ee14c2c70533f567f8df515d54bce48d05a0d94219b4d7",
+    "experiment.lock.json": "0f3bc5cb000bcd752e6653adb74b833f5fdd95c9962017cb63b4705c70f96974",
+    "codex_local.py": "53f458a49eb93686b6cca588a96542767ce6f6cc3aba2ba4071b99083faade24",
+    "gpt_agent.py": "215bd135726f17dca732044b1ce86432c6f7fc2ae4721c273fa8b2efe280146c"
+  }
+}

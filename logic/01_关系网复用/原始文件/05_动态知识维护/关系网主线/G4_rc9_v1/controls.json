@@ -1,0 +1,253 @@
+{
+  "seals": {
+    "G4_rc8_S240422ed_v1": 519,
+    "G4_rc8_环境补查_v1": 58
+  },
+  "historical_development_projects": 1,
+  "trajectories": {
+    "R": {
+      "work": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "V": 6,
+      "A": 5,
+      "F": 1,
+      "harm": 0,
+      "cost": 300228
+    },
+    "H": {
+      "work": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "V": 5,
+      "A": 5,
+      "F": 1,
+      "harm": 0,
+      "cost": 551757
+    },
+    "G": {
+      "work": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "V": 5,
+      "A": 5,
+      "F": 1,
+      "harm": 0,
+      "cost": 551757
+    }
+  },
+  "costs_by_role": {
+    "R_write": 300228,
+    "H_extract": 331106,
+    "H_write": 220651,
+    "G_extract": 331106,
+    "G_write": 220651
+  },
+  "comparison": {
+    "equal": {
+      "eligible": {
+        "H": 551757
+      },
+      "best": [
+        "H"
+      ],
+      "savings": 0.0,
+      "no_harm_and_20pct": false
+    },
+    "at_least": {
+      "eligible": {
+        "R": 300228,
+        "H": 551757
+      },
+      "best": [
+        "R"
+      ],
+      "savings": -0.837793,
+      "no_harm_and_20pct": false
+    },
+    "frontier": [
+      "R"
+    ]
+  },
+  "periods": [
+    {
+      "t": 1,
+      "full_rendered": 22309,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16283,
+        "sources": 23,
+        "digest": "9e92e9512ad21d1be7551e89a1910bbf11d1e04a2b2c6f0c183b8af1a9fc3a90"
+      },
+      "active_prior_supported": 0,
+      "changed_parent": [],
+      "graph_lines": 0,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": true,
+      "same_submission": true
+    },
+    {
+      "t": 2,
+      "full_rendered": 52200,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16370,
+        "sources": 8,
+        "digest": "6d8599491ec8c33060ec586ae626008032482e3928a33c2d90858dd3dfdd3575"
+      },
+      "active_prior_supported": 0,
+      "changed_parent": [],
+      "graph_lines": 0,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": null,
+      "same_submission": null
+    },
+    {
+      "t": 3,
+      "full_rendered": 71090,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16340,
+        "sources": 12,
+        "digest": "859ec4818ec4895038a629408df9a316f23045bd6c9eaccc9ca6e9c6cb5321fe"
+      },
+      "active_prior_supported": 0,
+      "changed_parent": [],
+      "graph_lines": 13,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": true,
+      "same_submission": true
+    },
+    {
+      "t": 4,
+      "full_rendered": 84460,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16341,
+        "sources": 17,
+        "digest": "0e6f807f1b324a27cc230b64197d9b124a6f2151bad7b8755e8a99f3545debcb"
+      },
+      "active_prior_supported": 0,
+      "changed_parent": [],
+      "graph_lines": 8,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": true,
+      "same_submission": true
+    },
+    {
+      "t": 5,
+      "full_rendered": 93387,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16301,
+        "sources": 23,
+        "digest": "023e362b2e18996675be271ba6529ff836687b02bb513eefa952f4d208f52261"
+      },
+      "active_prior_supported": 1,
+      "changed_parent": [],
+      "graph_lines": 10,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": true,
+      "same_submission": true
+    },
+    {
+      "t": 6,
+      "full_rendered": 95777,
+      "generic_fixed_G_history": {
+        "packet_tokens": 16320,
+        "sources": 21,
+        "digest": "133df57a11a567a952480a890508cea9cb8ce81c658c8e37332093ab8f8525ac"
+      },
+      "active_prior_supported": 0,
+      "changed_parent": [],
+      "graph_lines": 5,
+      "extra_lines": 0,
+      "identical_calls": true,
+      "same_ledger": true,
+      "same_packet": true,
+      "same_submission": true
+    }
+  ],
+  "receipts": {
+    "physical": 35,
+    "shared_HG": {
+      "extract": 11,
+      "write": 10
+    },
+    "paid": 851985,
+    "independent_equivalent": 1403742,
+    "peak_input": 45711,
+    "peak_total": 51045,
+    "distinct_HG_trajectories": 1
+  },
+  "admission": {
+    "reference_window": 475000,
+    "S": {
+      "review": "E/01_档案与查证成本.md",
+      "prior": "公开可比稿，非内部累积稿",
+      "body": 86853,
+      "example": {
+        "ids": [
+          "36328",
+          "36402"
+        ],
+        "body_tokens": 1233
+      },
+      "reuse_36298": [
+        4,
+        5,
+        6
+      ],
+      "gate": {
+        "history_development": true,
+        "recurring_use": true,
+        "history_beyond_prior": true,
+        "unseen_downstream": false,
+        "multiple_commissions": false,
+        "exceeds_reference_window": false,
+        "sampled_shortcut": true,
+        "natural_propagation": false,
+        "multi_task_reuse": false,
+        "difficult_long_archive": false
+      }
+    },
+    "BLOOM": {
+      "review": "E/training/调查说明.md",
+      "log": 20950229,
+      "four_files_example": 19628,
+      "gate": {
+        "history_development": false,
+        "recurring_use": false,
+        "history_beyond_prior": false,
+        "unseen_downstream": false,
+        "multiple_commissions": false,
+        "exceeds_reference_window": true,
+        "sampled_shortcut": true,
+        "natural_propagation": false,
+        "multi_task_reuse": false,
+        "difficult_long_archive": false
+      }
+    }
+  },
+  "limits": "旧实验重计及同前稿通用选材。新包没有送写，不推算质量、节费率或统计显著性。"
+}

@@ -1,0 +1,129 @@
+{
+ "kind": "RuntimeError",
+ "stack": [
+  [
+   "chain52.py",
+   140
+  ],
+  [
+   "scenarios.py",
+   108
+  ],
+  [
+   "host.py",
+   374
+  ],
+  [
+   "host.py",
+   369
+  ],
+  [
+   "host.py",
+   108
+  ]
+ ],
+ "edits": [
+  [
+   "results/简报.md",
+   0
+  ],
+  [
+   "results/接班记录.md",
+   1
+  ],
+  [
+   "results/查阅须知.md",
+   1
+  ],
+  [
+   "results/简报.md",
+   0
+  ],
+  [
+   "results/接班记录.md",
+   1
+  ]
+ ],
+ "steps": [
+  "issued",
+  "reused",
+  "unrelated",
+  "after-restart",
+  "issued",
+  "hold",
+  "reused"
+ ],
+ "failed": [
+  {
+   "stage": "receiver",
+   "error": "AssertionError",
+   "line": [
+    [
+     "host.py",
+     170
+    ],
+    [
+     "scenarios.py",
+     99
+    ],
+    [
+     "chain52.py",
+     136
+    ]
+   ]
+  }
+ ],
+ "last": [
+  [
+   "g_evidence",
+   true,
+   null
+  ],
+  [
+   "g_evidence",
+   true,
+   "verified"
+  ],
+  [
+   "g_evidence",
+   true,
+   "insufficient"
+  ]
+ ],
+ "rechecks": [
+  "results/接班记录.md",
+  "results/查阅须知.md",
+  "results/接班记录.md",
+  "results/简报.md"
+ ],
+ "marks": [
+  {
+   "phase": 1,
+   "origin": "work-product",
+   "affected": [
+    {
+     "target": "out/c431b3b08b87252d95d2876476e0a10267d99fcdad428ba4a0026efe52fbd43e",
+     "head": "bf1c6c27a80256e144deb0725963bb6d74f8c653b4c3dbfe29446f2831b14e20",
+     "prior": "out/f96547975ecba5cd4948dd63b1fb68e010766822713de3d40bbfbab4e89d85c9",
+     "reads": [
+      "94dd4dff163a57ae261703e5d7956971856f7ef70b40824ce0b63cdcd7ac53d0"
+     ]
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "origin": "publication",
+   "affected": [
+    {
+     "target": "out/c431b3b08b87252d95d2876476e0a10267d99fcdad428ba4a0026efe52fbd43e",
+     "head": "8ee2f0e5d0c57f428da4d160ecc257a989012353ec40f2f4504da212df3a4934",
+     "prior": "out/f96547975ecba5cd4948dd63b1fb68e010766822713de3d40bbfbab4e89d85c9",
+     "reads": [
+      "4f1e54ebe97e6724fe1407d80a31ddcc58f1963cfa51e61f1491bbf5fd6ec5f6"
+     ]
+    }
+   ]
+  }
+ ]
+}

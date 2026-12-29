@@ -1,0 +1,16 @@
+{"case_id":"SCB_028","event":"start","method":"g60","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":4,"row":2,"seq":1}
+{"call":1,"content_sha256":"1697baa7d13a8f6d6c29ba1d536510ac249eceb40293032bf749cd6f98823dca","event":"request","reserve_nusd":129393250,"row":3,"seq":2,"stage":"write"}
+{"call":1,"cost":{"cached_tokens":0,"input_tokens":1271,"list_nusd":3316250,"output_tokens":78,"reasoning_tokens":0},"event":"reuse","row":4,"seq":3}
+{"call":1,"content_sha256":"c26e375838f75d847bac92b9016efc1d6fe571466ad9484a3f1dd8177e80a422","event":"decoded","row":5,"seq":4,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"RULE"}]}}
+{"call":2,"content_sha256":"8dace598791ecad7065f1a03499f6d6cc5b28d4a1688e91cf67f6eff234745bd","event":"request","reserve_nusd":130131750,"row":6,"seq":5,"stage":"write"}
+{"call":2,"cost":{"cached_tokens":0,"input_tokens":1361,"list_nusd":3543750,"output_tokens":83,"reasoning_tokens":0},"event":"reuse","row":7,"seq":6}
+{"call":2,"content_sha256":"c83b1d31b5963d130fa165934e4dae3988884bcf9ec87c0be119972edb2fe95e","event":"decoded","row":8,"seq":7,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c2","initial":"CURRENT","kind":"RULE"}]}}
+{"call":3,"content_sha256":"0ad7b8ebef5e74cb6b8a65ebe2c12fa908b9cffbd18724e3537d4b3774daf1e9","event":"request","reserve_nusd":130777500,"row":9,"seq":8,"stage":"write"}
+{"call":3,"cost":{"cached_tokens":0,"input_tokens":1439,"list_nusd":3540250,"output_tokens":73,"reasoning_tokens":0},"event":"reuse","row":10,"seq":9}
+{"call":3,"content_sha256":"b31d066bb30f1d16ee68fa670ec3b0a135d1d623ee27a085a83845bca2e49e0c","event":"decoded","row":11,"seq":10,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c3","initial":"CURRENT","kind":"RULE"}]}}
+{"call":4,"content_sha256":"bd4aba189bf5144167d7cad17009f9a9fd4bab7f236eb93e1af724843a18300d","event":"request","reserve_nusd":126528500,"row":12,"seq":11,"stage":"forward"}
+{"call":4,"cost":{"cached_tokens":0,"input_tokens":1020,"list_nusd":4263000,"output_tokens":177,"reasoning_tokens":0},"event":"reuse","row":13,"seq":12}
+{"call":4,"content_sha256":"7a5a9f94b9e612250c45e7433fbbc6f2680809ab75907e4468427495c0c95e8f","event":"decoded","row":14,"seq":13,"source":"matched","structure":{"changes":[{"action":"RENEW","target":"c1"},{"action":"RENEW","target":"c3"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":15,"seq":14,"stage":"forward"}
+{"event":"finish","row":16,"seq":15}

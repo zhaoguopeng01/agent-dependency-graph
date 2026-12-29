@@ -1,0 +1,593 @@
+{
+ "chargeable": false,
+ "source_only": {
+  "group": "final2",
+  "qualified_only": false,
+  "overall": {
+   "periods": 8,
+   "complete": 8,
+   "minimum": 21,
+   "located": 21,
+   "candidates": 40,
+   "beyond": 19,
+   "pointer_only": 33,
+   "complete_without_pointers": 0,
+   "conflicts": 0,
+   "all_cost": {
+    "reads": 18,
+    "range_bytes": 5110,
+    "resident_verified": 0,
+    "characters": 5081,
+    "referenced_pointers": 45
+   }
+  },
+  "periods": [
+   {
+    "track": "plugin",
+    "phase": 1,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 912875
+   },
+   {
+    "track": "plugin",
+    "phase": 2,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 872709
+   },
+   {
+    "track": "plugin",
+    "phase": 3,
+    "expected": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "002.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 930083
+   },
+   {
+    "track": "plugin",
+    "phase": 4,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 865792
+   },
+   {
+    "track": "tag",
+    "phase": 1,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 2,
+     "range_bytes": 658,
+     "resident_verified": 0,
+     "characters": 653,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1469250
+   },
+   {
+    "track": "tag",
+    "phase": 2,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1592125
+   },
+   {
+    "track": "tag",
+    "phase": 3,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1610625
+   },
+   {
+    "track": "tag",
+    "phase": 4,
+    "expected": [
+     "actor.txt"
+    ],
+    "physical": [],
+    "unavailable": [
+     "actor.txt"
+    ],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "unresolved-reference"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 5
+    },
+    "duration_ns": 1618750
+   },
+   {
+    "track": "tag",
+    "phase": 5,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1586667
+   }
+  ]
+ },
+ "integrated": {
+  "A": {
+   "entered": 22,
+   "delivered": 1114204,
+   "native": 1141154,
+   "public": 1525,
+   "history": 12,
+   "scope_calls": 0
+  },
+  "D": {
+   "entered": 22,
+   "delivered": 945844,
+   "native": 972794,
+   "public": 1525,
+   "history": 4,
+   "scope_calls": 0
+  },
+  "scans": 52,
+  "source": {
+   "stat": 736,
+   "body_reads": 24,
+   "read_bytes": 3409,
+   "syncs": 52,
+   "full_checks": 6,
+   "unchanged": 41,
+   "metadata_hits": 292
+  },
+  "release": {
+   "stat": 704,
+   "body_reads": 20,
+   "read_bytes": 1223,
+   "syncs": 44,
+   "full_checks": 2,
+   "unchanged": 35,
+   "metadata_hits": 288
+  },
+  "draft": {
+   "stat": 104
+  },
+  "archive": {
+   "writes": 296,
+   "bytes_written": 268837,
+   "ranges": 22,
+   "fragment_bytes": 7308,
+   "blob_reads": 1398,
+   "bytes_read": 583460
+  },
+  "retained": 268965,
+  "on_disk": 385024,
+  "restarts": 4,
+  "reloaded": {
+   "blob_reads": 316,
+   "bytes_read": 107568
+  },
+  "restore_elapsed_ns": 1833512292,
+  "calc": {
+   "computed": 14
+  },
+  "skipped": [
+   "plugin/2",
+   "tag/2"
+  ],
+  "correct": {
+   "True": 7,
+   "False": 2
+  },
+  "page": {
+   "measure": {
+    "chars": 25208,
+    "pages": 4,
+    "target_line": 1002,
+    "file_bytes": 29932,
+    "pulled_bytes": 20,
+    "recovered_all": true,
+    "qualification": true
+   },
+   "total": {
+    "stat": 68,
+    "body_reads": 3,
+    "read_bytes": 99033,
+    "syncs": 15,
+    "full_checks": 1,
+    "unchanged": 13,
+    "metadata_hits": 31
+   }
+  },
+  "receivers": [
+   {
+    "reusable": true,
+    "action": {
+     "files": [
+      "note.txt"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   },
+   {
+    "reusable": false,
+    "action": {
+     "files": [
+      "*"
+     ]
+    }
+   }
+  ]
+ },
+ "negative_controls": {
+  "A": {
+   "entered": 16,
+   "delivered": 832003,
+   "native": 851603,
+   "public": 956,
+   "history": 6,
+   "scope_calls": 0
+  },
+  "D": {
+   "entered": 21,
+   "delivered": 1029352,
+   "native": 1055077,
+   "public": 956,
+   "history": 2,
+   "scope_calls": 5
+  },
+  "commands": {
+   "approved": 10,
+   "denied": 6,
+   "started": 10
+  }
+ }
+}

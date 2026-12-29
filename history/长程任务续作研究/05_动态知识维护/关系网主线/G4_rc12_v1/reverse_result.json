@@ -1,0 +1,2971 @@
+{
+  "frozen": "c64b84e8831cfbb2c13aadb3234fb5f92580b32f98361eea9e18ab3784c7bde3",
+  "protocol": "37527f26194ef88f6269f84ee51794083dbc0c0bbac76fa4526dddb84c683ac2",
+  "parts_sha": "3d4f4331b7e5d3e22a969e11980644557279f63342dc5543036823fbdadffb96",
+  "original_tokens_reused": 23117,
+  "new_model_calls": 0,
+  "references": {
+    "first": 64,
+    "legacy": 105,
+    "events": 127,
+    "impacted": 40
+  },
+  "stable_targets": {
+    "common": 95,
+    "legacy_wrong": [
+      [
+        "13",
+        "3@254",
+        "3@777"
+      ],
+      [
+        "13",
+        "3@424",
+        "3@452"
+      ],
+      [
+        "9",
+        "2@249",
+        "2@263"
+      ]
+    ],
+    "first_absent": [
+      [
+        "13",
+        "3@577",
+        "3@512"
+      ],
+      [
+        "13",
+        "3@869",
+        "3@60"
+      ],
+      [
+        "9",
+        "2@216",
+        "2@249"
+      ]
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "source_tokens": 7445,
+      "baseline": {
+        "active": 98,
+        "background": 9,
+        "first": 58,
+        "wrong": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ],
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "missing": [
+          [
+            "13",
+            "3@399",
+            "3@989"
+          ],
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@825",
+            "3@886"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@606"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "missing_in_background": [],
+        "legacy": {
+          "明确": 74,
+          "模糊": 15,
+          "不成立": 3,
+          "未判": 6
+        },
+        "alerts": {
+          "影响": 39,
+          "无影响": 12,
+          "关系不成立": 0,
+          "未判": 2
+        },
+        "missed_impacts": [
+          [
+            "13",
+            "3@606",
+            "3@489"
+          ]
+        ]
+      },
+      "mixed": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@249",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@216",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@825",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@1053",
+            "dst": "3@926",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@283",
+            "dst": "3@1015",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@28",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@438",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 9,
+            "first": 6,
+            "ambiguous": 0,
+            "reversed_reference_only": 1,
+            "legacy": {
+              "明确": 6,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 7,
+              "关系不成立": 1,
+              "未判": 0
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 6,
+            "first": 0,
+            "ambiguous": 1,
+            "reversed_reference_only": 3,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 6
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 3,
+              "未判": 2
+            },
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 8
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 6,
+            "ambiguous": 1,
+            "reversed_reference_only": 4,
+            "legacy": {
+              "明确": 6,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 6
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 3,
+              "未判": 2
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 7,
+              "关系不成立": 1,
+              "未判": 8
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@399",
+              "3@989"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@825",
+              "3@886"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@606"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 36
+        }
+      },
+      "graph_only": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@115",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@825",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@399",
+            "dst": "3@606",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@718",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@368",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@28",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 1,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 3,
+              "不成立": 1,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 10,
+              "关系不成立": 2,
+              "未判": 0
+            },
+            "old_alert_overlap": 10,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 0,
+            "first": 0,
+            "ambiguous": 0,
+            "reversed_reference_only": 0,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 0
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 1,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 3,
+              "不成立": 1,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 10,
+              "关系不成立": 2,
+              "未判": 0
+            },
+            "old_alert_overlap": 10,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@399",
+              "3@989"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@825",
+              "3@886"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@606"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 32
+        }
+      }
+    },
+    {
+      "round": 2,
+      "source_tokens": 7587,
+      "baseline": {
+        "active": 110,
+        "background": 8,
+        "first": 60,
+        "wrong": [
+          [
+            "13",
+            "3@108",
+            "3@452"
+          ],
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ],
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "missing": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@606"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "missing_in_background": [],
+        "legacy": {
+          "明确": 75,
+          "模糊": 14,
+          "不成立": 4,
+          "未判": 17
+        },
+        "alerts": {
+          "影响": 40,
+          "无影响": 12,
+          "关系不成立": 1,
+          "未判": 8
+        },
+        "missed_impacts": []
+      },
+      "mixed": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@249",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@216",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@1053",
+            "dst": "3@0",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@1053",
+            "dst": "3@926",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@235",
+            "dst": "3@989",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@28",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@438",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 9,
+            "first": 5,
+            "ambiguous": 0,
+            "reversed_reference_only": 1,
+            "legacy": {
+              "明确": 5,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 1
+            },
+            "legacy_unknown_other_panel": {
+              "模糊": 1
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 6,
+              "关系不成立": 1,
+              "未判": 1
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 6,
+            "first": 0,
+            "ambiguous": 1,
+            "reversed_reference_only": 3,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 6
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 2,
+              "未判": 3
+            },
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 8
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 5,
+            "ambiguous": 1,
+            "reversed_reference_only": 4,
+            "legacy": {
+              "明确": 5,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 7
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 2,
+              "未判": 3,
+              "模糊": 1
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 6,
+              "关系不成立": 1,
+              "未判": 9
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@108",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@606"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 36
+        }
+      },
+      "graph_only": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@115",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@1053",
+            "dst": "3@0",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@825",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@718",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@368",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@28",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 0,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 1
+            },
+            "legacy_unknown_other_panel": {
+              "模糊": 1
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 9,
+              "关系不成立": 2,
+              "未判": 1
+            },
+            "old_alert_overlap": 9,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 0,
+            "first": 0,
+            "ambiguous": 0,
+            "reversed_reference_only": 0,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 0
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 0,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 2,
+              "不成立": 1,
+              "未判": 1
+            },
+            "legacy_unknown_other_panel": {
+              "模糊": 1
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 9,
+              "关系不成立": 2,
+              "未判": 1
+            },
+            "old_alert_overlap": 9,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@108",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@606"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 32
+        }
+      }
+    },
+    {
+      "round": 3,
+      "source_tokens": 8085,
+      "baseline": {
+        "active": 115,
+        "background": 9,
+        "first": 61,
+        "wrong": [
+          [
+            "13",
+            "3@0",
+            "3@1053"
+          ],
+          [
+            "13",
+            "3@108",
+            "3@452"
+          ],
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ],
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "missing": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "missing_in_background": [],
+        "legacy": {
+          "明确": 74,
+          "模糊": 17,
+          "不成立": 5,
+          "未判": 19
+        },
+        "alerts": {
+          "影响": 39,
+          "无影响": 12,
+          "关系不成立": 1,
+          "未判": 7
+        },
+        "missed_impacts": [
+          [
+            "13",
+            "3@606",
+            "3@489"
+          ]
+        ]
+      },
+      "mixed": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@249",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@216",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@0",
+            "dst": "3@1053",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@1053",
+            "dst": "3@926",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@235",
+            "dst": "3@989",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@28",
+            "lane": "extra",
+            "basis": "复核现有前提未覆盖的共同表述",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@438",
+            "lane": "extra",
+            "basis": "存在两步路径，核查是否也有直接限定",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 9,
+            "first": 5,
+            "ambiguous": 0,
+            "reversed_reference_only": 1,
+            "legacy": {
+              "明确": 5,
+              "模糊": 2,
+              "不成立": 2,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 7,
+              "关系不成立": 1,
+              "未判": 0
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 6,
+            "first": 0,
+            "ambiguous": 1,
+            "reversed_reference_only": 3,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 6
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 2,
+              "未判": 3
+            },
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 8
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 5,
+            "ambiguous": 1,
+            "reversed_reference_only": 4,
+            "legacy": {
+              "明确": 5,
+              "模糊": 2,
+              "不成立": 2,
+              "未判": 6
+            },
+            "legacy_unknown_other_panel": {
+              "不成立": 1,
+              "明确": 2,
+              "未判": 3
+            },
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 4,
+              "无影响": 7,
+              "关系不成立": 1,
+              "未判": 8
+            },
+            "old_alert_overlap": 5,
+            "impacted_old_alert_overlap": 4,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@108",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 36
+        }
+      },
+      "graph_only": {
+        "picks": [
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@249",
+            "dst": "2@216",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@115",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@263",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "9",
+            "src": "2@57",
+            "dst": "2@115",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@0",
+            "dst": "3@1053",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@718",
+            "dst": "3@777",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@221",
+            "dst": "3@235",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@825",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "13",
+            "src": "3@777",
+            "dst": "3@718",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@28",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@340",
+            "dst": "1@368",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@242",
+            "dst": "1@145",
+            "lane": "risk",
+            "basis": "直接文本或共同邻接线索较少，核查依据",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@368",
+            "dst": "1@438",
+            "lane": "risk",
+            "basis": "同形片段两侧修饰不同，核实指向对象",
+            "can_authorize": false
+          },
+          {
+            "doc": "wrong2",
+            "src": "1@0",
+            "dst": "1@28",
+            "lane": "risk",
+            "basis": "两端各有更相似对象，核实选择",
+            "can_authorize": false
+          }
+        ],
+        "metrics": {
+          "risk": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 0,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 2,
+              "不成立": 2,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 10,
+              "关系不成立": 2,
+              "未判": 0
+            },
+            "old_alert_overlap": 9,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          },
+          "extra": {
+            "n": 0,
+            "first": 0,
+            "ambiguous": 0,
+            "reversed_reference_only": 0,
+            "legacy": {
+              "明确": 0,
+              "模糊": 0,
+              "不成立": 0,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 0,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 0,
+              "无影响": 0,
+              "关系不成立": 0,
+              "未判": 0
+            },
+            "old_alert_overlap": 0,
+            "impacted_old_alert_overlap": 0,
+            "impacted_unalerted": []
+          },
+          "both": {
+            "n": 15,
+            "first": 10,
+            "ambiguous": 0,
+            "reversed_reference_only": 2,
+            "legacy": {
+              "明确": 11,
+              "模糊": 2,
+              "不成立": 2,
+              "未判": 0
+            },
+            "legacy_unknown_other_panel": {},
+            "stable_wrong": 1,
+            "stable_missing": 0,
+            "event_overlap": {
+              "影响": 8,
+              "无影响": 10,
+              "关系不成立": 2,
+              "未判": 0
+            },
+            "old_alert_overlap": 9,
+            "impacted_old_alert_overlap": 8,
+            "impacted_unalerted": []
+          }
+        },
+        "not_prompted": {
+          "legacy_wrong": [
+            [
+              "13",
+              "3@108",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "first_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "stable_wrong": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ]
+          ],
+          "stable_missing": [
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ],
+          "impacted_without_prompt": 32
+        }
+      }
+    }
+  ],
+  "summary": {
+    "mixed": {
+      "risk": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            9,
+            9,
+            9
+          ],
+          "intersection": 8,
+          "union": 11,
+          "jaccard": 0.727273,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 8,
+              "union": 10,
+              "jaccard": 0.8,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 8,
+              "union": 10,
+              "jaccard": 0.8,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 8,
+              "union": 10,
+              "jaccard": 0.8,
+              "flips": 1
+            }
+          ],
+          "mean_pairwise": 0.8,
+          "reference": 6,
+          "confirmed_each": [
+            1,
+            1,
+            1
+          ],
+          "confirmed_all": 1,
+          "confirmed_any": 1,
+          "reference_frequency": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 1
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 6,
+          "模糊": 2,
+          "不成立": 2,
+          "未判": 1
+        },
+        "intersection_legacy": {
+          "明确": 5,
+          "模糊": 2,
+          "不成立": 1,
+          "未判": 0
+        },
+        "stable_wrong_any": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_all": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 4,
+        "events_all": 4,
+        "events_never": 36,
+        "both_kinds_seen": false
+      },
+      "extra": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            6,
+            6,
+            6
+          ],
+          "intersection": 5,
+          "union": 7,
+          "jaccard": 0.714286,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 5,
+              "union": 7,
+              "jaccard": 0.714286,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 5,
+              "union": 7,
+              "jaccard": 0.714286,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 6,
+              "union": 6,
+              "jaccard": 1.0,
+              "flips": 0
+            }
+          ],
+          "mean_pairwise": 0.809524,
+          "reference": 6,
+          "confirmed_each": [
+            0,
+            0,
+            0
+          ],
+          "confirmed_all": 0,
+          "confirmed_any": 0,
+          "reference_frequency": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ],
+            [
+              "9",
+              "2@249",
+              "2@263"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 0,
+          "模糊": 0,
+          "不成立": 0,
+          "未判": 7
+        },
+        "intersection_legacy": {
+          "明确": 0,
+          "模糊": 0,
+          "不成立": 0,
+          "未判": 5
+        },
+        "stable_wrong_any": [],
+        "stable_wrong_all": [],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ],
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 0,
+        "events_all": 0,
+        "events_never": 40,
+        "both_kinds_seen": false
+      },
+      "both": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            15,
+            15,
+            15
+          ],
+          "intersection": 13,
+          "union": 18,
+          "jaccard": 0.722222,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 13,
+              "union": 17,
+              "jaccard": 0.764706,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 13,
+              "union": 17,
+              "jaccard": 0.764706,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 1
+            }
+          ],
+          "mean_pairwise": 0.801471,
+          "reference": 6,
+          "confirmed_each": [
+            1,
+            1,
+            1
+          ],
+          "confirmed_all": 1,
+          "confirmed_any": 1,
+          "reference_frequency": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 1
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 6,
+          "模糊": 2,
+          "不成立": 2,
+          "未判": 8
+        },
+        "intersection_legacy": {
+          "明确": 5,
+          "模糊": 2,
+          "不成立": 1,
+          "未判": 5
+        },
+        "stable_wrong_any": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_all": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 4,
+        "events_all": 4,
+        "events_never": 36,
+        "both_kinds_seen": false
+      }
+    },
+    "graph_only": {
+      "risk": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            15,
+            15,
+            15
+          ],
+          "intersection": 14,
+          "union": 17,
+          "jaccard": 0.823529,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 1
+            }
+          ],
+          "mean_pairwise": 0.875,
+          "reference": 6,
+          "confirmed_each": [
+            1,
+            1,
+            1
+          ],
+          "confirmed_all": 1,
+          "confirmed_any": 1,
+          "reference_frequency": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 1
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 11,
+          "模糊": 3,
+          "不成立": 2,
+          "未判": 1
+        },
+        "intersection_legacy": {
+          "明确": 11,
+          "模糊": 2,
+          "不成立": 1,
+          "未判": 0
+        },
+        "stable_wrong_any": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_all": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 8,
+        "events_all": 8,
+        "events_never": 32,
+        "both_kinds_seen": false
+      },
+      "extra": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            0,
+            0,
+            0
+          ],
+          "intersection": 0,
+          "union": 0,
+          "jaccard": null,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 0,
+              "union": 0,
+              "jaccard": null,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 0,
+              "union": 0,
+              "jaccard": null,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 0,
+              "union": 0,
+              "jaccard": null,
+              "flips": 0
+            }
+          ],
+          "mean_pairwise": null,
+          "reference": 6,
+          "confirmed_each": [
+            0,
+            0,
+            0
+          ],
+          "confirmed_all": 0,
+          "confirmed_any": 0,
+          "reference_frequency": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ],
+            [
+              "9",
+              "2@249",
+              "2@263"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 0,
+          "模糊": 0,
+          "不成立": 0,
+          "未判": 0
+        },
+        "intersection_legacy": {
+          "明确": 0,
+          "模糊": 0,
+          "不成立": 0,
+          "未判": 0
+        },
+        "stable_wrong_any": [],
+        "stable_wrong_all": [],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ],
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 0,
+        "events_all": 0,
+        "events_never": 40,
+        "both_kinds_seen": false
+      },
+      "both": {
+        "stability": {
+          "n": 3,
+          "sizes": [
+            15,
+            15,
+            15
+          ],
+          "intersection": 14,
+          "union": 17,
+          "jaccard": 0.823529,
+          "pairwise": [
+            {
+              "rounds": [
+                1,
+                2
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                1,
+                3
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 0
+            },
+            {
+              "rounds": [
+                2,
+                3
+              ],
+              "intersection": 14,
+              "union": 16,
+              "jaccard": 0.875,
+              "flips": 1
+            }
+          ],
+          "mean_pairwise": 0.875,
+          "reference": 6,
+          "confirmed_each": [
+            1,
+            1,
+            1
+          ],
+          "confirmed_all": 1,
+          "confirmed_any": 1,
+          "reference_frequency": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 1
+          },
+          "unstable_reference": [],
+          "never_reference": [
+            [
+              "13",
+              "3@254",
+              "3@777"
+            ],
+            [
+              "13",
+              "3@424",
+              "3@452"
+            ],
+            [
+              "13",
+              "3@577",
+              "3@512"
+            ],
+            [
+              "13",
+              "3@869",
+              "3@60"
+            ],
+            [
+              "9",
+              "2@216",
+              "2@249"
+            ]
+          ]
+        },
+        "union_legacy": {
+          "明确": 11,
+          "模糊": 3,
+          "不成立": 2,
+          "未判": 1
+        },
+        "intersection_legacy": {
+          "明确": 11,
+          "模糊": 2,
+          "不成立": 1,
+          "未判": 0
+        },
+        "stable_wrong_any": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_all": [
+          [
+            "9",
+            "2@249",
+            "2@263"
+          ]
+        ],
+        "stable_wrong_never": [
+          [
+            "13",
+            "3@254",
+            "3@777"
+          ],
+          [
+            "13",
+            "3@424",
+            "3@452"
+          ]
+        ],
+        "stable_missing_any": [],
+        "stable_missing_all": [],
+        "stable_missing_never": [
+          [
+            "13",
+            "3@577",
+            "3@512"
+          ],
+          [
+            "13",
+            "3@869",
+            "3@60"
+          ],
+          [
+            "9",
+            "2@216",
+            "2@249"
+          ]
+        ],
+        "events_any": 8,
+        "events_all": 8,
+        "events_never": 32,
+        "both_kinds_seen": false
+      }
+    }
+  },
+  "legacy_stability": {
+    "active": {
+      "n": 3,
+      "sizes": [
+        98,
+        110,
+        115
+      ],
+      "intersection": 95,
+      "union": 122,
+      "jaccard": 0.778689,
+      "pairwise": [
+        {
+          "rounds": [
+            1,
+            2
+          ],
+          "intersection": 95,
+          "union": 113,
+          "jaccard": 0.840708,
+          "flips": 2
+        },
+        {
+          "rounds": [
+            1,
+            3
+          ],
+          "intersection": 97,
+          "union": 116,
+          "jaccard": 0.836207,
+          "flips": 0
+        },
+        {
+          "rounds": [
+            2,
+            3
+          ],
+          "intersection": 104,
+          "union": 121,
+          "jaccard": 0.859504,
+          "flips": 2
+        }
+      ],
+      "mean_pairwise": 0.845473,
+      "reference": 64,
+      "confirmed_each": [
+        58,
+        60,
+        61
+      ],
+      "confirmed_all": 58,
+      "confirmed_any": 61,
+      "reference_frequency": {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 58
+      },
+      "unstable_reference": [
+        [
+          "13",
+          "3@399",
+          "3@989"
+        ],
+        [
+          "13",
+          "3@825",
+          "3@886"
+        ],
+        [
+          "13",
+          "3@869",
+          "3@606"
+        ]
+      ],
+      "never_reference": [
+        [
+          "13",
+          "3@577",
+          "3@512"
+        ],
+        [
+          "13",
+          "3@869",
+          "3@60"
+        ],
+        [
+          "9",
+          "2@216",
+          "2@249"
+        ]
+      ]
+    },
+    "events": {
+      "n": 3,
+      "sizes": [
+        53,
+        61,
+        59
+      ],
+      "intersection": 53,
+      "union": 64,
+      "jaccard": 0.828125,
+      "pairwise": [
+        {
+          "rounds": [
+            1,
+            2
+          ],
+          "intersection": 53,
+          "union": 61,
+          "jaccard": 0.868852,
+          "flips": 0
+        },
+        {
+          "rounds": [
+            1,
+            3
+          ],
+          "intersection": 53,
+          "union": 59,
+          "jaccard": 0.898305,
+          "flips": 0
+        },
+        {
+          "rounds": [
+            2,
+            3
+          ],
+          "intersection": 56,
+          "union": 64,
+          "jaccard": 0.875,
+          "flips": 0
+        }
+      ],
+      "mean_pairwise": 0.880719,
+      "reference": 40,
+      "confirmed_each": [
+        39,
+        40,
+        39
+      ],
+      "confirmed_all": 39,
+      "confirmed_any": 40,
+      "reference_frequency": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 39
+      },
+      "unstable_reference": [
+        [
+          "13",
+          "3@606",
+          "3@489"
+        ]
+      ],
+      "never_reference": []
+    }
+  }
+}

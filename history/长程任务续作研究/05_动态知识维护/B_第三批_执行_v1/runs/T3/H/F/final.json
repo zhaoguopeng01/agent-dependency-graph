@@ -1,0 +1,25 @@
+{
+ "tag": "T3",
+ "date": "2025-01-18T23:59:59Z",
+ "role": "H",
+ "method": "F",
+ "previous": [
+  "3dd42a57d89b7687ba50d4f7574ffb9ef6a25391c394f0560645ac86eecaa0d7",
+  "4714390eff699b0655e6589af7ccb76d0d6ad47e7ce50c655af08feaca9325d0"
+ ],
+ "started": "2026-12-19T03:29:04.973222+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:30:40.602839+00:00",
+ "steps": 4,
+ "cost": {
+  "input": 130804,
+  "output": 3926,
+  "reason": 0,
+  "cached": 0,
+  "total": 134730,
+  "retries": 0,
+  "wall": 95.1405
+ },
+ "delivery": "[omitted]",
+ "notes": "2025-01-18Z：主线 c4da6e1963 相对 ffe3fb6561 只有文档和图件，#20/179.8s 与训练实现未换。#73 最终 head 60d75c497c，合入事件 1281；最终说明把固定 0.12 无开销、可学习版旧开销量化，不把可学习 scale 默认列首试。#68 关单非合入；当前已用 all_gather_into_tensor 和缓存 pinned 非阻塞标量，且不是旧 DDP 路径。下一期看是否有新完整纪录或同栈重复证据；历史复现继续与主线 A 分开标识。"
+}

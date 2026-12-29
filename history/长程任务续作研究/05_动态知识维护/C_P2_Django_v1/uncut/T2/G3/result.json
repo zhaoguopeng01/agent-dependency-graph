@@ -1,0 +1,149 @@
+{
+ "kind": "supplement",
+ "arm": "G3",
+ "parent": "53a210d7b04af82e5c2360e4071d277eacbc4cbd9354ac5a85c092681e1f835f",
+ "packet_sha": "8a64a97be3e6ff52a77b3cce4043ba8697d75fec348ce0944e657832dc104b06",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D05d",
+   "1D06a",
+   "1D10a",
+   "1D10b",
+   "1D11a",
+   "2D01a",
+   "2D05a",
+   "2D06a",
+   "2D09a",
+   "2D11a",
+   "2D12c",
+   "2D12d",
+   "2D12f",
+   "2D13a",
+   "2D15a",
+   "2D17a",
+   "2D17b",
+   "2D20a",
+   "2D21a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 引入 STORAGES；旧设置和 get_storage_class() 自 4.2 弃用，5.0 仍有文档，计划在 5.1 移除。",
+    "refs": [
+     "1D11a",
+     "1D10a",
+     "1D10b",
+     "2D17a",
+     "2D17b",
+     "2D15a",
+     "2D11a"
+    ],
+    "location": "1D11a L94–110、602–608；1D10a L1373–1388；1D10b L3639–3659；2D17a L1334–1349；2D17b L3570–3590；2D15a Getting the default storage class；2D11a 5.1 节 L58–62、96–100。"
+   },
+   {
+    "claim": "4.2.5 修复旧设置同步；4.2.6 修复 4.2.5 引入的测试覆盖污染。",
+    "refs": [
+     "2D05a",
+     "2D06a"
+    ],
+    "location": "各自 Bugfixes，工单 #34773、#34821；两份原件标题分别为 Django 4.2.5、4.2.6 release notes。"
+   },
+   {
+    "claim": "两个特殊别名、内置后端、OPTIONS 和实例查找；5.0 明载自定义字典不合并。",
+    "refs": [
+     "1D10a",
+     "2D17a",
+     "2D15a",
+     "2D12f"
+    ],
+    "location": "1D10a L2641–2692；2D17a L2609–2665，含 “is not merged with it”；2D15a Getting the default storage class；2D12f Other Helpers 的 staticfiles 实例条目。"
+   },
+   {
+    "claim": "本地上传与静态的根目录和 URL 分离；静态源目录与收集目标不同。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "2D17a",
+     "2D17b",
+     "2D15a"
+    ],
+    "location": "1D10a L2103–2161、3532–3560；1D10b L3561–3638；2D17a L2078–2136；2D17b L3463–3569；2D15a FileSystemStorage 的 location、base_url。"
+   },
+   {
+    "claim": "清单生产条件、后处理、部署产物、模板 URL 及缺项行为。",
+    "refs": [
+     "1D05d",
+     "2D12c",
+     "2D12d",
+     "2D09a",
+     "2D12f"
+    ],
+    "location": "1D05d、2D12d 的 ManifestStaticFilesStorage 启用条件与 manifest_strict；2D12c collectstatic、--no-post-process 与 runserver；2D09a Serving static files in production；2D12f Other Helpers 的 static 标签及开发视图警告。"
+   },
+   {
+    "claim": "默认存储惰性访问；字段支持存储实例或可调用对象，后者在模型类加载时求值。",
+    "refs": [
+     "2D15a",
+     "2D21a"
+    ],
+    "location": "2D15a DefaultStorage、default_storage、get_storage_class；2D21a Storage objects、The built-in filesystem storage class、Using a callable，原文 “evaluated when your models classes are loaded”。"
+   },
+   {
+    "claim": "普通测试用非清单静态后端；内存上传存储和 HTTP 静态测试是可选工具。",
+    "refs": [
+     "1D05d",
+     "2D12d",
+     "1D11a",
+     "2D15a",
+     "2D12f"
+    ],
+    "location": "1D05d、2D12d 的 “collectstatic isn't run as part of the normal test setup”；1D11a L94–99；2D15a InMemoryStorage；2D12f Specialized test case to support 'live testing'。"
+   },
+   {
+    "claim": "File.open 的 4.2/5.0 签名差异和不变语义；不是 Storage.open 的变更。",
+    "refs": [
+     "1D06a",
+     "2D13a",
+     "2D20a",
+     "2D15a"
+    ],
+    "location": "1D06a File.open(mode=None)；2D13a File.open(mode=None, *args, **kwargs) 及 versionchanged:: 5.0；2D20a L332–337；2D15a Storage.open(name, mode='rb')。"
+   },
+   {
+    "claim": "4.2.1 多文件表单验证修复及控件行为。",
+    "refs": [
+     "2D01a"
+    ],
+    "location": "CVE-2023-31047 小节：FileField／ImageField 不支持单字段多文件；控件对 multiple 抛出 ValueError，allow_multiple_selected 可保留多选行为。"
+   },
+   {
+    "claim": "manifest_hash、实验性 JS 引用改写源自 4.2；可选 integrity 按实际服务内容计算。",
+    "refs": [
+     "1D11a",
+     "1D05d",
+     "2D12d"
+    ],
+    "location": "1D11a L201–213；1D05d、2D12d ManifestStaticFilesStorage 中的版本标记；2D12d “Usage of the integrity HTML attribute with local files”。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 26103,
+   "output": 3268,
+   "reason": 125,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 51.0167,
+   "retries": 0,
+   "request_sha256": "eb6160e35c216e3d185879372d08941d2219326b0f8dac590f76cb2e9cf94d8a",
+   "chars": 103868,
+   "window": 475000,
+   "thread": "cb8deb197f26f4a7d3f400bea1f35c34ebee652b0eaf3d996a8dba7e887420c1",
+   "events": 1
+  }
+ ],
+ "total": 29371,
+ "size": 2945
+}

@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-17T15:31:49.601592+00:00",
+  "passed": true,
+  "scope": "S1 and C3 offline scoring with separate C1/C2 controls",
+  "included_history": true,
+  "python": "3.13.12",
+  "steps": [
+    [
+      "audit_input.py"
+    ],
+    [
+      "runner.py",
+      "verify"
+    ],
+    [
+      "analysis.py"
+    ],
+    [
+      "extra_dense.py",
+      "score"
+    ],
+    [
+      "diagnostics.py"
+    ],
+    [
+      "rule_replay.py",
+      "compare"
+    ],
+    [
+      "crosscheck.py"
+    ],
+    [
+      "score_iso.py"
+    ],
+    [
+      "selector_audit.py"
+    ],
+    [
+      "casebook.py"
+    ],
+    [
+      "score_c1.py"
+    ],
+    [
+      "check_codex.py"
+    ],
+    [
+      "score_gpt_agent.py"
+    ],
+    [
+      "compare_interfaces.py"
+    ],
+    [
+      "evidence_rows.py"
+    ],
+    [
+      "runner.py",
+      "verify"
+    ]
+  ],
+  "inputs": "0f3bc5cb000bcd752e6653adb74b833f5fdd95c9962017cb63b4705c70f96974",
+  "results_sha256": {
+    "evaluation/independent.json": "44019f24d4ddf4d229b67d539cd14cdf0d5e7adeb87d35f038025dc70bd9e03e",
+    "evaluation/statistics.json": "270c608104146e7dbf3ec9ff36144ba3e24ce14a441802699555cc3e427de540",
+    "evaluation/predictions.csv": "5a89209489e9064314aa414480c2069d2415e94b4b77333d1eb397f63411c28d",
+    "audit/dense_predictions.csv": "6b3b951e515a6ce90c9e0f0d2238bb90c23c633971496137641e6eec4b7c4a56",
+    "audit/rank_per_checkpoint.csv": "46b41eb38d3ec38befdbcbc3b5c1e4fdb7c2cbde00bc7608342df9624f1971ae",
+    "audit/recall_counts.csv": "4b6021419af126194d14cd851725eb62785f5fb407690bbba258b031023b74ea",
+    "audit/program/comparison.csv": "fe6eb0bbf53979f22b102d6bc107c5447ebed7ada4d8753e523bfa49e8b6f22b",
+    "audit/independent_scoring.json": "cb25f5ee69fd311ce166d581cdcf558c018ed63fc2bbf00fb57d9cb9db9d1e0b",
+    "isolated_gpt/summary.json": "2d30a5e47803f866019e4822b6c0bd435a6f2a8dd22e975d667823640aec6b45",
+    "isolated_gpt/predictions.csv": "398a376808430876a1651adfb224386808b32a9b827c1ea77327cb7bd3ad0923",
+    "audit/selection_check.csv": "16893ff7d15c5e6403e5a3c1849654b0b4efc73409d5c17aa191a955466534c4",
+    "audit/case_data.json": "58c23b8e125626f0142da62207363e32b40323eda014c54367710890c8f3a2f4",
+    "codex_review/scored.csv": "0049e631567d66bf5dfadf5d07e40f49c6443f4988e683faa872f80ec156243e",
+    "codex_review/verification.json": "6290532950fa81bfa15f5e8abcafaba0c86742082f63a127bcfb55690dca31f2",
+    "gpt_agent/summary.json": "4b29464fed6171659124eea1f54008a5d48ac90b89bf2f669417a3f65d0f1df1",
+    "gpt_agent/predictions.csv": "4d53cfe72187d2258085c11781f361ff57a90a2b6a319b23438da5f266aa21dc",
+    "audit/interfaces.json": "ae648e21a3cf10cd58785d989f05321810097c3dc45eca79e1395a1de653bbfb",
+    "audit/interfaces_outcomes.csv": "63c7ab7ea6252cd38518ba228f2de0a824620ab489d7b1107f273f7fe0ef4661",
+    "audit/interfaces_match.csv": "9adc97abf1ed7def07527eb497b46042477f00cb588b8eb6df43bb42966079ed",
+    "audit/comparison_data.json": "b3f0587467fb6806f6c595d399942cf9f47f809f958c3c941db1a8a2962fb9c6"
+  },
+  "script_sha256": "84655e4131ed0cb72923d2748cfdbd1cbefc3bc20358e06d80336c3b0990ab83"
+}

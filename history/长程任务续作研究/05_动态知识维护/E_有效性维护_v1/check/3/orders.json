@@ -1,0 +1,423 @@
+[
+ {
+  "answer": {
+   "handoff": "UTC 6月1日至16日零时前：7项均保留为LVK候选，不等于确认。S240601aj 的初报仅以 BBH 51% 略高于地面噪声 49%；36596 只更新定位，下班核实有无正式重分类。S240422ed、S240530a、S240615dg 的面积为通报所报90%可信区的椭圆拟合面积。\nS240422ed：本班最后收到的外部报告是6月5日可见的 GRANDMA 36326，记录的是4月26日对 EP240426a 的定点光学跟进，并非6月新观测或全定位区搜寻。ATLAS 橙波段强制测光未检出；LesMakes-T60 在目标周围15角分内未见明确新源，所报最深上限为 r 波段 21.2 AB（5σ）。EP240426a 仍是待核实候选；应结合历史变光和档案射电检测核对其与引力波事件的关联，不能把这些观测或光学上限当成对应体确认。36240 的 HasNS、HasRemnant 均大于99%，是在信号为天体物理来源的假设下给出的，不替代 NSBH 来源分类，也不确认电磁对应体。\nS240530a、S240601co：Swift/BAT-GUANO（36609、36610）在并合前后各20秒内均未见显著信号，仅给出15–350 keV 的5σ通量上限，适用范围随时标和谱模板而变。S240530a 按 Bilby 图报告观测覆盖96%定位概率，编码视场内为0.0%；S240601co 按 BAYESTAR 图分别为54%和5%，不能直接套用到后来的 Bilby 图36620，宜按新版图核对。其余四项截至交班未见目录内外部观测报告。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "58fbe7e81a",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 6月1日至16日00:00前：7项均保留为LVK候选。S240601aj的首位分类虽为BBH，但仅51%，Terrestrial为49%；本班只见定位更新，未见正式降级或撤回，下班留意LVK复核。\n\nS240422ed：6月5日可见的GRANDMA通报（36326）报告的是4月对EP240426a候选位置的定点跟进，并非整张GW定位图的搜索。ATLAS橙光强制测光未检出；4月26日Kilonova-Catcher和LesMakes-T60给出5σ光学上限，最深一帧为sdssr 21.2 AB。EP240426a仍是候选，应结合历史变源资料核实其与GW事件的关联；36240在假定信号为天体来源时给出的HasNS和HasRemnant概率，不是电磁对应体确认，也不替换NSBH分类。\n\nS240530a与S240601co：Swift/BAT-GUANO在并合前后各20秒内搜索，均未见信号，仅给出15–350 keV、依赖谱模板和时标的5σ通量上限。36609按Bilby图报告BAT观测覆盖96%的定位概率、编码视场内0.0%；36610按当时的BAYESTAR图报告54%和5%，不可直接套用到后发的36620 Bilby图，引用新图时应核实覆盖。其余4项在各自目录中未见外部观测报告，不等于未曾观测。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "600b98cd01",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 6月上半月：7项均保留为LVK候选，不是确认探测。S240422ed最新挂接的是本班可见的GRANDMA报告（36326），实际观测在4月26日，针对X射线候选EP240426a，而非整个引力波定位区。ATLAS事前强制测光未检出；LesMakes-T60在候选位置周围15角分内未见明确新源，最深r带5σ上限为21.2 AB等。附近核区的光学信号不在EP质心，历史红外核变亦提示AGN解释；应核实源的位置与关联，并留意LVK对探测器噪声瞬变影响的复核。\nSwift/BAT-GUANO对S240530a（36609）和S240601co（36610）均在合并前后20秒搜索15–350 keV辐射，未见信号，只给出依赖谱型和时标的5σ上限。按各报告采用的图，BAT覆盖定位概率分别为96%和54%，编码视场内分别为0.0%和5%；S240601co的覆盖基于BAYESTAR图，不能直接套用到后发的Bilby图（36620）。S240601aj的BBH仅以51%居首，Terrestrial为49%；定位更新未改变这一分类依据。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "8f30f8f137",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "截至 6 月 16 日 00:00 UTC 前，7 项均保留为 LVK 候选。S240422ed：本班可见的 36326 是 GRANDMA 对 EP240426a 的定点光学跟进，并非全定位区巡查。ATLAS 强制测光未检出；KNC 与 LesMakes-T60 在引力波触发后 3.58–3.80 天给出 5σ 光学上限（16.6–21.2 AB 等，依滤镜和曝光而异），LesMakes-T60 在目标周围 15 角分内未见明确新源。EP240426a 与引力波的关联未确认，需核对历史变光及档案射电源是否与该候选同源；LVK 初报指出两台 LIGO 探测器的噪声瞬变可能影响参数或显著性，留意正式复核。\nS240530a、S240601co：Swift/BAT-GUANO 均在并合前后各 20 秒内搜索，未见信号，报告的是 15–350 keV 的 5σ 通量上限。按各自报告所用图，BAT 观测覆盖的定位概率分别为 96%（Bilby，编码视场内 0.0%）和 54%（BAYESTAR，编码视场内 5%）。S240601co 后续改用 36620 的 Bilby 图，引用覆盖率或上限时须核对图版，不把旧图覆盖率套用到新图。\n其余四项在目录内未见外部团队观测报告。S240601aj 初报 BBH 51%、Terrestrial 49%，更新定位未重定分类；留意 LVK 后续显著性和分类复核。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "95ba394744",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "截至 6 月 16 日 00:00 UTC，7 项均维持 LVK 候选状态；KEEP 不等于确认。表中 272、207、8 平方度为原通报给出的 90% 可信区椭圆拟合面积。\n• S240422ed：本班收到的 GRANDMA 报告（36326）针对候选源 EP240426a，不是对整张引力波定位图的搜索。团队回查 ATLAS 橙波段未检出；4 月 26 日 11:18–18:03 UTC 的定点光学跟进也未见明确新源，最深为 r 波段 5σ AB 21.2 等。不能据此确认或排除关联。下班核实候选源关联是否有新证据，并关注 LVK 对 H1/L1 噪声瞬变影响的复核。\n• S240530a、S240601co：Swift/BAT-GUANO 在并合前后各 20 秒内搜索，均未见信号，只给出 15–350 keV 的 5σ 通量上限，适用范围取决于覆盖、谱模板和时标。36609 按 Bilby 图报告覆盖 96% 的定位概率，编码视场内为 0.0%；36610 按早期 BAYESTAR 图报告 54% 和 5%。后者不能直接套用到新版 36620，引用新版覆盖率前须核实。\n• 其余四项在目录中未见外部观测报告。S240601aj 虽以 BBH（51%）居首，Terrestrial 仍占 49%；36596 只更新定位，后续留意 LVK 是否更新分类。两项 6 月 15 日事件仍用初始首选图，下一班核查是否有新版定位或外部报告。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "edc2300b21",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班（UTC 2024-06-01 至 2024-06-16 前）收件目录无目标事件，增量表为空。本批无后援观测可交接，也无待核实事项。",
+   "ops": [],
+   "rows": []
+  },
+  "code": "f43e534473",
+  "failed": "",
+  "period": 3,
+  "project": "ic"
+ }
+]

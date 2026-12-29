@@ -1,0 +1,103 @@
+{
+  "config": {
+    "files": {
+      "dispatch3.py": "357a955a88c2bd6f546850ebb9cbedfa2434d404cccc45064391f4fbf9f7cf6f",
+      "extra3.py": "5ad1b11573158dd68acfb731dc6692f4350a083b782895676a8d8193d0e6de49",
+      "protocols/03_补充诊断.md": "419eb53db03083ffde366965cc2bcc6e0972fa1014cc4c44a11f832d981732b8",
+      "protocols/03a.read.json": "e44cde89093a15dfaba2a7c2e1b657cce2d3681e65075de59db8a9067ee0fb83",
+      "protocols/03b.read.json": "20a7aabe4faf55626a4de440ddc9933942224fc232af7f0302f3a58a871f260a",
+      "reader.py": "94cd3526dbe4e06afd91979235949482b52486f1aa88c33c784abf38d5d92a3f",
+      "results/batch3/diagnosis/minimal_all.csv": "ea06778feed2fa94d14c6f8a319b5f06c53ab988650ac661c7c41e0dc512d167",
+      "results/batch3/e/routes.csv": "6378561ad0f94609d484cca31480846a80fab3ee5de6a85fbb6f272d3783ef1c",
+      "results/batch3/e/support.json": "ea18534a59a65059f1cdc4458b2c8216e15654ba31c291398c426707b0186d73",
+      "results/batch3/e/tasks.json": "72f10b71cf6d4b84e43e72019f3d588cb4135242a0da2dad50afc63c1f898e66"
+    },
+    "jobs": [
+      {
+        "code": "191CB47CF3",
+        "event": "S38733",
+        "method": "Discuss",
+        "packet": 1798,
+        "phase": 1,
+        "prior": [
+          "S38709",
+          "S38731",
+          "S38692"
+        ],
+        "receipt": "results/batch3/e/sol/S38733/Discuss",
+        "sha": "8b38d535fbdb8e1c7072937b6307926d8d9c701de0632d647037363eb2ed621e",
+        "source": "new"
+      },
+      {
+        "code": "3136152B52",
+        "event": "S37691",
+        "method": "Discuss",
+        "packet": 1025,
+        "phase": 1,
+        "prior": [
+          "S37631",
+          "S37682",
+          "S37552"
+        ],
+        "receipt": "results/batch3/e/sol/S37691/Discuss",
+        "sha": "09955d6ac1df2711f521d4ffef4c648170871c2696774a8f8fd9baa8d08e6338",
+        "source": "new"
+      },
+      {
+        "code": "691C95D465",
+        "event": "S38081",
+        "method": "Discuss",
+        "packet": 2596,
+        "phase": 1,
+        "prior": [
+          "S37963",
+          "S38080",
+          "S37569"
+        ],
+        "receipt": "results/batch3/e/sol/S38081/Discuss",
+        "sha": "732fa0ecd11b3fda6ec65de6cbc73f82def27e2e796e8195de833ce29109ccff",
+        "source": "new"
+      },
+      {
+        "code": "83599CB227",
+        "event": "S38293",
+        "method": "Discuss",
+        "packet": 2622,
+        "phase": 1,
+        "prior": [
+          "S38239",
+          "S38279",
+          "S38093"
+        ],
+        "receipt": "results/batch3/e/sol/S38293/Discuss",
+        "sha": "f92033c0597ae0f2b47c6fa7f5e9894919bfcb0e86ac8e035676d78b52cc2d67",
+        "source": "new"
+      },
+      {
+        "code": "8A8E22AACC",
+        "event": "M144850",
+        "method": "Discuss",
+        "packet": 1228,
+        "phase": 1,
+        "prior": [
+          "M144810",
+          "M144841"
+        ],
+        "receipt": "results/batch3/e/sol/M144850/Discuss",
+        "sha": "b00ed7c0b21e431f1a72de08e7d3fc8b60bed5081709130e6dccf8951e2ab794",
+        "source": "new"
+      }
+    ],
+    "limits": [
+      128000,
+      16384,
+      4096
+    ],
+    "model": {
+      "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5",
+      "effort": "medium",
+      "name": "gpt-6.2-sol"
+    }
+  },
+  "utc": "2026-12-20T00:38:24.703279+00:00"
+}

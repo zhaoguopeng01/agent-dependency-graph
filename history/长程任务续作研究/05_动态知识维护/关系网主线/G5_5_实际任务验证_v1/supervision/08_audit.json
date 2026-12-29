@@ -1,0 +1,80 @@
+{
+ "scoring": [
+  {
+   "batch": 1,
+   "mapping": {
+    "X": "R",
+    "Y": "G"
+   },
+   "score_inputs": 67,
+   "records": 8,
+   "expanded": 4,
+   "judge": "e9cabe51c039452fe3c984a656f1dd2c900f20ae4150519b879e0a1fedde8c8e",
+   "support": "ee732a5b7bf2b3ee7e98a4f1558bd6f964c20393f3c133cb8d131efe8cc9677f"
+  },
+  {
+   "batch": 2,
+   "mapping": {
+    "X": "R",
+    "Y": "G"
+   },
+   "score_inputs": 129,
+   "records": 16,
+   "expanded": 4,
+   "judge": "7d01233dc5cb5007478f77041561fa45cfb16f6293c2c26673d30d9e7541182b",
+   "support": "0aac4e3c782b59d4a588f0c18fff9e774c3c329438206dd5eb2d13999a8bb5f5"
+  },
+  {
+   "batch": 3,
+   "mapping": {
+    "X": "R",
+    "Y": "G"
+   },
+   "score_inputs": 176,
+   "records": 24,
+   "expanded": 4,
+   "judge": "149d9381cf0074b419df7ab16ec7d4e455a679992baa29c25d918b4618102489",
+   "support": "28ea01879cab992bba43112ef2f56afd37483a1e05616e0c0fbaf9135e5ecd9e"
+  }
+ ],
+ "reference": {
+  "exact_origins": 741,
+  "same_action": 238,
+  "same_both": 225,
+  "reviewed": 251,
+  "explicit_change": 17,
+  "change_found": 17,
+  "extra_change": 10,
+  "deferred": 3,
+  "items_round2": 224
+ },
+ "G": {
+  "lines": 360,
+  "labels": 360,
+  "direct_ranges": 1062,
+  "ranges_not_fully_opened": 0,
+  "roles": 16,
+  "reads": 168,
+  "all_run_files_bytes": 23563002
+ },
+ "R": {
+  "lines": 276,
+  "labels": 275,
+  "direct_ranges": 655,
+  "ranges_not_fully_opened": 1,
+  "roles": 6,
+  "reads": 56,
+  "all_run_files_bytes": 2343151
+ },
+ "legacy_GMG": {
+  "lines": [
+   24,
+   43,
+   83
+  ],
+  "incoming_reviews": [
+   "keep/stable",
+   "keep/stable"
+  ]
+ }
+}

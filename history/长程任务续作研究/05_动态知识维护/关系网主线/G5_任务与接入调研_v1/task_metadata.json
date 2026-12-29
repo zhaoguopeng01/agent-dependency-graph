@@ -1,0 +1,1650 @@
+{
+ "dataset": "DeepCommit-ai/SWE-Milestone-data",
+ "repos": {
+  "BurntSushi_ripgrep_14.1.1_15.0.0": {
+   "edges": [
+    [
+     "milestone_seed_292bc54_1",
+     "milestone_seed_a6e0be3_1_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "maintenance_fixes_1_sub-02",
+     "maintenance_style_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_119407d_1_sub-02",
+     "maintenance_style_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_292bc54_1",
+     "maintenance_style_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_a6e0be3_1_sub-01",
+     "milestone_seed_8c6595c_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_a6e0be3_1_sub-01",
+     "milestone_seed_a6e0be3_1_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_119407d_1_sub-01",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_5f5da48_1_sub-01",
+     "milestone_seed_5f5da48_1_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_2924d0c_1",
+     "milestone_seed_b610d1c_1",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "maintenance_style_1",
+     "milestone_seed_b610d1c_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "maintenance_fixes_1_sub-01",
+     "maintenance_fixes_1_sub-02",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "maintenance_fixes_1_sub-02",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_seed_5f5da48_1_sub-02",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_seed_8c6595c_1",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_seed_a6e0be3_1_sub-02",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_seed_2924d0c_1",
+     "milestone_seed_119407d_1_sub-02",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ]
+   ],
+   "nodes": {
+    "maintenance_fixes_1_sub-01": {
+     "bytes": {
+      "classification": 85037,
+      "filter_list": 8799
+     },
+     "graded": true,
+     "title": "Critical Bug Fixes"
+    },
+    "maintenance_fixes_1_sub-02": {
+     "bytes": {
+      "classification": 84871,
+      "filter_list": 11511
+     },
+     "graded": true,
+     "title": "Minor Fixes and Enhancements"
+    },
+    "maintenance_style_1": {
+     "bytes": {
+      "classification": 84070,
+      "filter_list": 11511
+     },
+     "graded": false,
+     "title": "Code Style and Refactoring"
+    },
+    "milestone_seed_119407d_1_sub-01": {
+     "bytes": {
+      "classification": 82714,
+      "filter_list": 11511
+     },
+     "graded": false,
+     "title": "Windows Hyperlink Path Performance"
+    },
+    "milestone_seed_119407d_1_sub-02": {
+     "bytes": {
+      "classification": 83729,
+      "filter_list": 11511
+     },
+     "graded": true,
+     "title": "Hyperlink Alias System Restructuring"
+    },
+    "milestone_seed_2924d0c_1": {
+     "bytes": {
+      "classification": 84511,
+      "filter_list": 11511
+     },
+     "graded": true,
+     "title": "Add min_depth option to WalkBuilder"
+    },
+    "milestone_seed_292bc54_1": {
+     "bytes": {
+      "classification": 82998,
+      "filter_list": 11511
+     },
+     "graded": true,
+     "title": "JSON Output Replace Support"
+    },
+    "milestone_seed_5f5da48_1_sub-01": {
+     "bytes": {
+      "classification": 83712,
+      "filter_list": 10685
+     },
+     "graded": true,
+     "title": "Glob Nested Alternates Support"
+    },
+    "milestone_seed_5f5da48_1_sub-02": {
+     "bytes": {
+      "classification": 87615,
+      "filter_list": 10685
+     },
+     "graded": true,
+     "title": "Glob Unclosed Class Toggle"
+    },
+    "milestone_seed_8c6595c_1": {
+     "bytes": {
+      "classification": 85628,
+      "filter_list": 5661
+     },
+     "graded": true,
+     "title": "Fix performance bugs with -A/--after-context flag"
+    },
+    "milestone_seed_a6e0be3_1_sub-01": {
+     "bytes": {
+      "classification": 86355,
+      "filter_list": 7403
+     },
+     "graded": true,
+     "title": "Max Matches Searcher Migration Core"
+    },
+    "milestone_seed_a6e0be3_1_sub-02": {
+     "bytes": {
+      "classification": 85269,
+      "filter_list": 5375
+     },
+     "graded": true,
+     "title": "Max Matches Printer Cleanup"
+    },
+    "milestone_seed_b610d1c_1": {
+     "bytes": {
+      "classification": 84905,
+      "filter_list": 11511
+     },
+     "graded": true,
+     "title": "Fix global gitignore bug with absolute paths"
+    }
+   }
+  },
+  "apache_dubbo_dubbo-3.3.3_dubbo-3.3.6": {
+   "edges": [
+    [
+     "M016.1",
+     "M018",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M016.1",
+     "M025",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M001.1",
+     "M001.2",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M003.1",
+     "M003.2",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M003.2",
+     "M003.3",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M004",
+     "M001.1",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ]
+   ],
+   "nodes": {
+    "M001.1": {
+     "bytes": {
+      "classification": 1779239,
+      "filter_list": 2128
+     },
+     "graded": true,
+     "title": "Spring Security OAuth2 Serialization Support"
+    },
+    "M001.2": {
+     "bytes": {
+      "classification": 1803844,
+      "filter_list": 7069
+     },
+     "graded": true,
+     "title": "Spring 6 Security Module Split and UTF-8 Standardization"
+    },
+    "M003.1": {
+     "bytes": {
+      "classification": 1792684,
+      "filter_list": 2736
+     },
+     "graded": true,
+     "title": "Mutiny Module Infrastructure and Build Configuration"
+    },
+    "M003.2": {
+     "bytes": {
+      "classification": 1790234,
+      "filter_list": 2739
+     },
+     "graded": false,
+     "title": "Mutiny Core Abstractions and Publisher/Subscriber"
+    },
+    "M003.3": {
+     "bytes": {
+      "classification": 1798724,
+      "filter_list": 2689
+     },
+     "graded": true,
+     "title": "Mutiny Calls Handlers and Code Generator"
+    },
+    "M004": {
+     "bytes": {
+      "classification": 1799931,
+      "filter_list": 4653
+     },
+     "graded": true,
+     "title": "Enhanced Server-Sent Events (SSE) Support"
+    },
+    "M006": {
+     "bytes": {
+      "classification": 1789078,
+      "filter_list": 2249
+     },
+     "graded": true,
+     "title": "RadixTree Multi-Method REST Path Routing Fix"
+    },
+    "M011": {
+     "bytes": {
+      "classification": 1799487,
+      "filter_list": 4771
+     },
+     "graded": true,
+     "title": "Logging FQCN Infrastructure Enhancement"
+    },
+    "M016.1": {
+     "bytes": {
+      "classification": 1787199,
+      "filter_list": 4839
+     },
+     "graded": true,
+     "title": "RPC and Remoting Bug Fixes"
+    },
+    "M017": {
+     "bytes": {
+      "classification": 1799491,
+      "filter_list": 5735
+     },
+     "graded": true,
+     "title": "Code Merge and Branch Integration"
+    },
+    "M018": {
+     "bytes": {
+      "classification": 1778703,
+      "filter_list": 4189
+     },
+     "graded": true,
+     "title": "Performance Optimizations"
+    },
+    "M019": {
+     "bytes": {
+      "classification": 1788119,
+      "filter_list": 4996
+     },
+     "graded": true,
+     "title": "Feature Enhancements - Minor Additions"
+    },
+    "M025": {
+     "bytes": {
+      "classification": 1780881,
+      "filter_list": 6293
+     },
+     "graded": true,
+     "title": "Miscellaneous Fixes and Improvements"
+    }
+   }
+  },
+  "element-hq_element-web_v1.11.95_v1.11.97": {
+   "edges": [
+    [
+     "maintenance_ui_ux",
+     "feature_enhancements",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_56c7fc1_1",
+     "feature_enhancements",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_be3778b_1",
+     "feature_enhancements",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "feature_enhancements",
+     "milestone_seed_3f47487_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_3f47487_1",
+     "maintenance_bug_fixes",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_3762d40_1",
+     "milestone_seed_05df321_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "maintenance_bug_fixes",
+     "milestone_seed_05df321_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_7ff1fd2_1",
+     "milestone_seed_e9a3625_1_sub-01",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_aa99601_1",
+     "milestone_seed_f59af37_1",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_aa99601_1",
+     "milestone_seed_8bb4d44_1",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_e9a3625_1_sub-01",
+     "milestone_seed_e9a3625_1_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_seed_e9a3625_1_sub-02",
+     "milestone_seed_e9a3625_1_sub-03",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ]
+   ],
+   "nodes": {
+    "feature_enhancements": {
+     "bytes": {
+      "classification": 1638749,
+      "filter_list": 22386
+     },
+     "graded": true,
+     "title": "Feature Enhancements"
+    },
+    "maintenance_bug_fixes": {
+     "bytes": {
+      "classification": 1638426,
+      "filter_list": 3557
+     },
+     "graded": true,
+     "title": "Bug Fixes and Stability Improvements"
+    },
+    "maintenance_ui_ux": {
+     "bytes": {
+      "classification": 1656050,
+      "filter_list": 24716
+     },
+     "graded": true,
+     "title": "UI/UX and Accessibility Improvements"
+    },
+    "milestone_seed_05df321_1": {
+     "bytes": {
+      "classification": 1638122,
+      "filter_list": 7831
+     },
+     "graded": true,
+     "title": "React 19 JSX Import Migration"
+    },
+    "milestone_seed_3762d40_1": {
+     "bytes": {
+      "classification": 1648616,
+      "filter_list": 99425
+     },
+     "graded": true,
+     "title": "Enhanced Rageshake Error Reporting"
+    },
+    "milestone_seed_3f47487_1": {
+     "bytes": {
+      "classification": 1640378,
+      "filter_list": 6787
+     },
+     "graded": true,
+     "title": "React DOM Rendering Modernization"
+    },
+    "milestone_seed_56c7fc1_1": {
+     "bytes": {
+      "classification": 1631171,
+      "filter_list": 22903
+     },
+     "graded": true,
+     "title": "Identity Reset Protection UX Enhancement"
+    },
+    "milestone_seed_599112e_1": {
+     "bytes": {
+      "classification": 1635438,
+      "filter_list": 26089
+     },
+     "graded": true,
+     "title": "Compound Design System Checkbox Migration"
+    },
+    "milestone_seed_7ff1fd2_1": {
+     "bytes": {
+      "classification": 1653431,
+      "filter_list": 19627
+     },
+     "graded": true,
+     "title": "Room List Store V3 Filter Infrastructure"
+    },
+    "milestone_seed_8bb4d44_1": {
+     "bytes": {
+      "classification": 1634278,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Element Call Bundle Integration"
+    },
+    "milestone_seed_aa99601_1": {
+     "bytes": {
+      "classification": 1646082,
+      "filter_list": 99425
+     },
+     "graded": true,
+     "title": "Group Call Error Screen Display"
+    },
+    "milestone_seed_be3778b_1": {
+     "bytes": {
+      "classification": 1644774,
+      "filter_list": 45811
+     },
+     "graded": true,
+     "title": "Key Storage Toggle for Encryption Settings"
+    },
+    "milestone_seed_e662c19_1": {
+     "bytes": {
+      "classification": 1641154,
+      "filter_list": 20701
+     },
+     "graded": true,
+     "title": "Image and Video Hiding Privacy Feature"
+    },
+    "milestone_seed_e9a3625_1_sub-01": {
+     "bytes": {
+      "classification": 1640341,
+      "filter_list": 22903
+     },
+     "graded": true,
+     "title": "Room List V3 ViewModel Foundation"
+    },
+    "milestone_seed_e9a3625_1_sub-02": {
+     "bytes": {
+      "classification": 1710518,
+      "filter_list": 57
+     },
+     "graded": true,
+     "title": "Room List V3 UI Components"
+    },
+    "milestone_seed_e9a3625_1_sub-03": {
+     "bytes": {
+      "classification": 1678887,
+      "filter_list": 4369
+     },
+     "graded": true,
+     "title": "Room List V3 Room Behavior and Display"
+    },
+    "milestone_seed_f59af37_1": {
+     "bytes": {
+      "classification": 1642737,
+      "filter_list": 39684
+     },
+     "graded": true,
+     "title": "Simplified Sliding Sync Architecture"
+    },
+    "milestone_seed_fba5938_1": {
+     "bytes": {
+      "classification": 1637660,
+      "filter_list": 19627
+     },
+     "graded": true,
+     "title": "SSO Pickle Key Generation"
+    }
+   }
+  },
+  "navidrome_navidrome_v0.57.0_v0.58.0": {
+   "edges": [
+    [
+     "milestone_002",
+     "milestone_001",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_006",
+     "milestone_001",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_006",
+     "milestone_003_sub-01",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_001",
+     "milestone_003_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_003_sub-01",
+     "milestone_003_sub-02",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_003_sub-02",
+     "milestone_003_sub-03",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_003_sub-03",
+     "milestone_003_sub-04",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_003_sub-04",
+     "milestone_004",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_002",
+     "milestone_003_sub-01",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ]
+   ],
+   "nodes": {
+    "milestone_001": {
+     "bytes": {
+      "classification": 633950
+     },
+     "graded": true,
+     "title": "Plugin System Core Improvements"
+    },
+    "milestone_002": {
+     "bytes": {
+      "classification": 538211,
+      "filter_list": 21382
+     },
+     "graded": true,
+     "title": "Plugin API Extensions"
+    },
+    "milestone_003_sub-01": {
+     "bytes": {
+      "classification": 667458,
+      "filter_list": 55436
+     },
+     "graded": true,
+     "title": "Multi-Library Database and Persistence Foundation"
+    },
+    "milestone_003_sub-02": {
+     "bytes": {
+      "classification": 894048
+     },
+     "graded": true,
+     "title": "Multi-Library Core Service and Scanner"
+    },
+    "milestone_003_sub-03": {
+     "bytes": {
+      "classification": 605098,
+      "filter_list": 46296
+     },
+     "graded": true,
+     "title": "Multi-Library Server APIs"
+    },
+    "milestone_003_sub-04": {
+     "bytes": {
+      "classification": 465876
+     },
+     "graded": true,
+     "title": "Multi-Library UI Components"
+    },
+    "milestone_004": {
+     "bytes": {
+      "classification": 310094
+     },
+     "graded": true,
+     "title": "Scanner Quality Improvements"
+    },
+    "milestone_006": {
+     "bytes": {
+      "classification": 266567,
+      "filter_list": 176
+     },
+     "graded": true,
+     "title": "UI Quality Improvements"
+    },
+    "milestone_007": {
+     "bytes": {
+      "classification": 364406,
+      "filter_list": 2501
+     },
+     "graded": true,
+     "title": "Agent Logic Streamlining"
+    }
+   }
+  },
+  "nushell_nushell_0.106.0_0.108.0": {
+   "edges": [
+    [
+     "milestone_G01_48bca0a",
+     "milestone_M08_docs",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.1",
+     "milestone_core_development.4",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_G02_da9615f",
+     "milestone_core_development.4",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_G05_be6e868",
+     "milestone_core_development.4",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_M08_docs",
+     "milestone_core_development.4",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.4",
+     "milestone_G02_a647707",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.3",
+     "milestone_G05_be6e868",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_G05_0b8531e",
+     "milestone_core_development.4",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_G05_be6e868",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_G02_da9615f",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_G04_ca0e961",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_G05_0b8531e",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_M08_docs",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "milestone_core_development.3",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G02_da9615f",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G04_1ddae02",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G04_ca0e961",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G05_0b8531e",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_M02_parser",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_M08_docs",
+     "milestone_core_development.1",
+     "NFR",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G05_0b8531e",
+     "milestone_core_development.3",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_M02_parser",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G04_1ddae02",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_core_development.2",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_core_development.3",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G02_da9615f",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G04_ca0e961",
+     "milestone_G01_48bca0a",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_M02_parser",
+     "milestone_core_development.2",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "milestone_G04_1ddae02",
+     "milestone_core_development.2",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ]
+   ],
+   "nodes": {
+    "milestone_G01_48bca0a": {
+     "bytes": {
+      "classification": 622857,
+      "filter_list": 15829
+     },
+     "graded": true,
+     "title": "Custom Completion Refactoring from Expression to Signature"
+    },
+    "milestone_G02_a647707": {
+     "bytes": {
+      "classification": 616962,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Runtime Enforcement of Type Annotations"
+    },
+    "milestone_G02_da9615f": {
+     "bytes": {
+      "classification": 625827,
+      "filter_list": 16155
+     },
+     "graded": true,
+     "title": "Parse-time Pipeline Type Checking for Multiple Output Types"
+    },
+    "milestone_G04_1ddae02": {
+     "bytes": {
+      "classification": 626562,
+      "filter_list": 21492
+     },
+     "graded": true,
+     "title": "Query XML Multiple Output Types and Enhanced Nodeset Formatting"
+    },
+    "milestone_G04_ca0e961": {
+     "bytes": {
+      "classification": 627910,
+      "filter_list": 6605
+     },
+     "graded": true,
+     "title": "Overlay List Returns Table with Active Status"
+    },
+    "milestone_G05_0b8531e": {
+     "bytes": {
+      "classification": 630947,
+      "filter_list": 6605
+     },
+     "graded": true,
+     "title": "Well-Optimized String Types Infrastructure"
+    },
+    "milestone_G05_be6e868": {
+     "bytes": {
+      "classification": 635347,
+      "filter_list": 7246
+     },
+     "graded": true,
+     "title": "LSP Testing Code Refactoring"
+    },
+    "milestone_M02_parser": {
+     "bytes": {
+      "classification": 630961,
+      "filter_list": 14608
+     },
+     "graded": true,
+     "title": "Parser Bug Fixes and Improvements"
+    },
+    "milestone_M08_docs": {
+     "bytes": {
+      "classification": 626195,
+      "filter_list": 2761
+     },
+     "graded": true,
+     "title": "Documentation and Help Improvements"
+    },
+    "milestone_core_development.1": {
+     "bytes": {
+      "classification": 634041,
+      "filter_list": 2761
+     },
+     "graded": true,
+     "title": "Foundation Infrastructure Part A"
+    },
+    "milestone_core_development.2": {
+     "bytes": {
+      "classification": 637636,
+      "filter_list": 11090
+     },
+     "graded": true,
+     "title": "Foundation Infrastructure Part B"
+    },
+    "milestone_core_development.3": {
+     "bytes": {
+      "classification": 637343,
+      "filter_list": 7246
+     },
+     "graded": true,
+     "title": "Foundation Infrastructure Part C"
+    },
+    "milestone_core_development.4": {
+     "bytes": {
+      "classification": 617889,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Core Features Development"
+    }
+   }
+  },
+  "scikit-learn_scikit-learn_1.5.2_1.6.0": {
+   "edges": [
+    [
+     "M13",
+     "M04",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M12.1",
+     "M12.2",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M12.2",
+     "M12.3",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M12.2",
+     "M03",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M12.3",
+     "M12.4",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M12.4",
+     "M12.5",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M11",
+     "M12.5",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M12.2",
+     "M13",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M06",
+     "M12.5",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M12.2",
+     "M01",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M01",
+     "M12.5",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M03",
+     "M12.5",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M12.5",
+     "M17",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M12.5",
+     "M04",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ]
+   ],
+   "nodes": {
+    "M01": {
+     "bytes": {
+      "classification": 4492456,
+      "filter_list": 22984
+     },
+     "graded": true,
+     "title": "Metadata routing for RFE and RFECV"
+    },
+    "M03": {
+     "bytes": {
+      "classification": 4499812,
+      "filter_list": 1160
+     },
+     "graded": true,
+     "title": "Move Estimator Type to Tags"
+    },
+    "M04": {
+     "bytes": {
+      "classification": 5210757,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Move _validate_data to Public API"
+    },
+    "M06": {
+     "bytes": {
+      "classification": 8296892,
+      "filter_list": 27262
+     },
+     "graded": true,
+     "title": "Array API Support for Metrics and Preprocessing"
+    },
+    "M11": {
+     "bytes": {
+      "classification": 5255890,
+      "filter_list": 24285
+     },
+     "graded": true,
+     "title": "Missing value support for ExtraTree estimators"
+    },
+    "M12.1": {
+     "bytes": {
+      "classification": 5218536,
+      "filter_list": 244682
+     },
+     "graded": true,
+     "title": "Infrastructure Foundation Phase 1"
+    },
+    "M12.2": {
+     "bytes": {
+      "classification": 5103978,
+      "filter_list": 85295
+     },
+     "graded": true,
+     "title": "Infrastructure Foundation Phase 2"
+    },
+    "M12.3": {
+     "bytes": {
+      "classification": 5631511,
+      "filter_list": 261603
+     },
+     "graded": true,
+     "title": "Infrastructure Foundation Phase 3a"
+    },
+    "M12.4": {
+     "bytes": {
+      "classification": 4571527,
+      "filter_list": 65918
+     },
+     "graded": true,
+     "title": "Infrastructure Foundation Phase 3b"
+    },
+    "M12.5": {
+     "bytes": {
+      "classification": 5158246,
+      "filter_list": 182716
+     },
+     "graded": true,
+     "title": "Tags System and Validation Phase 4a (Partial)"
+    },
+    "M13": {
+     "bytes": {
+      "classification": 4550060,
+      "filter_list": 1160
+     },
+     "graded": true,
+     "title": "Documentation and Testing Updates"
+    },
+    "M17": {
+     "bytes": {
+      "classification": 4437009,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Performance Optimizations"
+    }
+   }
+  },
+  "zeromicro_go-zero_v1.6.0_v1.9.3": {
+   "edges": [
+    [
+     "M001",
+     "M027",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M007.1",
+     "M007.2",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M004",
+     "M003",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M007.2",
+     "M014",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M010",
+     "M028",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M014",
+     "M022",
+     "NFR",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M014",
+     "M028",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M020",
+     "M014",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M021",
+     "M020",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M026",
+     "M021",
+     "TEXT",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M004",
+     "M027",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M017",
+     "M004",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M004",
+     "M018",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M018",
+     "M019",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M019",
+     "M010",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M005",
+     "M017",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M023",
+     "M017",
+     "FUNC",
+     "Strong",
+     "dependencies"
+    ],
+    [
+     "M017",
+     "M021",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M019",
+     "M007.2",
+     "FUNC",
+     "Weak",
+     "dependencies"
+    ],
+    [
+     "M003",
+     "M001",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "M005",
+     "M001",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "M027",
+     "M020",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "M007.1",
+     "M020",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ],
+    [
+     "M023",
+     "M020",
+     "FUNC",
+     "Strong",
+     "additional_dependencies"
+    ]
+   ],
+   "nodes": {
+    "M001": {
+     "bytes": {
+      "classification": 707381,
+      "filter_list": 80498
+     },
+     "graded": true,
+     "title": "Upgrade go-redis to v9 with API Modernization"
+    },
+    "M003": {
+     "bytes": {
+      "classification": 725627,
+      "filter_list": 32071
+     },
+     "graded": true,
+     "title": "Circuit Breaker Algorithm Evolution and Recovery Optimization"
+    },
+    "M004": {
+     "bytes": {
+      "classification": 649635,
+      "filter_list": 31714
+     },
+     "graded": true,
+     "title": "CPU Monitoring and Adaptive Shedding"
+    },
+    "M005": {
+     "bytes": {
+      "classification": 549565,
+      "filter_list": 27725
+     },
+     "graded": true,
+     "title": "SQL Statement-Level Circuit Breaker Support"
+    },
+    "M007.1": {
+     "bytes": {
+      "classification": 492412,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Etcd Config Center Infrastructure"
+    },
+    "M007.2": {
+     "bytes": {
+      "classification": 584814,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Etcd Discovery Mechanism Reliability"
+    },
+    "M008": {
+     "bytes": {
+      "classification": 467733,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "REST File Server Support"
+    },
+    "M009": {
+     "bytes": {
+      "classification": 405518,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "HTTP-to-HTTP Gateway Support"
+    },
+    "M010": {
+     "bytes": {
+      "classification": 670112,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "SSE Routes Support with Timeout Handling"
+    },
+    "M013": {
+     "bytes": {
+      "classification": 406530,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Consistent Hash Balancer for zRPC"
+    },
+    "M014": {
+     "bytes": {
+      "classification": 613908,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Continuous Profiling Support"
+    },
+    "M017": {
+     "bytes": {
+      "classification": 447369,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Mapping and Unmarshaler Improvements"
+    },
+    "M018": {
+     "bytes": {
+      "classification": 451114,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Logging System Enhancements"
+    },
+    "M019": {
+     "bytes": {
+      "classification": 775916,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "HTTP Request Response Improvements"
+    },
+    "M020": {
+     "bytes": {
+      "classification": 427508,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Code Quality and Modernization"
+    },
+    "M021": {
+     "bytes": {
+      "classification": 398242,
+      "filter_list": 1912
+     },
+     "graded": true,
+     "title": "Service Infrastructure Improvements"
+    },
+    "M022": {
+     "bytes": {
+      "classification": 585900,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Trace and Observability Improvements"
+    },
+    "M023": {
+     "bytes": {
+      "classification": 433373,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "SQL and ORM Improvements"
+    },
+    "M024": {
+     "bytes": {
+      "classification": 426932,
+      "filter_list": 6992
+     },
+     "graded": true,
+     "title": "RPC and Balancer Improvements"
+    },
+    "M025": {
+     "bytes": {
+      "classification": 457134,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Threading and Concurrency Utilities"
+    },
+    "M026": {
+     "bytes": {
+      "classification": 592256,
+      "filter_list": 1060
+     },
+     "graded": true,
+     "title": "Configuration System Improvements"
+    },
+    "M027": {
+     "bytes": {
+      "classification": 633443,
+      "filter_list": 28281
+     },
+     "graded": true,
+     "title": "Lua Scripts and Limits Refactoring"
+    },
+    "M028": {
+     "bytes": {
+      "classification": 806209,
+      "filter_list": 63
+     },
+     "graded": true,
+     "title": "Miscellaneous Fixes and Improvements"
+    }
+   }
+  }
+ },
+ "revision": "3500478e740d42583277c2658aa7729eb36e10f4",
+ "sources": {
+  "BurntSushi_ripgrep_14.1.1_15.0.0/additional_dependencies.csv": "0f04a6e2510c34e4bdc3e819ddc2640be2e6c3785622f62a052f50345185016b",
+  "BurntSushi_ripgrep_14.1.1_15.0.0/dependencies.csv": "3b71e3e2b46939a83a698aaec8c1cbedb9c4a91a0947bd45e48ca675186cd707",
+  "BurntSushi_ripgrep_14.1.1_15.0.0/milestones.csv": "2a8975321e7412fbc87c19007ba97a916f63ecefe13f55b29dd097296bcdd5bf",
+  "BurntSushi_ripgrep_14.1.1_15.0.0/non-graded_milestone_ids.txt": "11a003a706a35093d1b8d7338de42a2fab88061023b3ec6ad4279173620ac849",
+  "BurntSushi_ripgrep_14.1.1_15.0.0/selected_milestone_ids.txt": "f3a2f5792d5db4af7ed07e4e7ad6e98ac2e5f580a07716ef6a5aacba65d10b8c",
+  "apache_dubbo_dubbo-3.3.3_dubbo-3.3.6/dependencies.csv": "ef150f989e4693b547227074c62d5894d7f0694d4c9638a0b252291c436b2c9e",
+  "apache_dubbo_dubbo-3.3.3_dubbo-3.3.6/milestones.csv": "b83fa5210a1e9cd3ec1888d424414def0ef2b964a6a9a381bd03931bddd4a282",
+  "apache_dubbo_dubbo-3.3.3_dubbo-3.3.6/non-graded_milestone_ids.txt": "4a6c24602974de88f035383588f2221a1752db43d994508a6b0193b540110596",
+  "apache_dubbo_dubbo-3.3.3_dubbo-3.3.6/selected_milestone_ids.txt": "e4afef01c3164653cc44fb9dfc45beaf3cbb3e1ffc800b6935cf2ee8ccc3d5d6",
+  "element-hq_element-web_v1.11.95_v1.11.97/dependencies.csv": "4b85f9d939ff174536ed8238c1204926957f2d2aba72d85cfd8ad9967a1a7ec4",
+  "element-hq_element-web_v1.11.95_v1.11.97/milestones.csv": "7007d19d8f8d7940062c35bf0acc51699ad160cb38950e8f240ee50c69097b36",
+  "element-hq_element-web_v1.11.95_v1.11.97/selected_milestone_ids.txt": "1582155097353e160b24d67d4e871ba1db131474f157d306f2f93ad9a10f452f",
+  "navidrome_navidrome_v0.57.0_v0.58.0/dependencies.csv": "8d6460a7eb64cf301f188082e44cc25e1ebc9e79edd93860400a0184cd3041c2",
+  "navidrome_navidrome_v0.57.0_v0.58.0/milestones.csv": "046a3499f547112658ddf298bce8e5430b417ad5c3e7b87dcf2062a1789bdcd9",
+  "navidrome_navidrome_v0.57.0_v0.58.0/selected_milestone_ids.txt": "52ae33489a4f59f9f7817a7e1b80239c16d8df4de33fb9110e5e164cac27e963",
+  "nushell_nushell_0.106.0_0.108.0/additional_dependencies.csv": "ff9afc1bcbe965a77402a66e761826f98ea6dc1c03cbfec0d6f5868dea6e02b8",
+  "nushell_nushell_0.106.0_0.108.0/dependencies.csv": "d97cedb8dfb699ba3148452f6c2a86a97b5af510e2d82a7c9e9ae33de1e06ac1",
+  "nushell_nushell_0.106.0_0.108.0/milestones.csv": "c69435d4bdc66b1bc5f58d6ad15b8703ab9359dab3e262ec14ba929bfee0934c",
+  "nushell_nushell_0.106.0_0.108.0/non-graded_milestone_ids.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nushell_nushell_0.106.0_0.108.0/selected_milestone_ids.txt": "deaabf92e1a1c25d4a4c3caee42baa563df59460b2dcd79b68512cf44631224b",
+  "scikit-learn_scikit-learn_1.5.2_1.6.0/dependencies.csv": "70a41492a6b5bca00af1c07e8f7f8522210cec3efd4b84224d2912de7a6f21fe",
+  "scikit-learn_scikit-learn_1.5.2_1.6.0/milestones.csv": "aafa34d9ad6a32a6939e25e7ca1c384d98e20482b0ae3b74f2b4567b88a3b93f",
+  "zeromicro_go-zero_v1.6.0_v1.9.3/additional_dependencies.csv": "3995cc3d485512305e71ae8bc502f9a47ee7d1439aa0065f13a86d3d9e777972",
+  "zeromicro_go-zero_v1.6.0_v1.9.3/dependencies.csv": "70d86c969192c94e4ecd597fd2e6ff485a3987ed3c8f444172726d53ae411f59",
+  "zeromicro_go-zero_v1.6.0_v1.9.3/milestones.csv": "718f05bee037acefc5a8b1f30596564b5a142c7885cf3c5f345d8c460e3d48aa",
+  "zeromicro_go-zero_v1.6.0_v1.9.3/selected_milestone_ids.txt": "c3fa9f9006e35784cdad22b7787461fd42658db4136f609943be5cef6a74919e"
+ }
+}

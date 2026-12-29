@@ -1,0 +1,65 @@
+{
+  "hashes": {
+    "g55.py": "52c703bea803e791c56bd90af48336583aff5809049b14e4ba4c148b29a47f89",
+    "semantic55.py": "ca7562e2b4b04683edd8fd9efd66052a3120e7742181b2cefb87f42d0b902164",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759",
+    "supervision/semantic_probe55.py": "8c389de4a828a679f82c3e3ca77b3464d6d17de2837c4f2fea9328a5b9af7be8"
+  },
+  "passed": 7,
+  "records": {
+    "budget": {
+      "ok": true,
+      "result": {
+        "bounded_packets": 2,
+        "unsent": 11
+      }
+    },
+    "no_implicit": {
+      "ok": true,
+      "result": {
+        "advisory": 1,
+        "authorized": 0,
+        "uncertain": 3
+      }
+    },
+    "orphan_support": {
+      "ok": true,
+      "result": {
+        "scope": "recovered",
+        "still_undeclared": true
+      }
+    },
+    "policy_only": {
+      "ok": true,
+      "result": {
+        "changed_sources": 0,
+        "conflict_not_approved": true
+      }
+    },
+    "repeated_version": {
+      "ok": true,
+      "result": [
+        1,
+        3
+      ]
+    },
+    "stale": {
+      "ok": true,
+      "result": {
+        "blocked_replays": 3
+      }
+    },
+    "sweep": {
+      "ok": true,
+      "result": {
+        "drafts": 3,
+        "events": 3,
+        "items": 4,
+        "packet_bytes": 1551
+      }
+    }
+  },
+  "total": 7,
+  "unchanged": true
+}

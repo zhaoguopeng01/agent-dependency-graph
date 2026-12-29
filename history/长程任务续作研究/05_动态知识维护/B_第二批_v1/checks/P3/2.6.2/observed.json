@@ -1,0 +1,122 @@
+{
+ "cases": {
+  "day": {
+   "dict": {
+    "default": {
+     "aware": false,
+     "result": "accepted",
+     "time": "2015-10-21T00:00:00"
+    },
+    "strict": {
+     "reasons": [
+      [
+       [
+        "SIGNED_AT"
+       ],
+       "datetime_type"
+      ]
+     ],
+     "result": "rejected"
+    }
+   },
+   "json": {
+    "default": {
+     "aware": false,
+     "result": "accepted",
+     "time": "2015-10-21T00:00:00"
+    },
+    "strict": {
+     "reasons": [
+      [
+       [
+        "SIGNED_AT"
+       ],
+       "datetime_parsing"
+      ]
+     ],
+     "result": "rejected"
+    }
+   }
+  },
+  "full": {
+   "dict": {
+    "default": {
+     "aware": true,
+     "result": "accepted",
+     "time": "2015-10-21T04:12:00+08:00"
+    },
+    "strict": {
+     "reasons": [
+      [
+       [
+        "SIGNED_AT"
+       ],
+       "datetime_type"
+      ]
+     ],
+     "result": "rejected"
+    }
+   },
+   "json": {
+    "default": {
+     "aware": true,
+     "result": "accepted",
+     "time": "2015-10-21T04:12:00+08:00"
+    },
+    "strict": {
+     "aware": true,
+     "result": "accepted",
+     "time": "2015-10-21T04:12:00+08:00"
+    }
+   }
+  },
+  "midnight": {
+   "dict": {
+    "default": {
+     "aware": false,
+     "result": "accepted",
+     "time": "2015-10-21T00:00:00"
+    },
+    "strict": {
+     "reasons": [
+      [
+       [
+        "SIGNED_AT"
+       ],
+       "datetime_type"
+      ]
+     ],
+     "result": "rejected"
+    }
+   },
+   "json": {
+    "default": {
+     "aware": false,
+     "result": "accepted",
+     "time": "2015-10-21T00:00:00"
+    },
+    "strict": {
+     "aware": false,
+     "result": "accepted",
+     "time": "2015-10-21T00:00:00"
+    }
+   }
+  }
+ },
+ "context_supported_and_verified": false,
+ "core": "2.16.3",
+ "explicit_public": {
+  "phone": "[omitted]",
+  "signedAt": "2015-10-21T04:12:00+08:00",
+  "waybillId": "00017"
+ },
+ "normal_service": {
+  "internalNote": "synthetic",
+  "phone": "[omitted]",
+  "signedAt": "2015-10-21T04:12:00+08:00",
+  "waybillId": "00017"
+ },
+ "python": "3.12.2",
+ "synthetic": true,
+ "version": "2.6.2"
+}

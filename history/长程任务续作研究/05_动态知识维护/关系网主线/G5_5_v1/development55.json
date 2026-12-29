@@ -1,0 +1,74 @@
+{
+  "results": {
+    "acl": {
+      "old_hidden": true,
+      "task_and_directive_redacted": true,
+      "visible_new": true,
+      "withdrawn": true
+    },
+    "author": {
+      "delayed_support_not_backfilled": true,
+      "invalid_declined": 5,
+      "read_origins": 1,
+      "reads": 2
+    },
+    "authorities": [
+      "allow",
+      "deny",
+      "allow",
+      "deny",
+      "unknown",
+      "conflict",
+      "allow"
+    ],
+    "authorship": {
+      "independent_writes": 3,
+      "ordinary_log_preserved": true,
+      "stages": 2
+    },
+    "chain": {
+      "dependent_depth": 2,
+      "revisions": 6,
+      "visible_unlinked": 1,
+      "work_revisions": 1
+    },
+    "earlier_binding": {
+      "allowed_different_result": true,
+      "common_header_allowed": true,
+      "reused_and_original_restricted": true,
+      "withheld_row_copy_blocked": true
+    },
+    "record_bytes": {
+      "delta": [
+        2972,
+        4421,
+        992,
+        1624
+      ],
+      "metrics": [
+        "state1",
+        "state2",
+        "view1",
+        "view2"
+      ],
+      "scope": "two stages, three drafts, three declarations, one subsequent support",
+      "unit": "UTF-8 bytes",
+      "with_declarations": [
+        6747,
+        9105,
+        1801,
+        2394
+      ],
+      "without": [
+        3775,
+        4684,
+        809,
+        770
+      ]
+    }
+  },
+  "sources": {
+    "g55.py": "52fa083c6486b9596c4a4f79eb354ff65dbfb415af09fd2f4dee14c032a1b914",
+    "verify55.py": "dbcf1d09b17cf8a939250ef7c7f75926c567b85eaa2e922aa7ae703cf55c6594"
+  }
+}

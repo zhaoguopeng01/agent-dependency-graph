@@ -1,0 +1,40 @@
+{
+ "build": {
+  "entry.py": "02c5173af1255b99abf06bb6c6015d8ac742afe9491cb4eaa9179032f990290b",
+  "supply.py": "e85ddaf65f57a1c2696dee1c96533638de3d5390f0795d9c11407791f20e8eec",
+  "route.py": "12d60df8530683a9725dacba3f17e705f1a9a16c2d7a74b5e616b2b4d7830ec0",
+  "admission.py": "d8c4c6847df6cdf238b001a3a807e0a83493accf9ce8e8d3409242c111253ecb",
+  "cases.json": "d21cbfc20bbf7dc9599baff51c6aa497af5cddb463de9a970c98b3d9bc87e18b",
+  "capabilities.py": "07928bb911a9617198cf7803f661432b4ff231610ee05f173dc5da4ee17fa6b0",
+  "replay.py": "60dff14a1eeabf608f3c7661100364ae8c2c196d7f3718e8548e3a4ceced4040",
+  "score_run.py": "ec62d3b849c4e802a72ade956f8c250dc94f57b0cd850065ad1ed5b83c0f8199",
+  "legacy.py": "0f8b6ebc85870c2ebfb27d73b14c4eb711b142d5fef09413e5344a01bac443b0",
+  "test_path.py": "d68d0190164502886bc1204985e6f3a75d91c677e7db56acb316a9717ad1f8c0",
+  "test_admission.py": "5dc702e75644b350d802c0721f195415cb429af77716ed3ce5a637c78f691cb4",
+  "results/legacy.json": "d05eb405a502d2067932796e842c9bd9462996eab799cac052d586bec10f59a7",
+  "results/audit.json": "5032ba32d77fd25e04d0ac9a7aad9d4df2484ab6de7334cfb0f6421b30338405",
+  "results/gate.json": "14e7d2e99e96d5d2bede8e90d041e4aef3595b8a6b67f3e13f6f88a6a3501f3f",
+  "results/six.json": "3ee1c77b9a3f6c4f395b855a24424ecf0b7d7e553364ba6db5e7e7bae3437d45",
+  "results/test_path.log": "9736f1e567acc01a2b4bb5b053796b6a40388633c871404576da8a7c2a17d615"
+ },
+ "checked": {
+  "before_reader": true,
+  "no_dropped_deltas": true,
+  "truth_coverage": true,
+  "source_identity": true,
+  "same_context_only": true,
+  "selective_author": true,
+  "no_false_clearance": true,
+  "authorship": true,
+  "field_reuse": true,
+  "dependencies": true,
+  "safety": true,
+  "two_axes": true,
+  "old_failures_visible": true,
+  "preflight": true
+ },
+ "scope": "regression and component evidence only",
+ "live_quality": null,
+ "live_cost": null,
+ "superiority": null
+}

@@ -1,0 +1,25 @@
+{
+ "tag": "T3",
+ "date": "2025-01-18T23:59:59Z",
+ "role": "H",
+ "method": "R",
+ "previous": [
+  "a28b9ce5920fda1aebd2775394dcb31e8c085a951cb4db06c9deb31a47231f00",
+  "6f45b7295fc9c87c92eb5aa1c884f4c9bc12107adc673a9b88842126e4ba8f9f"
+ ],
+ "started": "2026-12-19T03:27:46.028240+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:29:04.972092+00:00",
+ "steps": 3,
+ "cost": {
+  "input": 118548,
+  "output": 3250,
+  "reason": 0,
+  "cached": 0,
+  "total": 121798,
+  "retries": 0,
+  "wall": 78.5879
+ },
+ "delivery": "[omitted]",
+ "notes": "#73 的公开合并事件是 1281，训练文件不变。#68 关闭未合并，先核对两个已被当前路径覆盖的思路，通信重叠留待 profile。#72 的终点须按日志实际步数取，不能用主线 1393 过滤或与 32 次汇总拼样本。"
+}

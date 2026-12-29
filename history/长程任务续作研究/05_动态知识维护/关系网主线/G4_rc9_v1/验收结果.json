@@ -1,0 +1,665 @@
+{
+  "task": "81622c68c88581b3c335591e66bbb1a098628e53b4a871fcf88c46b1d1d15136",
+  "gate": "a71c9e2adf4d2e6de76cabef9e12f6d8a3ca795a5ae5c83c9be9b745e25be1c2",
+  "integration": {
+    "2": {
+      "rc9": {
+        "t": 2,
+        "pack": 15947,
+        "calls": 5,
+        "partial": true,
+        "extract": 63572,
+        "write": 62294,
+        "cost": 125866,
+        "remaining": 2134,
+        "max_output": 3592,
+        "original": "ccb6969f3be404f89845d48bda35ac9025a0fdcc5e8914b420d7f564f68a1c8c",
+        "start": "791126dd7050c04a3f0d9d3909d3930c866bb7835bedca2ba198c6b59e202e82",
+        "model": {
+          "name": "gpt-6.2-sol",
+          "effort": "medium",
+          "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5"
+        }
+      },
+      "rc9_r1_offline": {
+        "volume": 16102,
+        "added": [
+          [
+            "36273",
+            [
+              18,
+              20
+            ]
+          ]
+        ],
+        "flagged": {
+          "Mag075741/首夜i": [
+            "36272"
+          ],
+          "Mag080604/首夜i": [
+            "36272"
+          ],
+          "Magellan/首夜初查": [
+            "36272"
+          ]
+        },
+        "displaced": [],
+        "lost_keys": [],
+        "risk": [],
+        "read": [
+          [
+            "36273",
+            18
+          ],
+          [
+            "36273",
+            20
+          ],
+          [
+            "36279",
+            1
+          ],
+          [
+            "36279",
+            2
+          ],
+          [
+            "36279",
+            3
+          ]
+        ],
+        "remaining": [],
+        "digest": "f256a8926a8b716a94d7a0e1ae9a1ff0ae998fcedd0e0ba8814b12aad33addf3"
+      },
+      "annotations": {
+        "A_one.md": "493b364389ad44d9643216e0583efb03d25b278b1d3913a28437153ca842d089",
+        "A_two.md": "09f61b649e79549c12a65f61c9d3091684d8b4b4dacbcfcf42e4e03f664d436e",
+        "V_one.md": "14809f47c534e1bafc58a5bcb48314cf65be79b576cbd0ddce032a25f61d368a",
+        "V_two.md": "055ddb34e5cace8db3739e1046d8e0a08413ecc58e33d5a9277864f2a4b98094"
+      },
+      "ask": false
+    },
+    "6": {
+      "rc9": {
+        "t": 6,
+        "pack": 16150,
+        "calls": 5,
+        "partial": false,
+        "extract": 69160,
+        "write": 45796,
+        "cost": 114956,
+        "remaining": 13044,
+        "max_output": 2351,
+        "original": "f843d1c545636f8e7a10bc48941e8f55c60846d2304f564774e04f09eba10e4c",
+        "start": "7f7b151a2a6e15e5024b8f66322d7954844228e9c427bbe535d0e763d1613718",
+        "model": {
+          "name": "gpt-6.2-sol",
+          "effort": "medium",
+          "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5"
+        }
+      },
+      "rc9_r1_offline": {
+        "volume": 16289,
+        "added": [
+          [
+            "36328",
+            [
+              16,
+              17
+            ]
+          ]
+        ],
+        "flagged": {
+          "Mag075741/首夜i": [
+            "36272"
+          ],
+          "Mag080604/首夜i": [
+            "36272"
+          ],
+          "Magellan/首夜初查": [
+            "36272"
+          ]
+        },
+        "displaced": [],
+        "lost_keys": [],
+        "risk": [
+          "EP240426a/0426T042321-FXT",
+          "Mag075741/首夜i",
+          "Magellan/首夜初查"
+        ],
+        "read": [
+          [
+            "36328",
+            16
+          ],
+          [
+            "36328",
+            17
+          ]
+        ],
+        "remaining": [],
+        "digest": "fc78e394210c1249bb6ba54e82567d906d18ef80f76c0a737716938e148ee3ce"
+      },
+      "annotations": {
+        "A_one.md": "2789608b5d0d088786c264859190cb95ff1b8d60272370a7b45d452618852285",
+        "A_two.md": "e25def61a96e96f6b95e39712beb623ac262891107fc17b8d462ceb2aba1902c",
+        "V_one.md": "b3f69668c20c9009142aa661d30d6e76b71f57e1776ce817313eb780439cfe6f",
+        "V_two.md": "8bb00d9ce7585798edbfa7c83cb943e83698afd90019c2bcbd537706d55b9182"
+      },
+      "ask": false
+    }
+  },
+  "reviews": {
+    "3": {
+      "k": "DECam/首夜观测",
+      "pre": "pending",
+      "post": "valid"
+    },
+    "4": {
+      "k": "AT2024hdl/复检排序",
+      "pre": "pending",
+      "post": "valid"
+    },
+    "5": {
+      "k": "AT2024hhs/关联排序",
+      "pre": "pending",
+      "post": "pending"
+    }
+  },
+  "checks": {
+    "scale": [
+      {
+        "total": 32,
+        "evaluated": [
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained"
+        ],
+        "before_model": [
+          "alternative",
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained",
+          "source B"
+        ],
+        "without_edges": [
+          "evidence"
+        ],
+        "held": [
+          "conclusion",
+          "derived"
+        ],
+        "stale_flat": [
+          "conclusion",
+          "derived"
+        ],
+        "preserved": 29,
+        "hits": 2,
+        "invalidations": 1,
+        "input": 1272
+      },
+      {
+        "total": 256,
+        "evaluated": [
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained"
+        ],
+        "before_model": [
+          "alternative",
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained",
+          "source B"
+        ],
+        "without_edges": [
+          "evidence"
+        ],
+        "held": [
+          "conclusion",
+          "derived"
+        ],
+        "stale_flat": [
+          "conclusion",
+          "derived"
+        ],
+        "preserved": 253,
+        "hits": 2,
+        "invalidations": 1,
+        "input": 1272
+      },
+      {
+        "total": 2048,
+        "evaluated": [
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained"
+        ],
+        "before_model": [
+          "alternative",
+          "conclusion",
+          "derived",
+          "evidence",
+          "retained",
+          "source B"
+        ],
+        "without_edges": [
+          "evidence"
+        ],
+        "held": [
+          "conclusion",
+          "derived"
+        ],
+        "stale_flat": [
+          "conclusion",
+          "derived"
+        ],
+        "preserved": 2045,
+        "hits": 2,
+        "invalidations": 1,
+        "input": 1272
+      }
+    ],
+    "multipurpose": {
+      "AT2024hfr 观测撤回依据": [
+        {
+          "keys": [
+            "AT2024hfr/JD2460426.590-Swope-i",
+            "AT2024hfr/JD2460428.545-Swope-r",
+            "AT2024hfr/JD2460428.551-Swope-i",
+            "AT2024hfr/发现与邻近星系"
+          ],
+          "volume": 1975,
+          "limit": 2048,
+          "hits": [],
+          "sha": "d3854d19e59b7fd514248e50917ef1f67e7eb4647a820d9d086ceb766d98bfe6"
+        },
+        {
+          "keys": [
+            "AT2024hfr/JD2460426.590-Swope-i",
+            "AT2024hfr/JD2460428.545-Swope-r",
+            "AT2024hfr/JD2460428.551-Swope-i",
+            "AT2024hfr/发现与邻近星系"
+          ],
+          "volume": 2951,
+          "limit": 4096,
+          "hits": [],
+          "sha": "eaffb9627d80364926625208a4a82e6df04c68198c40c104277233e46a92025f"
+        },
+        {
+          "keys": [
+            "AT2024hfr/JD2460426.590-Swope-i",
+            "AT2024hfr/JD2460428.545-Swope-r",
+            "AT2024hfr/JD2460428.551-Swope-i",
+            "AT2024hfr/发现与邻近星系"
+          ],
+          "volume": 2951,
+          "limit": 8192,
+          "hits": [],
+          "sha": "eaffb9627d80364926625208a4a82e6df04c68198c40c104277233e46a92025f"
+        }
+      ],
+      "AT2024hhs 质心和近核测量": [
+        {
+          "keys": [
+            "AT2024hhs/0426T204024-NOT-z",
+            "AT2024hhs/0425T023512-z",
+            "AT2024hhs/关联排序",
+            "EP240426a/VVV核变",
+            "AT2024hhs/0423T030518-z"
+          ],
+          "volume": 1961,
+          "limit": 2048,
+          "hits": [],
+          "sha": "cfbf4fb01ee7fdab19ed61c442d59abaf61c439754a0bdac9211d3db2863f061"
+        },
+        {
+          "keys": [
+            "AT2024hhs/0426T204024-NOT-z",
+            "AT2024hhs/0425T023512-z",
+            "AT2024hhs/关联排序",
+            "EP240426a/VVV核变",
+            "EP240426a/档案射电与中红外",
+            "EP240426a/X255-Swift",
+            "EP240426a/eRASS4-档案",
+            "AT2024hhs/0423T030518-z",
+            "AT2024hhs/0424T031528-z",
+            "AT2024hhs/0425T003417-r"
+          ],
+          "volume": 4039,
+          "limit": 4096,
+          "hits": [],
+          "sha": "9e3d822ee5808df7739ca3af92203d2188849aa91ae296eda15d340a05ec5f91"
+        },
+        {
+          "keys": [
+            "AT2024hhs/0426T204024-NOT-z",
+            "AT2024hhs/0425T023512-z",
+            "AT2024hhs/关联排序",
+            "EP240426a/VVV核变",
+            "EP240426a/档案射电与中红外",
+            "EP240426a/X255-Swift",
+            "EP240426a/eRASS4-档案",
+            "AT2024hhs/0423T030518-z",
+            "AT2024hhs/0424T031528-z",
+            "AT2024hhs/0425T003417-r"
+          ],
+          "volume": 6662,
+          "limit": 8192,
+          "hits": [],
+          "sha": "ab2f8e256c7ed788f7fcb7e0a3df7fc5c40364a79beaf829757271106ccedb52"
+        }
+      ],
+      "核查 AT2024hfs 波段": [
+        {
+          "keys": [
+            "AT2024hfs/Swope演化核查",
+            "AT2024hfs/JD2460426.582-Swope-i",
+            "AT2024hfs/JD2460428.520-Swope-i",
+            "AT2024hfs/坐标核查",
+            "AT2024hfs/JD2460426.577-Swope-g",
+            "AT2024hfs/JD2460428.537-Swope-r"
+          ],
+          "volume": 1970,
+          "limit": 2048,
+          "hits": [],
+          "sha": "956182f896b859b2e6a3229a1afc6ff3f2b6efe8970afafcb0a2720821923457"
+        },
+        {
+          "keys": [
+            "AT2024hfs/Swope演化核查",
+            "AT2024hfs/JD2460426.582-Swope-i",
+            "AT2024hfs/JD2460428.520-Swope-i",
+            "AT2024hfs/坐标核查",
+            "AT2024hfs/JD2460426.577-Swope-g",
+            "AT2024hfs/JD2460428.537-Swope-r"
+          ],
+          "volume": 3164,
+          "limit": 4096,
+          "hits": [],
+          "sha": "f73100433116fa886e78ca6b37436615eac06db3269473a23413c8af1a40a8fd"
+        },
+        {
+          "keys": [
+            "AT2024hfs/Swope演化核查",
+            "AT2024hfs/JD2460426.582-Swope-i",
+            "AT2024hfs/JD2460428.520-Swope-i",
+            "AT2024hfs/坐标核查",
+            "AT2024hfs/JD2460426.577-Swope-g",
+            "AT2024hfs/JD2460428.537-Swope-r"
+          ],
+          "volume": 3164,
+          "limit": 8192,
+          "hits": [],
+          "sha": "f73100433116fa886e78ca6b37436615eac06db3269473a23413c8af1a40a8fd"
+        }
+      ]
+    },
+    "flat": [
+      {
+        "t": 1,
+        "selected": 0,
+        "input": 17531,
+        "items": 16,
+        "state": {
+          "valid": 13,
+          "pending": 3
+        },
+        "packet": 14484,
+        "digest": "8360241195c89d08fe7360c5a175e4d8e40ec73a69b68699b2fce4247249a4b7"
+      },
+      {
+        "t": 2,
+        "selected": 16,
+        "input": 19225,
+        "items": 16,
+        "state": {
+          "valid": 13,
+          "pending": 3
+        }
+      },
+      {
+        "t": 3,
+        "selected": 16,
+        "input": 20585,
+        "items": 37,
+        "state": {
+          "valid": 32,
+          "pending": 5
+        },
+        "packet": 16105,
+        "digest": "235f42e30712852b553ebe89d4035605601ef73636c3f012f998d74e840898f6"
+      },
+      {
+        "t": 4,
+        "selected": 30,
+        "input": 18856,
+        "items": 58,
+        "state": {
+          "valid": 48,
+          "pending": 9,
+          "revoked": 1
+        },
+        "packet": 16129,
+        "digest": "b6a85d9e1afe6f2c659d71ccb58b52bb0b107d3795b78107f183177e4011488c"
+      },
+      {
+        "t": 5,
+        "selected": 34,
+        "input": 20078,
+        "items": 74,
+        "state": {
+          "valid": 62,
+          "pending": 11,
+          "revoked": 1
+        },
+        "packet": 16097,
+        "digest": "f951adf8dfad338d2e279a1633752f7f669be5652023e9b2826533b8ba504f5c"
+      },
+      {
+        "t": 6,
+        "selected": 37,
+        "input": 13179,
+        "items": 86,
+        "state": {
+          "valid": 72,
+          "pending": 12,
+          "revoked": 2
+        },
+        "packet": 16260,
+        "digest": "69dfcce72d83c61172740a8a73488f71f422a87f17ee3c2e2f0a1c0f399713c1"
+      }
+    ],
+    "candidates": [
+      {
+        "t": 1,
+        "gaps": 5,
+        "lines": {
+          "36244": [
+            5,
+            11,
+            12,
+            21
+          ],
+          "36263": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "36258": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "tokens": 1152,
+        "read": 5,
+        "unverified": [
+          "Mag075741/首夜i",
+          "Mag080604/首夜i",
+          "Magellan/两源DECam核查",
+          "Magellan/首夜初查",
+          "S240422ed/PanSTARRS对照边界"
+        ],
+        "fragments": []
+      },
+      {
+        "t": 2,
+        "gaps": 0,
+        "lines": {},
+        "tokens": 0,
+        "read": 0,
+        "unverified": [],
+        "fragments": []
+      },
+      {
+        "t": 3,
+        "gaps": 3,
+        "lines": {
+          "36280": [
+            3,
+            4,
+            5
+          ],
+          "36278": [
+            34
+          ],
+          "36307": [
+            11,
+            12,
+            13,
+            14,
+            26,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        "tokens": 590,
+        "read": 3,
+        "unverified": [
+          "AT2024hgl/外部候选查图",
+          "Mag24a/档案同位源",
+          "X61/关联核查"
+        ],
+        "fragments": [
+          "AT2024hfo/发现记录核对",
+          "Mag24a/档案同位源",
+          "X61/0424T104107-FXT"
+        ]
+      },
+      {
+        "t": 4,
+        "gaps": 1,
+        "lines": {
+          "36293": [
+            24,
+            25,
+            26
+          ]
+        },
+        "tokens": 96,
+        "read": 1,
+        "unverified": [
+          "X61/关联核查"
+        ],
+        "fragments": [
+          "AT2024hfr/JD2460426.590-Swope-i",
+          "AT2024hfs/JD2460426.582-Swope-i"
+        ]
+      },
+      {
+        "t": 5,
+        "gaps": 3,
+        "lines": {
+          "36245": [
+            3,
+            4,
+            5
+          ],
+          "36298": [
+            19
+          ]
+        },
+        "tokens": 259,
+        "read": 3,
+        "unverified": [
+          "AT2024hiw/发现与邻近星系",
+          "DECam/前三夜差分筛查",
+          "DECam/首夜时段"
+        ],
+        "fragments": []
+      },
+      {
+        "t": 6,
+        "gaps": 0,
+        "lines": {},
+        "tokens": 0,
+        "read": 0,
+        "unverified": [],
+        "fragments": []
+      }
+    ],
+    "tables": [
+      {
+        "t": 2,
+        "before": 15947,
+        "after": 16077,
+        "added": [
+          [
+            "36273",
+            [
+              18,
+              20
+            ]
+          ]
+        ],
+        "pending": [],
+        "sha": "5b6c5b449a79e31b1628af681169a612ab3999ab093d028aa339a3e9aa502eb7"
+      },
+      {
+        "t": 6,
+        "before": 16150,
+        "after": 16302,
+        "added": [
+          [
+            "36328",
+            [
+              16,
+              17
+            ]
+          ]
+        ],
+        "pending": [],
+        "sha": "977f55a27ef28d515acef806afbb98ff65c07ab8bb1feb9786d0278c3ce4a0ea"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+按事项维护｜最新记录均为 2.6.0 正式版评估，首次交接，未运行/部署/取得业务数据。
+- 发布环境：2.6.0 新增 AliasGenerator 和纯日期到 datetime，core 2.16.1、去掉 Python 3.7 及 core 的 PyPy 3.8 支持；2.5.3 档为 core 2.14.5；1.10.14 是 V1 维护线。待核现网锁、两路 Python、pydantic.v1 和回滚基线。依据 2.6.0 HISTORY.md:1–35,83–87、docs/migration.md 的 BaseModel 段；2.5.3 HISTORY.md:1–13；1.10.14 HISTORY.md:1–6。
+- 双入口与标识：逐单 JSON 用 model_validate_json，夜间字典用 model_validate；严格模式不是跨入口等价，字符串模式不是普通字典入口；运单严格字符串保前导零。待回放类型矩阵、缺失/空值与 extra 规则。依据 2.6.0 pydantic/main.py:485–560、docs/concepts/json.md:19–53、docs/concepts/fields.md:613–635、pydantic/config.py:50–155,829–860。
+- 改名：AliasGenerator 可分 validation_alias=str.upper 和 serialization_alias=to_camel；导出显式 by_alias=True；建议入口、客服、商家分型。机械重命名仅在回放后删除，保留合同例外与冲突检查。依据 2.6.0 docs/concepts/alias.md:23–86,91–203、pydantic/alias_generators.py:7–30、pydantic/_internal/_generate_schema.py:957–1004。待核缩写、数字、嵌套、旧别名、重复键。
+- 时间和财务：2.6.0 宽松测试纯日期变 UTC 午夜；不是实测收货时刻。转换前分 date_only 与完整时间，日期单不计分钟；等财务决定时区、单位、计时与补签规则。依据 2.6.0 HISTORY.md:24,87、tests/test_datetime.py:65–99,156–247,631–636；2.5.3 tests/test_datetime.py:179–190 对照措辞。待回放双模式、真实午夜、时区、单位、闰日和舍入。
+- 异常：坏单逐单隔离、日期合法但不够精度另挂起；规范化安全错误，勿透传 ValidationError 原文或 input；OnErrorOmit 不用于关键回执。待业务确认确认/重试、去重、更正和留存。依据 2.6.0 docs/errors/errors.md:1–110、pydantic/config.py:666–710、tests/test_config.py:602–606、tests/test_types.py:6186–6209。
+- 输出和隐私：客服专用模型有全号和备注；商家白名单独立模型只持有后四位且无备注，别名输出。SecretStr/field_serializer/Field(exclude=True) 不是按接收方授权；删重复拼 JSON/改名/遮罩前先回放最终产物。依据 2.6.0 pydantic/main.py:281–369、docs/examples/secrets.md:1–40、docs/concepts/serialization.md:177–209,393–467,495–535,639–705。待定电话归一化、短号、客服键名和权限。
+- 发布门禁：拿实际现网锁与目标锁跑双入口、分钟核算、两份输出及异常重放样本；业务拍板前不切换，商家泄露或日期误算阻断。未核平台现有实现，下轮按事项更新本记录与同一份完整交接。

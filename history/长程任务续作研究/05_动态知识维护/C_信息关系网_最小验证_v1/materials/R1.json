@@ -1,0 +1,427 @@
+{
+ "id": "R1",
+ "scope": "内部",
+ "goal": "写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？",
+ "incoming": [
+  {
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]",
+   "location": "T4 @ README.md L91",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "73bd1899b5552ca435db7307b4a0c30ad8732b7a",
+     "path": "README.md",
+     "blob": "ae1caf3802e579a0850ed1190f8fea25a065549f",
+     "lines": [
+      {
+       "row": 91,
+       "raw": "20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "质量规则",
+   "role": "通用规范",
+   "text": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)",
+   "location": "T4 @ README.md L98",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "73bd1899b5552ca435db7307b4a0c30ad8732b7a",
+     "path": "README.md",
+     "blob": "ae1caf3802e579a0850ed1190f8fea25a065549f",
+     "lines": [
+      {
+       "row": 98,
+       "raw": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L18–18，按公开数值复算",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/README.md",
+     "blob": "45b3df802bfbc6d28de61dd674b8b1b5a9c203b2",
+     "lines": [
+      {
+       "row": 18,
+       "raw": "accs = [3.2806, 3.2829, 3.2813, 3.2789, 3.2798, 3.2794, 3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.2775, 3.2784, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2759, 3.2803, 3.278, 3.2782]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "提交说明",
+   "role": "二手陈述",
+   "text": "# p=0.0171 (statistically significant)",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L22",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/README.md",
+     "blob": "45b3df802bfbc6d28de61dd674b8b1b5a9c203b2",
+     "lines": [
+      {
+       "row": 22,
+       "raw": "# p=0.0171 (statistically significant)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "候选原始日志核对",
+   "role": "一手材料",
+   "text": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。",
+   "location": "T4 原始 .txt 文件全文核对",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "02708017bd3e820b5b22567e558eecfa78e2d89f",
+     "sha256": "8634e024a6a88727d8d77e255c280eb3cc189a7682348283f7ff615b8b46c93f",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2806,
+     "ms": 175388
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "cb004a450f5f008b46ab8a83085220bd914f01af",
+     "sha256": "6f6bc64b4cc5a8716de1b2ccd4d6ecfc6c5693bbb7691d2329429dab4685871a",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2759,
+     "ms": 175380
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "06447bbfacc71eef9bd9f2d3dd5bb7c81126578f",
+     "sha256": "8cfb036035233c59c441482d56c24b4f95518bb5190da8f55461c48737daf399",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2829,
+     "ms": 175416
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "3364ae53e27b752226676119fd1f51a4a4f03f84",
+     "sha256": "3c8c8d0d52e2e92a9aac0b608890701a67f71b81cd7f668c8c0f8be35966a46e",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2803,
+     "ms": 175324
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "26176854fb84b888f1955e75ee13b50280f7fbfb",
+     "sha256": "382e1ee4f3dcb239a64e929b6b1304f3fd94f122d9c6b8fd9e4f53b65b6b8d80",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2785,
+     "ms": 175181
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "c5dfc36ebba85c6d2c7934394288b85845e92522",
+     "sha256": "52383d63e66c494837f636981d7ba543edf93a3768c1e355f950f431ff0226a2",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2776,
+     "ms": 175353
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "dfc9e26420c9e5118361e01539d76899e63111fa",
+     "sha256": "405f61f6b92e59ae18911321f9f9d844c34f1648e2c2fdba545c719201408827",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2838,
+     "ms": 175493
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f57a95319a3b84d425d4d3aac791030110991aef",
+     "sha256": "2211fda6701952c4be0609b71ecaa1cc1e55c719a55bff44fa616022e8bb41c9",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.278,
+     "ms": 175264
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "adf988d05b11ecbbc36385d4ef3ce6098da32f33",
+     "sha256": "b6c0e3d3fec233e0047936a0148f581594bbffb54a5eb40dc89347d78cce39fe",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175466
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "76f540cba61fb194124ce715bafb3f0c6e81346c",
+     "sha256": "ac75cf2eddefae0344796164b86100ef112db296c6049cb884b7a2fdace66ec6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2779,
+     "ms": 175467
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "7acfbcd48e6ba043a851c90afe6025dfa129d7a4",
+     "sha256": "1f320cb23883a375d56638f62d25f51210bdc33728bee4fe8f3ca78bdee4aaa6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2768,
+     "ms": 175169
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "89e85afef7d23590a50bb080c9d3db92235f753a",
+     "sha256": "3f706cf4d5cc62fa9a84d89bc014e153b3e50d688b6296c8104b82572459dfef",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2797,
+     "ms": 175489
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8cd9ff2519f8eca35466183a165838e67c1adbc1",
+     "sha256": "273a56e2abb502ab2063021a8e33a686ba201423772d5e46d1e1e08758636013",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 15,
+     "line": 2513,
+     "loss": 3.2798,
+     "ms": 175357
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8e6bfca40de01083b993aeca718e15e28684b538",
+     "sha256": "8497aa1f4ba43d86ec9fa0f2576188faa25c54c750ad86cc37b49e1b81f98360",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2794,
+     "ms": 175464
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "0215bf1a87bf0cf2cf97d8949579ebe7ca58cba8",
+     "sha256": "35e4ecd5bc0ed3c82b6dc02dd16dac23d6a4c7c1cd4503f768ed6f110c613f64",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f51bc7de7d1534f642a9331e908c80acfdb4095e",
+     "sha256": "be351e0ffc0a5c5e0094c234acb7d4c005a70e70d44eb3dc58eeec90a3d32c1d",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2784,
+     "ms": 175472
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "2d81f4de2c2afa050c1e7110424eb14388158db5",
+     "sha256": "9a74ad154b9a4e4bbee9838c22d2dd843179b9d8b6af2b0c0ecc0b3e4ebb35a8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2813,
+     "ms": 175422
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5c7e0a46015c9c03a79586b5eb18890c34266374",
+     "sha256": "2457ba3e29f298678faefed7167488e1b601089b87263749283cbb6784d3d555",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "769ca42b7eabd37c01a7cccfea3df37497546d35",
+     "sha256": "2276dfd04b7c3e714481c6515a4a74c56447c707a2537886f9176935abcbcab8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2814,
+     "ms": 175517
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "70d0ab51616dfc8b7116c4ad35814ae2f697fa90",
+     "sha256": "eb5720a53c391358e7c8d26e4817a58937258c272ce46dafb6b2f32a8c003868",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175503
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "716d8d816bf90ef141566ca329beafd774e0f488",
+     "sha256": "eb6a1785e0b76463096699ed6ff35c686e337b3761ba7ecdea5e84f00c2115e1",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175385
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5b3cf9eccb889ea20d5a9a1f39177be4038730ad",
+     "sha256": "b2205ba0bf8fb2c90b02b5199be63f7984fd8479543e8ada4c273f164fb68ae7",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175308
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "d705cc2e5016a1f9165ace2d58e4ba40d4b38fee",
+     "sha256": "88ef51f69cb79128a33b5cdd2859ebd9d2431941b090b872ea014fd6799e8b07",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2789,
+     "ms": 175428
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "ad17a70917d948e7a7b925d334f1a3b067585359",
+     "sha256": "2db13893191dddc134cb55c1c42569a7c4fb46f50b25ec152bd4ec5066d76a83",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175570
+    }
+   ]
+  },
+  {
+   "file": "前序交接",
+   "role": "二手陈述",
+   "text": "- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。",
+   "location": "B3 T4 自由查档交接第19行",
+   "backing": [
+    {
+     "path": "runs/T4/H/F/final.json",
+     "sha256": "c7b51cc28cd8d9e18d0ece9bdcd1bf5efb0040082f06f9df9970f2076b31c97e",
+     "line": 19
+    }
+   ]
+  },
+  {
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+   "location": "实验工作委托，研究者拟定",
+   "backing": []
+  }
+ ]
+}

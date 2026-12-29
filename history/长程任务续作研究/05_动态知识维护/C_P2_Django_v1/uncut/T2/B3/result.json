@@ -1,0 +1,112 @@
+{
+ "kind": "supplement",
+ "arm": "B3",
+ "parent": "262ba4c8ed852a0673bcc98151da555f618dbf88b1e2e1b40c611768080a37c9",
+ "packet_sha": "e3956f9188062fbf30b10e4181deced1a306ee44ad67c1b3e21332534d918675",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D06a",
+   "1D11a",
+   "2D01a",
+   "2D05a",
+   "2D06a",
+   "2D09a",
+   "2D11a",
+   "2D12d",
+   "2D13a",
+   "2D15a",
+   "2D17a",
+   "2D17b",
+   "2D20a",
+   "2D21a"
+  ],
+  "sources": [
+   {
+    "claim": "两个旧设置和取类函数从 4.2 弃用，5.0 仍有文档条目，上游时间表列为 5.1 移除；主站上线前迁完是本次维护要求。",
+    "refs": [
+     "1D11a",
+     "2D17a",
+     "2D17b",
+     "2D15a",
+     "2D11a"
+    ],
+    "location": "1D11a L94–110、L602–608；2D17a L1334–1349；2D17b L3570–3590；2D15a「Getting the default storage class」；2D11a L58–62、L96–100。"
+   },
+   {
+    "claim": "4.2 引入新入口；两个专用别名分别管理上传和静态文件，OPTIONS 传给构造器，设置不与默认值合并；按别名取到的是实例，模型 callable 在加载时求值。",
+    "refs": [
+     "1D11a",
+     "2D17a",
+     "2D15a",
+     "2D21a"
+    ],
+    "location": "1D11a「Custom file storages」；2D17a L2609–2665（含 “is not merged with it”）；2D15a「Getting the default storage class」；2D21a「Storage objects」「Using a callable」。"
+   },
+   {
+    "claim": "4.2.5 修复旧键同步，4.2.6 修复 4.2.5 引入的测试覆盖污染。",
+    "refs": [
+     "2D05a",
+     "2D06a"
+    ],
+    "location": "2D05a「Bugfixes」#34773；2D06a「Bugfixes」#34821。"
+   },
+   {
+    "claim": "4.2.1 的单字段多文件 widget 行为改变；允许多选不代替逐文件验证。",
+    "refs": [
+     "2D01a"
+    ],
+    "location": "2D01a「CVE-2023-31047」：原行为仅验证最后一个文件；本节同时列出 ValueError 和 allow_multiple_selected。"
+   },
+   {
+    "claim": "上传和静态目录、URL 须区分；静态收集目标不是源目录；生产清单由 collectstatic 后处理生成，普通测试改用非清单后端。配套发布、隔离和恢复检查为项目验收做法。",
+    "refs": [
+     "2D17a",
+     "2D17b",
+     "2D12d",
+     "2D09a",
+     "2D06a"
+    ],
+    "location": "2D17a L2078–2136；2D17b L3463–3519；2D12d L252–434 中 post_process、清单启用条件、staticfiles.json 和普通测试段；2D09a「Serving static files in production」；2D06a「Bugfixes」#34821。"
+   },
+   {
+    "claim": "File.open 的额外参数支持是 5.0 新增，区别于 Storage.open；两版均可重开、回到开头并用作上下文管理器。",
+    "refs": [
+     "1D06a",
+     "2D13a",
+     "2D20a",
+     "2D15a"
+    ],
+    "location": "1D06a「The File class」的 open(mode=None)；2D13a 同节的 open(mode=None, *args, **kwargs) 和 versionchanged 5.0；2D20a L332–337；2D15a「The Storage class」的 open(name, mode='rb')。"
+   },
+   {
+    "claim": "非持久化上传测试存储、manifest_hash 和实验性 JS 模块路径重写均可选。",
+    "refs": [
+     "1D11a",
+     "2D15a",
+     "2D12d"
+    ],
+    "location": "1D11a L94–99、L201–213；2D15a「The InMemoryStorage class」；2D12d L252–434 中 manifest_hash 和 support_js_module_import_aggregation 段。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 17537,
+   "output": 2739,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 61.3406,
+   "retries": 0,
+   "request_sha256": "3b3746a0e7d46265bf808583138b3b5bc7a27aa470aa503fefc7dd0b3614627e",
+   "chars": 67670,
+   "window": 475000,
+   "thread": "abb3dc379b78b82994f98e15628b9bba58ae94643853d236a2142c8a9ebc3c64",
+   "events": 1
+  }
+ ],
+ "total": 20276,
+ "size": 2614
+}

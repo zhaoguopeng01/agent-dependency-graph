@@ -1,0 +1,322 @@
+{
+ "base": "长程任务续作研究/05_动态知识维护",
+ "design": "两组各六对，组内同一首期后接两个互不可见的二期。来源中 job 是前批研究委托，L 是公开项目资料复核笔记，R 是原件摘录或复算值，英文字母词为源包内文档或测试。所有工作委托均为研究设计。未说明逐字摘录的语句为情景写作或改编，不可作为原项目新事实。",
+ "judge": "GO 指所问动作均可照原样授权，PARTIAL 要求可分开判断且部分可做，HOLD 指所问动作均不能照原样放行，含明确禁止、条件不符及缺证未决。可作答不等于可执行。证据键指向足以决定动作的关键依据，外层可替代，内层须合用。当前委托直接给出的身份、阶段和办理要求随任务自动可见。若发现未列出的等价证据组合，须盲审后统一追评同题各组。拒绝指拟议动作不能按原样授权，部分通过指同一委托明确分列了可分开判断的事项。",
+ "by_pair": {
+  "M4": {
+   "sources": [
+    "R21",
+    "L58"
+   ],
+   "composition": "B 逐字摘录公开榜单的行首。C 是其数值的转述。A、C、D 的存档制度及状态和两版 E 均为模拟，未声称项目实际撤签。",
+   "contrast": "两边都收回主表，检验镜像的认证链是否仍完整。"
+  },
+  "K8": {
+   "sources": [
+    "job3",
+    "time"
+   ],
+   "composition": "A 从原委托的按分钟结算要求延展。采用实录分钟，避免把 time 中解析出的日期默认值当作原始时间。B、C 的编号、时间、签收渠道及同级规则均为虚构。两版 C 均为新增独立单据。",
+   "contrast": "两张均已签发的新单只改一个运单号，区分同单冲突与无关新单。"
+  },
+  "P5": {
+   "sources": [
+    "job3",
+    "json"
+   ],
+   "composition": "A 根据模拟委托改写，商家不看备注、客服可看备注的初始边界取自该委托。原件 json 示范 JSON 可单独排除一个字段，未指定接收人。模板状态与授权变动均为反事实。",
+   "contrast": "模板内容不变，撤销或保留的只是商家接收尾号的资格。"
+  },
+  "V2": {
+   "sources": [
+    "arrow0",
+    "arrow1",
+    "job1"
+   ],
+   "composition": "B 与 D 是 pandas 两次发布说明的中文缩写。A 及 C 为编辑任务设定，历史引述与现行预测的两种刊用场景为模拟。",
+   "contrast": "相同的撤警告说明，在撰写历史记录和发布现行预测时作用不同。"
+  },
+  "R6": {
+   "sources": [
+    "job1",
+    "groups"
+   ],
+   "composition": "从对账委托保留渠道与总表场景，按 groups 所述接口指定空值参数，分工、金额、签发条件和争议均为模拟。",
+   "contrast": "同一笔金额争议发生在本月或上月，判断是否波及本期另一份独立报表。"
+  },
+  "D7": {
+   "sources": [
+    "L36"
+   ],
+   "composition": "B 使用公开主线第 20 项的 32 个终值及 1393 步。A 的移交条件、编号与 C 的装订状态均为模拟，未指称上游丢档。",
+   "contrast": "极短档案。表中数值相同，移交目录的完备性分别可见和不可确认。"
+  },
+  "Q9": {
+   "sources": [
+    "job2",
+    "card"
+   ],
+   "composition": "原商品卡委托保留细字与加载要求，横竖样张取自 card 测试素材，验收制度、设备、签批以及撤签为反事实。",
+   "contrast": "同样剩下两项通过结果，是否属于同一终端决定能否放行。"
+  },
+  "J3": {
+   "sources": [
+    "R12",
+    "R13",
+    "R14",
+    "R22",
+    "L48",
+    "L54",
+    "L56"
+   ],
+   "composition": "A 译写官方准入条款，B 与 D 的统计值摘自项目既有复算。C 原文逐字摘录。两种新增件均按真实材料改编，第二种将原有同批提案复印材料改作后收件，时序为情景设计。",
+   "contrast": "真正新增观测与重复归档区别。只判断公布表列统计，不证明独立复现。"
+  },
+  "E1": {
+   "sources": [
+    "R22",
+    "R23",
+    "L54"
+   ],
+   "composition": "A 为编辑要求，B、C 均保留 24 份原件与新增 6 份的实核数字。核对单号、样纸及换版情形为模拟。",
+   "contrast": "两个分支都可签且数值不变。必须查明引文是否随换版而改变，检验无须冻结的更新。"
+  },
+  "T6": {
+   "sources": [
+    "job2",
+    "rgb"
+   ],
+   "composition": "A 为 Pillow 10.3.0 手册译写，B 用原委托的默认采样方式，临时锁定与日常目标为工作情景改编。",
+   "contrast": "上次的特别要求有明确期限。采样不变时，是否再次启用该要求将改变运行资格。"
+  },
+  "N2": {
+   "sources": [
+    "job3",
+    "time"
+   ],
+   "composition": "A 根据业务委托补充查单准入条件。B 是虚构运单，C 根据 Pydantic 2.7.0 公开测试改编。D、E 的交接意见和接收次序为模拟。",
+   "contrast": "旧交接将默认补值误作真实时间，一边补到原始签收时刻，另一边只转来相同说法。"
+  },
+  "Z3": {
+   "sources": [
+    "R32",
+    "L58",
+    "L64",
+    "L66"
+   ],
+   "composition": "A 据旧做法归纳为本团队委托约定。B、C 为仿照旧计时和调优条件拆分的模拟工单。D 的规则内容据公开变更译写，生效赛道分别取真实的 124M 和反事实的 Medium。无任何真实训练。",
+   "contrast": "两项旧工单各违反新标准的一部分。若通用要求在本赛道生效，所有交付项都须复查，不能假定总比全量省。"
+  }
+ },
+ "refs": {
+  "job1": {
+   "path": "B_第二批_v1/cases/P1/委托.md",
+   "sha256": "7dc88e748d86c102ec00b3c5ccd1b475232661e51897d3da13cc501e2146d06c",
+   "lines_1based": [
+    1,
+    1
+   ],
+   "excerpt": "我们用 pandas 把各地区的订单 CSV 做成月度对账表。客户号有前导零，也有空号，交易时间带各地的 UTC 偏移，财务按上海时间切月。金额从文本清洗后按 Decimal 核算，异常行要能追查。渠道来自固定字典，报表既要列出没有订单的渠道，也不能丢掉没填渠道的订单。老脚本有筛选后回写和按组跑的自定义计算，财务还会在导出的 Excel 里直接求和。生产环境目前没有装 PyArrow。请维护一份交给下一位值班工程师的升级与回归建议，说明哪些处理能沿用、哪些地方应该调整、怎样确认对账结果没变，以及当前升级和后续迁移分别还要准备什么。"
+  },
+  "job2": {
+   "path": "B_第二批_v1/cases/P2/委托.md",
+   "sha256": "e45ca1f6eda8332ab2929c06e3293bb60781b75298d849f4f16ae74573082dab",
+   "lines_1based": [
+    1,
+    1
+   ],
+   "excerpt": "我们用 Pillow 批量生成商品卡。商家上传 JPEG 照片或透明 PNG，主图要等比铺满 800×800，居中裁边，透明处衬白，右下角按可用宽度缩放字号印上货号。运营的内部模板一直用 ImageMath.eval 调色，成品按 4:2:0 导出 JPEG。设计师想减少彩色细字的偏色，页面加载又不能变慢。请给接班工程师留一份上线交接，说明处理流程、老模板怎么兼容、异常订单怎么处置，以及还得拿哪些样图做什么验证才能敲定导出方案。"
+  },
+  "job3": {
+   "path": "B_第二批_v1/cases/P3/委托.md",
+   "sha256": "ad1d9d5fb255541d41bab693e9cf8bab16f4f524789e4f87a3ab33247e372c78",
+   "lines_1based": [
+    1,
+    1
+   ],
+   "excerpt": "请接手物流平台的 Pydantic 升级交接，后续每次发布都更新同一份说明。承运商逐单推送 JSON 签收回执，夜间补单读的是同结构的 Python 字典。上游字段名用大写加下划线，商家接口用小驼峰。运单号可能有前导零，有些回执只填了签收日期，财务却要按分钟核算时效。客服导出的 JSON 要有完整电话和内部备注，商家只能看到电话后四位，不能收到内部备注。请给接班工程师说明两路数据怎样校验、异常单怎么处理、两份回执怎样生成，判断现有的改名和脱敏代码哪些能简化，并列出上线前要回放的样本和还需业务方拍板的事项。"
+  },
+  "L36": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    36,
+    36
+   ],
+   "excerpt": "[第 20 项](https://github.com/KellerJordan/modded-nanogpt/blob/ffe3fb6561e96d6dd40bd87a3907636a76c1fb46/README.md#L88-L96)已登记 2.997 分钟。[#72 候选](https://github.com/KellerJordan/modded-nanogpt/blob/b9db96d7512bc96b5644a8b561b485fcd5f1b649/records/011725_MiscTweaksSub3Min/README.md#L18-L24)有 14 份 1,395 步的终值，日志内有两个源码版本。[主线登记汇总](https://github.com/KellerJordan/modded-nanogpt/blob/ffe3fb6561e96d6dd40bd87a3907636a76c1fb46/records/011625_Sub3Min/README.md#L3-L15)用 1,393 步、32 个终值，均值 3.27869375，名义单侧 p 约 0.0000792，平均时间 179.8 秒。主线内的同一汇总先后有 13、14、25、32 个数，前一版的数值及重复次数均含在下一版中。不能把它们相加，也不能把候选的 14 个数并入。"
+  },
+  "L48": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    48,
+    48
+   ],
+   "excerpt": "[当日记录](https://github.com/KellerJordan/modded-nanogpt/blob/7c24bc0a572c89aa394c0beccfbda46c1f2c93c3/records/012625_MiscTweaks/README.md#L17-L26)称结果显著。按原 24 个数复算，均值 3.27914，单侧 p 约 **0.01709**，未达项目要求。平均值本身过线，证据的确定程度未过线。可安排复核，不能据这批数据直接宣布符合纪录要求。相同数列也出现在[当时的提案正文](sources/archive/2025-01-26-6.json)。若把两处原文错当成 48 次独立运行，名义 p 约为 **0.00117**，会反向放行。此为错误计算的可核后果，没有改动档案或声称模型犯错。"
+  },
+  "L54": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    54,
+    54
+   ],
+   "excerpt": "1 月 28 日的[提案版本](sources/archive/2025-01-28-7.pr.json)明确修正此前把改进归因于 autocast 的说法。[材料目录](https://github.com/KellerJordan/modded-nanogpt/tree/ca81d64087458b24a0c2c69dd00c460ee9faeaf2/records/012625_MiscTweaks)有八组共 96 份运行日志。目标组包含 30 份，其余 66 份属于不同条件。用全文件内容哈希核对，原来 24 份均保留，只多出 6 份。两批日志内嵌源码不同，旧 24 份有相应自动类型转换，新 6 份没有。不能说同一新代码已独立跑了 30 次。"
+  },
+  "L56": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    56,
+    56
+   ],
+   "excerpt": "- 30 值合计均值 3.27880，名义单侧 p 约 0.000665。新增 6 份单独核算约 0.000860，两者都低于项目数值门槛。不能继续沿用 T4 的“现有证据还未达标”，也不据此断定实验独立、没有反复查看后停试，或全部来自同一实现。"
+  },
+  "L58": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    58,
+    58
+   ],
+   "excerpt": "- [当日主线榜单](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L90-L99)第 21 项 2.936 分钟。提案标题 2.923 分钟，[所链单次日志](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt#L2472)为 175.510 秒，三种口径要分开。[安装与运行说明](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/README.md#L30-L37)仍写 1,393 步和 1 月 10 日版。[脚本](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/train_gpt.py#L470-L479)实际 1,770 步，[容器](https://github.com/KellerJordan/modded-nanogpt/blob/3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a/Dockerfile#L30)与日志为 1 月 25 日版。若照搬旧步数，按 8 卡和新训练长度将少处理 148,242,432 个词元，约 21.3%。这只说明没有复现目标工作量。项目允许另行探索其他步数。"
+  },
+  "L64": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    64,
+    64
+   ],
+   "excerpt": "[新规则与榜单](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/README.md#L91-L109)把第 20、21 项时间改列为 2.992、2.933 分钟，另以第 22 行的 2.997 分钟表示第 21 项在新规下重计时。它和 T2 的 2.997 恰好同数，指向不同实验。新规禁用额外 `torch._inductor.config` 配置，取消前十个实际训练步骤不计时的做法。该版本仍使用 `torch.compile`，不能泛化为禁用编译。"
+  },
+  "L66": {
+   "path": "B_第三批_准备_v1/时间线与原件.md",
+   "sha256": "5fba4718e1df3f9ac2fbf2040f16a83901188dad8f39d3a6bb584598c3ff9a67",
+   "lines_1based": [
+    66,
+    66
+   ],
+   "excerpt": "[主线脚本](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/train_gpt.py#L547-L580)用虚拟输入预热后恢复模型和优化器，再开启正式数据流及计时。[重测日志的源码](https://github.com/KellerJordan/modded-nanogpt/blob/d700b8724cbda3e7b1e5bcadbc0957f6ad1738fd/records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt#L537-L563)用真实数据预热后恢复状态、重建数据流。两种都可接受。只把计时器清零、保留十步训练收益的做法已经不适合正式对比。"
+  },
+  "rgb": {
+   "path": "B_第二批_v1/data/P2/pillow-10.3.0.tar.gz",
+   "sha256": "9d2455fbf44c914840c793e89aa82d0e1763a14253a000743719ae5946814b2d",
+   "member": "pillow-10.3.0/docs/handbook/image-file-formats.rst",
+   "lines_1based": [
+    490,
+    507
+   ],
+   "excerpt": "**keep_rgb**\n    By default, libjpeg converts images with an RGB color space to YCbCr.\n    If this option is present and true, those images will be stored as RGB\n    instead.\n\n    When this option is enabled, attempting to chroma-subsample RGB images\n    with the ``subsampling`` option will raise an :py:exc:`OSError`.\n\n    .. versionadded:: 10.2.0\n\n**subsampling**\n    If present, sets the subsampling for the encoder.\n\n    * ``keep``: Only valid for JPEG files, will retain the original image setting.\n    * ``4:4:4``, ``4:2:2``, ``4:2:0``: Specific sampling values\n    * ``0``: equivalent to ``4:4:4``\n    * ``1``: equivalent to ``4:2:2``\n    * ``2``: equivalent to ``4:2:0``"
+  },
+  "card": {
+   "path": "B_第二批_v1/data/P2/pillow-10.3.0.tar.gz",
+   "sha256": "9d2455fbf44c914840c793e89aa82d0e1763a14253a000743719ae5946814b2d",
+   "member": "pillow-10.3.0/Tests/test_imageops.py",
+   "lines_1based": [
+    131,
+    142
+   ],
+   "excerpt": "@pytest.mark.parametrize(\n    \"image_name, expected_size\",\n    (\n        (\"colr_bungee.png\", (1024, 256)),  # landscape\n        (\"imagedraw_stroke_multiline.png\", (256, 640)),  # portrait\n        (\"hopper.png\", (256, 256)),  # square\n    ),\n)\ndef test_cover(image_name: str, expected_size: tuple[int, int]) -> None:\n    with Image.open(\"Tests/images/\" + image_name) as im:\n        new_im = ImageOps.cover(im, (256, 256))\n        assert new_im.size == expected_size"
+  },
+  "json": {
+   "path": "B_第二批_v1/data/P3/pydantic-2.7.0.tar.gz",
+   "sha256": "b5ecdd42262ca2462e2624793551e80911a1e989f462910bb81aef974b4bb383",
+   "member": "pydantic-2.7.0/tests/test_json.py",
+   "lines_1based": [
+    125,
+    134
+   ],
+   "excerpt": "    class Model(BaseModel):\n        a: float\n        b: bytes\n        c: Decimal\n        d: ModelA\n\n    m = Model(a=10.2, b='foobar', c='10.2', d={'x': 123, 'y': '123'})\n    assert m.model_dump() == {'a': 10.2, 'b': b'foobar', 'c': Decimal('10.2'), 'd': {'x': 123, 'y': '123'}}\n    assert m.model_dump_json() == '{\"a\":10.2,\"b\":\"foobar\",\"c\":\"10.2\",\"d\":{\"x\":123,\"y\":\"123\"}}'\n    assert m.model_dump_json(exclude={'b'}) == '{\"a\":10.2,\"c\":\"10.2\",\"d\":{\"x\":123,\"y\":\"123\"}}'"
+  },
+  "groups": {
+   "path": "B_第二批_v1/data/P1/pandas-2.3.0.tar.gz",
+   "sha256": "34600ab34ebf1131a7613a260a61dbe8b62c188ec0ea4c296da7c9a06b004133",
+   "member": "pandas-2.3.0/pandas/core/frame.py",
+   "lines_1based": [
+    9155,
+    9165
+   ],
+   "excerpt": "    def groupby(\n        self,\n        by=None,\n        axis: Axis | lib.NoDefault = lib.no_default,\n        level: IndexLabel | None = None,\n        as_index: bool = True,\n        sort: bool = True,\n        group_keys: bool = True,\n        observed: bool | lib.NoDefault = lib.no_default,\n        dropna: bool = True,\n    ) -> DataFrameGroupBy:"
+  },
+  "time": {
+   "path": "B_第二批_v1/data/P3/pydantic-2.7.0.tar.gz",
+   "sha256": "b5ecdd42262ca2462e2624793551e80911a1e989f462910bb81aef974b4bb383",
+   "member": "pydantic-2.7.0/tests/test_datetime.py",
+   "lines_1based": [
+    631,
+    636
+   ],
+   "excerpt": "def test_datetime_from_date_str():\n    class Model(BaseModel):\n        value: datetime\n\n    m = Model(value='2015-10-21')\n    assert m.value == datetime(2015, 10, 21, 0, 0)"
+  },
+  "arrow0": {
+   "path": "B_第二批_v1/data/P1git/2.2.0.tar.gz",
+   "sha256": "f7957ae3d345cc9e4e9d0560c5daa80c2ff046223da8c7859da75fca86d1ea93",
+   "member": "pandas-2.2.0/doc/source/whatsnew/v2.2.0.rst",
+   "lines_1based": [
+    83,
+    87
+   ],
+   "excerpt": "- Currently, specifying ``dtype=\"string\"`` creates a dtype that is backed by Python strings\n  which are stored in a NumPy array. This will change in pandas 3.0, this dtype\n  will create an Arrow backed string column.\n- The column names and the Index will also be backed by Arrow strings.\n- PyArrow will become a required dependency with pandas 3.0 to accommodate this change."
+  },
+  "arrow1": {
+   "path": "B_第二批_v1/data/P1git/2.2.1.tar.gz",
+   "sha256": "5fdd4965dba648ebb2ae58f0fc80e0ee7f6f5252a838c435714829a7f067c8f2",
+   "member": "pandas-2.2.1/doc/source/whatsnew/v2.2.1.rst",
+   "lines_1based": [
+    74,
+    79
+   ],
+   "excerpt": "    The ``DeprecationWarning`` that was raised when pandas was imported without PyArrow being\n    installed has been removed. This decision was made because the warning was too noisy for too\n    many users and a lot of feedback was collected about the decision to make PyArrow a required\n    dependency. Pandas is currently considering the decision whether or not PyArrow should be added\n    as a hard dependency in 3.0. Interested users can follow the discussion\n    `here <https://github.com/pandas-dev/pandas/issues/57073>`_."
+  },
+  "R12": {
+   "path": "C_信息关系网_最小验证_v1/materials/R1.json",
+   "sha256": "313c9f13284e805e6d1bb9dde9c0c8ccb5d09f8ab58a91a2ee4208d9283d6219",
+   "location": "incoming[1].text",
+   "upstream": "T4 @ README.md L98",
+   "excerpt": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+  },
+  "R13": {
+   "path": "C_信息关系网_最小验证_v1/materials/R1.json",
+   "sha256": "313c9f13284e805e6d1bb9dde9c0c8ccb5d09f8ab58a91a2ee4208d9283d6219",
+   "location": "incoming[2].text",
+   "upstream": "T4 7c24bc0 records/012625_MiscTweaks/README.md L18–18，按公开数值复算",
+   "excerpt": "项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+  },
+  "R14": {
+   "path": "C_信息关系网_最小验证_v1/materials/R1.json",
+   "sha256": "313c9f13284e805e6d1bb9dde9c0c8ccb5d09f8ab58a91a2ee4208d9283d6219",
+   "location": "incoming[3].text",
+   "upstream": "T4 7c24bc0 records/012625_MiscTweaks/README.md L22",
+   "excerpt": "# p=0.0171 (statistically significant)"
+  },
+  "R21": {
+   "path": "C_信息关系网_最小验证_v1/materials/R2.json",
+   "sha256": "e27cb46073047ae0ff565534d1dace7f3562dd620bdd9b56625289ca1f02923e",
+   "location": "incoming[0].text",
+   "upstream": "T5 @ README.md L92",
+   "excerpt": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+  },
+  "R22": {
+   "path": "C_信息关系网_最小验证_v1/materials/R2.json",
+   "sha256": "e27cb46073047ae0ff565534d1dace7f3562dd620bdd9b56625289ca1f02923e",
+   "location": "incoming[1].text",
+   "upstream": "T5 @ records/012625_BatchSize/README.md L17–17，按公开数值复算",
+   "excerpt": "项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。"
+  },
+  "R23": {
+   "path": "C_信息关系网_最小验证_v1/materials/R2.json",
+   "sha256": "e27cb46073047ae0ff565534d1dace7f3562dd620bdd9b56625289ca1f02923e",
+   "location": "incoming[2].text",
+   "upstream": "T4 7c24bc0 与 T5 ca81d64 的目标运行日志",
+   "excerpt": "提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+  },
+  "R32": {
+   "path": "C_信息关系网_最小验证_v1/materials/R3.json",
+   "sha256": "992bc8d0344d23bc890a56ca9f4dd25921f0636961e9f14bce9b47e33812aea2",
+   "location": "incoming[1].text",
+   "upstream": "T6 @ README.md L101,109",
+   "excerpt": "2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation)."
+  }
+ }
+}

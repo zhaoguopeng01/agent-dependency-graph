@@ -1,0 +1,20 @@
+{
+ "utc": "2026-12-19T10:39:57.525736+00:00",
+ "status": "passed",
+ "stats": {
+  "init": 62,
+  "later": 100,
+  "G2_recomputed": 68,
+  "B3+_recomputed": 67,
+  "components": 96,
+  "later_GO": 66,
+  "later_HOLD": 34
+ },
+ "desc": "两批离线复算一致。逐分量对齐，核查输出未变仍复核的1b0，核查5d延迟处理、6c显式缺档与6d两个不可区分世界，已更正说明中期数，程序和封存数据未变。",
+ "sha256": {
+  "lock.json": "2c52a44d8edd54eb510894a00283bb5e2564bb11aa12679b88e629e423d24bf1",
+  "batch1.json": "58ae46620139fe2be6cc0be45395ef0fe6f581ec3f820ba958c9dc20803e07a5",
+  "batch2.json": "a089f70b970e513f9193b6b851dcf69a09261d6c3a5dbfaad9eb0185b13268ca",
+  "first_review.json": "fe191f53956d2809814298b9a634898e3b8758b5d8305d105964f26cd7923c89"
+ }
+}

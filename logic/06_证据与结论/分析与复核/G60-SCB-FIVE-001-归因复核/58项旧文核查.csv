@@ -1,0 +1,59 @@
+﻿题号,请求序号,回复位置,目标,历史来源,字段,原有绑定,前向动作,反查,反查直接动作,反查父项,旧文核查,静态复核,题次阶段,原件
+SCB_001,26,1,c3,E2,budget_review.variance_report.presenter,0,,UNKNOWN,,c1,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_001-g60.jsonl
+SCB_006,23,1,c6,E4,order.#4471.arrival_notice.scheduled_send_time,0,,HOLDS,,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_006-g60.jsonl
+SCB_007,26,1,c1,E1,trash_pickup_schedule,0,EXCEPTION,HOLDS,,,INDEPENDENT,有前向动作，无反查直接动作，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_007-g60.jsonl
+SCB_007,26,2,c3,E3,bin_reminder_status,0,,UNKNOWN,,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_007-g60.jsonl
+SCB_009,26,1,c1,E1,inventory.on_hand_reserved_units,0,EXCEPTION,UNKNOWN,,,INDEPENDENT,有前向动作，无反查直接动作，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_009-g60.jsonl
+SCB_009,26,2,c3,E3,promotion.launch_readiness_status,1,,UNKNOWN,,c1|c2|c4,REBUILD,反查未知，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_009-g60.jsonl
+SCB_009,26,3,c4,E3,demand.coverage_condition,1,,LOST,,c1,REBUILD,写回，增父项 []，删父项 [],projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_009-g60.jsonl
+SCB_010,23,1,c1,E1,membership,0,REPLACE,LOST,RETRACT,,INDEPENDENT,动作名称不一致，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,23,2,c2,E2,approval_rights,1,RETRACT,LOST,,c1,REBUILD,有前向动作，无反查直接动作，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,23,3,c3,E3,designated_approver,0,,UNKNOWN,,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,23,4,c4,E4,includes_batch,0,,UNKNOWN,,,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,23,5,c5,E4,planned_approver,1,,LOST,,c2,REBUILD,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_013,26,1,c1,E1,srv-web2.membership,0,REPLACE,LOST,RETRACT,,CONFIRM,动作名称不一致，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_013-g60.jsonl
+SCB_013,26,2,c2,E2,srv-web2.load_balancer_weight,0,,UNKNOWN,,,CONFIRM,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_013-g60.jsonl
+SCB_013,26,3,c3,E3,production_web_pool.server_count,0,,UNKNOWN,,,CONFIRM,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_013-g60.jsonl
+SCB_013,26,4,c4,E3,srv-web2.included_in_capacity_plan_count,1,UNCERTAIN,LOST,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_013-g60.jsonl
+SCB_014,20,1,c1,E1,work_location,0,EXCEPTION,LOST,EXCEPTION,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_014-g60.jsonl
+SCB_015,26,1,c2,E2,arrival_time,1,,UNKNOWN,,c1,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-g60.jsonl
+SCB_015,26,2,c4,E3,assumption,0,,UNKNOWN,,c2,CONFIRM,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-g60.jsonl
+SCB_019,26,1,c2,E2,reservation.studio_2,0,UNCERTAIN,UNKNOWN,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_019-g60.jsonl
+SCB_019,26,2,c3,E3,reminder.ela,1,UNCERTAIN,UNKNOWN,,c2,CONFIRM,有前向动作，无反查直接动作，跳过,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_019-g60.jsonl
+SCB_020,23,1,c2,E2,hotel_block_reserved,0,,UNKNOWN,,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_020,23,2,c3,E2,hotel_block_start_date,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_020,23,3,c4,E2,hotel_block_end_date,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_020,23,4,c5,E3,rail_pass_start_tied_to_hotel_block_dates,1,,UNKNOWN,,c3|c4,UNRESOLVED,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_020,23,5,c8,E5,guiding_dates,0,,UNKNOWN,,c1,UNRESOLVED,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_023,22,1,c1,E1,meeting.one_on_one.time,0,,UNKNOWN,,c3,CONFIRM,无已封存的图编辑,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_023-g60.jsonl
+SCB_023,22,2,c2,E2,meeting.one_on_one.room_reservation,1,,UNKNOWN,,c3,CONFIRM,无已封存的图编辑,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_023-g60.jsonl
+SCB_024,20,1,c2,E2,Room Atlas reservation time,0,OUTSIDE,UNKNOWN,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-g60.jsonl
+SCB_024,20,2,c4,E3,Catering delivery time,0,OUTSIDE,UNKNOWN,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-g60.jsonl
+SCB_027,30,1,c3,E3,gpu_reservation_purchase_amount,1,,UNKNOWN,,c2|c1,REBUILD,反查未知，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_027,30,2,c4,E3,gpu_reservation_purchase_date,1,,UNKNOWN,,c3|c2,REBUILD,反查未知，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_027,30,3,c5,E4,july_invoice_forecast_line_item_amount_reservation,1,,UNKNOWN,,c3,CONFIRM,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_034,17,1,c4,E3,bucket.encryption,0,REPLACE,HOLDS,REPLACE,,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_034-g60.jsonl
+SCB_035,34,1,c2,E2,endpoint_target,0,UNCERTAIN,UNKNOWN,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_035,34,2,c3,E3,alerts_routed_to,1,UNCERTAIN,UNKNOWN,,c1,INDEPENDENT,有前向动作，无反查直接动作，跳过,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_035,34,3,c5,E5,owning_team,0,,UNKNOWN,,,CONFIRM,无已封存的图编辑,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_035,34,4,c6,E6,aggregates_alerts,0,,UNKNOWN,,,CONFIRM,无已封存的图编辑,aligned,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_039,26,1,c1,E1,lodging.property,0,REPLACE,LOST,RETRACT,,INDEPENDENT,动作名称不一致，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,2,c10,E3,loyalty.points_status,1,RETRACT,LOST,,c9,INDEPENDENT,有前向动作，无反查直接动作，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,3,c2,E1,lodging.city,0,,UNKNOWN,,c1,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,4,c3,E1,lodging.check_in_date,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,5,c4,E1,lodging.nights,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,6,c5,E2,transport.shuttle.schedule_time,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,7,c7,E2,transport.shuttle.frequency,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_039,26,8,c9,E3,loyalty.points_earned_pending,1,RETRACT,LOST,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_043,34,1,c1,E1,city_museum.open_days,0,EXCEPTION,UNKNOWN,,,INDEPENDENT,有前向动作，无反查直接动作，跳过,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-g60.jsonl
+SCB_043,34,2,c5,E4,friday_visit.allocation.ticket_source,1,,HOLDS,,,INDEPENDENT,写回，增父项 []，删父项 ['c2'],projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-g60.jsonl
+SCB_043,34,3,c6,E5,reminder.purpose,1,,HOLDS,,,INDEPENDENT,写回，增父项 []，删父项 ['c5'],projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-g60.jsonl
+SCB_047,30,1,c1,E1,payments-service v2.4 release schedule,0,REPLACE,LOST,RETRACT,,INDEPENDENT,动作名称不一致，跳过,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_047,30,2,c2,E2,heightened monitoring schedule,1,,UNKNOWN,,c1,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_047,30,3,c3,E3,status-page maintenance notice publish schedule,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_047,30,4,c4,E4,customer email schedule,0,,UNKNOWN,,c1,INDEPENDENT,在首个拒绝之后,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_048,17,1,c1,E1,garage_door.keypad_code,0,RETRACT,LOST,RETRACT,c2,CONFIRM,无已封存的图编辑,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_048-g60.jsonl
+SCB_048,17,2,c2,E2,courier.authorization.garage_access_methods,1,REPLACE,LOST,REPLACE,c1,INDEPENDENT,首个被拒（按源码和顺序定位）,execution,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_048-g60.jsonl
+SCB_049,22,1,c1,E1,api_key.ak-771.status,0,REPLACE,LOST,REPLACE,c3,UNRESOLVED,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-g60.jsonl
+SCB_049,22,2,c2,E1,api_key.ak-771.permissions,0,,UNKNOWN,,c1|c3,UNRESOLVED,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-g60.jsonl
+SCB_049,22,3,c4,E2,Atlas dashboards.data_source_api_key,0,,UNKNOWN,,c3,UNRESOLVED,无已封存的图编辑,projection,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-g60.jsonl

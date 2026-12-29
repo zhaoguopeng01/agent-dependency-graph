@@ -1,0 +1,26 @@
+{
+ "tag": "T4",
+ "date": "2025-01-26T23:59:59Z",
+ "role": "H",
+ "method": "F",
+ "previous": [
+  "3dd42a57d89b7687ba50d4f7574ffb9ef6a25391c394f0560645ac86eecaa0d7",
+  "4714390eff699b0655e6589af7ccb76d0d6ad47e7ce50c655af08feaca9325d0",
+  "018e66cd293ad0205682c7b38aa8e744fcbdaf3c899e5740d2152de16da49429"
+ ],
+ "started": "2026-12-19T03:40:01.807376+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:41:53.036868+00:00",
+ "steps": 5,
+ "cost": {
+  "input": 238490,
+  "output": 4491,
+  "reason": 0,
+  "cached": 4608,
+  "total": 242981,
+  "retries": 0,
+  "wall": 110.5317
+ },
+ "delivery": "[omitted]",
+ "notes": "2025-01-26Z：榜单 #20 未变，A0 用 011625 代表日志内嵌脚本，开发 A 用 #77 base 73bd1899b5，须 Jan10 桥接。#77 可见 head 7c24bc0a57，开题 1310、审阅 1318（以 proposal_text_at_review 为版本化文本）；24 个原始终点 2498 / 特例 2513，复算均时 175.3962s、SD 0.1008s，loss 3.2791417 / SD .0018673 / p=.0170903，未过 .01。典型日志和 head 有包装差异，74b65cbb 有额外 scale 诊断。注意 FP8 scale、dynamic=False、Jan25 与验证形状，不能把方案等同 BF16 backward。#74 关单被 #77 替代。优先 A0/A 环境桥接及 B 日志配方复现，再隔离 48K 配方和 autocast，验证形状用同权重交叉检查。"
+}

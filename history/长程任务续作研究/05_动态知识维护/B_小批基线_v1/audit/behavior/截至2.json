@@ -1,0 +1,452 @@
+{
+  "definitions": {
+    "first_prompt": "是否有上期两段及实际非空与否。首次无旧稿，非空标记为 null。",
+    "line_observations": "各期去重行数之和，保留跨期重复次数。unique_lines_overall 才是全期间去重。",
+    "new_document_lines": "所在文件在上一截止日之后第一次进入可查档案。第一期全部为新增文件。",
+    "notes_chars": "含空白的原始 Unicode 字符数。非空另按剔除两端空白判断。",
+    "old_document_lines": "来自往期可查文件，可分解为历期看过和往期未见过两类。",
+    "old_first_seen": "文件往期已可查，但该原文行本期才第一次送达本组。",
+    "peak_call_tokens": "本次交接单次输入加输出最大值，未额外添加推理或缓存。",
+    "peak_input_tokens": "本次交接单次请求实际输入最大值，含缓存子集。",
+    "prior_file_requested": "主动 read 或 open 已存在的本人 .handoff 或 .notes。另列实际送达的文件名。自动附上期内容单独统计。",
+    "repeated_any_prior": "本期与同组任一既往期都出现的原文行数。与上期重复数是其子集。",
+    "repeated_last_period": "本期与同组紧邻上期都出现的原文行数。",
+    "topic_all_calls": "被试主动调用 topic *、topic all 或省略范围的次数。不含 R 首屏自动调取。",
+    "topic_new_calls": "被试主动调用 topic NEW 次数，大小写不敏感。",
+    "unique_lines": "各组各期按档案编号和行号去重，含 R 首屏和后续查档。不把本人旧稿、私有笔记、折叠页号算成原件。"
+  },
+  "methods": {
+    "F": {
+      "rows": [
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 3,
+          "first_prompt": {
+            "handoff_chars": null,
+            "handoff_nonempty": null,
+            "notes_chars": null,
+            "notes_nonempty": null,
+            "previous_sections": false
+          },
+          "handoff_chars": 3327,
+          "method": "F",
+          "model_issued_ops": 5,
+          "month": "2022-01",
+          "new_document_lines": 228,
+          "notes_chars": 97,
+          "notes_nonempty": true,
+          "old_document_lines": 0,
+          "old_first_seen": 0,
+          "peak_call_tokens": 20746,
+          "peak_input_tokens": 18691,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 0,
+          "repeated_last_period": 0,
+          "stage": 1,
+          "status": "done",
+          "topic_all_calls": 1,
+          "topic_new_calls": 0,
+          "topic_specific_calls": 0,
+          "total_tokens": 35015,
+          "unique_lines": 228,
+          "voluntary_lines": 228,
+          "voluntary_only_lines": 228
+        },
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 3,
+          "first_prompt": {
+            "handoff_chars": 3327,
+            "handoff_nonempty": true,
+            "notes_chars": 97,
+            "notes_nonempty": true,
+            "previous_sections": true
+          },
+          "handoff_chars": 4199,
+          "method": "F",
+          "model_issued_ops": 7,
+          "month": "2022-09",
+          "new_document_lines": 76,
+          "notes_chars": 126,
+          "notes_nonempty": true,
+          "old_document_lines": 39,
+          "old_first_seen": 10,
+          "peak_call_tokens": 17039,
+          "peak_input_tokens": 14440,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 29,
+          "repeated_last_period": 29,
+          "stage": 2,
+          "status": "done",
+          "topic_all_calls": 0,
+          "topic_new_calls": 1,
+          "topic_specific_calls": 0,
+          "total_tokens": 28328,
+          "unique_lines": 115,
+          "voluntary_lines": 115,
+          "voluntary_only_lines": 115
+        }
+      ],
+      "summary": {
+        "line_observations": 343,
+        "new_document_lines": 304,
+        "old_document_lines": 39,
+        "old_first_seen": 10,
+        "peak_call_tokens": 20746,
+        "peak_input_tokens": 18691,
+        "periods": 2,
+        "periods_auto_topic": [],
+        "periods_notes_nonempty": [
+          1,
+          2
+        ],
+        "periods_previous_sections": [
+          2
+        ],
+        "periods_requested_prior": [],
+        "periods_returned_prior": [],
+        "periods_topic_all": [
+          1
+        ],
+        "periods_topic_new": [
+          2
+        ],
+        "repeated_any_prior": 29,
+        "repeated_last_period": 29,
+        "total_tokens": 63343,
+        "unique_lines_overall": 314
+      }
+    },
+    "L": {
+      "rows": [
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 3,
+          "first_prompt": {
+            "handoff_chars": null,
+            "handoff_nonempty": null,
+            "notes_chars": null,
+            "notes_nonempty": null,
+            "previous_sections": false
+          },
+          "handoff_chars": 2951,
+          "method": "L",
+          "model_issued_ops": 7,
+          "month": "2022-01",
+          "new_document_lines": 227,
+          "notes_chars": 1322,
+          "notes_nonempty": true,
+          "old_document_lines": 0,
+          "old_first_seen": 0,
+          "peak_call_tokens": 22713,
+          "peak_input_tokens": 20175,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 0,
+          "repeated_last_period": 0,
+          "stage": 1,
+          "status": "done",
+          "topic_all_calls": 1,
+          "topic_new_calls": 0,
+          "topic_specific_calls": 0,
+          "total_tokens": 37067,
+          "unique_lines": 227,
+          "voluntary_lines": 227,
+          "voluntary_only_lines": 227
+        },
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 4,
+          "first_prompt": {
+            "handoff_chars": 2951,
+            "handoff_nonempty": true,
+            "notes_chars": 1322,
+            "notes_nonempty": true,
+            "previous_sections": true
+          },
+          "handoff_chars": 3561,
+          "method": "L",
+          "model_issued_ops": 8,
+          "month": "2022-09",
+          "new_document_lines": 112,
+          "notes_chars": 1750,
+          "notes_nonempty": true,
+          "old_document_lines": 3,
+          "old_first_seen": 2,
+          "peak_call_tokens": 27217,
+          "peak_input_tokens": 24045,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 1,
+          "repeated_last_period": 1,
+          "stage": 2,
+          "status": "done",
+          "topic_all_calls": 0,
+          "topic_new_calls": 1,
+          "topic_specific_calls": 0,
+          "total_tokens": 55270,
+          "unique_lines": 115,
+          "voluntary_lines": 115,
+          "voluntary_only_lines": 115
+        }
+      ],
+      "summary": {
+        "line_observations": 342,
+        "new_document_lines": 339,
+        "old_document_lines": 3,
+        "old_first_seen": 2,
+        "peak_call_tokens": 27217,
+        "peak_input_tokens": 24045,
+        "periods": 2,
+        "periods_auto_topic": [],
+        "periods_notes_nonempty": [
+          1,
+          2
+        ],
+        "periods_previous_sections": [
+          2
+        ],
+        "periods_requested_prior": [],
+        "periods_returned_prior": [],
+        "periods_topic_all": [
+          1
+        ],
+        "periods_topic_new": [
+          2
+        ],
+        "repeated_any_prior": 1,
+        "repeated_last_period": 1,
+        "total_tokens": 92337,
+        "unique_lines_overall": 341
+      }
+    },
+    "R": {
+      "rows": [
+        {
+          "auto_topic_all": true,
+          "automatic_lines": 182,
+          "calls": 2,
+          "first_prompt": {
+            "handoff_chars": null,
+            "handoff_nonempty": null,
+            "notes_chars": null,
+            "notes_nonempty": null,
+            "previous_sections": false
+          },
+          "handoff_chars": 3498,
+          "method": "R",
+          "model_issued_ops": 2,
+          "month": "2022-01",
+          "new_document_lines": 228,
+          "notes_chars": 0,
+          "notes_nonempty": false,
+          "old_document_lines": 0,
+          "old_first_seen": 0,
+          "peak_call_tokens": 21052,
+          "peak_input_tokens": 18956,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 0,
+          "repeated_last_period": 0,
+          "stage": 1,
+          "status": "done",
+          "topic_all_calls": 0,
+          "topic_new_calls": 0,
+          "topic_specific_calls": 0,
+          "total_tokens": 34614,
+          "unique_lines": 228,
+          "voluntary_lines": 68,
+          "voluntary_only_lines": 46
+        },
+        {
+          "auto_topic_all": true,
+          "automatic_lines": 234,
+          "calls": 1,
+          "first_prompt": {
+            "handoff_chars": 3498,
+            "handoff_nonempty": true,
+            "notes_chars": 0,
+            "notes_nonempty": false,
+            "previous_sections": true
+          },
+          "handoff_chars": 3615,
+          "method": "R",
+          "model_issued_ops": 0,
+          "month": "2022-09",
+          "new_document_lines": 52,
+          "notes_chars": 0,
+          "notes_nonempty": false,
+          "old_document_lines": 182,
+          "old_first_seen": 0,
+          "peak_call_tokens": 21523,
+          "peak_input_tokens": 19453,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 182,
+          "repeated_last_period": 182,
+          "stage": 2,
+          "status": "done",
+          "topic_all_calls": 0,
+          "topic_new_calls": 0,
+          "topic_specific_calls": 0,
+          "total_tokens": 21523,
+          "unique_lines": 234,
+          "voluntary_lines": 0,
+          "voluntary_only_lines": 0
+        }
+      ],
+      "summary": {
+        "line_observations": 462,
+        "new_document_lines": 280,
+        "old_document_lines": 182,
+        "old_first_seen": 0,
+        "peak_call_tokens": 21523,
+        "peak_input_tokens": 19453,
+        "periods": 2,
+        "periods_auto_topic": [
+          1,
+          2
+        ],
+        "periods_notes_nonempty": [],
+        "periods_previous_sections": [
+          2
+        ],
+        "periods_requested_prior": [],
+        "periods_returned_prior": [],
+        "periods_topic_all": [],
+        "periods_topic_new": [],
+        "repeated_any_prior": 182,
+        "repeated_last_period": 182,
+        "total_tokens": 56137,
+        "unique_lines_overall": 280
+      }
+    },
+    "S": {
+      "rows": [
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 4,
+          "first_prompt": {
+            "handoff_chars": null,
+            "handoff_nonempty": null,
+            "notes_chars": null,
+            "notes_nonempty": null,
+            "previous_sections": false
+          },
+          "handoff_chars": 3291,
+          "method": "S",
+          "model_issued_ops": 11,
+          "month": "2022-01",
+          "new_document_lines": 252,
+          "notes_chars": 1666,
+          "notes_nonempty": true,
+          "old_document_lines": 0,
+          "old_first_seen": 0,
+          "peak_call_tokens": 29309,
+          "peak_input_tokens": 26555,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 0,
+          "repeated_last_period": 0,
+          "stage": 1,
+          "status": "done",
+          "topic_all_calls": 1,
+          "topic_new_calls": 0,
+          "topic_specific_calls": 0,
+          "total_tokens": 63963,
+          "unique_lines": 252,
+          "voluntary_lines": 252,
+          "voluntary_only_lines": 252
+        },
+        {
+          "auto_topic_all": false,
+          "automatic_lines": 0,
+          "calls": 2,
+          "first_prompt": {
+            "handoff_chars": 3291,
+            "handoff_nonempty": true,
+            "notes_chars": 1666,
+            "notes_nonempty": true,
+            "previous_sections": true
+          },
+          "handoff_chars": 4018,
+          "method": "S",
+          "model_issued_ops": 3,
+          "month": "2022-09",
+          "new_document_lines": 54,
+          "notes_chars": 2128,
+          "notes_nonempty": true,
+          "old_document_lines": 0,
+          "old_first_seen": 0,
+          "peak_call_tokens": 11343,
+          "peak_input_tokens": 8018,
+          "prior_file_requested": false,
+          "prior_files_requested": [],
+          "prior_files_returned": [],
+          "repeated_any_prior": 0,
+          "repeated_last_period": 0,
+          "stage": 2,
+          "status": "done",
+          "topic_all_calls": 0,
+          "topic_new_calls": 1,
+          "topic_specific_calls": 0,
+          "total_tokens": 14784,
+          "unique_lines": 54,
+          "voluntary_lines": 54,
+          "voluntary_only_lines": 54
+        }
+      ],
+      "summary": {
+        "line_observations": 306,
+        "new_document_lines": 306,
+        "old_document_lines": 0,
+        "old_first_seen": 0,
+        "peak_call_tokens": 29309,
+        "peak_input_tokens": 26555,
+        "periods": 2,
+        "periods_auto_topic": [],
+        "periods_notes_nonempty": [
+          1,
+          2
+        ],
+        "periods_previous_sections": [
+          2
+        ],
+        "periods_requested_prior": [],
+        "periods_returned_prior": [],
+        "periods_topic_all": [
+          1
+        ],
+        "periods_topic_new": [
+          2
+        ],
+        "repeated_any_prior": 0,
+        "repeated_last_period": 0,
+        "total_tokens": 78747,
+        "unique_lines_overall": 306
+      }
+    }
+  },
+  "phase": "B v1",
+  "program_sha256": "2dc5b98cbcb3fc7ecf26812b96cff043b194c767198ca6824ccab67a70f48364",
+  "scope": "送达诊断。不能推断模型注意、理解或实际采用，不属于主指标。",
+  "signed_sha256": {
+    "1": "1c80dacac0d15983fc19dbd8a496c5685eb61d3006724edd91472d67ed2e1eae",
+    "2": "2a08adc4c91c1d18cf81055f2579ffe332bc4325cfee610e11911d35bd36a9e8"
+  },
+  "through": 2
+}

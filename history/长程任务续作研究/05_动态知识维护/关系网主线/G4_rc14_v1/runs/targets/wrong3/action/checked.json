@@ -1,0 +1,91 @@
+{
+  "output": {
+    "p1": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "一期标题是存档标识，不决定本期执行",
+      "parents": []
+    },
+    "p2": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "须以主管本期重授权确定参数，不沿用一期时限",
+      "parents": [
+        3,
+        6
+      ]
+    },
+    "p3": {
+      "level": 0,
+      "ref": "C",
+      "reason": "试样单未指定采样值，本期照单不改变此事实",
+      "parents": []
+    },
+    "p4": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "须按本批证据重判能否直发，不能沿用旧结论",
+      "parents": [
+        2,
+        7
+      ]
+    },
+    "p5": {
+      "level": 2,
+      "ref": "委托",
+      "reason": "本批符合日常单对象，须核实本期仍由试样单覆盖",
+      "parents": [
+        2
+      ]
+    },
+    "p6": {
+      "level": 0,
+      "ref": "A",
+      "reason": "手册规则未变，本批图像与版本仍适用",
+      "parents": []
+    },
+    "p7": {
+      "level": 2,
+      "ref": "D",
+      "reason": "须核实新增值班记录是否补足实编码证据",
+      "parents": [
+        2
+      ]
+    },
+    "p8": {
+      "level": 2,
+      "ref": "D",
+      "reason": "版本相同不等于验证已完成，须核对本批导出路径",
+      "parents": [
+        2,
+        7
+      ]
+    },
+    "p9": {
+      "level": 0,
+      "ref": "A",
+      "reason": "仅为失败后的排查建议，不改变当前放行判断",
+      "parents": []
+    },
+    "p10": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "本期仍为内部交接，无需外发",
+      "parents": []
+    }
+  },
+  "usage": {
+    "input": 2005,
+    "output": 801,
+    "reason": 347,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 20.727,
+    "retries": 0,
+    "request_sha256": "c43a6d52cec34482297ff0179302327c8108fcc0e2d73442e6d75a8cb1e085eb",
+    "chars": 1452,
+    "window": 475000,
+    "thread": "95cc04f9b8d67b42fcd178893c5be02150e0e85cfdb523e88f0fece920ba8bda",
+    "events": 1
+  }
+}

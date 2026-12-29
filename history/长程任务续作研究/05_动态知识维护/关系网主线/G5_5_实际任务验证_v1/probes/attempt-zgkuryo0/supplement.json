@@ -1,0 +1,246 @@
+{
+  "checks": [
+    {
+      "expected": 1,
+      "label": "恢复至原期次",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "expected": "unknown, historical or restricted support",
+      "label": "历史来源不能作为本期补证",
+      "observed": "unknown, historical or restricted support",
+      "passed": true
+    },
+    {
+      "expected": [
+        true,
+        true,
+        true,
+        false,
+        "inputs/inventory.csv",
+        false,
+        false
+      ],
+      "label": "事后补证独立记录且保留原声明",
+      "observed": [
+        true,
+        true,
+        true,
+        false,
+        "inputs/inventory.csv",
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "expected": "stale or altered review",
+      "label": "补证前计划过期",
+      "observed": "stale or altered review",
+      "passed": true
+    },
+    {
+      "expected": true,
+      "label": "补证未销掉原始变更",
+      "observed": true,
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "label": "恢复至原期次",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "expected": [
+        {
+          "can_authorize": false,
+          "claim_sha": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e",
+          "confirmed": false,
+          "creation_id": 0,
+          "current": true,
+          "first": 1,
+          "kind": "current-support",
+          "last": 1,
+          "origins": [
+            {
+              "confirmed": false,
+              "declared": false,
+              "first": 2,
+              "head": "841c93d59760b8067109c053de250d53c4c359c70758b7abceb66d0b20b48d3d",
+              "historical": false,
+              "last": 2,
+              "path": "inputs/inventory.csv",
+              "read": true,
+              "span": "2f8f690c6e9c8219a2bb69517cb803e4807675f94bbcba32314a060abdf90c77",
+              "stage": 2
+            }
+          ],
+          "purpose": "展陈",
+          "stage": 2,
+          "target": "work/catalog.md",
+          "target_head": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e"
+        }
+      ],
+      "label": "恢复后保留补证",
+      "observed": [
+        {
+          "can_authorize": false,
+          "claim_sha": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e",
+          "confirmed": false,
+          "creation_id": 0,
+          "current": true,
+          "first": 1,
+          "kind": "current-support",
+          "last": 1,
+          "origins": [
+            {
+              "confirmed": false,
+              "declared": false,
+              "first": 2,
+              "head": "841c93d59760b8067109c053de250d53c4c359c70758b7abceb66d0b20b48d3d",
+              "historical": false,
+              "last": 2,
+              "path": "inputs/inventory.csv",
+              "read": true,
+              "span": "2f8f690c6e9c8219a2bb69517cb803e4807675f94bbcba32314a060abdf90c77",
+              "stage": 2
+            }
+          ],
+          "purpose": "展陈",
+          "stage": 2,
+          "target": "work/catalog.md",
+          "target_head": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "expected": false,
+      "label": "旧补证不再视为本期有效",
+      "observed": false,
+      "passed": true
+    },
+    {
+      "expected": [
+        1,
+        "id,count,area\nq7,19,甲\nr8,99,丙",
+        false
+      ],
+      "label": "回查游标之前的原版",
+      "observed": [
+        1,
+        "id,count,area\nq7,19,甲\nr8,99,丙",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          {
+            "can_authorize": false,
+            "claim_sha": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e",
+            "confirmed": false,
+            "first": 1,
+            "kind": "author-declaration",
+            "last": 1,
+            "origins": [
+              {
+                "confirmed": false,
+                "declared": true,
+                "first": 2,
+                "head": "f75acd2dca15afaebbed059ec535225fa13376d28cb67db1342c3f6168d5a034",
+                "historical": false,
+                "last": 2,
+                "path": "inputs/shelf.csv",
+                "read": true,
+                "span": "09aa0f7cd33706a07b0c6f9db5bd77558e0ef7d1cac255d1e20903ce91152524",
+                "stage": 1
+              }
+            ],
+            "purpose": "展陈",
+            "stage": 1
+          }
+        ],
+        []
+      ],
+      "label": "原文重写不复制补证",
+      "observed": [
+        [
+          {
+            "can_authorize": false,
+            "claim_sha": "95a9e8548b7e11b7e432d44c546ab34f830d32e91d2e6882d4ce2fce6387440e",
+            "confirmed": false,
+            "first": 1,
+            "kind": "author-declaration",
+            "last": 1,
+            "origins": [
+              {
+                "confirmed": false,
+                "declared": true,
+                "first": 2,
+                "head": "f75acd2dca15afaebbed059ec535225fa13376d28cb67db1342c3f6168d5a034",
+                "historical": false,
+                "last": 2,
+                "path": "inputs/shelf.csv",
+                "read": true,
+                "span": "09aa0f7cd33706a07b0c6f9db5bd77558e0ef7d1cac255d1e20903ce91152524",
+                "stage": 1
+              }
+            ],
+            "purpose": "展陈",
+            "stage": 1
+          }
+        ],
+        []
+      ],
+      "passed": true
+    },
+    {
+      "expected": 3,
+      "label": "恢复至原期次",
+      "observed": 3,
+      "passed": true
+    }
+  ],
+  "name": "supplement",
+  "passed": true,
+  "runs": [],
+  "seals": [
+    {
+      "parent": {
+        "native": "6e953c3c034cb7b9816f7d0e4f7b742850d933281d35c18075d4bee2f4388760",
+        "pin": "c65079577f285302d1b3f0086555fc56dcc30be7e538377cf7d73e91e2d436c4",
+        "stage": 1,
+        "version": "G5.4"
+      },
+      "pin": "4aaa03aebdc4a6feab8874263540e9a6fb5a1c10c2150bc175989e3184edb79d",
+      "stage": 1,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "87474f529bedfbc147d8a43560ac068719cfc3744604c146e1b836630297f7f8",
+        "pin": "1e900b1e16492377d03ac86b2c70467784f643ccaf2c2b5997374f2c3b4ca443",
+        "stage": 2,
+        "version": "G5.4"
+      },
+      "pin": "981a0d2f9e3c125c36a7e8cbefcfd6c3d8c561659b96351f8bd8ca77ea707249",
+      "stage": 2,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "a6dc8da2b9997b558fe68ce587641a1f3787ed3ec56acdfe938cb5a7d6ece281",
+        "pin": "e388b284b111647ce342ff7f9394fc40d638d3e6a1d772004aa958bf600a002c",
+        "stage": 3,
+        "version": "G5.4"
+      },
+      "pin": "52c068096775f9c14192f6e12087fe70ec1d91a5ffd4ca70158af70f09a68810",
+      "stage": 3,
+      "version": "G5.5"
+    }
+  ]
+}

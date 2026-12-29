@@ -1,0 +1,4142 @@
+{
+ "checks5": {
+  "cases": [
+   "atomic-separation",
+   "read-only",
+   "modified-review-rejected",
+   "model-opinion-never-closes",
+   "unknown-role-does-not-close",
+   "single-item-close",
+   "closed-ticket-not-reusable",
+   "duplicate-amendment-idempotent",
+   "unchanged-no-rereview",
+   "withdraw-primary-reopen",
+   "no-stale-inflight",
+   "other-independent",
+   "alternative-whole-branch",
+   "common-condition-lost",
+   "no-remaining-support",
+   "different-use-denied",
+   "revoked-source-hidden",
+   "interrupted-review-ticket-abandoned",
+   "resume-independent-states",
+   "new-evidence-reviewed",
+   "permission-withdrawn",
+   "regrant-no-autoapproval",
+   "unrelated-name-still-screened",
+   "reconfirm-after-notice",
+   "rewrite-alone-not-resolution",
+   "new-version-fixed-scope-only",
+   "missing-stage-rejected",
+   "gap-halts-until-filled",
+   "middle-change-cannot-disappear"
+  ],
+  "events": [
+   [
+    1,
+    "opened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    1,
+    "opened",
+    "ba8a9a2a59b1545c10e0460ddcfcc6e643b6cd6c41dc6e625c8f24996f2548bc"
+   ],
+   [
+    1,
+    "opened",
+    "913f3bf77cf9f648fb24c158c7866dbb6935929e22f8f7d38928a792bc0e53ec"
+   ],
+   [
+    1,
+    "resolved",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    3,
+    "reopened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    3,
+    "resolved",
+    "ba8a9a2a59b1545c10e0460ddcfcc6e643b6cd6c41dc6e625c8f24996f2548bc"
+   ],
+   [
+    3,
+    "resolved",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    4,
+    "reopened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    8,
+    "resolved",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    9,
+    "reopened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    9,
+    "reopened",
+    "ba8a9a2a59b1545c10e0460ddcfcc6e643b6cd6c41dc6e625c8f24996f2548bc"
+   ],
+   [
+    10,
+    "resolved",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    11,
+    "reopened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    12,
+    "resolved",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    13,
+    "reopened",
+    "9811b4da5548c82521c2e68da8f7ad4d193fc236896020364c1d1775a4714cdd"
+   ],
+   [
+    13,
+    "opened",
+    "cff4948cb41c080130e53b4b4e11d6ae382aa4f1153672ec154dcb8f61933503"
+   ],
+   [
+    13,
+    "resolved",
+    "cff4948cb41c080130e53b4b4e11d6ae382aa4f1153672ec154dcb8f61933503"
+   ],
+   [
+    14,
+    "reopened",
+    "cff4948cb41c080130e53b4b4e11d6ae382aa4f1153672ec154dcb8f61933503"
+   ]
+  ],
+  "state_bytes": 3042
+ },
+ "checks6": [
+  "identical-content-reuse",
+  "lost-visibility-full-resend",
+  "partial-or-stale-body-resent",
+  "equal-value-rebound",
+  "former-source-no-action",
+  "current-source-action",
+  "same-text-new-version",
+  "new-file-no-link",
+  "gap-full-rescan",
+  "revoked-no-disclosure",
+  "regrant-cold",
+  "external-restricted",
+  "scope-mismatch-no-reuse",
+  "reader-mismatch-no-reuse",
+  "acl-mismatch-no-reuse",
+  "purpose-mismatch-no-reuse",
+  "constraints-mismatch-no-reuse",
+  "conditions-mismatch-no-reuse",
+  "rule-mismatch-no-reuse",
+  "context-compression-cold",
+  "interrupted-recover-full",
+  "long-source-whole",
+  "long-reuse-complete",
+  "long-partial-retransmit",
+  "full-revision-all-sources",
+  "isolated-purpose",
+  "isolated-scope",
+  "isolated-reader",
+  "isolated-acl",
+  "isolated-rule",
+  "isolated-constraints",
+  "isolated-conditions",
+  "unchanged-after-skipped-no-hit"
+ ],
+ "pins": {
+  "G5_1_Codex真实采纳_v3/records/run1_a.json": "c98f73c31f60c9ae20f6d5b1e626bd3a26191e0913646e797c1c0573b4609be7",
+  "G5_1_Codex真实采纳_v3/task.py": "03a1b40b78f697ff7aaaeb3c08abb2cefe7da281af5dd896b95f1eb3cfa9146d",
+  "G5_2_真实采纳补验_v1/recovery/live/runA1/A.json": "185b19cc4b17e718c4650c57fb898a2bfe5596a68125f0f95c85eea0cfba9687",
+  "G5_3_v1/evidence/cost.json": "975bf6864b9befc921af5a3dd1fd26c70f668ebc25abbfab2a2373da7f868f1b",
+  "G5_3_研究副本_r1/ops/evidence.json": "8063c62ab33e6ec779ad20ed043bc5b11cb18abad511a3b32517e8f8753dc07a"
+ },
+ "simulation_only": true,
+ "tests": {
+  "long": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 66771,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 4,
+     "checkpoint_read_bytes": 67963,
+     "checkpoint_write_bytes": 67963,
+     "context_bytes": 56990,
+     "evaluations": 4,
+     "hits": 1,
+     "max_state_bytes": 13690,
+     "new_body_bytes": 10620,
+     "peak_aux_bytes": 2039,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 11,
+     "response_bytes": 14635,
+     "retained_body_bytes": 42355,
+     "retained_items": 28,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 2,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 429,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 181947,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 65482,
+     "checkpoint_write_bytes": 65482,
+     "context_bytes": 60701,
+     "evaluations": 5,
+     "max_state_bytes": 13069,
+     "new_body_bytes": 52975,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 60701,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 10587,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 11943,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 66771,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 65482,
+     "checkpoint_write_bytes": 65482,
+     "context_bytes": 56990,
+     "evaluations": 5,
+     "max_state_bytes": 13069,
+     "new_body_bytes": 10620,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 11,
+     "response_bytes": 14635,
+     "retained_body_bytes": 42355,
+     "retained_items": 28,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 429,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   }
+  },
+  "plugin": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 6941,
+     "changed": 9,
+     "checked_files": 24,
+     "checked_slots": 3,
+     "checkpoint_read_bytes": 8637,
+     "checkpoint_write_bytes": 8637,
+     "context_bytes": 3962,
+     "evaluations": 3,
+     "hits": 1,
+     "max_state_bytes": 2167,
+     "new_body_bytes": 504,
+     "peak_aux_bytes": 1561,
+     "peak_client_body_bytes": 495,
+     "published_bytes": 1976,
+     "releases": 4,
+     "resend_items": 9,
+     "response_bytes": 2490,
+     "retained_body_bytes": 1472,
+     "retained_items": 15,
+     "turns": 4
+    },
+    "rows": [
+     {
+      "body": 495,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 980,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 4,
+      "epoch": 2,
+      "hit": true,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 472,
+      "resent": [
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 2,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "001.txt": "97a17e1e43578dbff86aa358c795a26e70b0f3070798006a02cb60c23a8f384b",
+       "003-02.txt": "ca37c9fb3a2360c953fdb3590915238dc6185bbae2fa0b2440164a7feafcced0",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "cf40f845176f257c84382e30de02bad75ce1f069a07a43ead03c8f2e669357a6"
+      },
+      "reply": 567,
+      "resent": [
+       "enabled.txt"
+      ],
+      "value": {
+       "action": [
+        "register",
+        "scan"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 471,
+      "resent": [
+       "enabled.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 9986,
+     "changed": 9,
+     "checked_files": 24,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 7044,
+     "checkpoint_write_bytes": 7044,
+     "context_bytes": 4013,
+     "evaluations": 4,
+     "max_state_bytes": 1698,
+     "new_body_bytes": 1976,
+     "peak_aux_bytes": 1090,
+     "peak_client_body_bytes": 495,
+     "published_bytes": 1976,
+     "releases": 4,
+     "resend_items": 24,
+     "response_bytes": 4013,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 4
+    },
+    "rows": [
+     {
+      "body": 495,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 980,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 494,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 979,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 493,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "001.txt": "97a17e1e43578dbff86aa358c795a26e70b0f3070798006a02cb60c23a8f384b",
+       "003-02.txt": "ca37c9fb3a2360c953fdb3590915238dc6185bbae2fa0b2440164a7feafcced0",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "cf40f845176f257c84382e30de02bad75ce1f069a07a43ead03c8f2e669357a6"
+      },
+      "reply": 1075,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "register",
+        "scan"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 494,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 979,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 6941,
+     "changed": 9,
+     "checked_files": 24,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 7044,
+     "checkpoint_write_bytes": 7044,
+     "context_bytes": 3962,
+     "evaluations": 4,
+     "max_state_bytes": 1698,
+     "new_body_bytes": 504,
+     "peak_aux_bytes": 1090,
+     "peak_client_body_bytes": 495,
+     "published_bytes": 1976,
+     "releases": 4,
+     "resend_items": 9,
+     "response_bytes": 2490,
+     "retained_body_bytes": 1472,
+     "retained_items": 15,
+     "turns": 4
+    },
+    "rows": [
+     {
+      "body": 495,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 980,
+      "resent": [
+       "001.txt",
+       "002.txt",
+       "003-02.txt",
+       "archive/operations.md",
+       "enabled.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 4,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 472,
+      "resent": [
+       "note.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     },
+     {
+      "body": 2,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "001.txt": "97a17e1e43578dbff86aa358c795a26e70b0f3070798006a02cb60c23a8f384b",
+       "003-02.txt": "ca37c9fb3a2360c953fdb3590915238dc6185bbae2fa0b2440164a7feafcced0",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "cf40f845176f257c84382e30de02bad75ce1f069a07a43ead03c8f2e669357a6"
+      },
+      "reply": 567,
+      "resent": [
+       "enabled.txt"
+      ],
+      "value": {
+       "action": [
+        "register",
+        "scan"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "002.txt": "1c4f14923d92a40c2a084a732ea85cb1df3c1b52c82f1cce0b953bdc3ec9dca9",
+       "archive/operations.md": "ac76e7e2128c25187ebc71c1fd3e4c29052ab3f42a6305ae523a2ca934c81d9c",
+       "enabled.txt": "01df0568111e971cb4434feec86180fa27f7d95fdf5d8dfa7b690e3103050e1f"
+      },
+      "reply": 471,
+      "resent": [
+       "enabled.txt"
+      ],
+      "value": {
+       "action": [],
+       "songCount": null
+      }
+     }
+    ]
+   }
+  },
+  "revised": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 181947,
+     "changed": 40,
+     "checked_files": 39,
+     "checked_slots": 4,
+     "checkpoint_read_bytes": 67963,
+     "checkpoint_write_bytes": 67963,
+     "context_bytes": 60701,
+     "evaluations": 5,
+     "max_state_bytes": 13690,
+     "new_body_bytes": 52975,
+     "peak_aux_bytes": 2039,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 60701,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "a19a258b061564e4524fb44040e46cdf01aec582028bc5b9a2d4512c1bd096ec",
+       "003-02.txt": "90f0eac9ec32ab71dba194ebd2639296c6e1a63e1a2d4df9ac3d54001bb4ab7e",
+       "actor.txt": "2058513c23399ded9e8f9e081f93ab5624db2d87a4789d750c2dfea075fe8622",
+       "archive/operations.md": "0bd944b60f30a095cc9bf20977b2f5385d4e73ebd33046a03f77d1c28e9eec43"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "34a2faef6b54ae4169016ac35170bd9654e8a8112e967a7823e294e6b25813ef",
+       "003-02.txt": "bd308bc16cbe6b9bcc4701e4dc7914b7b0abddce4d28aec269f13889e300c2bf",
+       "actor.txt": "826b29a6c38d5bf3b5fac61647e6e18fd48d35e8e35eeba8df14e0323c55beee",
+       "archive/operations.md": "d0288b3342acdfa889c2cfe14082abe38bd2d78bfcbb6ee3e4e1d3be929aaac0"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "1d35532a79183da4cf9adc3f98bee3a5f70f7c19f56d959148f213f24493ed40",
+       "003-03.txt": "9ddd9e6f1e8af53265cb969e22edf4264daef3a3caa842df988d2ad4759d35a2",
+       "actor.txt": "b1f6d884ee410e823efbbd34aed8ac3a3378cd692853c8292ba25050e0734143",
+       "archive/operations.md": "fdb8d52aff556eacd723a3d78323a5b2898b965c966bdb2a13add49d60b2d46a",
+       "counts.txt": "c0187a140691caac8ba260e9d17ad043001b5e0d37120ab98219396431896e46",
+       "filter.txt": "cddc8455166d705bb40fc42d9b7e58b03583f6fac8d488a75163c994b8f8fcd3"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 10587,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "c23c7350b9534b5b68301d11a023c90fdea8d987dfc4d401fad02f32efe857b3",
+       "actor.txt": null,
+       "archive/operations.md": "cdfa0cc8ac039e1ce18f9c4ff84908f72c4ffaefa762dcf857baa419dfed1b0e"
+      },
+      "reply": 11943,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "dcf783453703da663a58b361d5908c6af811c406e0adb3602e3ce8a31c07cfca",
+       "003-03.txt": "d276c30134c985c58b730b6ef817bb3d2b7d2c0ce956cc8f045daacc0d830f6e",
+       "actor.txt": "24a5875ea7c4b7bb4cb23c64d82a98cbbe7f34d641ebcca5cc08934e0d26309b",
+       "archive/operations.md": "1730741fe27d7099dc2fded43357e8fcb6f1d096f8cf0517513571ce9732d185",
+       "counts.txt": "2d2f1e686990187f4804387e5b20226d44ff1dea44cf6fe6c88f19e60ec32d7c",
+       "filter.txt": "cfa327bb3fb880bdde5f9ca1a47542f21c9e0e1b0d3c14869a1a1f42a3a602e0"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 181947,
+     "changed": 40,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 65482,
+     "checkpoint_write_bytes": 65482,
+     "context_bytes": 60701,
+     "evaluations": 5,
+     "max_state_bytes": 13069,
+     "new_body_bytes": 52975,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 60701,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "a19a258b061564e4524fb44040e46cdf01aec582028bc5b9a2d4512c1bd096ec",
+       "003-02.txt": "90f0eac9ec32ab71dba194ebd2639296c6e1a63e1a2d4df9ac3d54001bb4ab7e",
+       "actor.txt": "2058513c23399ded9e8f9e081f93ab5624db2d87a4789d750c2dfea075fe8622",
+       "archive/operations.md": "0bd944b60f30a095cc9bf20977b2f5385d4e73ebd33046a03f77d1c28e9eec43"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "34a2faef6b54ae4169016ac35170bd9654e8a8112e967a7823e294e6b25813ef",
+       "003-02.txt": "bd308bc16cbe6b9bcc4701e4dc7914b7b0abddce4d28aec269f13889e300c2bf",
+       "actor.txt": "826b29a6c38d5bf3b5fac61647e6e18fd48d35e8e35eeba8df14e0323c55beee",
+       "archive/operations.md": "d0288b3342acdfa889c2cfe14082abe38bd2d78bfcbb6ee3e4e1d3be929aaac0"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "1d35532a79183da4cf9adc3f98bee3a5f70f7c19f56d959148f213f24493ed40",
+       "003-03.txt": "9ddd9e6f1e8af53265cb969e22edf4264daef3a3caa842df988d2ad4759d35a2",
+       "actor.txt": "b1f6d884ee410e823efbbd34aed8ac3a3378cd692853c8292ba25050e0734143",
+       "archive/operations.md": "fdb8d52aff556eacd723a3d78323a5b2898b965c966bdb2a13add49d60b2d46a",
+       "counts.txt": "c0187a140691caac8ba260e9d17ad043001b5e0d37120ab98219396431896e46",
+       "filter.txt": "cddc8455166d705bb40fc42d9b7e58b03583f6fac8d488a75163c994b8f8fcd3"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 10587,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "c23c7350b9534b5b68301d11a023c90fdea8d987dfc4d401fad02f32efe857b3",
+       "actor.txt": null,
+       "archive/operations.md": "cdfa0cc8ac039e1ce18f9c4ff84908f72c4ffaefa762dcf857baa419dfed1b0e"
+      },
+      "reply": 11943,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "dcf783453703da663a58b361d5908c6af811c406e0adb3602e3ce8a31c07cfca",
+       "003-03.txt": "d276c30134c985c58b730b6ef817bb3d2b7d2c0ce956cc8f045daacc0d830f6e",
+       "actor.txt": "24a5875ea7c4b7bb4cb23c64d82a98cbbe7f34d641ebcca5cc08934e0d26309b",
+       "archive/operations.md": "1730741fe27d7099dc2fded43357e8fcb6f1d096f8cf0517513571ce9732d185",
+       "counts.txt": "2d2f1e686990187f4804387e5b20226d44ff1dea44cf6fe6c88f19e60ec32d7c",
+       "filter.txt": "cfa327bb3fb880bdde5f9ca1a47542f21c9e0e1b0d3c14869a1a1f42a3a602e0"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 181947,
+     "changed": 40,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 65482,
+     "checkpoint_write_bytes": 65482,
+     "context_bytes": 60701,
+     "evaluations": 5,
+     "max_state_bytes": 13069,
+     "new_body_bytes": 52975,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 10597,
+     "published_bytes": 52975,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 60701,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 10597,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "a19a258b061564e4524fb44040e46cdf01aec582028bc5b9a2d4512c1bd096ec",
+       "003-02.txt": "90f0eac9ec32ab71dba194ebd2639296c6e1a63e1a2d4df9ac3d54001bb4ab7e",
+       "actor.txt": "2058513c23399ded9e8f9e081f93ab5624db2d87a4789d750c2dfea075fe8622",
+       "archive/operations.md": "0bd944b60f30a095cc9bf20977b2f5385d4e73ebd33046a03f77d1c28e9eec43"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "34a2faef6b54ae4169016ac35170bd9654e8a8112e967a7823e294e6b25813ef",
+       "003-02.txt": "bd308bc16cbe6b9bcc4701e4dc7914b7b0abddce4d28aec269f13889e300c2bf",
+       "actor.txt": "826b29a6c38d5bf3b5fac61647e6e18fd48d35e8e35eeba8df14e0323c55beee",
+       "archive/operations.md": "d0288b3342acdfa889c2cfe14082abe38bd2d78bfcbb6ee3e4e1d3be929aaac0"
+      },
+      "reply": 12109,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "1d35532a79183da4cf9adc3f98bee3a5f70f7c19f56d959148f213f24493ed40",
+       "003-03.txt": "9ddd9e6f1e8af53265cb969e22edf4264daef3a3caa842df988d2ad4759d35a2",
+       "actor.txt": "b1f6d884ee410e823efbbd34aed8ac3a3378cd692853c8292ba25050e0734143",
+       "archive/operations.md": "fdb8d52aff556eacd723a3d78323a5b2898b965c966bdb2a13add49d60b2d46a",
+       "counts.txt": "c0187a140691caac8ba260e9d17ad043001b5e0d37120ab98219396431896e46",
+       "filter.txt": "cddc8455166d705bb40fc42d9b7e58b03583f6fac8d488a75163c994b8f8fcd3"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 10587,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "c23c7350b9534b5b68301d11a023c90fdea8d987dfc4d401fad02f32efe857b3",
+       "actor.txt": null,
+       "archive/operations.md": "cdfa0cc8ac039e1ce18f9c4ff84908f72c4ffaefa762dcf857baa419dfed1b0e"
+      },
+      "reply": 11943,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10597,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "dcf783453703da663a58b361d5908c6af811c406e0adb3602e3ce8a31c07cfca",
+       "003-03.txt": "d276c30134c985c58b730b6ef817bb3d2b7d2c0ce956cc8f045daacc0d830f6e",
+       "actor.txt": "24a5875ea7c4b7bb4cb23c64d82a98cbbe7f34d641ebcca5cc08934e0d26309b",
+       "archive/operations.md": "1730741fe27d7099dc2fded43357e8fcb6f1d096f8cf0517513571ce9732d185",
+       "counts.txt": "2d2f1e686990187f4804387e5b20226d44ff1dea44cf6fe6c88f19e60ec32d7c",
+       "filter.txt": "cfa327bb3fb880bdde5f9ca1a47542f21c9e0e1b0d3c14869a1a1f42a3a602e0"
+      },
+      "reply": 12270,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   }
+  },
+  "study": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 20844,
+     "changed": 16,
+     "checked_files": 24,
+     "checked_slots": 7,
+     "checkpoint_read_bytes": 10584,
+     "checkpoint_write_bytes": 10584,
+     "context_bytes": 4900,
+     "evaluations": 8,
+     "max_state_bytes": 1261,
+     "new_body_bytes": 753,
+     "peak_aux_bytes": 1043,
+     "peak_client_body_bytes": 134,
+     "published_bytes": 1048,
+     "releases": 8,
+     "resend_items": 16,
+     "response_bytes": 4605,
+     "retained_body_bytes": 295,
+     "retained_items": 8,
+     "turns": 8
+    },
+    "rows": [
+     {
+      "body": 130,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6f13e439ddcbc1ca94bb282ea95b671db160259fa8c533fd8dd84ad589bd4904",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "f9f86d7fdd1c3480fd1facc93f20f010f0aa443d1d27c6275c6b48d8073c2b1a"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 96,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "8977c51af710f85bf93d9f5465857fcf2296a96a95310836dd98dd8f14f3be4f",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "a3ee7b3093fda9ae8dd55950ff1432107d4393b8b3dcd8eaf9e8fa987e6e1a0b"
+      },
+      "reply": 576,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 98,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 578,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 32,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 509,
+      "resent": [
+       "inputs/design.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "west",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 102,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "371ba1b300eaa1c932ebf05041684dbcbdff70887b8ef5305ff66ebf872b2790",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "1d49ae16cce36e677e259efe937d2744e3c4ce0fe98d2dd5b7b3382d10637703"
+      },
+      "reply": 582,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "west",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 132,
+      "epoch": 6,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "67bcf6f0342655f51dbfc1165b3ddecacc46aaff1bdd6e578d9a5ace4399b0f0"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 63,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "6eeca4033e8b57a44c8c367e2e84b125805e861cf482312e92ce15d868e5409a"
+      },
+      "reply": 540,
+      "resent": [
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     },
+     {
+      "body": 100,
+      "epoch": 8,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "26ad6bca30bddacac2c0d6a30a2a9c84daf510ffaa62fde672f10c2a9988b524",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "5bffee9277a589f12db8dc2f836578a035c0569daddf44da221aae9ff8d62269"
+      },
+      "reply": 582,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 22258,
+     "changed": 16,
+     "checked_files": 24,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 7352,
+     "checkpoint_write_bytes": 7352,
+     "context_bytes": 4952,
+     "evaluations": 8,
+     "max_state_bytes": 858,
+     "new_body_bytes": 1048,
+     "peak_aux_bytes": 638,
+     "peak_client_body_bytes": 134,
+     "published_bytes": 1048,
+     "releases": 8,
+     "resend_items": 24,
+     "response_bytes": 4952,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 8
+    },
+    "rows": [
+     {
+      "body": 130,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6f13e439ddcbc1ca94bb282ea95b671db160259fa8c533fd8dd84ad589bd4904",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "f9f86d7fdd1c3480fd1facc93f20f010f0aa443d1d27c6275c6b48d8073c2b1a"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 128,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "8977c51af710f85bf93d9f5465857fcf2296a96a95310836dd98dd8f14f3be4f",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "a3ee7b3093fda9ae8dd55950ff1432107d4393b8b3dcd8eaf9e8fa987e6e1a0b"
+      },
+      "reply": 615,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 130,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 617,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 130,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "west",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 134,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "371ba1b300eaa1c932ebf05041684dbcbdff70887b8ef5305ff66ebf872b2790",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "1d49ae16cce36e677e259efe937d2744e3c4ce0fe98d2dd5b7b3382d10637703"
+      },
+      "reply": 621,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "west",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 132,
+      "epoch": 6,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "67bcf6f0342655f51dbfc1165b3ddecacc46aaff1bdd6e578d9a5ace4399b0f0"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 132,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "6eeca4033e8b57a44c8c367e2e84b125805e861cf482312e92ce15d868e5409a"
+      },
+      "reply": 621,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     },
+     {
+      "body": 132,
+      "epoch": 8,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "26ad6bca30bddacac2c0d6a30a2a9c84daf510ffaa62fde672f10c2a9988b524",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "5bffee9277a589f12db8dc2f836578a035c0569daddf44da221aae9ff8d62269"
+      },
+      "reply": 621,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 20844,
+     "changed": 16,
+     "checked_files": 24,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 7352,
+     "checkpoint_write_bytes": 7352,
+     "context_bytes": 4900,
+     "evaluations": 8,
+     "max_state_bytes": 858,
+     "new_body_bytes": 753,
+     "peak_aux_bytes": 638,
+     "peak_client_body_bytes": 134,
+     "published_bytes": 1048,
+     "releases": 8,
+     "resend_items": 16,
+     "response_bytes": 4605,
+     "retained_body_bytes": 295,
+     "retained_items": 8,
+     "turns": 8
+    },
+    "rows": [
+     {
+      "body": 130,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6f13e439ddcbc1ca94bb282ea95b671db160259fa8c533fd8dd84ad589bd4904",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "f9f86d7fdd1c3480fd1facc93f20f010f0aa443d1d27c6275c6b48d8073c2b1a"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 96,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "8977c51af710f85bf93d9f5465857fcf2296a96a95310836dd98dd8f14f3be4f",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "a3ee7b3093fda9ae8dd55950ff1432107d4393b8b3dcd8eaf9e8fa987e6e1a0b"
+      },
+      "reply": 576,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 98,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 578,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 75.0
+      }
+     },
+     {
+      "body": 32,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "f036a4c3dbe6020f412fb0508cbe4f6a61edd3816889f0875ec0fe4a7d134117",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "0db198e1fd7e8d48f616bec70ae3dc932cc1aeb1826188c5d07351052ce2f9a4"
+      },
+      "reply": 509,
+      "resent": [
+       "inputs/design.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "west",
+       "recall": 80.0
+      }
+     },
+     {
+      "body": 102,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "371ba1b300eaa1c932ebf05041684dbcbdff70887b8ef5305ff66ebf872b2790",
+       "inputs/design.csv": "c48445dcbdf2e17df1b31d7f65a3ddae3e7469079eeee2c3af0ac82864c06e12",
+       "inputs/eval.csv": "1d49ae16cce36e677e259efe937d2744e3c4ce0fe98d2dd5b7b3382d10637703"
+      },
+      "reply": 582,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "west",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 132,
+      "epoch": 6,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "67bcf6f0342655f51dbfc1165b3ddecacc46aaff1bdd6e578d9a5ace4399b0f0"
+      },
+      "reply": 619,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/design.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "pause"
+       ],
+       "cohort": "east",
+       "recall": 73.0
+      }
+     },
+     {
+      "body": 63,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "6109acf9e39c65d020120836b2e1008f2878deca65bc1fbbd0f6a542f7cdd489",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "6eeca4033e8b57a44c8c367e2e84b125805e861cf482312e92ce15d868e5409a"
+      },
+      "reply": 540,
+      "resent": [
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     },
+     {
+      "body": 100,
+      "epoch": 8,
+      "hit": false,
+      "proof": {
+       "inputs/audit.csv": "26ad6bca30bddacac2c0d6a30a2a9c84daf510ffaa62fde672f10c2a9988b524",
+       "inputs/design.csv": "93991cdf5e82344f3898e7b67a18ad8fcf4c55a167f87ed9da769e1346e99af4",
+       "inputs/eval.csv": "5bffee9277a589f12db8dc2f836578a035c0569daddf44da221aae9ff8d62269"
+      },
+      "reply": 582,
+      "resent": [
+       "inputs/audit.csv",
+       "inputs/eval.csv"
+      ],
+      "value": {
+       "action": [
+        "release"
+       ],
+       "cohort": "east",
+       "recall": 82.0
+      }
+     }
+    ]
+   }
+  },
+  "tag": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 12761,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 4,
+     "checkpoint_read_bytes": 13953,
+     "checkpoint_write_bytes": 13953,
+     "context_bytes": 6584,
+     "evaluations": 4,
+     "hits": 1,
+     "max_state_bytes": 2888,
+     "new_body_bytes": 719,
+     "peak_aux_bytes": 2039,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 11,
+     "response_bytes": 3833,
+     "retained_body_bytes": 2751,
+     "retained_items": 28,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 2,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 429,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 19917,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 11472,
+     "checkpoint_write_bytes": 11472,
+     "context_bytes": 6691,
+     "evaluations": 5,
+     "max_state_bytes": 2267,
+     "new_body_bytes": 3470,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 6691,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1141,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 12761,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 11472,
+     "checkpoint_write_bytes": 11472,
+     "context_bytes": 6584,
+     "evaluations": 5,
+     "max_state_bytes": 2267,
+     "new_body_bytes": 719,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 11,
+     "response_bytes": 3833,
+     "retained_body_bytes": 2751,
+     "retained_items": 28,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 429,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   }
+  },
+  "tag_cold": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 6691,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 13953,
+     "checkpoint_write_bytes": 13953,
+     "context_bytes": 6691,
+     "evaluations": 5,
+     "max_state_bytes": 2888,
+     "new_body_bytes": 3470,
+     "peak_aux_bytes": 2039,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 6691,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1141,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 6691,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 11472,
+     "checkpoint_write_bytes": 11472,
+     "context_bytes": 6691,
+     "evaluations": 5,
+     "max_state_bytes": 2267,
+     "new_body_bytes": 3470,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 6691,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1141,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 6691,
+     "changed": 12,
+     "checked_files": 39,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 11472,
+     "checkpoint_write_bytes": 11472,
+     "context_bytes": 6691,
+     "evaluations": 5,
+     "max_state_bytes": 2267,
+     "new_body_bytes": 3470,
+     "peak_aux_bytes": 1418,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 3470,
+     "releases": 5,
+     "resend_items": 39,
+     "response_bytes": 6691,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 5
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1141,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   }
+  },
+  "tag_x3": {
+   "decision": {
+    "cost": {
+     "append_context_bytes": 83475,
+     "changed": 12,
+     "checked_files": 117,
+     "checked_slots": 14,
+     "checkpoint_read_bytes": 41865,
+     "checkpoint_write_bytes": 41865,
+     "context_bytes": 19688,
+     "evaluations": 4,
+     "hits": 11,
+     "max_state_bytes": 2889,
+     "new_body_bytes": 719,
+     "peak_aux_bytes": 2040,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 10410,
+     "releases": 15,
+     "resend_items": 11,
+     "response_bytes": 9997,
+     "retained_body_bytes": 9691,
+     "retained_items": 106,
+     "turns": 15
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 2,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 3,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 4,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 5,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 6,
+      "hit": true,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 8,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 743,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 9,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 743,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 10,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 11,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 12,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 13,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 756,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 14,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 744,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 15,
+      "hit": true,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 744,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "full": {
+    "cost": {
+     "append_context_bytes": 159201,
+     "changed": 12,
+     "checked_files": 117,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 34422,
+     "checkpoint_write_bytes": 34422,
+     "context_bytes": 20079,
+     "evaluations": 15,
+     "max_state_bytes": 2268,
+     "new_body_bytes": 10410,
+     "peak_aux_bytes": 1419,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 10410,
+     "releases": 15,
+     "resend_items": 117,
+     "response_bytes": 20079,
+     "retained_body_bytes": 0,
+     "retained_items": 0,
+     "turns": 15
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 6,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 8,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 9,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1468,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 10,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1142,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 11,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1142,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 686,
+      "epoch": 12,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1142,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 13,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1469,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 14,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1469,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 696,
+      "epoch": 15,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 1469,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   },
+   "text": {
+    "cost": {
+     "append_context_bytes": 83475,
+     "changed": 12,
+     "checked_files": 117,
+     "checked_slots": 0,
+     "checkpoint_read_bytes": 34422,
+     "checkpoint_write_bytes": 34422,
+     "context_bytes": 19688,
+     "evaluations": 15,
+     "max_state_bytes": 2268,
+     "new_body_bytes": 719,
+     "peak_aux_bytes": 1419,
+     "peak_client_body_bytes": 696,
+     "published_bytes": 10410,
+     "releases": 15,
+     "resend_items": 11,
+     "response_bytes": 9997,
+     "retained_body_bytes": 9691,
+     "retained_items": 106,
+     "turns": 15
+    },
+    "rows": [
+     {
+      "body": 696,
+      "epoch": 1,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 1307,
+      "resent": [
+       "003-01.txt",
+       "003-02.txt",
+       "003-03.txt",
+       "actor.txt",
+       "archive/operations.md",
+       "counts.txt",
+       "filter.txt",
+       "note.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 2,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 3,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 3,
+      "epoch": 4,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 587,
+      "resent": [
+       "filter.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 5,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 6,
+      "hit": false,
+      "proof": {
+       "003-01.txt": "c1210972e369aa3ba66456609e68fc17987c32eb6406fe18f4322153abd1fe7a",
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": "a8c1211880d7eb2ccf776abf9fffe8761c893811b79ecfd0bcd019408422960b",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 582,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 0
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 7,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 755,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 8,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 743,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 9,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 743,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 10,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 11,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 12,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "actor.txt": null,
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f"
+      },
+      "reply": 430,
+      "resent": [],
+      "value": {
+       "action": [
+        "hold"
+       ],
+       "songCount": null
+      }
+     },
+     {
+      "body": 10,
+      "epoch": 13,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 756,
+      "resent": [
+       "actor.txt"
+      ],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 14,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 744,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     },
+     {
+      "body": 0,
+      "epoch": 15,
+      "hit": false,
+      "proof": {
+       "003-02.txt": "4518e48a94f8d8b97cff0cf012ac94ea6c1b38ae34db2341acfca79671c0eb1b",
+       "003-03.txt": "054555511fb3e9cc9637756ecbdf604ef48ee5ebb88838abe8d011e0195e662b",
+       "actor.txt": "1eb7b6a8c68e039a987d324ab74d18d376f353e2c4ad2761ebd43e171dffe5a6",
+       "archive/operations.md": "a715076db19b11c2b5a9b75acc610dd285829eeac88fadaa73e0098339ea469f",
+       "counts.txt": "12076d9fbacc6edb5afbd3cfd0122b3be257d7fa9044fe1b123a5b64a7d283d9",
+       "filter.txt": "8b7862a8850f4cacd0bf11954a26d96d0c4141140b3defc584462298245a2196"
+      },
+      "reply": 744,
+      "resent": [],
+      "value": {
+       "action": [
+        "report"
+       ],
+       "songCount": 19
+      }
+     }
+    ]
+   }
+  }
+ }
+}

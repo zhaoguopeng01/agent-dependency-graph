@@ -1,0 +1,902 @@
+{
+  "periods": [
+    {
+      "t": 1,
+      "prior": 0,
+      "selected": 0,
+      "sources": 13,
+      "items": 16,
+      "missing": 5,
+      "read_tokens": 1152,
+      "input_sha": "d72a4067fd3a0b1363815e45533dfdce03b914a141a638566b9343f791d743d1"
+    },
+    {
+      "t": 2,
+      "prior": 16,
+      "selected": 15,
+      "sources": 28,
+      "items": 0,
+      "missing": 0,
+      "read_tokens": 0,
+      "input_sha": "1155db496d2d97afdd702c3d0ddcf8cfda0126b457193e08028b8368ea853d91"
+    },
+    {
+      "t": 3,
+      "prior": 16,
+      "selected": 16,
+      "sources": 27,
+      "items": 25,
+      "missing": 3,
+      "read_tokens": 590,
+      "input_sha": "75fc000d6a1c24edd45a4d4e66896650e642d5c3288478f312d499e6e43aff85"
+    },
+    {
+      "t": 4,
+      "prior": 37,
+      "selected": 28,
+      "sources": 32,
+      "items": 25,
+      "missing": 1,
+      "read_tokens": 96,
+      "input_sha": "649c1bb0c18db2b711f3312d03b6086adc53954f1dfaeccbb2402ea498c9c321"
+    },
+    {
+      "t": 5,
+      "prior": 58,
+      "selected": 31,
+      "sources": 31,
+      "items": 19,
+      "missing": 3,
+      "read_tokens": 259,
+      "input_sha": "a341e6970f49da3bf00daffba2109ed1974cda2924eb93a5dfce31f2b44cd38b"
+    },
+    {
+      "t": 6,
+      "prior": 74,
+      "selected": 40,
+      "sources": 28,
+      "items": 14,
+      "missing": 0,
+      "read_tokens": 0,
+      "input_sha": "a4b68fbf35004e0b41fbdf663435e6e1df228f4bad346916aa02dce79b1f847d"
+    }
+  ],
+  "views": {
+    "2": {
+      "summary": {
+        "old": 57773,
+        "prepared": 32267,
+        "actual_old_input": 58247,
+        "items": 30,
+        "in_plan": 30,
+        "aligned": 16,
+        "anywhere": 30,
+        "aligned_with_rows": 14,
+        "any_with_rows": 29,
+        "supplement": 4085,
+        "out_of_plan_docs": 0,
+        "index_upper": 900,
+        "all_sources_in_one": 1,
+        "after": 36352,
+        "save_prepared": 44.15,
+        "save_after": 37.08
+      },
+      "detail": [
+        {
+          "page": 1,
+          "key": "DECam/首夜观测",
+          "ids": [
+            "36245",
+            "36273"
+          ],
+          "keys": [
+            "DECam/首夜观测"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "DECam/首夜时段",
+          "ids": [
+            "36236",
+            "36245",
+            "36259",
+            "36273"
+          ],
+          "keys": [
+            "DECam/首夜时段"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "DECam/次夜指向",
+          "ids": [
+            "36273"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdo/首夜候选",
+          "ids": [
+            "36273"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdo/宿主估计",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdo/关联核查",
+          "ids": [
+            "36240",
+            "36285"
+          ],
+          "keys": [
+            "S240422ed/Bilby0"
+          ],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": false
+        },
+        {
+          "page": 1,
+          "key": "hdr/档案q检出",
+          "ids": [
+            "36289"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdr/GW排除",
+          "ids": [
+            "36285",
+            "36289"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdq/档案q日期",
+          "ids": [
+            "36289"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "hdq/GW排除",
+          "ids": [
+            "36285",
+            "36289"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdm/触发前ATLAS",
+          "ids": [
+            "36273",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdm/0424T074825-J",
+          "ids": [
+            "36279"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdm/rJ颜色",
+          "ids": [
+            "36279"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdm/跟进降权",
+          "ids": [
+            "36279",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdn/触发前ATLAS",
+          "ids": [
+            "36273",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdn/0424偏位谱线",
+          "ids": [
+            "36281"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdn/红移归属",
+          "ids": [
+            "36281"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "hdn/跟进降权",
+          "ids": [
+            "36281",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "Magellan/两源DECam核查",
+          "ids": [
+            "36263",
+            "36272"
+          ],
+          "keys": [
+            "Magellan/两源DECam核查"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdk/首夜候选",
+          "ids": [
+            "36273"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdk/触发前ATLAS",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdk/跟进降权",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdl/首夜短基线",
+          "ids": [
+            "36273"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdl/运动核查",
+          "ids": [
+            "36273",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdl/触发前ATLAS",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdl/跟进降权",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdp/首夜候选",
+          "ids": [
+            "36273"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdp/触发前ATLAS",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdp/宿主估计",
+          "ids": [
+            "36240",
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "hdp/跟进降权",
+          "ids": [
+            "36285"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        }
+      ]
+    },
+    "6": {
+      "summary": {
+        "old": 63358,
+        "prepared": 40398,
+        "actual_old_input": 63832,
+        "items": 28,
+        "in_plan": 28,
+        "aligned": 27,
+        "anywhere": 28,
+        "aligned_with_rows": 25,
+        "any_with_rows": 28,
+        "supplement": 718,
+        "out_of_plan_docs": 0,
+        "index_upper": 2025,
+        "all_sources_in_one": 2,
+        "after": 41116,
+        "save_prepared": 36.24,
+        "save_after": 35.11
+      },
+      "detail": [
+        {
+          "page": 1,
+          "key": "AT2024hfr/JD2460426.590-Swope-i",
+          "ids": [
+            "36328",
+            "36402"
+          ],
+          "keys": [
+            "AT2024hfr/JD2460426.590-Swope-i"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfr/JD2460428.545-Swope-r",
+          "ids": [
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfr/JD2460428.551-Swope-i",
+          "ids": [
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfs/JD2460428.537-Swope-r",
+          "ids": [
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfs/JD2460428.520-Swope-i",
+          "ids": [
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfs/坐标核查",
+          "ids": [
+            "36298",
+            "36328",
+            "36402"
+          ],
+          "keys": [
+            "AT2024hfs/坐标核查"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfr/r带跨仪器演化",
+          "ids": [
+            "36298",
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfs/颜色演化",
+          "ids": [
+            "36328",
+            "36402"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 1,
+          "key": "AT2024hfq/GW复检排序",
+          "ids": [
+            "36240",
+            "36367"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": false,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "DECam/四夜差分筛查",
+          "ids": [
+            "36245",
+            "36351",
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "AT2024hbf/四历元表列位置",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "AT2024hdw/四历元表列位置",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "AT2024hfj/四历元表列位置",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "AT2024hek/四历元表列位置",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "AT2024hel/四历元表列位置",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "DECam/新增五源四历元检出",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "DECam/新增五源衰减筛查",
+          "ids": [
+            "36298",
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 2,
+          "key": "DECam/新增五源颜色筛查",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hbf/宿主查图线索",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hbf/2MFGC06268光谱红移",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hbf/距离排序",
+          "ids": [
+            "36240",
+            "36421"
+          ],
+          "keys": [
+            "S240422ed/Bilby0"
+          ],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": false,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hdw/宿主查图线索",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hfj/宿主查图线索",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hek/宿主查图线索",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "AT2024hel/宿主查图线索",
+          "ids": [
+            "36421"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "WINTER/J带覆盖与深度",
+          "ids": [
+            "36403"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "WINTER/J带候选筛查",
+          "ids": [
+            "36403"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        },
+        {
+          "page": 3,
+          "key": "S240422ed/IceCube两周搜索",
+          "ids": [
+            "36410"
+          ],
+          "keys": [],
+          "in_plan": true,
+          "aligned": true,
+          "anywhere": true,
+          "aligned_with_rows": true,
+          "any_with_rows": true
+        }
+      ]
+    }
+  }
+}

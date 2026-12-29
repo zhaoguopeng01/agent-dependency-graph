@@ -1,0 +1,754 @@
+{
+  "accounting": {
+    "append_visits": 84,
+    "core_run_records": 84,
+    "input_cells": 240,
+    "rebuilt_visits": 294,
+    "snapshot_bytes": [
+      16703,
+      26137,
+      35503,
+      44881,
+      54243,
+      63601
+    ],
+    "trace_members_written": 1680
+  },
+  "changes": [
+    {
+      "current": "多",
+      "key": "S.wall",
+      "prior": "少",
+      "through": 4
+    },
+    {
+      "current": "少",
+      "key": "S.wall",
+      "prior": "多",
+      "through": 6
+    }
+  ],
+  "errors": [
+    {
+      "correct": "少",
+      "key": "S.wall",
+      "method": "latest_batch",
+      "predicted": "多",
+      "through": 2
+    },
+    {
+      "correct": "少",
+      "key": "S.wall",
+      "method": "latest_batch",
+      "predicted": "多",
+      "through": 3
+    },
+    {
+      "correct": "多",
+      "key": "T.tokens",
+      "method": "latest_batch",
+      "predicted": "少",
+      "through": 3
+    },
+    {
+      "correct": "少",
+      "key": "S.tokens",
+      "method": "latest_batch",
+      "predicted": "多",
+      "through": 4
+    },
+    {
+      "correct": "多",
+      "key": "S.wall",
+      "method": "last_valid",
+      "predicted": "少",
+      "through": 4
+    },
+    {
+      "correct": "少",
+      "key": "all.tokens",
+      "method": "latest_batch",
+      "predicted": "多",
+      "through": 4
+    },
+    {
+      "correct": "多",
+      "key": "S.wall",
+      "method": "latest_batch",
+      "predicted": "少",
+      "through": 5
+    },
+    {
+      "correct": "多",
+      "key": "T.tokens",
+      "method": "latest_batch",
+      "predicted": "少",
+      "through": 5
+    },
+    {
+      "correct": "少",
+      "key": "S.tokens",
+      "method": "latest_batch",
+      "predicted": "多",
+      "through": 6
+    },
+    {
+      "correct": "少",
+      "key": "S.wall",
+      "method": "last_valid",
+      "predicted": "多",
+      "through": 6
+    },
+    {
+      "correct": "多",
+      "key": "T.tokens",
+      "method": "latest_batch",
+      "predicted": "少",
+      "through": 6
+    }
+  ],
+  "interpretation": "先看过结果的开发回放。方向判断与累计数值分列，完整成本和智能体效果均未检验。",
+  "results": {
+    "last_valid": {
+      "both_totals_ok": 9,
+      "changed": 2,
+      "changed_ok": 0,
+      "direction_ok": 52,
+      "items": 54,
+      "stable": 43,
+      "stable_ok": 43
+    },
+    "latest_batch": {
+      "both_totals_ok": 9,
+      "changed": 2,
+      "changed_ok": 2,
+      "direction_ok": 45,
+      "items": 54,
+      "stable": 43,
+      "stable_ok": 34
+    },
+    "maintain": {
+      "both_totals_ok": 54,
+      "changed": 2,
+      "changed_ok": 2,
+      "direction_ok": 54,
+      "items": 54,
+      "stable": 43,
+      "stable_ok": 43
+    },
+    "rebuild": {
+      "both_totals_ok": 54,
+      "changed": 2,
+      "changed_ok": 2,
+      "direction_ok": 54,
+      "items": 54,
+      "stable": 43,
+      "stable_ok": 43
+    },
+    "sum": {
+      "both_totals_ok": 54,
+      "changed": 2,
+      "changed_ok": 2,
+      "direction_ok": 54,
+      "items": 54,
+      "stable": 43,
+      "stable_ok": 43
+    }
+  },
+  "states": [
+    {
+      "B": 84926,
+      "M": 55918,
+      "change": "新增",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "少",
+      "previous": null,
+      "support": 7,
+      "through": 1
+    },
+    {
+      "B": 1536508,
+      "M": 1417071,
+      "change": "新增",
+      "direction": "少",
+      "key": "S.wall",
+      "latest": "少",
+      "previous": null,
+      "support": 7,
+      "through": 1
+    },
+    {
+      "B": 3,
+      "M": 3,
+      "change": "新增",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": null,
+      "support": 6,
+      "through": 1
+    },
+    {
+      "B": 46156,
+      "M": 48115,
+      "change": "新增",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "多",
+      "previous": null,
+      "support": 7,
+      "through": 1
+    },
+    {
+      "B": 890231,
+      "M": 1065827,
+      "change": "新增",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": null,
+      "support": 7,
+      "through": 1
+    },
+    {
+      "B": 3,
+      "M": 3,
+      "change": "新增",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": null,
+      "support": 6,
+      "through": 1
+    },
+    {
+      "B": 131082,
+      "M": 104033,
+      "change": "新增",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "少",
+      "previous": null,
+      "support": 14,
+      "through": 1
+    },
+    {
+      "B": 2426739,
+      "M": 2482898,
+      "change": "新增",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": null,
+      "support": 14,
+      "through": 1
+    },
+    {
+      "B": 6,
+      "M": 6,
+      "change": "新增",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": null,
+      "support": 12,
+      "through": 1
+    },
+    {
+      "B": 207777,
+      "M": 144011,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 14,
+      "through": 2
+    },
+    {
+      "B": 2892225,
+      "M": 2784344,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.wall",
+      "latest": "多",
+      "previous": "少",
+      "support": 14,
+      "through": 2
+    },
+    {
+      "B": 6,
+      "M": 6,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 12,
+      "through": 2
+    },
+    {
+      "B": 92598,
+      "M": 95987,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "多",
+      "previous": "多",
+      "support": 14,
+      "through": 2
+    },
+    {
+      "B": 1712983,
+      "M": 1985201,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 14,
+      "through": 2
+    },
+    {
+      "B": 6,
+      "M": 6,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 12,
+      "through": 2
+    },
+    {
+      "B": 300375,
+      "M": 239998,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 28,
+      "through": 2
+    },
+    {
+      "B": 4605208,
+      "M": 4769545,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 28,
+      "through": 2
+    },
+    {
+      "B": 12,
+      "M": 12,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 24,
+      "through": 2
+    },
+    {
+      "B": 271047,
+      "M": 189630,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 21,
+      "through": 3
+    },
+    {
+      "B": 4239727,
+      "M": 4173461,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.wall",
+      "latest": "多",
+      "previous": "少",
+      "support": 21,
+      "through": 3
+    },
+    {
+      "B": 9,
+      "M": 9,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 18,
+      "through": 3
+    },
+    {
+      "B": 134788,
+      "M": 136018,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "少",
+      "previous": "多",
+      "support": 21,
+      "through": 3
+    },
+    {
+      "B": 2463157,
+      "M": 2865418,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 21,
+      "through": 3
+    },
+    {
+      "B": 9,
+      "M": 9,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 18,
+      "through": 3
+    },
+    {
+      "B": 405835,
+      "M": 325648,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 42,
+      "through": 3
+    },
+    {
+      "B": 6702884,
+      "M": 7038879,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 42,
+      "through": 3
+    },
+    {
+      "B": 18,
+      "M": 18,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 36,
+      "through": 3
+    },
+    {
+      "B": 332489,
+      "M": 253115,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "多",
+      "previous": "少",
+      "support": 28,
+      "through": 4
+    },
+    {
+      "B": 5506838,
+      "M": 5603868,
+      "change": "修订方向",
+      "direction": "多",
+      "key": "S.wall",
+      "latest": "多",
+      "previous": "少",
+      "support": 28,
+      "through": 4
+    },
+    {
+      "B": 12,
+      "M": 12,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 24,
+      "through": 4
+    },
+    {
+      "B": 174270,
+      "M": 183465,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "多",
+      "previous": "多",
+      "support": 28,
+      "through": 4
+    },
+    {
+      "B": 3294239,
+      "M": 3882726,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 28,
+      "through": 4
+    },
+    {
+      "B": 12,
+      "M": 12,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 24,
+      "through": 4
+    },
+    {
+      "B": 506759,
+      "M": 436580,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "多",
+      "previous": "少",
+      "support": 56,
+      "through": 4
+    },
+    {
+      "B": 8801077,
+      "M": 9486594,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 56,
+      "through": 4
+    },
+    {
+      "B": 24,
+      "M": 24,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 48,
+      "through": 4
+    },
+    {
+      "B": 432404,
+      "M": 327935,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 35,
+      "through": 5
+    },
+    {
+      "B": 7145763,
+      "M": 7187240,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "S.wall",
+      "latest": "少",
+      "previous": "多",
+      "support": 35,
+      "through": 5
+    },
+    {
+      "B": 15,
+      "M": 15,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 30,
+      "through": 5
+    },
+    {
+      "B": 211216,
+      "M": 218601,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "少",
+      "previous": "多",
+      "support": 35,
+      "through": 5
+    },
+    {
+      "B": 4073693,
+      "M": 4848616,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 35,
+      "through": 5
+    },
+    {
+      "B": 15,
+      "M": 15,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 30,
+      "through": 5
+    },
+    {
+      "B": 643620,
+      "M": 546536,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 70,
+      "through": 5
+    },
+    {
+      "B": 11219456,
+      "M": 12035856,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 70,
+      "through": 5
+    },
+    {
+      "B": 30,
+      "M": 30,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 60,
+      "through": 5
+    },
+    {
+      "B": 500648,
+      "M": 399471,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "S.tokens",
+      "latest": "多",
+      "previous": "少",
+      "support": 42,
+      "through": 6
+    },
+    {
+      "B": 8498421,
+      "M": 8479951,
+      "change": "修订方向",
+      "direction": "少",
+      "key": "S.wall",
+      "latest": "少",
+      "previous": "多",
+      "support": 42,
+      "through": 6
+    },
+    {
+      "B": 18,
+      "M": 18,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "S.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 36,
+      "through": 6
+    },
+    {
+      "B": 245957,
+      "M": 249493,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.tokens",
+      "latest": "少",
+      "previous": "多",
+      "support": 42,
+      "through": 6
+    },
+    {
+      "B": 4830731,
+      "M": 5707930,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "T.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 42,
+      "through": 6
+    },
+    {
+      "B": 18,
+      "M": 18,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "T.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 36,
+      "through": 6
+    },
+    {
+      "B": 746605,
+      "M": 648964,
+      "change": "保持方向",
+      "direction": "少",
+      "key": "all.tokens",
+      "latest": "少",
+      "previous": "少",
+      "support": 84,
+      "through": 6
+    },
+    {
+      "B": 13329152,
+      "M": 14187881,
+      "change": "保持方向",
+      "direction": "多",
+      "key": "all.wall",
+      "latest": "多",
+      "previous": "多",
+      "support": 84,
+      "through": 6
+    },
+    {
+      "B": 36,
+      "M": 36,
+      "change": "保持方向",
+      "direction": "相同",
+      "key": "all.fields",
+      "latest": "相同",
+      "previous": "相同",
+      "support": 72,
+      "through": 6
+    }
+  ]
+}

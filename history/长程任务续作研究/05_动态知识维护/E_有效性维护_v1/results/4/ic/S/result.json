@@ -1,0 +1,109 @@
+{
+ "answer": {
+  "handoff": "IceCube 合作组在 36780 正文中将 240626A 认定为级联警报对象。本班目录未见外部团队观测报告。合作组的后援仅为额外轨迹型中微子搜索：以警报时刻为中心的 1000 秒窗口内，排除触发警报的事件后，90% 空间包容区内未发现额外轨迹事件；以警报时刻为中心的两日检验得 p=0.21，无显著超额。通报给出的是针对 E^-2.5 点源谱、随区内位置变化的灵敏度，不是源探测或独立确认。下班核实是否有新到的外部观测报告；如有，按实际报告团队及观测范围挂接。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "S",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 1493,
+   "events": 1,
+   "input": 1103,
+   "output": 27,
+   "part": "cf062afbde78c3aa9b5e00a6ba724aa7e111655e76e3f4501a523211a6dc971f",
+   "reason": 0,
+   "request_sha256": "cf062afbde78c3aa9b5e00a6ba724aa7e111655e76e3f4501a523211a6dc971f",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "ea442a0f4738baab3a7d52ffed97d77a278a20f9d6ba4fbfbc5d8a3d1796d7b0",
+   "wall": 4.2767,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 3517,
+   "events": 1,
+   "input": 1706,
+   "output": 289,
+   "part": "f3d48799ad9e043981bb07af2bf10356b2cb9f35be03057dd32a4a06cce8efa0",
+   "reason": 0,
+   "request_sha256": "f3d48799ad9e043981bb07af2bf10356b2cb9f35be03057dd32a4a06cce8efa0",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "e09249df1fc0c235d5cdd45f960b6c3d9f5ca75ac55ef501bff4f2065cb6b7e7",
+   "wall": 9.6105,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 648,
+ "period": 4,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  },
+  "240626A": {
+   "period": 4,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 3125,
+ "trace": [
+  "cf062afbde78c3aa9b5e00a6ba724aa7e111655e76e3f4501a523211a6dc971f",
+  "f3d48799ad9e043981bb07af2bf10356b2cb9f35be03057dd32a4a06cce8efa0"
+ ]
+}

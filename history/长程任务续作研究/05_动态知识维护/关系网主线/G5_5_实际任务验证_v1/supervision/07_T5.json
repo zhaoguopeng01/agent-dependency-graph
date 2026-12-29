@@ -1,0 +1,141 @@
+[
+ {
+  "stage": 5,
+  "arm": "R",
+  "sources": 86,
+  "new": 14,
+  "readers": [
+   {
+    "path": "run/live/R/5/write",
+    "reads": 14,
+    "visible_bytes": 147032,
+    "receipt": {
+     "answer": "ca4c4c645750b6e9ed789e5a3710e85b8b1ba795c6ad7f0623e1e631c0e9117f",
+     "at": 1797961262.6790102,
+     "input": "6f40b4426861bb3e03aae8ef6e784d6c8cea7e6d6ec243c280d935abdadac56c",
+     "views": "8e74231933c1d329ac9a9e6d3f765b6a6a67d6c4926a6fb949492c9690e73c51"
+    },
+    "out_bytes": 21134,
+    "input_file_bytes": 288812
+   }
+  ],
+  "seconds": 263.2334268093109,
+  "cpu_seconds": 0.107804,
+  "lines": 78,
+  "labels": 78,
+  "direct_ranges": 180,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 143,
+  "opened_docs": 58,
+  "files": {
+   "run/live/R/5/draft.json": "2dd7c41d115b035108a1830cdf92e7710fe4423530971ffd1e249a04181e6f62",
+   "run/live/R/5/end.json": "d908a0600875a471cb8382eddc8fedcdc1c80499d9c8101c0c2424ec94112495",
+   "run/live/R/5/record.md": "a0af656b06cffaf9d9a4111d9b79f3c893d210d7ad53982179e63a20cd723699",
+   "run/live/R/5/scope.json": "b729e75868ca372b70368ec49bfa93b8873a6aa39c1de7240fe0b7d0a122ad72",
+   "run/live/R/5/write/READY": "ab194dbaf8d2e2753cb72b8fae4efd7795dc1dbbbbe5a404da79364ab8ad7733",
+   "run/live/R/5/write/answer.tsv": "ca4c4c645750b6e9ed789e5a3710e85b8b1ba795c6ad7f0623e1e631c0e9117f",
+   "run/live/R/5/write/input.json": "6f40b4426861bb3e03aae8ef6e784d6c8cea7e6d6ec243c280d935abdadac56c",
+   "run/live/R/5/write/reads.jsonl": "8e74231933c1d329ac9a9e6d3f765b6a6a67d6c4926a6fb949492c9690e73c51",
+   "run/live/R/5/write/receipt.json": "b49d80c18f8f11d8a5845743d9083fa70bf075e918eb5e88b05a3ec1578fda23"
+  }
+ },
+ {
+  "stage": 5,
+  "arm": "G",
+  "sources": 86,
+  "new": 14,
+  "readers": [
+   {
+    "path": "run/live/G/5/action",
+    "reads": 23,
+    "visible_bytes": 576780,
+    "receipt": {
+     "answer": "9e1f9ba209fb89d2908a86d8838797da77b196ede80bfe42383d9fca517f1c2b",
+     "at": 1797961143.508928,
+     "input": "bd0055b7898960675bf2cfa732ae2ef98ba5ec1c4a79d524647f712518ec082c",
+     "views": "de34db4961230d8d84166472f03268d8e2a68addcd3269c604ceb94b5cc9ae0d"
+    },
+    "out_bytes": 11427,
+    "input_file_bytes": 462839
+   },
+   {
+    "path": "run/live/G/5/basis",
+    "reads": 6,
+    "visible_bytes": 157264,
+    "receipt": {
+     "answer": "3bac5b859ee1ca11893f4d537d37ff9779ac41cd4c06ca4e0845f636d9f39379",
+     "at": 1797961252.2157419,
+     "input": "7b7455627a3ffbd34b00a23fe7a928dba61f48d3832af3ca2c604edb47729757",
+     "views": "8b72e7098940af1a017a3808366b81876331e4c91d91e9bc646389f39bacbffb"
+    },
+    "out_bytes": 6613,
+    "input_file_bytes": 457287
+   },
+   {
+    "path": "run/live/G/5/write",
+    "reads": 10,
+    "visible_bytes": 184973,
+    "receipt": {
+     "answer": "b30d8ab29bd82b4a64715d00e0841b76f4fdc7d5233cc5e57a42821aea75c370",
+     "at": 1797961447.103782,
+     "input": "48e8330386950ae6fc236424ee97bc38ba12797abfa979fbdd8e063d40572859",
+     "views": "5e6b584a30ba7d83484ebe344c889546d53060cd5442b5eaa1d3cfb84929a171"
+    },
+    "out_bytes": 28731,
+    "input_file_bytes": 315628
+   }
+  ],
+  "seconds": 448.7912302017212,
+  "cpu_seconds": 3.809697,
+  "lines": 95,
+  "labels": 95,
+  "direct_ranges": 276,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 228,
+  "opened_docs": 61,
+  "review": {
+   "items": 72,
+   "actions": 72,
+   "basis_required": 66,
+   "basis_received": 66,
+   "statuses": {
+    "change": 6,
+    "keep": 66
+   },
+   "modes": {
+    "changed": 6,
+    "stable": 59,
+    "refreshed": 7
+   },
+   "changes_on_ingest": {}
+  },
+  "files": {
+   "run/live/G/5/action/READY": "36d711cac2041d35ab54e0a7c7d40878de8136f7dd8140a331df355dd6a0fe8b",
+   "run/live/G/5/action/answer.tsv": "9e1f9ba209fb89d2908a86d8838797da77b196ede80bfe42383d9fca517f1c2b",
+   "run/live/G/5/action/input.json": "bd0055b7898960675bf2cfa732ae2ef98ba5ec1c4a79d524647f712518ec082c",
+   "run/live/G/5/action/reads.jsonl": "de34db4961230d8d84166472f03268d8e2a68addcd3269c604ceb94b5cc9ae0d",
+   "run/live/G/5/action/receipt.json": "bc164f441cf372cb2022dcafeb76de23da907908adc8d263c187f3f8b626d3bf",
+   "run/live/G/5/advice.json": "56ee3212156cea834acf4f818b49cc5fef16bb5518faf9dd7d75841731df4dc8",
+   "run/live/G/5/alerts.json": "751a35b53679eb596f520a9da0d5990445163d73079cc34f557cefebca988ab2",
+   "run/live/G/5/basis/READY": "02202ec89aed07c52d4ed6db5375386e6271afaf055a150d357976fb55a17c4e",
+   "run/live/G/5/basis/answer.tsv": "3bac5b859ee1ca11893f4d537d37ff9779ac41cd4c06ca4e0845f636d9f39379",
+   "run/live/G/5/basis/input.json": "7b7455627a3ffbd34b00a23fe7a928dba61f48d3832af3ca2c604edb47729757",
+   "run/live/G/5/basis/reads.jsonl": "8b72e7098940af1a017a3808366b81876331e4c91d91e9bc646389f39bacbffb",
+   "run/live/G/5/basis/receipt.json": "e5414dafa82c89f8c5dd3e325af77f906b2660269f8bf434194798ece9e26ee3",
+   "run/live/G/5/draft.json": "8c67de0871ace90f9677cacd94994dd547039c34f5323444f0203ad4d555071a",
+   "run/live/G/5/end.json": "1eefef8d9effcdfddadba15922b1821b3992a6e907407da9a236f93cdf6a89d9",
+   "run/live/G/5/inspect.json": "beba3275784fc5254bc97179ba9c099ed58775cd3e1433cc649da21fdeba5d03",
+   "run/live/G/5/plan.json": "5607d60a5d5742c6d79c142a612faf0348c6b9df88f86cd46a299bfe2dd5a264",
+   "run/live/G/5/record.md": "def8e039b6b2b9142c20fc258a914100636d2ff369310e7bb9527dcd5288a952",
+   "run/live/G/5/scope.json": "001db1afa76105a15245d5ef20b88728bb3d80efc31b3a4684ba92ca75608f7f",
+   "run/live/G/5/seal.json": "7b8e6364457d16c8924c5d835321984b1b77ba6f88725c3dba99da97ff8be0fc",
+   "run/live/G/5/write/READY": "dceeefaa15897debe6f27bb3b3d5040acf838ed3e90804c690901e575f8f2f29",
+   "run/live/G/5/write/answer.tsv": "b30d8ab29bd82b4a64715d00e0841b76f4fdc7d5233cc5e57a42821aea75c370",
+   "run/live/G/5/write/input.json": "48e8330386950ae6fc236424ee97bc38ba12797abfa979fbdd8e063d40572859",
+   "run/live/G/5/write/reads.jsonl": "5e6b584a30ba7d83484ebe344c889546d53060cd5442b5eaa1d3cfb84929a171",
+   "run/live/G/5/write/receipt.json": "ffa27d5c3c8ceafb2b4ae0171816ef6d6165e4223c7be5456f312e5a0bcbb09a"
+  }
+ }
+]

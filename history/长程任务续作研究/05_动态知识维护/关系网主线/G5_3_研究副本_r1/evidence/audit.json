@@ -1,0 +1,99 @@
+{
+  "frozen_files": [
+    45,
+    92
+  ],
+  "blind": {
+    "A": {
+      "counts": {
+        "native": {
+          "hit": 14,
+          "extra": 17,
+          "miss": 2,
+          "uncertain": 4
+        },
+        "first": {
+          "hit": 14,
+          "extra": 9,
+          "miss": 2,
+          "uncertain": 5
+        },
+        "union": {
+          "hit": 14,
+          "extra": 18,
+          "miss": 2,
+          "uncertain": 5
+        }
+      },
+      "pass_selectivity": false
+    },
+    "B": {
+      "counts": {
+        "native": {
+          "hit": 16,
+          "extra": 16,
+          "miss": 3,
+          "uncertain": 7
+        },
+        "first": {
+          "hit": 13,
+          "extra": 7,
+          "miss": 6,
+          "uncertain": 4
+        },
+        "union": {
+          "hit": 17,
+          "extra": 16,
+          "miss": 2,
+          "uncertain": 7
+        }
+      },
+      "pass_selectivity": false
+    },
+    "C": {
+      "counts": {
+        "native": {
+          "hit": 21,
+          "extra": 25,
+          "miss": 0,
+          "uncertain": 7
+        },
+        "native_semantic": {
+          "hit": 21,
+          "extra": 25,
+          "miss": 0,
+          "uncertain": 7
+        },
+        "r2_complete": {
+          "hit": 21,
+          "extra": 25,
+          "miss": 0,
+          "uncertain": 7
+        },
+        "r2_semantic": {
+          "hit": 21,
+          "extra": 25,
+          "miss": 0,
+          "uncertain": 7
+        },
+        "semantic": {
+          "hit": 4,
+          "extra": 0,
+          "miss": 17,
+          "uncertain": 2
+        }
+      },
+      "pass_selectivity": false
+    }
+  },
+  "calculation_changes": 20,
+  "guarded_status": "research_only",
+  "formal_model_requests": 0,
+  "same_trace_comparison": "no independent gain on computed outputs",
+  "open_requirements": [
+    "native task use without special hints",
+    "lower net review burden at full recall",
+    "decision correctness against information-matched control",
+    "accounting from ingestion through handoff"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "binary": "dff4bebb18d09865a49a8175b4872cbeebeef752e60cdce0d061fa94ad5ab7bf",
+ "version": "0.179.0",
+ "write_inside": true,
+ "deny_sibling_read": true,
+ "deny_sibling_write": true,
+ "deny_user_read": true,
+ "deny_other_listener": true,
+ "clean_environment": [
+  "CFFIXED_USER_HOME",
+  "CODEX_HOME",
+  "DO_NOT_TRACK",
+  "GIT_CONFIG_GLOBAL",
+  "GIT_CONFIG_NOSYSTEM",
+  "HOME",
+  "LANG",
+  "LC_ALL",
+  "NO_PROXY",
+  "OTEL_SDK_DISABLED",
+  "PATH",
+  "SHELL",
+  "TERM",
+  "TMPDIR",
+  "XDG_CACHE_HOME",
+  "XDG_CONFIG_HOME",
+  "XDG_DATA_HOME",
+  "XDG_STATE_HOME"
+ ],
+ "cleaned": true,
+ "source_identity_unchanged": true
+}

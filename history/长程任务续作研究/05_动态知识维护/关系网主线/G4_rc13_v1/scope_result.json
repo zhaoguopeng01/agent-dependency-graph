@@ -1,0 +1,798 @@
+{
+  "oracle": {
+    "bounds": 128,
+    "queries": 896,
+    "allowed": 296,
+    "held": 600,
+    "after_clear": 896
+  },
+  "ref": {
+    "arrivals": 67,
+    "old": {
+      "valid": 162,
+      "pending": 37,
+      "revoked": 2
+    },
+    "pairs": 2207,
+    "unspecified": 2154,
+    "labels": {
+      "expand": 39,
+      "change": 9,
+      "uncertain": 5
+    },
+    "by_label": {
+      "change": {
+        "keys": 8,
+        "arrivals": 6
+      },
+      "expand": {
+        "keys": 35,
+        "arrivals": 23
+      },
+      "uncertain": {
+        "keys": 4,
+        "arrivals": 5
+      }
+    }
+  },
+  "reference_pin": "544101d1a09e3f28fc745d5d0aa2f65d73bc67b421fca2632a99d27819180301",
+  "before_ref": "9d06037d3f625dac3236910a80ca760d28879d4c84568d8edcc51dd16733b014",
+  "all": {
+    "count": 2207,
+    "other": 2154,
+    "by_class": {
+      "change": {
+        "pairs": 9,
+        "keys": 8,
+        "total": 9,
+        "total_keys": 8,
+        "missing": []
+      },
+      "uncertain": {
+        "pairs": 5,
+        "keys": 4,
+        "total": 5,
+        "total_keys": 4,
+        "missing": []
+      },
+      "expand": {
+        "pairs": 39,
+        "keys": 35,
+        "total": 39,
+        "total_keys": 35,
+        "missing": []
+      }
+    }
+  },
+  "cost": [
+    {
+      "t": 2,
+      "carry": 0,
+      "prior": 23,
+      "prior_index": 1710,
+      "arrivals": 21,
+      "new_index": 1638,
+      "with_routing": 2926,
+      "post_different": 8
+    },
+    {
+      "t": 3,
+      "carry": 21,
+      "prior": 44,
+      "prior_index": 3324,
+      "arrivals": 13,
+      "new_index": 1036,
+      "with_routing": 1828,
+      "post_different": 0
+    },
+    {
+      "t": 4,
+      "carry": 0,
+      "prior": 57,
+      "prior_index": 4336,
+      "arrivals": 15,
+      "new_index": 1132,
+      "with_routing": 2010,
+      "post_different": 0
+    },
+    {
+      "t": 5,
+      "carry": 0,
+      "prior": 72,
+      "prior_index": 5444,
+      "arrivals": 14,
+      "new_index": 1060,
+      "with_routing": 2028,
+      "post_different": 0
+    },
+    {
+      "t": 6,
+      "carry": 0,
+      "prior": 86,
+      "prior_index": 6480,
+      "arrivals": 4,
+      "new_index": 326,
+      "with_routing": 628,
+      "post_different": 0
+    }
+  ],
+  "score": {
+    "lexical3": {
+      "count": 201,
+      "other": 173,
+      "by_class": {
+        "change": {
+          "pairs": 4,
+          "keys": 4,
+          "total": 9,
+          "total_keys": 8,
+          "missing": [
+            [
+              2,
+              "36272",
+              "Mag080604/首夜i"
+            ],
+            [
+              2,
+              "36278",
+              "X61/关联核查"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hdl/复检排序"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hgl/外部候选查图"
+            ],
+            [
+              5,
+              "36367",
+              "AT2024hfq/跨波段配对"
+            ]
+          ]
+        },
+        "uncertain": {
+          "pairs": 2,
+          "keys": 2,
+          "total": 5,
+          "total_keys": 4,
+          "missing": [
+            [
+              4,
+              "36319",
+              "AT2024hfq/发现与邻近星系"
+            ],
+            [
+              5,
+              "36332",
+              "AT2024hhs/关联排序"
+            ],
+            [
+              5,
+              "36334",
+              "AT2024hhs/关联排序"
+            ]
+          ]
+        },
+        "expand": {
+          "pairs": 22,
+          "keys": 21,
+          "total": 39,
+          "total_keys": 35,
+          "missing": []
+        }
+      }
+    },
+    "hybrid3": {
+      "count": 201,
+      "other": 173,
+      "by_class": {
+        "change": {
+          "pairs": 5,
+          "keys": 5,
+          "total": 9,
+          "total_keys": 8,
+          "missing": [
+            [
+              2,
+              "36272",
+              "Mag080604/首夜i"
+            ],
+            [
+              2,
+              "36278",
+              "X61/关联核查"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hdl/复检排序"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hgl/外部候选查图"
+            ]
+          ]
+        },
+        "uncertain": {
+          "pairs": 2,
+          "keys": 2,
+          "total": 5,
+          "total_keys": 4,
+          "missing": [
+            [
+              2,
+              "36273",
+              "DECam/首夜观测"
+            ],
+            [
+              5,
+              "36332",
+              "AT2024hhs/关联排序"
+            ],
+            [
+              5,
+              "36334",
+              "AT2024hhs/关联排序"
+            ]
+          ]
+        },
+        "expand": {
+          "pairs": 21,
+          "keys": 20,
+          "total": 39,
+          "total_keys": 35,
+          "missing": []
+        }
+      }
+    },
+    "lexical5": {
+      "count": 335,
+      "other": 303,
+      "by_class": {
+        "change": {
+          "pairs": 5,
+          "keys": 5,
+          "total": 9,
+          "total_keys": 8,
+          "missing": [
+            [
+              2,
+              "36278",
+              "X61/关联核查"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hdl/复检排序"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hgl/外部候选查图"
+            ],
+            [
+              5,
+              "36367",
+              "AT2024hfq/跨波段配对"
+            ]
+          ]
+        },
+        "uncertain": {
+          "pairs": 2,
+          "keys": 2,
+          "total": 5,
+          "total_keys": 4,
+          "missing": [
+            [
+              4,
+              "36319",
+              "AT2024hfq/发现与邻近星系"
+            ],
+            [
+              5,
+              "36332",
+              "AT2024hhs/关联排序"
+            ],
+            [
+              5,
+              "36334",
+              "AT2024hhs/关联排序"
+            ]
+          ]
+        },
+        "expand": {
+          "pairs": 25,
+          "keys": 24,
+          "total": 39,
+          "total_keys": 35,
+          "missing": []
+        }
+      }
+    },
+    "hybrid5": {
+      "count": 335,
+      "other": 303,
+      "by_class": {
+        "change": {
+          "pairs": 6,
+          "keys": 6,
+          "total": 9,
+          "total_keys": 8,
+          "missing": [
+            [
+              2,
+              "36278",
+              "X61/关联核查"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hdl/复检排序"
+            ],
+            [
+              4,
+              "36310",
+              "AT2024hgl/外部候选查图"
+            ]
+          ]
+        },
+        "uncertain": {
+          "pairs": 3,
+          "keys": 3,
+          "total": 5,
+          "total_keys": 4,
+          "missing": [
+            [
+              5,
+              "36332",
+              "AT2024hhs/关联排序"
+            ],
+            [
+              5,
+              "36334",
+              "AT2024hhs/关联排序"
+            ]
+          ]
+        },
+        "expand": {
+          "pairs": 23,
+          "keys": 22,
+          "total": 39,
+          "total_keys": 35,
+          "missing": []
+        }
+      }
+    }
+  },
+  "tracks": [
+    {
+      "t": 2,
+      "source": "36270",
+      "key": "X61/关联核查",
+      "label": "expand",
+      "lexical": 15,
+      "hybrid": 13
+    },
+    {
+      "t": 2,
+      "source": "36271",
+      "key": "X61/0423T031334-J",
+      "label": "expand",
+      "lexical": 6,
+      "hybrid": 9
+    },
+    {
+      "t": 2,
+      "source": "36271",
+      "key": "X61/关联核查",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 2,
+      "source": "36272",
+      "key": "Mag075741/首夜i",
+      "label": "change",
+      "lexical": 3,
+      "hybrid": 3
+    },
+    {
+      "t": 2,
+      "source": "36272",
+      "key": "Mag080604/首夜i",
+      "label": "change",
+      "lexical": 4,
+      "hybrid": 4
+    },
+    {
+      "t": 2,
+      "source": "36272",
+      "key": "Magellan/两源DECam核查",
+      "label": "change",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 2,
+      "source": "36272",
+      "key": "Magellan/首夜初查",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 2,
+      "source": "36273",
+      "key": "DECam/首夜时段",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 2,
+      "source": "36273",
+      "key": "DECam/首夜观测",
+      "label": "uncertain",
+      "lexical": 3,
+      "hybrid": 5
+    },
+    {
+      "t": 2,
+      "source": "36278",
+      "key": "X61/位置",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 2,
+      "source": "36278",
+      "key": "X61/关联核查",
+      "label": "change",
+      "lexical": 12,
+      "hybrid": 11
+    },
+    {
+      "t": 2,
+      "source": "36293",
+      "key": "X61/关联核查",
+      "label": "change",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 3,
+      "source": "36298",
+      "key": "DECam/首夜观测",
+      "label": "expand",
+      "lexical": 4,
+      "hybrid": 6
+    },
+    {
+      "t": 3,
+      "source": "36301",
+      "key": "X61/关联核查",
+      "label": "expand",
+      "lexical": 10,
+      "hybrid": 6
+    },
+    {
+      "t": 3,
+      "source": "36302",
+      "key": "Mag075741/首夜i",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 3,
+      "source": "36302",
+      "key": "Mag080604/首夜i",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 3,
+      "source": "36302",
+      "key": "Magellan/两源DECam核查",
+      "label": "expand",
+      "lexical": 16,
+      "hybrid": 15
+    },
+    {
+      "t": 3,
+      "source": "36303",
+      "key": "S240422ed/PanSTARRS对照边界",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 3,
+      "source": "36299",
+      "key": "X61/关联核查",
+      "label": "expand",
+      "lexical": 14,
+      "hybrid": 6
+    },
+    {
+      "t": 4,
+      "source": "36310",
+      "key": "AT2024hdl/复检排序",
+      "label": "change",
+      "lexical": 11,
+      "hybrid": 7
+    },
+    {
+      "t": 4,
+      "source": "36310",
+      "key": "AT2024hfo/发现记录核对",
+      "label": "expand",
+      "lexical": 9,
+      "hybrid": 6
+    },
+    {
+      "t": 4,
+      "source": "36310",
+      "key": "AT2024hgl/外部候选查图",
+      "label": "change",
+      "lexical": 21,
+      "hybrid": 9
+    },
+    {
+      "t": 4,
+      "source": "36311",
+      "key": "X61/关联核查",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 4,
+      "source": "36314",
+      "key": "X61/关联核查",
+      "label": "uncertain",
+      "lexical": 2,
+      "hybrid": 3
+    },
+    {
+      "t": 4,
+      "source": "36316",
+      "key": "AT2024hdo/光谱判别",
+      "label": "expand",
+      "lexical": 21,
+      "hybrid": 15
+    },
+    {
+      "t": 4,
+      "source": "36316",
+      "key": "Magellan/首夜初查",
+      "label": "expand",
+      "lexical": 14,
+      "hybrid": 13
+    },
+    {
+      "t": 4,
+      "source": "36317",
+      "key": "DECam/首夜时段",
+      "label": "expand",
+      "lexical": 17,
+      "hybrid": 19
+    },
+    {
+      "t": 4,
+      "source": "36319",
+      "key": "AT2024hfq/发现与邻近星系",
+      "label": "uncertain",
+      "lexical": 14,
+      "hybrid": 3
+    },
+    {
+      "t": 4,
+      "source": "36328",
+      "key": "AT2024hfq/发现与邻近星系",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 4,
+      "source": "36328",
+      "key": "AT2024hfr/发现与邻近星系",
+      "label": "expand",
+      "lexical": 3,
+      "hybrid": 3
+    },
+    {
+      "t": 4,
+      "source": "36328",
+      "key": "AT2024hfs/坐标核查",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 4,
+      "source": "36328",
+      "key": "DECam/两夜初步演化",
+      "label": "expand",
+      "lexical": 5,
+      "hybrid": 9
+    },
+    {
+      "t": 5,
+      "source": "36332",
+      "key": "AT2024hhs/关联排序",
+      "label": "uncertain",
+      "lexical": 24,
+      "hybrid": 12
+    },
+    {
+      "t": 5,
+      "source": "36332",
+      "key": "EP240426a/0426T042321-FXT",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 1
+    },
+    {
+      "t": 5,
+      "source": "36334",
+      "key": "AT2024hhs/关联排序",
+      "label": "uncertain",
+      "lexical": 21,
+      "hybrid": 13
+    },
+    {
+      "t": 5,
+      "source": "36331",
+      "key": "AT2024hhs/0425T023512-z",
+      "label": "expand",
+      "lexical": 11,
+      "hybrid": 9
+    },
+    {
+      "t": 5,
+      "source": "36331",
+      "key": "AT2024hhs/关联排序",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 1
+    },
+    {
+      "t": 5,
+      "source": "36347",
+      "key": "AT2024hhs/关联排序",
+      "label": "expand",
+      "lexical": 10,
+      "hybrid": 6
+    },
+    {
+      "t": 5,
+      "source": "36347",
+      "key": "EP240426a/0426T042321-FXT",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 1
+    },
+    {
+      "t": 5,
+      "source": "36351",
+      "key": "DECam/第二夜搜索",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 5,
+      "source": "36351",
+      "key": "DECam/首夜时段",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 5,
+      "source": "36351",
+      "key": "DECam/首夜观测",
+      "label": "expand",
+      "lexical": 3,
+      "hybrid": 4
+    },
+    {
+      "t": 5,
+      "source": "36367",
+      "key": "AT2024hfq/发现与邻近星系",
+      "label": "expand",
+      "lexical": 8,
+      "hybrid": 2
+    },
+    {
+      "t": 5,
+      "source": "36367",
+      "key": "AT2024hfq/跨波段配对",
+      "label": "change",
+      "lexical": 6,
+      "hybrid": 1
+    },
+    {
+      "t": 6,
+      "source": "36402",
+      "key": "AT2024hfr/JD2460426.590-Swope-i",
+      "label": "change",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 6,
+      "source": "36402",
+      "key": "AT2024hfr/发现与邻近星系",
+      "label": "expand",
+      "lexical": 7,
+      "hybrid": 6
+    },
+    {
+      "t": 6,
+      "source": "36402",
+      "key": "AT2024hfs/JD2460426.577-Swope-g",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    },
+    {
+      "t": 6,
+      "source": "36402",
+      "key": "AT2024hfs/JD2460426.582-Swope-i",
+      "label": "expand",
+      "lexical": 5,
+      "hybrid": 4
+    },
+    {
+      "t": 6,
+      "source": "36402",
+      "key": "AT2024hfs/坐标核查",
+      "label": "expand",
+      "lexical": 3,
+      "hybrid": 3
+    },
+    {
+      "t": 6,
+      "source": "36403",
+      "key": "X61/0423T031334-J",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 6
+    },
+    {
+      "t": 6,
+      "source": "36421",
+      "key": "DECam/两夜初步演化",
+      "label": "expand",
+      "lexical": 18,
+      "hybrid": 26
+    },
+    {
+      "t": 6,
+      "source": "36421",
+      "key": "DECam/前三夜差分筛查",
+      "label": "expand",
+      "lexical": 1,
+      "hybrid": 1
+    },
+    {
+      "t": 6,
+      "source": "36421",
+      "key": "DECam/首夜时段",
+      "label": "expand",
+      "lexical": 2,
+      "hybrid": 2
+    }
+  ]
+}

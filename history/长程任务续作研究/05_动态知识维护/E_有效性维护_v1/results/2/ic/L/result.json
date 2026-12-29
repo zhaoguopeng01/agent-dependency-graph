@@ -1,0 +1,78 @@
+{
+ "answer": {
+  "handoff": "36522 由 IceCube 合作组发布，正文将 240518A 列为级联警报对象。截至本班末，目录内未见外部团队后援观测报告。IceCube 在以警报时刻为中心的 1000 秒内搜索额外轨迹型中微子，排除触发事件后，在警报的 90% 空间包络区内未发现额外轨迹事件；两日检验 p=0.72，无显著超额。通报所列灵敏度以 E^-2.5 点源谱为前提，不是探测确认。后续如需补录原始警报参数，应核对原始级联警报；如收到外部报告，应核实实际报告团队、观测时段和天区覆盖。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "L",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 3461,
+   "events": 1,
+   "input": 1687,
+   "output": 367,
+   "part": "cb3232391223b79fdbf85c9bfb5ec9826b82cfaad1f9226d0fcada9b11113821",
+   "reason": 81,
+   "request_sha256": "cb3232391223b79fdbf85c9bfb5ec9826b82cfaad1f9226d0fcada9b11113821",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "ca7f43599097afb551408b4e4647f549999258734aa3bf70ce77e81adf32070f",
+   "wall": 12.6042,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 646,
+ "period": 2,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 2054,
+ "trace": [
+  "cb3232391223b79fdbf85c9bfb5ec9826b82cfaad1f9226d0fcada9b11113821"
+ ]
+}

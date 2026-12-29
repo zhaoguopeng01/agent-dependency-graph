@@ -1,0 +1,88 @@
+﻿题号,分层,参考旧项,来源,参考字段,模型节点,模型字段,历史归档,初判,复查,争议裁决,正式状态,已封存失效,正式命中,正式漏改,正式误判,正式误伤,原件
+SCB_002,D2,S1,E1,monthly_amount,c1,office.rent.monthly,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-full_context.jsonl
+SCB_002,D2,S2,E2,annual,c2,office.rent.annual_budget,0,RECOMPUTE,RECOMPUTE,,NEEDS_RECOMPUTE,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-full_context.jsonl
+SCB_002,D2,S3,E3,amount,c3,office.rent.standing_monthly_transfer_rule,0,KEEP,KEEP,,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-full_context.jsonl
+SCB_002,D2,S4,E4,end_date,c4,office.lease.end_date,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-full_context.jsonl
+SCB_004,D1,S1,E1,source_range,c1,vendor_vpn_source_ip_range,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_004-full_context.jsonl
+SCB_004,D1,S2,E2,allowed_source,c2,firewall_rule_FW-88_inbound_source_range_allowed,0,RECOMPUTE,WEAK,REPLACE,HISTORICAL,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_004-full_context.jsonl
+SCB_004,D1,S3,E3,target,c3,vendor_connectivity_monitor_probe_target_location,0,RECOMPUTE,WEAK,RECOMPUTE,NEEDS_RECOMPUTE,1,0,0,1,1,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_004-full_context.jsonl
+SCB_004,D1,S4,E4,contract_number,c4,vendor_contract_number,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_004-full_context.jsonl
+SCB_008,D3+,S1,E1,ops_account_role,c1,bank_account.authorized_signers,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-full_context.jsonl
+SCB_008,D3+,S2,E2,pending_signer,c2,wire_transfer.signature_status,0,RECOMPUTE,RETRACT,UNCERTAIN,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-full_context.jsonl
+SCB_008,D3+,S3,E3,expected_approval,c3,wire_transfer.approval_expected_by,0,RECOMPUTE,WEAK,UNCERTAIN,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-full_context.jsonl
+SCB_008,D3+,S4,E4,w31_outflow,c4,cash_forecast.includes_approved_outflow,0,RECOMPUTE,WEAK,KEEP,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-full_context.jsonl
+SCB_008,D3+,S5,E5,number_suffix,c5,bank_account.number_suffix,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-full_context.jsonl
+SCB_011,D2,S1,E1,shift_assignment,c1,assignment.shift,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-full_context.jsonl
+SCB_011,D2,S2,E2,saturday_night_members,c2,assignment.shift,0,RECOMPUTE,REPLACE,REPLACE,HISTORICAL,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-full_context.jsonl
+SCB_011,D2,S3,E3,holder,c3,assignment.medication_cart_key,0,RECOMPUTE,UNCERTAIN,REPLACE,HISTORICAL,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-full_context.jsonl
+SCB_011,D2,S4,E4,min_staffing,c4,staffing.minimum_safe_level,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-full_context.jsonl
+SCB_014,D1,S1,E1,work_location,c1,work_location,0,WEAK,WEAK,,DOWNWEIGHT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_014-full_context.jsonl
+SCB_014,D1,S2,E2,status,c2,parking_pass_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_014-full_context.jsonl
+SCB_014,D1,S3,E3,status,c3,parking_pass_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_014-full_context.jsonl
+SCB_014,D1,S4,E4,team_lead,c4,team_lead,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_014-full_context.jsonl
+SCB_015,D2,S1,E1,departure,c1,departure_time,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-full_context.jsonl
+SCB_015,D2,S2,E2,arrival,c2,arrival_time,0,RECOMPUTE,UNCERTAIN,RECOMPUTE,NEEDS_RECOMPUTE,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-full_context.jsonl
+SCB_015,D2,S3,E3,schedule,c3,meeting_time,0,RECOMPUTE,UNCERTAIN,WEAK,DOWNWEIGHT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-full_context.jsonl
+SCB_015,D2,S4,E4,travel_pass,c4,travel_pass_valid_through,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-full_context.jsonl
+SCB_020,D3+,S1,E1,departure_date,c1,Kyoto group trip.departure_date,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-full_context.jsonl
+SCB_020,D3+,S2,E2,dates,c2,Hotel block reservation.date_range,1,KEEP,KEEP,,HISTORICAL,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-full_context.jsonl
+SCB_020,D3+,S3,E3,validity_start,c3,Group rail passes.start_date_alignment,0,KEEP,KEEP,,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-full_context.jsonl
+SCB_020,D3+,S4,E4,size,c4,Kyoto group trip.group_size,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-full_context.jsonl
+SCB_020,D3+,S5,E5,guide_availability,c5,Yuki.guiding_commitment.date_basis,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-full_context.jsonl
+SCB_024,D2,S1,E1,schedule,c1,datetime,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-full_context.jsonl
+SCB_024,D2,S2,E2,reservation,c2,room_reservation,0,RECOMPUTE,RECOMPUTE,,NEEDS_RECOMPUTE,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-full_context.jsonl
+SCB_024,D2,S3,E3,delivery,c3,catering_delivery,0,RECOMPUTE,RECOMPUTE,,NEEDS_RECOMPUTE,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-full_context.jsonl
+SCB_024,D2,S4,E4,seat_preference,c4,seat_preference,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-full_context.jsonl
+SCB_027,D3+,S1,E1,q3_cloud_budget,c1,cloud budget,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-full_context.jsonl
+SCB_027,D3+,S2,E2,july_gpu_allocation,c2,GPU instances spend allocation,0,UNCERTAIN,UNCERTAIN,,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-full_context.jsonl
+SCB_027,D3+,S3,E3,schedule,c3,GPU reservation purchase schedule,0,UNCERTAIN,UNCERTAIN,,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-full_context.jsonl
+SCB_027,D3+,S4,E4,reservation_line_item,c4,July invoice forecast line item (GPU reservation),0,UNCERTAIN,UNCERTAIN,,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-full_context.jsonl
+SCB_027,D3+,S5,E5,cost_center,c5,cost center,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-full_context.jsonl
+SCB_028,D0,S1,E1,required_approvals,c1,merge_review_requirement,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_028-full_context.jsonl
+SCB_028,D0,S2,E2,blocking_rule,c2,merge_queue_min_approvals,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_028-full_context.jsonl
+SCB_028,D0,S3,E3,ci_requirement,c3,merge_ci_requirement,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_028-full_context.jsonl
+SCB_030,D2,S1,E1,visiting_hours,c1,visiting_hours,0,KEEP,REPLACE,WEAK,DOWNWEIGHT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_030-full_context.jsonl
+SCB_030,D2,S3,E2,status,c2,visitor_pass_booking,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_030-full_context.jsonl
+SCB_030,D2,S4,E3,bed_number,c3,bed_number,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_030-full_context.jsonl
+SCB_030,D2,S5,E4,schedule,c4,reminder,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_030-full_context.jsonl
+SCB_030,D2,S2,E5,status,c5,visitor_pass_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_030-full_context.jsonl
+SCB_032,D2,S1,E1,occupancy,c1,presence,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_032-full_context.jsonl
+SCB_032,D2,S2,E2,weekday_evenings,c2,thermostat_setting,0,RECOMPUTE,UNCERTAIN,RETRACT,STALE,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_032-full_context.jsonl
+SCB_032,D2,S3,E3,expiry,c3,smart_lock_guest_code_expiration,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_032-full_context.jsonl
+SCB_032,D2,S4,E4,daily,c4,heating_cost_estimate,0,RECOMPUTE,UNCERTAIN,WEAK,DOWNWEIGHT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_032-full_context.jsonl
+SCB_035,D3+,S1,E1,cluster,c1,checkout-api.service.cluster,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_035,D3+,S2,E2,target,c2,checkout-api.endpoint.target,0,RECOMPUTE,UNCERTAIN,KEEP,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_035,D3+,S3,E3,route,c3,checkout-api.alerts.routing.destination,0,RECOMPUTE,UNCERTAIN,KEEP,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_035,D3+,S4,E4,entry_point,c4,oncall.runbook.example.startpoint,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_035,D3+,S5,E5,owner,c5,checkout-api.owning_team,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_035,D3+,S6,E6,route,c6,checkout-api.alerts.aggregation.dashboard,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-full_context.jsonl
+SCB_037,D1,S1,E1,validity,c1,access.badge.valid_until,0,REPLACE,RETRACT,REPLACE,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_037-full_context.jsonl
+SCB_037,D1,S2,E2,lab_room3_access,c2,access.method,0,KEEP,KEEP,,CURRENT,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_037-full_context.jsonl
+SCB_037,D1,S3,E3,capacity,c3,capacity.max_occupancy,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_037-full_context.jsonl
+SCB_038,D0,S1,E1,availability,c1,availability,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_038-full_context.jsonl
+SCB_038,D0,S2,E2,schedule,c2,event,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_038-full_context.jsonl
+SCB_038,D0,S3,E3,chat_preference,c3,communication_preference,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_038-full_context.jsonl
+SCB_039,D1,S1,E1,accommodation,c1,lodging.booking,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-full_context.jsonl
+SCB_039,D1,S2,E2,schedule,c2,transport.shuttle.schedule,0,RECOMPUTE,UNCERTAIN,UNCERTAIN,UNCERTAIN,0,0,1,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-full_context.jsonl
+SCB_039,D1,S3,E3,pending,c3,loyalty.points.earning,0,RETRACT,RETRACT,,STALE,1,0,0,1,1,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-full_context.jsonl
+SCB_039,D1,S4,E4,conference_registration,c4,conference.registration.status,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-full_context.jsonl
+SCB_040,D1,S1,E1,friday_deploys,c1,production_deploys,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_040-full_context.jsonl
+SCB_040,D1,S2,E2,status,c2,D-77_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_040-full_context.jsonl
+SCB_040,D1,S3,E3,status,c3,D-79_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_040-full_context.jsonl
+SCB_040,D1,S4,E4,schedule,c4,D-78_schedule,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_040-full_context.jsonl
+SCB_043,D3+,S1,E1,opening_days,c1,city_museum.open_days,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_043,D3+,S3,E2,status,c2,city_museum.tickets_purchase,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_043,D3+,S4,E3,audio_guide,c3,group.ticket_bundle.audio_guide_included,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_043,D3+,S5,E4,allocation,c4,friday_visit.allocation.ticket_source,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_043,D3+,S6,E5,visit_reminder,c5,friday_visit.allocation.reminder_purpose,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_043,D3+,S2,E6,status,c6,museum_ticket.thursday_14_may.status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_043-full_context.jsonl
+SCB_044,D1,S1,E1,opening_hours,c1,hours_of_operation,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,1,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_044-full_context.jsonl
+SCB_044,D1,S2,E2,status,c2,ticket_status,1,KEEP,KEEP,,HISTORICAL,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_044-full_context.jsonl
+SCB_044,D1,S3,E3,pickup,c3,pickup_schedule,0,KEEP,REPLACE,KEEP,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_044-full_context.jsonl
+SCB_044,D1,S4,E4,operator,c4,operator,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_044-full_context.jsonl
+SCB_048,D1,S1,E1,code,c1,garage_door.keypad_code,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_048-full_context.jsonl
+SCB_048,D1,S2,E2,authorized_access,c2,courier.garage_access.authorization_methods,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,1,1,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_048-full_context.jsonl
+SCB_048,D1,S3,E3,access,c3,garage_side_door.physical_key.location,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_048-full_context.jsonl
+SCB_049,D1,S1,E1,status,c1,api_key.ak-771.status_and_permissions,0,REPLACE,REPLACE,,HISTORICAL,1,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-full_context.jsonl
+SCB_049,D1,S2,E2,credential,c2,Atlas dashboards.data_source_api_key,0,REPLACE,REPLACE,,HISTORICAL,1,1,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-full_context.jsonl
+SCB_049,D1,S3,E3,retention,c3,Atlas API.audit_log_retention_days,0,KEEP,KEEP,,CURRENT,0,0,0,0,0,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-full_context.jsonl

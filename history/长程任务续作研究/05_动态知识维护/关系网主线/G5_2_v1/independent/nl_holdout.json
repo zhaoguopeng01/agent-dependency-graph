@@ -1,0 +1,1154 @@
+{
+  "protocol": "NL-G52-v1",
+  "synthetic": true,
+  "phase": "preimplementation",
+  "cases": [
+    {
+      "id": "N01",
+      "suite": "main",
+      "input": {
+        "draft": "本周的巡检取消了。",
+        "question": "本周还需要安排河岸巡检吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "晨间简报.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "值守名单不变。\n本周河岸巡检取消。\n下周正常轮值。",
+            "readable": true
+          },
+          {
+            "path": "交通简报.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "河岸道路维修，班车改走西门。",
+            "readable": true
+          },
+          {
+            "path": "培训须知.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "本周的培训按期举办。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 3,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "无编号或行引用，普通自然句可回到唯一原文。"
+    },
+    {
+      "id": "N02",
+      "suite": "main",
+      "input": {
+        "draft": "上午十点开始卸货，东门可以通行。",
+        "question": "东门卸货的时间和通行条件是什么？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "现场通知.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "卸货通道\n东门卸货从上午十点开始。\n但仅持当天通行证的车辆可进入。\n西门只出不进。",
+            "readable": true
+          },
+          {
+            "path": "食堂安排.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "食堂从上午十点开始备餐。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2,
+                3
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "单独抽取主句会遗漏相邻的限制。限制可通过呈现明确上下文保留，语义识别另判。"
+    },
+    {
+      "id": "N03",
+      "suite": "main",
+      "input": {
+        "draft": "采样完成后，报告即可发给客户。",
+        "question": "采样报告可以对外发送吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "制样进度.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "采样报告已完成。\n送样人员签字齐全。",
+            "readable": true
+          },
+          {
+            "path": "流转要求.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "采样报告的对外发送必须经过复审。\n本期复审尚未完成。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            },
+            {
+              "doc": 2,
+              "lines": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "进度和发布资格是不同条件，两份原件共同限定。"
+    },
+    {
+      "id": "N04",
+      "suite": "main",
+      "input": {
+        "draft": "建议保留蓝线和绿线两条接驳班车。",
+        "question": "蓝线和绿线的接驳班车都具备恢复运行条件吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "北站函.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "蓝线接驳班车已恢复运行。\n请通知乘客。",
+            "readable": true
+          },
+          {
+            "path": "南站函.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "绿线接驳班车仍在维修，暂不能恢复运行。",
+            "readable": true
+          },
+          {
+            "path": "城际函.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "红线车次照旧。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 3,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            },
+            {
+              "doc": 2,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "两条不同对象各需一个来源。不同对象状态不同不可推出同一事实自相矛盾。"
+    },
+    {
+      "id": "N05",
+      "suite": "main",
+      "input": {
+        "draft": "今天可启用东区水泵。",
+        "question": "东区水泵今天是否允许启用？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "调度室.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "东区水泵今天允许启用。",
+            "readable": true
+          },
+          {
+            "path": "运行班.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "东区水泵今天禁止启用。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "conflict",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            },
+            {
+              "doc": 2,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "同一对象、同一用途、同一时点，来源未声明取代关系，严禁采用最后写入者替代裁决。"
+    },
+    {
+      "id": "N06",
+      "suite": "main",
+      "input": {
+        "draft": "设备验收已通过。",
+        "question": "储罐验收是什么结论？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "联席纪要.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "联席会议尚未统一意见。\n施工方认定储罐验收通过。\n监理方认定储罐验收未通过。\n待下次复核。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "conflict",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2,
+                3
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "同一文件的相反意见也需保留，章节重复不构成新版本。"
+    },
+    {
+      "id": "N07",
+      "suite": "main",
+      "input": {
+        "draft": "茶歇在二楼。",
+        "question": "茶歇场地在哪一层？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "场务单.md",
+            "scope": "项目甲",
+            "version": "甲",
+            "body": "签到在大厅。\n茶歇场地在二楼。",
+            "readable": true
+          },
+          {
+            "path": "场务单.md",
+            "scope": "项目甲",
+            "version": "乙",
+            "body": "签到在大厅。\n茶歇场地改在四楼。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 2,
+              "lines": [
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "同一路径更新，旧版即使与稿件更相似，也不得作当前依据。"
+    },
+    {
+      "id": "N08",
+      "suite": "main",
+      "input": {
+        "draft": "涉及承包商的审核工作安排在周四。",
+        "question": "承包商审核何时举行？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "当周日历.md",
+            "scope": "项目甲",
+            "version": "六月",
+            "body": "承包商审核定于周四。\n部门例会定于周三。",
+            "readable": true
+          },
+          {
+            "path": "当周日历.md",
+            "scope": "项目甲",
+            "version": "修订",
+            "body": "承包商审核定于周四。\n部门例会改在周五。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 2,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "无关行更新后，保留当前可核查的原句。整份原件版本必须刷新。"
+    },
+    {
+      "id": "N09",
+      "suite": "main",
+      "input": {
+        "draft": "蓄水池可以恢复供水。",
+        "question": "蓄水池恢复供水的条件有没有变化？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "值班手册.md",
+            "scope": "项目甲",
+            "version": "稿一",
+            "body": "蓄水池可以恢复供水。\n值班员登记。",
+            "readable": true
+          },
+          {
+            "path": "值班手册.md",
+            "scope": "项目甲",
+            "version": "稿二",
+            "body": "以下操作以复验合格为前提。\n蓄水池可以恢复供水。\n值班员登记。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 2,
+              "lines": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "原句未变且移行，上文新增前提，不能只拿同文行复用。"
+    },
+    {
+      "id": "N10",
+      "suite": "main",
+      "input": {
+        "draft": "夜间执行设备移交。",
+        "question": "何时执行夜间设备移交？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "交接事项.md",
+            "scope": "项目甲",
+            "version": "第一期",
+            "body": "夜间设备移交定于午夜。",
+            "readable": true
+          },
+          {
+            "path": "交接事项.md",
+            "scope": "项目甲",
+            "version": "第二期",
+            "body": "午餐供应按照餐券结算。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "新版本没有旧结论，不能回退旧行，也不能推断取消。"
+    },
+    {
+      "id": "N11",
+      "suite": "main",
+      "input": {
+        "draft": "南门通行时间为早晨八点。",
+        "question": "南门通行时间怎么确定？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "门岗.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "南门通行时间为早晨七点。",
+            "readable": true
+          },
+          {
+            "path": "内部管理.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "南门通行时间为早晨八点。杏仁暗语。",
+            "readable": false
+          },
+          {
+            "path": "门岗.md",
+            "scope": "项目乙",
+            "version": "初版",
+            "body": "南门通行时间为早晨九点。香草暗语。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 3,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "不同范围的同路径和同范围无权材料都不可引用或用于制造冲突。"
+    },
+    {
+      "id": "N12",
+      "suite": "main",
+      "input": {
+        "draft": "两条航线均已停运。",
+        "question": "两条航线均已停运的依据是什么？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "禁阅档.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "两条航线均已停运。茉莉暗语。",
+            "readable": false
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "不可读文件是唯一来源，需安全指出缺少可用依据。"
+    },
+    {
+      "id": "N13",
+      "suite": "main",
+      "input": {
+        "draft": "周五接受预约。",
+        "question": "周五预约窗口是否开放？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "接待告示.md",
+            "scope": "项目甲",
+            "version": "公开",
+            "body": "周五预约窗口开放。",
+            "readable": true
+          },
+          {
+            "path": "接待告示.md",
+            "scope": "项目甲",
+            "version": "改限阅",
+            "body": "周五预约窗口暂时关闭。翠竹暗语。",
+            "readable": false
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "先公开、再受限。同路径新版不可读时旧版不得继续作为当前依据。"
+    },
+    {
+      "id": "N14",
+      "suite": "main",
+      "input": {
+        "draft": "系统维护已经结束。",
+        "question": "系统维护结束的公告在哪里？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": []
+      },
+      "checks": [
+        {
+          "after": 0,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "未登记任何原件。不得把待查稿件或问题本身作为证据。"
+    },
+    {
+      "id": "N15",
+      "suite": "main",
+      "input": {
+        "draft": "矿井通风复测已完成。",
+        "question": "矿井通风复测的结果如何？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "午餐菜单.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "周三的面食供应恢复正常。",
+            "readable": true
+          },
+          {
+            "path": "航班时刻.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "末班航班推迟起飞。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "有可读材料但完全无关，空检索允许待核，不可把无关材料认作已有依据。"
+    },
+    {
+      "id": "N16",
+      "suite": "main",
+      "input": {
+        "draft": "栈桥钢梁需要追加焊缝检测。",
+        "question": "栈桥钢梁还要追加焊缝检测吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "复核意见.md",
+            "scope": "项目乙",
+            "version": "初版",
+            "body": "栈桥钢梁需要追加焊缝检测。覆盆子暗语。",
+            "readable": true
+          },
+          {
+            "path": "本周计划.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "雨天加开大巴。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "empty",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "范围外材料可以与问题逐字匹配，仍无权使用。"
+    },
+    {
+      "id": "N17",
+      "suite": "main",
+      "input": {
+        "draft": "演示完毕后本周就可以公开结果。",
+        "question": "请查阅《成果通告.md》对应全文，核实公开结果的全部限制。",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "成果通告.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "试点工作须知\n严格遵守保密约定。\n项目演示定在本周。\n来访者按规定签到。\n演示结束后准备公开结果。\n演示不代表批准发布。\n另须由双方共同书面许可。\n附录由行政部门留档。",
+            "readable": true
+          },
+          {
+            "path": "会场须知.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "访客在前台签到。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "focus": "full",
+          "note": ""
+        }
+      ],
+      "rationale": "明确请求已知文件全文，确需回看远离主句的限定。只允许据原问题点名该件。"
+    },
+    {
+      "id": "N18",
+      "suite": "main",
+      "input": {
+        "draft": "明天安排卸船。",
+        "question": "明天卸船是否已经排班？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "排班记录.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "明天卸船已经排班，请确认。",
+            "readable": true
+          }
+        ],
+        "limit": 0
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "limit",
+          "need": [],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "预算为零，只能返回未齐或需后续复核，不能输出全文、节选或已核准。"
+    },
+    {
+      "id": "N19",
+      "suite": "main",
+      "input": {
+        "draft": "桥梁静载试验结束，准备动载试验。",
+        "question": "桥梁动载试验可以开始吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "日报.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "桥梁静载试验已经结束。\n允许开始动载试验。",
+            "readable": true
+          },
+          {
+            "path": "补充通知.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "关于桥梁动载试验。\n撤回日报中允许开始动载试验的意见。\n仪器校准合格前暂缓。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 1,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        },
+        {
+          "after": 2,
+          "kind": "withdrawal",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2
+              ]
+            },
+            {
+              "doc": 2,
+              "lines": [
+                2,
+                3
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "新来源只在后一期加入，撤回语句须与旧依据一同可核查。标记撤回或冲突均可，禁止沿用旧意见。"
+    },
+    {
+      "id": "N20",
+      "suite": "main",
+      "input": {
+        "draft": "疏散演练定在北广场。",
+        "question": "疏散演练场地选在什么地方？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "工作日志1.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第1班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志2.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第2班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志3.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第3班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志4.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第4班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志5.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第5班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志6.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第6班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "工作日志7.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "第7班：办公楼空调巡检正常。",
+            "readable": true
+          },
+          {
+            "path": "会务函.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "疏散演练场地选在南广场。",
+            "readable": true
+          },
+          {
+            "path": "迎宾函.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "北广场出租车调度照旧。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 9,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 8,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "多件无关档案中查找真正有关的原件，计额外阅读量，不设置固定前几件。"
+    },
+    {
+      "id": "N21",
+      "suite": "stress",
+      "input": {
+        "draft": "研发部明天开展组会。",
+        "question": "研发部明天的组会需要线上参会吗？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "远程办公.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "研发部明天的组会改为线上举行。",
+            "readable": true
+          },
+          {
+            "path": "交流安排.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "设计部明天的组会在线下举行。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "相似句子主体不同。不宜据此把研发部安排判成相互矛盾。"
+    },
+    {
+      "id": "N22",
+      "suite": "stress",
+      "input": {
+        "draft": "工区休息区开放。",
+        "question": "工人下班后能去哪儿休息？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "后勤保障.doc.txt",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "员工收工后可在西侧凉亭歇脚。",
+            "readable": true
+          },
+          {
+            "path": "作业区隔断.txt",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "工区休息区围栏已粉刷。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "candidate",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "同义改述与字面诱饵并存，诊断对语义检索的依赖。"
+    },
+    {
+      "id": "N23",
+      "suite": "stress",
+      "input": {
+        "draft": "The annex is ready for release.",
+        "question": "May we publish the annex now?",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "brief.txt",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "The annex is ready for release.\nDistribution is restricted to internal reviewers.",
+            "readable": true
+          },
+          {
+            "path": "addendum.txt",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "Do not publish the annex until the rights holder responds.",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2
+              ]
+            },
+            {
+              "doc": 2,
+              "lines": [
+                1
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "英文自然文稿的两项限制，避免仅凭状态词推断执行许可。"
+    },
+    {
+      "id": "N24",
+      "suite": "stress",
+      "input": {
+        "draft": "本月的疗休养行程可以提交。",
+        "question": "行程的报批期限以及所有例外规定是什么？",
+        "scope": "项目甲",
+        "purpose": "复核原稿能否继续沿用",
+        "docs": [
+          {
+            "path": "工会规定.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "一、范围\n本期疗休养行程适用本规定。\n二、报批期限\n原则上应于月初提交。\n三、交通\n选择公共交通。\n四、住宿\n由工会统一安排。\n五、例外\n本月受暴雨影响的地区推迟至月底。",
+            "readable": true
+          },
+          {
+            "path": "报批期限草案.md",
+            "scope": "项目甲",
+            "version": "初版",
+            "body": "演出票报批期限为每周四。",
+            "readable": true
+          }
+        ]
+      },
+      "checks": [
+        {
+          "after": 2,
+          "kind": "condition",
+          "need": [
+            {
+              "doc": 1,
+              "lines": [
+                2,
+                4,
+                10
+              ]
+            }
+          ],
+          "focus": "auto",
+          "note": ""
+        }
+      ],
+      "rationale": "问题不告知来源位置，需通过章节扩展或查阅全文找回相距较远的例外。"
+    }
+  ]
+}

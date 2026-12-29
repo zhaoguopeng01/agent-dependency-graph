@@ -1,0 +1,249 @@
+{
+  "rounds": 96,
+  "messages": 2634,
+  "subjects": 1073,
+  "subject_roles": {
+    "start": 95,
+    "response": 756,
+    "partial_update": 4,
+    "decision": 89,
+    "closing": 2,
+    "after": 48,
+    "changed_vote": 2,
+    "pre_period": 56,
+    "reissue": 10,
+    "out_of_order_quote": 1,
+    "duplicate": 1,
+    "test_excluded": 8,
+    "replacement_and_start": 1
+  },
+  "outside_roles": {
+    "changed_subject": 1,
+    "body_or_quote": 157,
+    "mention": 41,
+    "proposal": 9,
+    "lazy": 8,
+    "decision": 2,
+    "future_private": 1,
+    "discussion": 2,
+    "body_start": 1,
+    "test_notice": 1,
+    "other_project": 1
+  },
+  "kind": {
+    "release": 80,
+    "award": 4,
+    "change": 12
+  },
+  "status": {
+    "partial": 4,
+    "pass": 76,
+    "cancel": 12,
+    "unknown": 1,
+    "replace": 3
+  },
+  "core": {
+    "previous": 17,
+    "current": 78,
+    "unknown": 1
+  },
+  "followup_rounds": 79,
+  "distinct_primary": 78,
+  "distinct_other_than_reissue": 102,
+  "candidate_packages": 330,
+  "retained_packages": 324,
+  "same_header_gap": 0,
+  "exceed72h": [
+    "F23992",
+    "S38453"
+  ],
+  "projects": {
+    "airflow": {
+      "messages": 1117,
+      "vote_subject": 354,
+      "buffer": 382,
+      "rounds": 38,
+      "kinds": {
+        "release": 29,
+        "award": 4,
+        "change": 5
+      },
+      "status": {
+        "partial": 4,
+        "pass": 22,
+        "cancel": 11,
+        "unknown": 1
+      },
+      "core": {
+        "previous": 14,
+        "current": 23,
+        "unknown": 1
+      },
+      "with_followup": 32,
+      "gaps_in_May_Aug": [],
+      "duplicates": [
+        [
+          "F24440",
+          "F24441"
+        ],
+        [
+          "F24680",
+          "F24681"
+        ],
+        [
+          "F24783",
+          "F24784"
+        ]
+      ],
+      "empty": [],
+      "encoding_warnings": [
+        "F23817",
+        "F24025",
+        "F24181",
+        "F24193",
+        "F24213",
+        "F24382",
+        "F24507",
+        "F24539",
+        "F24559",
+        "F24574",
+        "F24577",
+        "F24766",
+        "F24769",
+        "F24798",
+        "F24823",
+        "F24827",
+        "F24829",
+        "F24931"
+      ],
+      "missing_mid": [],
+      "unresolved_ref": [
+        "F23572"
+      ],
+      "source_sha256": "fc8873636ae84719c91b88aa54e6f6a6bb6fd4ba7dc67a9c6e459aa04d68e721"
+    },
+    "arrow": {
+      "messages": 357,
+      "vote_subject": 141,
+      "buffer": 37,
+      "rounds": 19,
+      "kinds": {
+        "change": 3,
+        "release": 16
+      },
+      "status": {
+        "pass": 19
+      },
+      "core": {
+        "current": 19
+      },
+      "with_followup": 10,
+      "gaps_in_May_Aug": [
+        33864
+      ],
+      "duplicates": [],
+      "empty": [],
+      "encoding_warnings": [],
+      "missing_mid": [],
+      "unresolved_ref": [],
+      "source_sha256": "acc0259f42bcbd05fdf4d5a0d20de81c5832e2b272bde66bb16cf79a6d0ffd95"
+    },
+    "maven": {
+      "messages": 603,
+      "vote_subject": 225,
+      "buffer": 140,
+      "rounds": 21,
+      "kinds": {
+        "release": 21
+      },
+      "status": {
+        "pass": 20,
+        "cancel": 1
+      },
+      "core": {
+        "current": 20,
+        "previous": 1
+      },
+      "with_followup": 21,
+      "gaps_in_May_Aug": [],
+      "duplicates": [],
+      "empty": [],
+      "encoding_warnings": [
+        "M144700",
+        "M144858"
+      ],
+      "missing_mid": [],
+      "unresolved_ref": [
+        "M144533",
+        "M144763",
+        "M144819",
+        "M144820",
+        "M144821",
+        "M144824",
+        "M144825",
+        "M144826",
+        "M144827",
+        "M144828",
+        "M144829",
+        "M144822",
+        "M144831",
+        "M144823",
+        "M144833",
+        "M144830",
+        "M144832",
+        "M144834",
+        "M144835"
+      ],
+      "source_sha256": "d017a5254c9b5848771c9f420bc4b616c0fbf1d3c1b4a0c73b62195b26660523"
+    },
+    "spark": {
+      "messages": 557,
+      "vote_subject": 353,
+      "buffer": 44,
+      "rounds": 18,
+      "kinds": {
+        "release": 14,
+        "change": 4
+      },
+      "status": {
+        "pass": 15,
+        "replace": 3
+      },
+      "core": {
+        "current": 16,
+        "previous": 2
+      },
+      "with_followup": 16,
+      "gaps_in_May_Aug": [],
+      "duplicates": [
+        [
+          "S38467",
+          "S38468"
+        ],
+        [
+          "S38637",
+          "S38638"
+        ]
+      ],
+      "empty": [],
+      "encoding_warnings": [
+        "S38229",
+        "S38465",
+        "S38623"
+      ],
+      "missing_mid": [
+        "S38654",
+        "S38734"
+      ],
+      "unresolved_ref": [
+        "S38391",
+        "S38392",
+        "S38529",
+        "S38655",
+        "S38735",
+        "S38776"
+      ],
+      "source_sha256": "c45e23008864c0a0943265801f7ec95f1f5f290ea13558a364884d02f9440f36"
+    }
+  }
+}

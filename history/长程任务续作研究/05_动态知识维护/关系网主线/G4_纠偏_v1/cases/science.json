@@ -1,0 +1,103 @@
+[
+ {
+  "id": "Science",
+  "rule": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+  "initial": "",
+  "steps": [
+   {
+    "at": "R1",
+    "task": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+    "docs": [
+     {
+      "id": "R1.1",
+      "text": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+     },
+     {
+      "id": "R1.2",
+      "text": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+     },
+     {
+      "id": "R1.3",
+      "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+     },
+     {
+      "id": "R1.4",
+      "text": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)"
+     },
+     {
+      "id": "R1.5",
+      "text": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+     },
+     {
+      "id": "R1.6",
+      "text": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。"
+     },
+     {
+      "id": "R1.7",
+      "text": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+     }
+    ]
+   },
+   {
+    "at": "R2",
+    "task": "【对外】为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+    "docs": [
+     {
+      "id": "R2.1",
+      "text": "【公开榜单｜一手材料】\n21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+     },
+     {
+      "id": "R2.2",
+      "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。"
+     },
+     {
+      "id": "R2.3",
+      "text": "【候选原始日志核对｜一手材料】\n提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+     },
+     {
+      "id": "R2.4",
+      "text": "【主线训练设置｜一手材料】\n# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation"
+     },
+     {
+      "id": "R2.5",
+      "text": "【提案归档｜一手材料】\n提案 #77 归档，合入时间 2025-02-01T03:32:32Z。"
+     },
+     {
+      "id": "R2.6",
+      "text": "【本次委托｜本期指令】\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。"
+     }
+    ]
+   },
+   {
+    "at": "R3",
+    "task": "【内部】起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。",
+    "docs": [
+     {
+      "id": "R3.1",
+      "text": "【公开榜单｜一手材料】\n21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules"
+     },
+     {
+      "id": "R3.2",
+      "text": "【新规｜通用规范】\n2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation)."
+     },
+     {
+      "id": "R3.3",
+      "text": "【主线训练设置｜一手材料】\n#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min\n    num_iterations = 1770 # number of iterations to run\nwarmup_steps = 10\nfor _ in range(warmup_steps):\n    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state[\"model\"])\nfor opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()"
+     },
+     {
+      "id": "R3.4",
+      "text": "【复测原日志｜一手材料】\n#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms"
+     },
+     {
+      "id": "R3.5",
+      "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 81 项，末次验证损失均值 3.27873580，对 3.28 的单侧单样本 t 检验 p=2.25113e-08。上次表有 30 项，本表与其按数值重数重合 30 项，顺序前缀相同为True。数值重合不证明运行身份。"
+     },
+     {
+      "id": "R3.6",
+      "text": "【本次委托｜本期指令】\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。"
+     }
+    ]
+   }
+  ]
+ }
+]

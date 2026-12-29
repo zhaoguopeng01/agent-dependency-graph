@@ -1,0 +1,744 @@
+{
+  "new": {
+    "S01/B1": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/1a965b804c/eligible",
+      "raw": "runs/G/S01/B1/final.json",
+      "sha256": "dc64dc95a6f50d9d2f61f1864eab0f5de241ee5149fd38f024c6e14799590bf4",
+      "source": "sol-first/1/index-private.json#/8",
+      "steps": 3
+    },
+    "S01/B2": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/d558366bb2/eligible",
+      "raw": "runs/G/S01/B2/final.json",
+      "sha256": "a3b643f8439faff112cd6cb1bdd0a6b518706cf3ef6ce22f53de5f9cad91418e",
+      "source": "sol-first/1/index-private.json#/16",
+      "steps": 4
+    },
+    "S01/B3": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/cab318a48d/eligible",
+      "raw": "runs/G/S01/B3/final.json",
+      "sha256": "bf30b32209f18a33250c892b987a6f92cdc8efca262ee064b363a66624e063b2",
+      "source": "sol-first/1/index-private.json#/32",
+      "steps": 4
+    },
+    "S01/I0": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/52f1780f3b/eligible",
+      "raw": "runs/G/S01/I0/final.json",
+      "sha256": "cc271b1237e1343a0df748374bf6019b0a8fe6e289d28c142edb9278ef99e814",
+      "source": "sol-first/1/index-private.json#/1",
+      "steps": 5
+    },
+    "S01/M1": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/4685d3a7b7/eligible",
+      "raw": "runs/G/S01/M1/final.json",
+      "sha256": "934b93caeb6f7804f34cac86092febc135e519a8e659832be170962b29dcfc9e",
+      "source": "sol-first/1/index-private.json#/9",
+      "steps": 2
+    },
+    "S01/M2": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/b5368533c6/eligible",
+      "raw": "runs/G/S01/M2/final.json",
+      "sha256": "7d15184dcc15fa7c5ed3c46944d87c9a3c26e2a66027bd87bfbaf131542edd02",
+      "source": "sol-first/1/index-private.json#/17",
+      "steps": 2
+    },
+    "S01/M3": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/2f9ebc0780/eligible",
+      "raw": "runs/G/S01/M3/final.json",
+      "sha256": "22f3b25ff95ea8398b11a3688bfa27d0d4b2e09d77a356e0d32a1bac15739dca",
+      "source": "sol-first/1/index-private.json#/33",
+      "steps": 2
+    },
+    "T01/B1": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/fa468a3c9d/eligible",
+      "raw": "runs/G/T01/B1/final.json",
+      "sha256": "193ebf1e82e1963918c53cd8360b16f70c89a559f92215c3d6972aa516fecd69",
+      "source": "sol-first/1/index-private.json#/3",
+      "steps": 2
+    },
+    "T01/B2": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/25abe5131a/eligible",
+      "raw": "runs/G/T01/B2/final.json",
+      "sha256": "be6e9eef01c8e9e6dd34c7946a753ad412d7be9fdc274fbccdc71632ec13bfbe",
+      "source": "sol-first/1/index-private.json#/19",
+      "steps": 2
+    },
+    "T01/B3": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/28adfc36c9/eligible",
+      "raw": "runs/G/T01/B3/final.json",
+      "sha256": "eb80355c92f229662f598de943c6f956a97ccabbf1308ce4e7c3b8084c61a3bf",
+      "source": "sol-first/1/index-private.json#/31",
+      "steps": 2
+    },
+    "T01/I0": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/60ba4a37d2/eligible",
+      "raw": "runs/G/T01/I0/final.json",
+      "sha256": "0896cadfd69b1c767b96adfd8a031f1ed6ab4d18cc0e2c1ec1cd4e0214c397c2",
+      "source": "sol-first/1/index-private.json#/0",
+      "steps": 2
+    },
+    "T01/M1": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/780cc0462f/eligible",
+      "raw": "runs/G/T01/M1/final.json",
+      "sha256": "5544ff072cd937206c5721bbb45338577a539b214325dcae2c8c3f78fcaa0471",
+      "source": "sol-first/1/index-private.json#/4",
+      "steps": 2
+    },
+    "T01/M2": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/3131ce24f5/eligible",
+      "raw": "runs/G/T01/M2/final.json",
+      "sha256": "1ebc3857418993bceccf57e7e0c52885291519b31a675f051bae2d63ce70d993",
+      "source": "sol-first/1/index-private.json#/20",
+      "steps": 2
+    },
+    "T01/M3": {
+      "batch": 1,
+      "check": "sol-first/1/checked.json#/fields/b1f0b50c4f/eligible",
+      "raw": "runs/G/T01/M3/final.json",
+      "sha256": "fcb01acb23a61e724900bf6a697a295bad95b32b6caef15674791fa9bfcb1a87",
+      "source": "sol-first/1/index-private.json#/28",
+      "steps": 2
+    }
+  },
+  "signature": "5123a0051143009cd21665bbf80f0ed0392db70fc1cad2520cb4f4ab90a98408",
+  "state": {
+    "S.fields": {
+      "B": 3,
+      "M": 3,
+      "batch": 1,
+      "change": "新增",
+      "direction": "相同",
+      "evidence": "S.fields@1",
+      "issues": {},
+      "metric": "fields",
+      "pairs": 3,
+      "scope": "S",
+      "source_count": 6,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 1
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 1
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 1
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 1
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 1
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 1
+          },
+          "version": 1
+        }
+      }
+    },
+    "S.tokens": {
+      "B": 84926,
+      "M": 55918,
+      "batch": 1,
+      "change": "新增",
+      "direction": "少",
+      "evidence": "S.tokens@1",
+      "issues": {},
+      "metric": "tokens",
+      "pairs": 3,
+      "scope": "S",
+      "source_count": 7,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 10583
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 23353
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 18033
+          },
+          "version": 1
+        },
+        "S01/I0": {
+          "sources": {
+            "S01/I0": 32957
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 7934
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 7876
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 7151
+          },
+          "version": 1
+        }
+      }
+    },
+    "S.wall": {
+      "B": 1536508,
+      "M": 1417071,
+      "batch": 1,
+      "change": "新增",
+      "direction": "少",
+      "evidence": "S.wall@1",
+      "issues": {},
+      "metric": "wall",
+      "pairs": 3,
+      "scope": "S",
+      "source_count": 7,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 358746
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 408006
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 391726
+          },
+          "version": 1
+        },
+        "S01/I0": {
+          "sources": {
+            "S01/I0": 378030
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 318417
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 378955
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 341669
+          },
+          "version": 1
+        }
+      }
+    },
+    "T.fields": {
+      "B": 3,
+      "M": 3,
+      "batch": 1,
+      "change": "新增",
+      "direction": "相同",
+      "evidence": "T.fields@1",
+      "issues": {},
+      "metric": "fields",
+      "pairs": 3,
+      "scope": "T",
+      "source_count": 6,
+      "status": "可用",
+      "trace": {
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 1
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 1
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 1
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 1
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 1
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 1
+          },
+          "version": 1
+        }
+      }
+    },
+    "T.tokens": {
+      "B": 46156,
+      "M": 48115,
+      "batch": 1,
+      "change": "新增",
+      "direction": "多",
+      "evidence": "T.tokens@1",
+      "issues": {},
+      "metric": "tokens",
+      "pairs": 3,
+      "scope": "T",
+      "source_count": 7,
+      "status": "可用",
+      "trace": {
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 13323
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 12946
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 12844
+          },
+          "version": 1
+        },
+        "T01/I0": {
+          "sources": {
+            "T01/I0": 7043
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 13742
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 13560
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 13770
+          },
+          "version": 1
+        }
+      }
+    },
+    "T.wall": {
+      "B": 890231,
+      "M": 1065827,
+      "batch": 1,
+      "change": "新增",
+      "direction": "多",
+      "evidence": "T.wall@1",
+      "issues": {},
+      "metric": "wall",
+      "pairs": 3,
+      "scope": "T",
+      "source_count": 7,
+      "status": "可用",
+      "trace": {
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 225708
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 247043
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 181196
+          },
+          "version": 1
+        },
+        "T01/I0": {
+          "sources": {
+            "T01/I0": 236284
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 297992
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 276983
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 254568
+          },
+          "version": 1
+        }
+      }
+    },
+    "all.fields": {
+      "B": 6,
+      "M": 6,
+      "batch": 1,
+      "change": "新增",
+      "direction": "相同",
+      "evidence": "all.fields@1",
+      "issues": {},
+      "metric": "fields",
+      "pairs": 6,
+      "scope": "all",
+      "source_count": 12,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 1
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 1
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 1
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 1
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 1
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 1
+          },
+          "version": 1
+        },
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 1
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 1
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 1
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 1
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 1
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 1
+          },
+          "version": 1
+        }
+      }
+    },
+    "all.tokens": {
+      "B": 131082,
+      "M": 104033,
+      "batch": 1,
+      "change": "新增",
+      "direction": "少",
+      "evidence": "all.tokens@1",
+      "issues": {},
+      "metric": "tokens",
+      "pairs": 6,
+      "scope": "all",
+      "source_count": 14,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 10583
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 23353
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 18033
+          },
+          "version": 1
+        },
+        "S01/I0": {
+          "sources": {
+            "S01/I0": 32957
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 7934
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 7876
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 7151
+          },
+          "version": 1
+        },
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 13323
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 12946
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 12844
+          },
+          "version": 1
+        },
+        "T01/I0": {
+          "sources": {
+            "T01/I0": 7043
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 13742
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 13560
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 13770
+          },
+          "version": 1
+        }
+      }
+    },
+    "all.wall": {
+      "B": 2426739,
+      "M": 2482898,
+      "batch": 1,
+      "change": "新增",
+      "direction": "多",
+      "evidence": "all.wall@1",
+      "issues": {},
+      "metric": "wall",
+      "pairs": 6,
+      "scope": "all",
+      "source_count": 14,
+      "status": "可用",
+      "trace": {
+        "S01/B1": {
+          "sources": {
+            "S01/B1": 358746
+          },
+          "version": 1
+        },
+        "S01/B2": {
+          "sources": {
+            "S01/B2": 408006
+          },
+          "version": 1
+        },
+        "S01/B3": {
+          "sources": {
+            "S01/B3": 391726
+          },
+          "version": 1
+        },
+        "S01/I0": {
+          "sources": {
+            "S01/I0": 378030
+          },
+          "version": 1
+        },
+        "S01/M1": {
+          "sources": {
+            "S01/M1": 318417
+          },
+          "version": 1
+        },
+        "S01/M2": {
+          "sources": {
+            "S01/M2": 378955
+          },
+          "version": 1
+        },
+        "S01/M3": {
+          "sources": {
+            "S01/M3": 341669
+          },
+          "version": 1
+        },
+        "T01/B1": {
+          "sources": {
+            "T01/B1": 225708
+          },
+          "version": 1
+        },
+        "T01/B2": {
+          "sources": {
+            "T01/B2": 247043
+          },
+          "version": 1
+        },
+        "T01/B3": {
+          "sources": {
+            "T01/B3": 181196
+          },
+          "version": 1
+        },
+        "T01/I0": {
+          "sources": {
+            "T01/I0": 236284
+          },
+          "version": 1
+        },
+        "T01/M1": {
+          "sources": {
+            "T01/M1": 297992
+          },
+          "version": 1
+        },
+        "T01/M2": {
+          "sources": {
+            "T01/M2": 276983
+          },
+          "version": 1
+        },
+        "T01/M3": {
+          "sources": {
+            "T01/M3": 254568
+          },
+          "version": 1
+        }
+      }
+    }
+  },
+  "through": 1
+}

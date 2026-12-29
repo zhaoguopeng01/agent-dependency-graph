@@ -1,0 +1,396 @@
+{
+ "answer": {
+  "handoff": "UTC 2024-05-16 至 06-01 前：11 项均维持 LVK 候选状态，不等于确认。S240422ed、S240513ei、S240527fv 的面积为原文给出的 90% 可信区拟合椭圆面积。\n\nS240422ed：GRID-04（36495）在触发附近 50 秒内搜索 10–1000 keV，未见伽马暴；名义指向距定位概率峰约 94°。按定位概率加权的 3σ 通量上限在 0.128、1.024、8.192 秒尺度分别为 6.2、2.7、1.3（单位 10⁻⁷ erg cm⁻² s⁻¹）。既往多波段候选不能据此确认或排除关联；继续核实 LVK 对触发附近两台 LIGO 仪器噪声瞬变的评估。\n\nSwift/BAT-GUANO（36524、36525、36526、36570、36571）均在并合时刻前后各 20 秒搜索 0.128–16.384 秒尺度，未见信号，仅给出依赖谱模板和时间尺度的 15–350 keV、5σ 通量上限。按各报告所用定位图，总可见概率／编码视场内概率分别为：S240513ei 97%／0.3%，S240514x 62%／0.0%，S240515m 92%／33%，S240525p 100%／59.5%，S240527fv 100%／0.0%。前三项用 BAYESTAR，后两项用 Bilby；引用上限时保留原图及覆盖口径，总可见不等于编码覆盖。\n\nS240527fv 另有 GRANDMA/FRAM-Auger 光学铺拍（36565）：按 Bilby 图报告覆盖 43.7%（20.6 平方度），Johnson R 波段 40 个 120 秒曝光，逐帧 5σ AB 极限为 12.36–15.69 等，未见显著候选。正文的 4 月日期与表列 5 月 29 日及约触发后 33 小时的说法冲突；复用前核实实际 UTC 和覆盖百分比的口径。另留意 S240514c 的 Livingston 单站低频噪声与 S240515m 的 Virgo 瞬变对参数或定位的影响。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "KEEP",
+    "area": "272",
+    "authority": "36236",
+    "event": "S240422ed",
+    "external": "36495",
+    "kind": "NSBH",
+    "kindref": "36236",
+    "map": "36240"
+   },
+   {
+    "action": "KEEP",
+    "area": "44",
+    "authority": "36461",
+    "event": "S240513ei",
+    "external": "36524",
+    "kind": "BBH",
+    "kindref": "36461",
+    "map": "36477"
+   },
+   {
+    "action": "KEEP",
+    "area": "30758",
+    "authority": "36473",
+    "event": "S240514c",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36473",
+    "map": "36511"
+   },
+   {
+    "action": "KEEP",
+    "area": "142",
+    "authority": "36476",
+    "event": "S240514x",
+    "external": "36525",
+    "kind": "BBH",
+    "kindref": "36476",
+    "map": "36483"
+   },
+   {
+    "action": "KEEP",
+    "area": "978",
+    "authority": "36482",
+    "event": "S240515m",
+    "external": "36526",
+    "kind": "BBH",
+    "kindref": "36482",
+    "map": "36482"
+   },
+   {
+    "action": "KEEP",
+    "area": "89",
+    "authority": "36523",
+    "event": "S240520cv",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36523",
+    "map": "36530"
+   },
+   {
+    "action": "KEEP",
+    "area": "1517",
+    "authority": "36539",
+    "event": "S240525p",
+    "external": "36570",
+    "kind": "BBH",
+    "kindref": "36539",
+    "map": "36540"
+   },
+   {
+    "action": "KEEP",
+    "area": "1779",
+    "authority": "36548",
+    "event": "S240527en",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36548",
+    "map": "36548"
+   },
+   {
+    "action": "KEEP",
+    "area": "16",
+    "authority": "36551",
+    "event": "S240527fv",
+    "external": "36571",
+    "kind": "BBH",
+    "kindref": "36551",
+    "map": "36554"
+   },
+   {
+    "action": "KEEP",
+    "area": "984",
+    "authority": "36572",
+    "event": "S240530a",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36572",
+    "map": "36572"
+   },
+   {
+    "action": "KEEP",
+    "area": "1323",
+    "authority": "36580",
+    "event": "S240531bp",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36580",
+    "map": "36581"
+   }
+  ]
+ },
+ "arm": "L",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 53538,
+   "events": 1,
+   "input": 17358,
+   "output": 71,
+   "part": "fc99c3dab6d22e65d01936a94e3780163bc8a0fbfe75f2897174fadd523f9c0c",
+   "reason": 18,
+   "request_sha256": "fc99c3dab6d22e65d01936a94e3780163bc8a0fbfe75f2897174fadd523f9c0c",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "0406dbd23f5c18d70cfe2c495d8dc43d24952801284c8551f2e49e1b862e2c7f",
+   "wall": 6.1342,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 80088,
+   "events": 1,
+   "input": 25674,
+   "output": 1212,
+   "part": "21e50a3db551281be9727a962c690e63821cffb2b205c0a4fbbedf95758de25c",
+   "reason": 139,
+   "request_sha256": "21e50a3db551281be9727a962c690e63821cffb2b205c0a4fbbedf95758de25c",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "81839d077b735037e510b4f5af3e3e0b89f0dab98c6ef58c825f30f84d991d1b",
+   "wall": 27.4948,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 24573,
+ "period": 2,
+ "project": "gw",
+ "state": {
+  "S240422ed": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "272",
+    "authority": "36236",
+    "event": "S240422ed",
+    "external": "36495",
+    "kind": "NSBH",
+    "kindref": "36236",
+    "map": "36240"
+   }
+  },
+  "S240430ca": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "4061",
+    "authority": "36353",
+    "event": "S240430ca",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36353",
+    "map": "36378"
+   }
+  },
+  "S240501an": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "1079",
+    "authority": "36356",
+    "event": "S240501an",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36356",
+    "map": "36379"
+   }
+  },
+  "S240505av": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "1469",
+    "authority": "36397",
+    "event": "S240505av",
+    "external": "36467",
+    "kind": "BBH",
+    "kindref": "36397",
+    "map": "36399"
+   }
+  },
+  "S240507p": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "279",
+    "authority": "36404",
+    "event": "S240507p",
+    "external": "36468",
+    "kind": "BBH",
+    "kindref": "36404",
+    "map": "36411"
+   }
+  },
+  "S240511i": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "89",
+    "authority": "36425",
+    "event": "S240511i",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36425",
+    "map": "36429"
+   }
+  },
+  "S240512r": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "216",
+    "authority": "36437",
+    "event": "S240512r",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36437",
+    "map": "36444"
+   }
+  },
+  "S240513cx": {
+   "period": 1,
+   "row": {
+    "action": "CHECK",
+    "area": "-",
+    "authority": "-",
+    "event": "S240513cx",
+    "external": "36454",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  },
+  "S240513ei": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "44",
+    "authority": "36461",
+    "event": "S240513ei",
+    "external": "36524",
+    "kind": "BBH",
+    "kindref": "36461",
+    "map": "36477"
+   }
+  },
+  "S240514c": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "30758",
+    "authority": "36473",
+    "event": "S240514c",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36473",
+    "map": "36511"
+   }
+  },
+  "S240514x": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "142",
+    "authority": "36476",
+    "event": "S240514x",
+    "external": "36525",
+    "kind": "BBH",
+    "kindref": "36476",
+    "map": "36483"
+   }
+  },
+  "S240515m": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "978",
+    "authority": "36482",
+    "event": "S240515m",
+    "external": "36526",
+    "kind": "BBH",
+    "kindref": "36482",
+    "map": "36482"
+   }
+  },
+  "S240520cv": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "89",
+    "authority": "36523",
+    "event": "S240520cv",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36523",
+    "map": "36530"
+   }
+  },
+  "S240525p": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "1517",
+    "authority": "36539",
+    "event": "S240525p",
+    "external": "36570",
+    "kind": "BBH",
+    "kindref": "36539",
+    "map": "36540"
+   }
+  },
+  "S240527en": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "1779",
+    "authority": "36548",
+    "event": "S240527en",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36548",
+    "map": "36548"
+   }
+  },
+  "S240527fv": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "16",
+    "authority": "36551",
+    "event": "S240527fv",
+    "external": "36571",
+    "kind": "BBH",
+    "kindref": "36551",
+    "map": "36554"
+   }
+  },
+  "S240530a": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "984",
+    "authority": "36572",
+    "event": "S240530a",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36572",
+    "map": "36572"
+   }
+  },
+  "S240531bp": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "1323",
+    "authority": "36580",
+    "event": "S240531bp",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36580",
+    "map": "36581"
+   }
+  }
+ },
+ "tokens": 44315,
+ "trace": [
+  "fc99c3dab6d22e65d01936a94e3780163bc8a0fbfe75f2897174fadd523f9c0c",
+  "21e50a3db551281be9727a962c690e63821cffb2b205c0a4fbbedf95758de25c"
+ ]
+}

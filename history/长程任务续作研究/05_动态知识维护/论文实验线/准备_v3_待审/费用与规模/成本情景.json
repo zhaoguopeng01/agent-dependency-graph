@@ -1,0 +1,531 @@
+{
+  "caveat": "All token volumes, calls and budgets below are planning hypotheses, not a quote or a confidence interval.",
+  "prices": {
+    "input_per_million": 0.75,
+    "cache_per_million": 0.075,
+    "output_per_million": 4.5
+  },
+  "per_unit_cap": {
+    "api": 1.0,
+    "fixed": 1.5,
+    "owner": 4.0
+  },
+  "batches": {
+    "S0_api": {
+      "A": 1
+    },
+    "S1a_fixed": {
+      "R": 2,
+      "F": 2,
+      "G": 2
+    },
+    "S1b_fixed": {
+      "R": 2,
+      "F": 2,
+      "G": 2
+    },
+    "S2a_owner": {
+      "R": 2,
+      "F": 2,
+      "G": 2,
+      "M": 2
+    },
+    "S2b_owner": {
+      "R": 2,
+      "F": 2,
+      "G": 2,
+      "M": 2
+    },
+    "S2c_open_owner": {
+      "R": 1,
+      "F": 1,
+      "G": 1,
+      "M": 1
+    }
+  },
+  "assumptions": {
+    "low": {
+      "B": [
+        45000,
+        3500
+      ],
+      "S": [
+        300,
+        100
+      ],
+      "F": [
+        900,
+        250
+      ],
+      "M": [
+        2400,
+        400
+      ],
+      "fixed": [
+        8,
+        70,
+        30,
+        5
+      ],
+      "owner": [
+        18,
+        130,
+        100,
+        18
+      ],
+      "tree": 12
+    },
+    "central": {
+      "B": [
+        95000,
+        6000
+      ],
+      "S": [
+        450,
+        180
+      ],
+      "F": [
+        1250,
+        420
+      ],
+      "M": [
+        4500,
+        650
+      ],
+      "fixed": [
+        20,
+        135,
+        180,
+        10
+      ],
+      "owner": [
+        38,
+        255,
+        480,
+        50
+      ],
+      "tree": 28
+    },
+    "stress": {
+      "B": [
+        205000,
+        14000
+      ],
+      "S": [
+        650,
+        350
+      ],
+      "F": [
+        1800,
+        850
+      ],
+      "M": [
+        7000,
+        1300
+      ],
+      "fixed": [
+        35,
+        240,
+        700,
+        20
+      ],
+      "owner": [
+        65,
+        440,
+        2400,
+        120
+      ],
+      "tree": 60
+    }
+  },
+  "public_text_file_count_and_nonblank_lines": {
+    "takeover_T06": [
+      26,
+      168
+    ],
+    "owned_T08": [
+      28,
+      178
+    ]
+  },
+  "usd": {
+    "low": {
+      "per_unit": {
+        "api_A": {
+          "tokens": [
+            50000,
+            10000
+          ],
+          "estimated": 0.0825,
+          "over_cap": false
+        },
+        "fixed_R": {
+          "tokens": [
+            45000,
+            3500
+          ],
+          "estimated": 0.0495,
+          "over_cap": false
+        },
+        "fixed_F": {
+          "tokens": [
+            83700,
+            16000
+          ],
+          "estimated": 0.134775,
+          "over_cap": false
+        },
+        "fixed_G": {
+          "tokens": [
+            45000,
+            3500
+          ],
+          "estimated": 0.0495,
+          "over_cap": false
+        },
+        "owner_R": {
+          "tokens": [
+            270000,
+            21000
+          ],
+          "estimated": 0.297,
+          "over_cap": false
+        },
+        "owner_F": {
+          "tokens": [
+            360600,
+            50300
+          ],
+          "estimated": 0.4968,
+          "over_cap": false
+        },
+        "owner_G": {
+          "tokens": [
+            270000,
+            21000
+          ],
+          "estimated": 0.297,
+          "over_cap": false
+        },
+        "owner_M": {
+          "tokens": [
+            298800,
+            25800
+          ],
+          "estimated": 0.3402,
+          "over_cap": false
+        }
+      },
+      "costs": {
+        "S0_api": {
+          "before_cap": 0.0825,
+          "cap": 1.0,
+          "capped_scenario": 0.0825
+        },
+        "S1a_fixed": {
+          "before_cap": 0.46755,
+          "cap": 9.0,
+          "capped_scenario": 0.46755
+        },
+        "S1b_fixed": {
+          "before_cap": 0.46755,
+          "cap": 9.0,
+          "capped_scenario": 0.46755
+        },
+        "S2a_owner": {
+          "before_cap": 2.862,
+          "cap": 32.0,
+          "capped_scenario": 2.862
+        },
+        "S2b_owner": {
+          "before_cap": 2.862,
+          "cap": 32.0,
+          "capped_scenario": 2.862
+        },
+        "S2c_open_owner": {
+          "before_cap": 1.431,
+          "cap": 16.0,
+          "capped_scenario": 1.431
+        },
+        "first_two": {
+          "before_cap": 0.55005,
+          "cap": 10.0,
+          "capped_scenario": 0.55005
+        },
+        "all_fixed": {
+          "before_cap": 0.9351,
+          "cap": 18.0,
+          "capped_scenario": 0.9351
+        },
+        "main_owned": {
+          "before_cap": 5.724,
+          "cap": 64.0,
+          "capped_scenario": 5.724
+        },
+        "all_stages": {
+          "before_cap": 8.1726,
+          "cap": 99.0,
+          "capped_scenario": 8.1726
+        }
+      }
+    },
+    "central": {
+      "per_unit": {
+        "api_A": {
+          "tokens": [
+            50000,
+            10000
+          ],
+          "estimated": 0.0825,
+          "over_cap": false
+        },
+        "fixed_R": {
+          "tokens": [
+            95000,
+            6000
+          ],
+          "estimated": 0.09825,
+          "over_cap": false
+        },
+        "fixed_F": {
+          "tokens": [
+            266250,
+            72900
+          ],
+          "estimated": 0.5277375,
+          "over_cap": false
+        },
+        "fixed_G": {
+          "tokens": [
+            95000,
+            6000
+          ],
+          "estimated": 0.09825,
+          "over_cap": false
+        },
+        "owner_R": {
+          "tokens": [
+            570000,
+            36000
+          ],
+          "estimated": 0.5895,
+          "over_cap": false
+        },
+        "owner_F": {
+          "tokens": [
+            970750,
+            193260
+          ],
+          "estimated": 1.5977325,
+          "over_cap": false
+        },
+        "owner_G": {
+          "tokens": [
+            570000,
+            36000
+          ],
+          "estimated": 0.5895,
+          "over_cap": false
+        },
+        "owner_M": {
+          "tokens": [
+            696000,
+            54200
+          ],
+          "estimated": 0.7659,
+          "over_cap": false
+        }
+      },
+      "costs": {
+        "S0_api": {
+          "before_cap": 0.0825,
+          "cap": 1.0,
+          "capped_scenario": 0.0825
+        },
+        "S1a_fixed": {
+          "before_cap": 1.448475,
+          "cap": 9.0,
+          "capped_scenario": 1.448475
+        },
+        "S1b_fixed": {
+          "before_cap": 1.448475,
+          "cap": 9.0,
+          "capped_scenario": 1.448475
+        },
+        "S2a_owner": {
+          "before_cap": 7.085265,
+          "cap": 32.0,
+          "capped_scenario": 7.085265
+        },
+        "S2b_owner": {
+          "before_cap": 7.085265,
+          "cap": 32.0,
+          "capped_scenario": 7.085265
+        },
+        "S2c_open_owner": {
+          "before_cap": 3.542632,
+          "cap": 16.0,
+          "capped_scenario": 3.542632
+        },
+        "first_two": {
+          "before_cap": 1.530975,
+          "cap": 10.0,
+          "capped_scenario": 1.530975
+        },
+        "all_fixed": {
+          "before_cap": 2.89695,
+          "cap": 18.0,
+          "capped_scenario": 2.89695
+        },
+        "main_owned": {
+          "before_cap": 14.17053,
+          "cap": 64.0,
+          "capped_scenario": 14.17053
+        },
+        "all_stages": {
+          "before_cap": 20.692612,
+          "cap": 99.0,
+          "capped_scenario": 20.692612
+        }
+      }
+    },
+    "stress": {
+      "per_unit": {
+        "api_A": {
+          "tokens": [
+            50000,
+            10000
+          ],
+          "estimated": 0.0825,
+          "over_cap": false
+        },
+        "fixed_R": {
+          "tokens": [
+            205000,
+            14000
+          ],
+          "estimated": 0.21675,
+          "over_cap": false
+        },
+        "fixed_F": {
+          "tokens": [
+            892000,
+            379750
+          ],
+          "estimated": 2.377875,
+          "over_cap": true
+        },
+        "fixed_G": {
+          "tokens": [
+            205000,
+            14000
+          ],
+          "estimated": 0.21675,
+          "over_cap": false
+        },
+        "owner_R": {
+          "tokens": [
+            1230000,
+            84000
+          ],
+          "estimated": 1.3005,
+          "over_cap": false
+        },
+        "owner_F": {
+          "tokens": [
+            3271000,
+            1175250
+          ],
+          "estimated": 7.741875,
+          "over_cap": true
+        },
+        "owner_G": {
+          "tokens": [
+            1230000,
+            84000
+          ],
+          "estimated": 1.3005,
+          "over_cap": false
+        },
+        "owner_M": {
+          "tokens": [
+            1650000,
+            162000
+          ],
+          "estimated": 1.9665,
+          "over_cap": false
+        }
+      },
+      "costs": {
+        "S0_api": {
+          "before_cap": 0.0825,
+          "cap": 1.0,
+          "capped_scenario": 0.0825
+        },
+        "S1a_fixed": {
+          "before_cap": 5.62275,
+          "cap": 9.0,
+          "capped_scenario": 3.867
+        },
+        "S1b_fixed": {
+          "before_cap": 5.62275,
+          "cap": 9.0,
+          "capped_scenario": 3.867
+        },
+        "S2a_owner": {
+          "before_cap": 24.61875,
+          "cap": 32.0,
+          "capped_scenario": 17.135
+        },
+        "S2b_owner": {
+          "before_cap": 24.61875,
+          "cap": 32.0,
+          "capped_scenario": 17.135
+        },
+        "S2c_open_owner": {
+          "before_cap": 12.309375,
+          "cap": 16.0,
+          "capped_scenario": 8.5675
+        },
+        "first_two": {
+          "before_cap": 5.70525,
+          "cap": 10.0,
+          "capped_scenario": 3.9495
+        },
+        "all_fixed": {
+          "before_cap": 11.2455,
+          "cap": 18.0,
+          "capped_scenario": 7.734
+        },
+        "main_owned": {
+          "before_cap": 49.2375,
+          "cap": 64.0,
+          "capped_scenario": 34.27
+        },
+        "all_stages": {
+          "before_cap": 72.874875,
+          "cap": 99.0,
+          "capped_scenario": 50.654
+        }
+      }
+    }
+  },
+  "family_examples": {
+    "20": {
+      "central_usd": 70.85265,
+      "cap_usd": 320
+    },
+    "50": {
+      "central_usd": 177.131625,
+      "cap_usd": 800
+    },
+    "100": {
+      "central_usd": 354.26325,
+      "cap_usd": 1600
+    },
+    "200": {
+      "central_usd": 708.5265,
+      "cap_usd": 3200
+    }
+  }
+}

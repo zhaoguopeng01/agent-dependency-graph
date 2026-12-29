@@ -1,0 +1,994 @@
+[
+ {
+  "name": "value9223372036854775808",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": 9223372036854775808
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 9223372036854775808,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 9223372036854775808,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "value-36893488147419103232",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": -36893488147419103232
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": -36893488147419103232,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": -36893488147419103232,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "rev9223372036854775808",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 9223372036854775808,
+     "value": 4
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@9223372036854775808"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@9223372036854775808"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "rev-36893488147419103232",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": -36893488147419103232,
+     "value": 4
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@-36893488147419103232"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@-36893488147419103232"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "lo9223372036854775808",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": 4,
+     "lo": 9223372036854775808
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": null,
+    "sources": [],
+    "rules": [],
+    "supports": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": null,
+    "sources": [],
+    "supports": [],
+    "rules": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "lo-36893488147419103232",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": 4,
+     "lo": -36893488147419103232
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "hi9223372036854775808",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": 4,
+     "hi": 9223372036854775808
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "hi-36893488147419103232",
+  "t": 1,
+  "step": {
+   "ask": [
+    "x"
+   ],
+   "put": [
+    {
+     "id": "a",
+     "target": "x",
+     "kind": "fact",
+     "rev": 1,
+     "value": 4,
+     "hi": -36893488147419103232
+    }
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": null,
+    "sources": [],
+    "rules": [],
+    "supports": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": null,
+    "sources": [],
+    "supports": [],
+    "rules": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": "OverflowError",
+  "ok": false
+ },
+ {
+  "name": "timersFalse",
+  "t": 1,
+  "step": {
+   "put": [
+    {
+     "id": "a",
+     "kind": "fact",
+     "value": 4,
+     "target": "x",
+     "rev": 1
+    },
+    {
+     "id": "r",
+     "kind": "rule",
+     "groups": [
+      [
+       "p"
+      ]
+     ],
+     "target": "x",
+     "rev": 1,
+     "lo": 2,
+     "hi": 4
+    },
+    {
+     "id": "p",
+     "kind": "proof",
+     "target": "x",
+     "rev": 1,
+     "lo": 3,
+     "hi": 3
+    },
+    {
+     "id": "b",
+     "kind": "ban",
+     "target": "*",
+     "rev": 1,
+     "hi": 1
+    }
+   ],
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [
+     "b@1"
+    ],
+    "supports": [],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [
+     "b@1"
+    ],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [
+     "b@1"
+    ],
+    "supports": [],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersFalse",
+  "t": 2,
+  "step": {
+   "put": [
+    {
+     "id": "a",
+     "kind": "fact",
+     "value": 6,
+     "target": "x",
+     "rev": 2
+    }
+   ],
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [
+     "r@1"
+    ],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersFalse",
+  "t": 3,
+  "step": {
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [
+     "p@1"
+    ],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [
+     "p@1"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [
+     "p@1"
+    ],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersFalse",
+  "t": 4,
+  "step": {
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [
+     "r@1"
+    ],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersFalse",
+  "t": 5,
+  "step": {
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersTrue",
+  "t": 1,
+  "step": {
+   "put": [
+    {
+     "id": "a",
+     "kind": "fact",
+     "value": 4,
+     "target": "x",
+     "rev": 1
+    },
+    {
+     "id": "r",
+     "kind": "rule",
+     "groups": [
+      [
+       "p"
+      ]
+     ],
+     "target": "x",
+     "rev": 1,
+     "lo": 2,
+     "hi": 4
+    },
+    {
+     "id": "p",
+     "kind": "proof",
+     "target": "x",
+     "rev": 1,
+     "lo": 3,
+     "hi": 3
+    },
+    {
+     "id": "b",
+     "kind": "ban",
+     "target": "*",
+     "rev": 1,
+     "hi": 1
+    }
+   ],
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [
+     "b@1"
+    ],
+    "supports": [],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "supports": [],
+    "rules": [
+     "b@1"
+    ],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 4,
+    "sources": [
+     "a@1"
+    ],
+    "rules": [
+     "b@1"
+    ],
+    "supports": [],
+    "issues": [
+     "banned"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersTrue",
+  "t": 2,
+  "step": {
+   "put": [
+    {
+     "id": "a",
+     "kind": "fact",
+     "value": 6,
+     "target": "x",
+     "rev": 2
+    }
+   ],
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [
+     "r@1"
+    ],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersTrue",
+  "t": 3,
+  "step": {
+   "ask": [
+    "y"
+   ]
+  },
+  "expected": {
+   "y": {
+    "value": null,
+    "sources": [],
+    "rules": [],
+    "supports": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "y": {
+    "value": null,
+    "sources": [],
+    "supports": [],
+    "rules": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "y": {
+    "value": null,
+    "sources": [],
+    "rules": [],
+    "supports": [],
+    "issues": [
+     "missing"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersTrue",
+  "t": 4,
+  "step": {
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [
+     "r@1"
+    ],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [
+     "r@1"
+    ],
+    "supports": [],
+    "issues": [
+     "unsupported"
+    ],
+    "action": "HOLD"
+   }
+  },
+  "ok": true
+ },
+ {
+  "name": "timersTrue",
+  "t": 5,
+  "step": {
+   "ask": [
+    "x"
+   ]
+  },
+  "expected": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "graph": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "supports": [],
+    "rules": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "table": {
+   "x": {
+    "value": 6,
+    "sources": [
+     "a@2"
+    ],
+    "rules": [],
+    "supports": [],
+    "issues": [],
+    "action": "GO"
+   }
+  },
+  "ok": true
+ }
+]

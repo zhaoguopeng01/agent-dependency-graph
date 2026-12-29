@@ -1,0 +1,79 @@
+{
+ "answer": {
+  "handoff": "IceCube 两日追加检验未见显著的轨迹事件超额（36309，p=1.00）。Fermi-LAT（36349）在警报精化中心未见显著的新伽马射线超额；约15年积分中，距该中心约1°、位于90%定位区内的 Fermi J2151.3+0220 有4.5σ初步超额，但触发前1天和1个月的积分均未显著检出，不能确认为中微子对应体。本班收到的 GRANDMA 报告（36396）主要针对该伽马候选位置，并非覆盖整个中微子定位区：触发后6.07天，ASO 在候选位置周围10角分内未见光学对应体（L 波段5σ上限21.8等）；触发后7.19–7.24天，OPD 在5角分内也未见对应体（R 波段5σ上限20.5–21.4等，Vega）。归档时应核实36349列举两个目录源的段落为何写作 IC240204A，核实前不将该段的源归属视为已确认。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  ]
+ },
+ "arm": "G",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 4185,
+   "events": 1,
+   "input": 1901,
+   "output": 52,
+   "part": "7cd22551c96085b1865db6892d3991b3c7a7b0203e3ba2dbf857152899f87753",
+   "reason": 14,
+   "request_sha256": "7cd22551c96085b1865db6892d3991b3c7a7b0203e3ba2dbf857152899f87753",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "50462042e95b39288487d718edddf4e88c38a1c590ce4bbc2db24584143c1578",
+   "wall": 4.3727,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 9598,
+   "events": 1,
+   "input": 3631,
+   "output": 422,
+   "part": "e1448c08c65d534398f5b7ddc7011cff04bf522249b2a5e2bd893a056b2dfdee",
+   "reason": 25,
+   "request_sha256": "e1448c08c65d534398f5b7ddc7011cff04bf522249b2a5e2bd893a056b2dfdee",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "3000af978d14ff0865745e260520c238e0922fe8193ccd554fe6b09df308eea1",
+   "wall": 13.0259,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 2570,
+ "period": 1,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  }
+ },
+ "tokens": 6006,
+ "trace": [
+  "7cd22551c96085b1865db6892d3991b3c7a7b0203e3ba2dbf857152899f87753",
+  "e1448c08c65d534398f5b7ddc7011cff04bf522249b2a5e2bd893a056b2dfdee"
+ ]
+}

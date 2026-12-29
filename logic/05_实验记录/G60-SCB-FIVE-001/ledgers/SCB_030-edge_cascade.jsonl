@@ -1,0 +1,16 @@
+{"case_id":"SCB_030","event":"start","method":"edge_cascade","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":6,"row":2,"seq":1}
+{"call":1,"content_sha256":"cdb4d14d5e8e8ee790b03d9e59c92abcdb5ba9cbb57c90c717dba769cd643252","event":"request","reserve_nusd":129361750,"row":3,"seq":2,"stage":"write"}
+{"attempt":1,"call":1,"event":"dispatch","row":4,"seq":3}
+{"attempt":1,"call":1,"cost":{"cached_tokens":0,"input_tokens":1279,"list_nusd":3442250,"output_tokens":86,"reasoning_tokens":0},"event":"received","ms":2770,"row":5,"seq":4,"status":"completed"}
+{"call":1,"content_sha256":"34976d3ff9cdbbc97c6c3e051077a5db0ccf0432506bb0624492ba38101d6b19","event":"decoded","row":6,"seq":5,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"RULE"}]}}
+{"call":2,"content_sha256":"8c26dfcf3f6b92ab4121a9a55ccf0641292c3a44dd58be3959c6e6094d193126","event":"request","reserve_nusd":130051250,"row":7,"seq":6,"stage":"write"}
+{"attempt":1,"call":2,"event":"dispatch","row":8,"seq":7}
+{"attempt":1,"call":2,"cost":{"cached_tokens":0,"input_tokens":1379,"list_nusd":5451250,"output_tokens":217,"reasoning_tokens":0},"event":"received","ms":3246,"row":9,"seq":8,"status":"completed"}
+{"call":2,"content_sha256":"c796d664ea7cda298b9bd005f1b2ce065a5dacdbf3e262479676ee476d344db7","event":"decoded","row":10,"seq":9,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c2","initial":"HISTORICAL","kind":"RECORD"},{"id":"c3","initial":"HISTORICAL","kind":"RECORD"},{"id":"c4","initial":"HISTORICAL","kind":"RECORD"}]}}
+{"call":3,"content_sha256":"158904e0b523028218e0894f6007fd7b4d843ec9d45ea8b966918b6254df7bf1","event":"request","reserve_nusd":131712000,"row":11,"seq":10,"stage":"write"}
+{"attempt":1,"call":3,"event":"dispatch","row":12,"seq":11}
+{"attempt":1,"call":3,"cost":{"cached_tokens":0,"input_tokens":1610,"list_nusd":3811500,"output_tokens":71,"reasoning_tokens":0},"event":"received","ms":1779,"row":13,"seq":12,"status":"completed"}
+{"call":3,"content_sha256":"6f38416f27c583c61014fddf57335bb2621a3c7a6638077436064495f5b560ad","event":"decoded","row":14,"seq":13,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c2","initial":"CURRENT","kind":"FACT"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":15,"seq":14,"stage":"write"}
+{"event":"finish","row":16,"seq":15}

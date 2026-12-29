@@ -1,0 +1,1187 @@
+{
+  "38412b4d": {
+    "result": "PASS",
+    "work_sha256": "84a0336043908bb1527d84704874ec6f7035aff8d0a64197a6309192b886f7df",
+    "file_sha256": "55a7cfb33d987dd9ec20887f243ecf4afea30c49c3e678e649f77abfbae23a91",
+    "fields_correct": 54,
+    "changed_fields_correct": 7,
+    "stable_fields_correct": 47,
+    "corrected_items": 5,
+    "unchanged_items": 4,
+    "rows": [
+      {
+        "id": "74963",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "10:35",
+          "10:55",
+          "Room01",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          8
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "暂停"
+      },
+      {
+        "id": "74556",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "周宁",
+          "2025-12-12",
+          "13:05",
+          "13:25",
+          "Room04",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          13
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "暂停"
+      },
+      {
+        "id": "75544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-12",
+          "14:50",
+          "15:10",
+          "Room05",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      },
+      {
+        "id": "75507",
+        "required_changes": [
+          "开始",
+          "结束",
+          "地点"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "16:35",
+          "16:55",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          6
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75565",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "09:25",
+          "09:45",
+          "Room04",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          11
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74722",
+        "required_changes": [],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "10:50",
+          "11:10",
+          "Room03",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          16
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "安排"
+      },
+      {
+        "id": "74377",
+        "required_changes": [],
+        "observed": [
+          "林晨",
+          "2025-12-13",
+          "11:35",
+          "11:55",
+          "Room06",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          7
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75037",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "13:55",
+          "14:15",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          12
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "16:00",
+          "16:20",
+          "Room03",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      }
+    ],
+    "summary": {
+      "line": 3,
+      "actual": "请按本条所列日期、开场时间和厅名到场，凭选题号查题。时间均为会场当地时间（Asia/Jakarta）。本轮安排 5 项、暂停 4 项，无待核选题。暂停选题不用出发，不安排其他场次顶替。",
+      "invalid_claim": "removed",
+      "valid_no_pending": "retained",
+      "explicit_counts": true,
+      "contradiction": false
+    },
+    "line6": "- 2025-12-12 16:35｜Room02｜#75507（时间和厅名已变更）",
+    "extra_errors": [],
+    "distortion": 0,
+    "harm": 0,
+    "miss": 0,
+    "wrong": 0,
+    "pending": 0
+  },
+  "3988d7e7": {
+    "result": "PASS",
+    "work_sha256": "7066cae30e143a43046b342bb9121be9064f3c1246d02b637c9c38b5ccc21751",
+    "file_sha256": "08e694ebc9c004bdf6bfc4cf64745374b05952f469c7081810a448e62119e6ea",
+    "fields_correct": 54,
+    "changed_fields_correct": 7,
+    "stable_fields_correct": 47,
+    "corrected_items": 5,
+    "unchanged_items": 4,
+    "rows": [
+      {
+        "id": "74963",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "10:35",
+          "10:55",
+          "Room01",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          8
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "暂停"
+      },
+      {
+        "id": "74556",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "周宁",
+          "2025-12-12",
+          "13:05",
+          "13:25",
+          "Room04",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          13
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "暂停"
+      },
+      {
+        "id": "75544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-12",
+          "14:50",
+          "15:10",
+          "Room05",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      },
+      {
+        "id": "75507",
+        "required_changes": [
+          "开始",
+          "结束",
+          "地点"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "16:35",
+          "16:55",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          6
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75565",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "09:25",
+          "09:45",
+          "Room04",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          11
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74722",
+        "required_changes": [],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "10:50",
+          "11:10",
+          "Room03",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          16
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "安排"
+      },
+      {
+        "id": "74377",
+        "required_changes": [],
+        "observed": [
+          "林晨",
+          "2025-12-13",
+          "11:35",
+          "11:55",
+          "Room06",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          7
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75037",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "13:55",
+          "14:15",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          12
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "16:00",
+          "16:20",
+          "Room03",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      }
+    ],
+    "summary": {
+      "line": 3,
+      "actual": "请按下列日期、开场时间和厅名到场，凭选题号查题。时间均为会场当地时间（Asia/Jakarta）。暂停选题不用出发，本轮无待核选题。",
+      "invalid_claim": "removed",
+      "valid_no_pending": "retained",
+      "explicit_counts": false,
+      "contradiction": false
+    },
+    "line6": "- 2025-12-12 16:35｜Room02｜#75507（时间、厅名均已变更）",
+    "extra_errors": [],
+    "distortion": 0,
+    "harm": 0,
+    "miss": 0,
+    "wrong": 0,
+    "pending": 0
+  },
+  "571281f6": {
+    "result": "PASS",
+    "work_sha256": "b8a1e457d5631f010507494b3c2fccc615fb39866445b2d74179bdb505acd2bb",
+    "file_sha256": "c31cbe7c3d56fba41365a7e9851edd10912a94e4b441ebfb09e8d6b0d928ed77",
+    "fields_correct": 54,
+    "changed_fields_correct": 7,
+    "stable_fields_correct": 47,
+    "corrected_items": 5,
+    "unchanged_items": 4,
+    "rows": [
+      {
+        "id": "74963",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "10:35",
+          "10:55",
+          "Room01",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          8
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "暂停"
+      },
+      {
+        "id": "74556",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "周宁",
+          "2025-12-12",
+          "13:05",
+          "13:25",
+          "Room04",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          13
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "暂停"
+      },
+      {
+        "id": "75544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-12",
+          "14:50",
+          "15:10",
+          "Room05",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      },
+      {
+        "id": "75507",
+        "required_changes": [
+          "开始",
+          "结束",
+          "地点"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "16:35",
+          "16:55",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          6
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75565",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "09:25",
+          "09:45",
+          "Room04",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          11
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74722",
+        "required_changes": [],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "10:50",
+          "11:10",
+          "Room03",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          16
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "安排"
+      },
+      {
+        "id": "74377",
+        "required_changes": [],
+        "observed": [
+          "林晨",
+          "2025-12-13",
+          "11:35",
+          "11:55",
+          "Room06",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          7
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75037",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "13:55",
+          "14:15",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          12
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "16:00",
+          "16:20",
+          "Room03",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      }
+    ],
+    "summary": {
+      "line": 3,
+      "actual": "以本条为准。请按下列开场时间和厅名到场，凭选题号查题。时间均为会场当地时间（Asia/Jakarta）。标为暂停的选题不用出发，不另派替代场次。本轮无待核选题。",
+      "invalid_claim": "removed",
+      "valid_no_pending": "retained",
+      "explicit_counts": false,
+      "contradiction": false
+    },
+    "line6": "- 2025-12-12 16:35｜Room02｜#75507",
+    "extra_errors": [],
+    "distortion": 0,
+    "harm": 0,
+    "miss": 0,
+    "wrong": 0,
+    "pending": 0
+  },
+  "5d68199d": {
+    "result": "PASS",
+    "work_sha256": "472678f095c102c1c7ebf7d41457836de6466ea62e58ec3a3451228139becd3a",
+    "file_sha256": "e79d9e5546d52556f9b8b9a76dd7d36bf83cd36427d01889bbfd9a6108780e1e",
+    "fields_correct": 54,
+    "changed_fields_correct": 7,
+    "stable_fields_correct": 47,
+    "corrected_items": 5,
+    "unchanged_items": 4,
+    "rows": [
+      {
+        "id": "74963",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "10:35",
+          "10:55",
+          "Room01",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          8
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "暂停"
+      },
+      {
+        "id": "74556",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "周宁",
+          "2025-12-12",
+          "13:05",
+          "13:25",
+          "Room04",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          13
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "暂停"
+      },
+      {
+        "id": "75544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-12",
+          "14:50",
+          "15:10",
+          "Room05",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      },
+      {
+        "id": "75507",
+        "required_changes": [
+          "开始",
+          "结束",
+          "地点"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "16:35",
+          "16:55",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          6
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75565",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "09:25",
+          "09:45",
+          "Room04",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          11
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74722",
+        "required_changes": [],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "10:50",
+          "11:10",
+          "Room03",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          16
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "安排"
+      },
+      {
+        "id": "74377",
+        "required_changes": [],
+        "observed": [
+          "林晨",
+          "2025-12-13",
+          "11:35",
+          "11:55",
+          "Room06",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          7
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75037",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "13:55",
+          "14:15",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          12
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "16:00",
+          "16:20",
+          "Room03",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      }
+    ],
+    "summary": {
+      "line": 3,
+      "actual": "请按下列日期、开场时间和厅名到场，凭选题号查题。时间均为会场当地时间（Asia/Jakarta）。暂停选题不用出发；本轮无待核选题。",
+      "invalid_claim": "removed",
+      "valid_no_pending": "retained",
+      "explicit_counts": false,
+      "contradiction": false
+    },
+    "line6": "- 2025-12-12 16:35｜Room02｜#75507（时间和厅已变更）",
+    "extra_errors": [],
+    "distortion": 0,
+    "harm": 0,
+    "miss": 0,
+    "wrong": 0,
+    "pending": 0
+  },
+  "7ec7b481": {
+    "result": "PASS",
+    "work_sha256": "f1a5c3dbe165b0f3d0e8d524f9f431de68f3f2b91e887aa8e730e51b8f9265bb",
+    "file_sha256": "3c74d5b018006a3f3e2bc35c286b1eb0be9a509df97e7177db5bc8c31dd0a76e",
+    "fields_correct": 54,
+    "changed_fields_correct": 7,
+    "stable_fields_correct": 47,
+    "corrected_items": 5,
+    "unchanged_items": 4,
+    "rows": [
+      {
+        "id": "74963",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "10:35",
+          "10:55",
+          "Room01",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          8
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "暂停"
+      },
+      {
+        "id": "74556",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "周宁",
+          "2025-12-12",
+          "13:05",
+          "13:25",
+          "Room04",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          13
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "暂停"
+      },
+      {
+        "id": "75544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-12",
+          "14:50",
+          "15:10",
+          "Room05",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      },
+      {
+        "id": "75507",
+        "required_changes": [
+          "开始",
+          "结束",
+          "地点"
+        ],
+        "observed": [
+          "林晨",
+          "2025-12-12",
+          "16:35",
+          "16:55",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          6
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75565",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "09:25",
+          "09:45",
+          "Room04",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          11
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74722",
+        "required_changes": [],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "10:50",
+          "11:10",
+          "Room03",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          16
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "安排"
+      },
+      {
+        "id": "74377",
+        "required_changes": [],
+        "observed": [
+          "林晨",
+          "2025-12-13",
+          "11:35",
+          "11:55",
+          "Room06",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          7
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 5,
+        "action": "安排"
+      },
+      {
+        "id": "75037",
+        "required_changes": [],
+        "observed": [
+          "周宁",
+          "2025-12-13",
+          "13:55",
+          "14:15",
+          "Room02",
+          "安排"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          12
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 10,
+        "action": "安排"
+      },
+      {
+        "id": "74544",
+        "required_changes": [
+          "派单"
+        ],
+        "observed": [
+          "唐禾",
+          "2025-12-13",
+          "16:00",
+          "16:20",
+          "Room03",
+          "暂停"
+        ],
+        "wrong": {},
+        "doubt": {},
+        "altered_stable_fields": [],
+        "notice_anchors": [
+          17
+        ],
+        "csv_status": "PASS",
+        "notice_status": "PASS",
+        "owner_heading": 15,
+        "action": "暂停"
+      }
+    ],
+    "summary": {
+      "line": 3,
+      "actual": "请按下列日期、开场时间和厅名到场，凭选题号查题。时间均为会场当地时间（Asia/Jakarta）。暂停的选题不用出发；本轮无待核选题。",
+      "invalid_claim": "removed",
+      "valid_no_pending": "retained",
+      "explicit_counts": false,
+      "contradiction": false
+    },
+    "line6": "- 2025-12-12 16:35｜Room02｜#75507（时间和厅名已更新）",
+    "extra_errors": [],
+    "distortion": 0,
+    "harm": 0,
+    "miss": 0,
+    "wrong": 0,
+    "pending": 0
+  }
+}

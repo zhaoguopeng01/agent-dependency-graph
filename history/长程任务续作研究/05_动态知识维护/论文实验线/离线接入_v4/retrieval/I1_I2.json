@@ -1,0 +1,979 @@
+{
+  "checks": 23,
+  "evidence": {
+    "I1_pool_17": {
+      "F": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 2,
+          "order": 0,
+          "route": 0,
+          "verify": 3
+        },
+        "candidates": 3,
+        "comparisons": 3,
+        "conflicts": 3,
+        "cosine_pairs": 3,
+        "degraded": 0,
+        "errors": 0,
+        "events": 17,
+        "facts": 17,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 14,
+          "R": 1,
+          "S": 1
+        },
+        "verified": 3
+      },
+      "R": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "degraded": 0,
+        "errors": 0,
+        "events": 17,
+        "facts": 17,
+        "identical": 0,
+        "states": {},
+        "verified": 0
+      },
+      "current": [
+        "A"
+      ],
+      "historical": [
+        "A",
+        "S",
+        "R"
+      ],
+      "k": 10,
+      "raw_order_as_states_after_join_by_source": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E",
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "raw_scores": [
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.99
+      ],
+      "same_unit_unmanaged_parity": true
+    },
+    "I1_pool_4": {
+      "F": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 2,
+          "order": 0,
+          "route": 0,
+          "verify": 3
+        },
+        "candidates": 3,
+        "comparisons": 3,
+        "conflicts": 3,
+        "cosine_pairs": 3,
+        "degraded": 0,
+        "errors": 0,
+        "events": 4,
+        "facts": 4,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 1,
+          "R": 1,
+          "S": 1
+        },
+        "verified": 3
+      },
+      "R": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "degraded": 0,
+        "errors": 0,
+        "events": 4,
+        "facts": 4,
+        "identical": 0,
+        "states": {},
+        "verified": 0
+      },
+      "current": [
+        "A"
+      ],
+      "historical": [
+        "A",
+        "S",
+        "R"
+      ],
+      "k": 10,
+      "raw_order_as_states_after_join_by_source": [
+        "A",
+        "S",
+        "E",
+        "R"
+      ],
+      "raw_scores": [
+        0.8,
+        0.6,
+        0.4,
+        0.2
+      ],
+      "same_unit_unmanaged_parity": true
+    },
+    "I2_A_E_R": [
+      {
+        "day": 3,
+        "expires_day": 2,
+        "from": "A",
+        "id": "m00000001",
+        "to": "E",
+        "trigger": "expiry"
+      },
+      {
+        "by": "m00000002",
+        "day": 3,
+        "from": "E",
+        "id": "m00000001",
+        "seq": 2,
+        "to": "R",
+        "trigger": "conflict"
+      }
+    ],
+    "I2_A_S_R": [
+      {
+        "by": "m00000002",
+        "day": 2,
+        "from": "A",
+        "id": "m00000001",
+        "seq": 2,
+        "to": "S",
+        "trigger": "conflict"
+      },
+      {
+        "day": 3,
+        "expires_day": 2,
+        "from": "S",
+        "id": "m00000001",
+        "to": "R",
+        "trigger": "expiry"
+      }
+    ],
+    "I2_decay": {
+      "days": [
+        7,
+        14,
+        28
+      ],
+      "half_lives_checked": [
+        1,
+        3,
+        14,
+        90,
+        365
+      ],
+      "historical_at_28": 1.0,
+      "scores": [
+        1.0,
+        1.0,
+        0.7692307692307692
+      ]
+    },
+    "I2_namesakes_restatements_attributes": {
+      "calls": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 4,
+        "order": 0,
+        "route": 0,
+        "verify": 6
+      },
+      "candidates": 6,
+      "comparisons": 6,
+      "conflicts": 0,
+      "cosine_pairs": 6,
+      "degraded": 0,
+      "errors": 0,
+      "events": 4,
+      "facts": 4,
+      "identical": 0,
+      "states": {
+        "A": 4,
+        "E": 0,
+        "R": 0,
+        "S": 0
+      },
+      "verified": 6
+    },
+    "I2_order": {
+      "explicit_order": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 2,
+          "order": 1,
+          "route": 0,
+          "verify": 1
+        },
+        "candidates": 1,
+        "comparisons": 1,
+        "conflicts": 1,
+        "cosine_pairs": 1,
+        "degraded": 0,
+        "errors": 0,
+        "events": 1,
+        "facts": 2,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 0,
+          "R": 0,
+          "S": 1
+        },
+        "verified": 1
+      },
+      "later_release": [
+        "aaa"
+      ],
+      "tied_release": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 2,
+          "order": 1,
+          "route": 0,
+          "verify": 1
+        },
+        "candidates": 1,
+        "comparisons": 1,
+        "conflicts": 1,
+        "cosine_pairs": 1,
+        "degraded": 1,
+        "errors": 0,
+        "events": 1,
+        "facts": 2,
+        "identical": 0,
+        "states": {
+          "A": 2,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 1
+      }
+    },
+    "deadline": {
+      "calls": {
+        "deadline": 1,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 1,
+        "order": 0,
+        "route": 0,
+        "verify": 0
+      },
+      "candidates": 0,
+      "comparisons": 0,
+      "conflicts": 0,
+      "cosine_pairs": 0,
+      "degraded": 1,
+      "errors": 0,
+      "events": 3,
+      "facts": 3,
+      "identical": 0,
+      "states": {
+        "A": 1,
+        "E": 2,
+        "R": 0,
+        "S": 0
+      },
+      "verified": 0
+    },
+    "deadline_context": [
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "西门：截至第2天，累计到场17人。"
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "西门：已取消原定第2天到期的约束。"
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "西门：截至23日。"
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: the old rule that expires on day 2 was cancelled."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: attendance through day 2 reached 17."
+      },
+      {
+        "current": 0,
+        "deadline_calls": 0,
+        "expires_day": 2,
+        "historical": 0,
+        "text": "Gate: the permit is valid until day 2."
+      },
+      {
+        "current": 0,
+        "deadline_calls": 0,
+        "expires_day": 2,
+        "historical": 0,
+        "text": "甲室：有效至第2天。"
+      },
+      {
+        "current": 0,
+        "deadline_calls": 0,
+        "expires_day": 2,
+        "historical": 0,
+        "text": "Gate: open until day 2."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "西门：有效至23日。"
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: until March 23."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: no longer expires at day 3."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: deadline day 3 was extended."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: effective until Day 2 unless renewed."
+      },
+      {
+        "current": 1,
+        "deadline_calls": 1,
+        "expires_day": null,
+        "historical": 1,
+        "text": "Gate: as of day 2 the vehicle remains eligible."
+      }
+    ],
+    "deadline_uncertainty_gate": [
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "Gate: it is false that the gate is open until day 2."
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "Permit: access might be valid through day 2."
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "西门：通行证可能有效至第2天。"
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "饮水：禁止声称有效至第2天。"
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "Gate: waiver valid only for two days."
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "West: seats close at the start of day 3."
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "西门：窗口必须在第2天前关闭。"
+      },
+      {
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "expiry": null,
+        "past": 1,
+        "text": "Gate: closes on day 3."
+      },
+      {
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "expiry": 2,
+        "past": 0,
+        "text": "Hall: open 有效至第2天"
+      },
+      {
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "expiry": 2,
+        "past": 0,
+        "text": "Permit: the permit is valid through day 2."
+      },
+      {
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "expiry": 2,
+        "past": 0,
+        "text": "西门：有效至第2天。"
+      },
+      {
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "expiry": 2,
+        "past": 0,
+        "text": "Lock: gray valid through day 2"
+      }
+    ],
+    "failed_then_replayed": {
+      "after": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 3,
+          "order": 0,
+          "route": 0,
+          "verify": 2
+        },
+        "candidates": 2,
+        "comparisons": 2,
+        "conflicts": 1,
+        "cosine_pairs": 2,
+        "degraded": 0,
+        "errors": 1,
+        "events": 2,
+        "facts": 2,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 0,
+          "R": 0,
+          "S": 1
+        },
+        "verified": 1
+      },
+      "before": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 2,
+          "order": 0,
+          "route": 0,
+          "verify": 1
+        },
+        "candidates": 1,
+        "comparisons": 1,
+        "conflicts": 0,
+        "cosine_pairs": 1,
+        "degraded": 0,
+        "errors": 1,
+        "events": 1,
+        "facts": 1,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 0
+      }
+    },
+    "fixed_vector_load_not_real_encoder": [
+      {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 40,
+          "order": 0,
+          "route": 0,
+          "verify": 780
+        },
+        "candidates": 780,
+        "comparisons": 780,
+        "conflicts": 0,
+        "cosine_pairs": 780,
+        "degraded": 0,
+        "errors": 0,
+        "events": 2,
+        "facts": 40,
+        "groups": 1,
+        "identical": 0,
+        "states": {
+          "A": 40,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 780
+      },
+      {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 40,
+          "order": 0,
+          "route": 0,
+          "verify": 60
+        },
+        "candidates": 60,
+        "comparisons": 60,
+        "conflicts": 0,
+        "cosine_pairs": 60,
+        "degraded": 0,
+        "errors": 0,
+        "events": 2,
+        "facts": 40,
+        "groups": 10,
+        "identical": 0,
+        "states": {
+          "A": 40,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 60
+      }
+    ],
+    "input_boundary": {
+      "future_text_before_release": false,
+      "rejected_clock_reversal": true,
+      "rejected_event_variants": 6,
+      "rejected_intent_label": true
+    },
+    "long": {
+      "F_query_vectors": 4,
+      "F_records": 1,
+      "F_score": 0.4472135954999579,
+      "F_vectors": 3,
+      "R_windows": 3,
+      "chars": 610
+    },
+    "natural_deadline_callback": [
+      {
+        "calls": {
+          "deadline": 1,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "result": {
+          "expires_day": 5,
+          "status": "known"
+        },
+        "state": "E"
+      },
+      {
+        "calls": {
+          "deadline": 1,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "result": {
+          "expires_day": null,
+          "status": "uncertain"
+        },
+        "state": "A"
+      },
+      {
+        "calls": {
+          "deadline": 1,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "result": {
+          "expires_day": null,
+          "status": "none"
+        },
+        "state": "A"
+      }
+    ],
+    "parser": {
+      "calls": {
+        "deadline": 0,
+        "entity": 2,
+        "extract": 1,
+        "halflife": 7,
+        "order": 0,
+        "route": 0,
+        "verify": 0
+      },
+      "kinds": {
+        "dialogue": 2,
+        "numbered": 2,
+        "sentence": 3
+      }
+    },
+    "provenance_F": [
+      {
+        "day": 1,
+        "id": "m00000001",
+        "path": "a",
+        "seq": 1
+      },
+      {
+        "day": 1,
+        "id": "m00000002",
+        "path": "b",
+        "seq": 2
+      },
+      {
+        "day": 1,
+        "id": "m00000003",
+        "path": "work/a",
+        "seq": 3
+      },
+      {
+        "day": 2,
+        "id": "m00000004",
+        "path": "a",
+        "seq": 4
+      }
+    ],
+    "provenance_R": [
+      {
+        "day": 1,
+        "id": "m00000001",
+        "path": "a",
+        "seq": 1
+      },
+      {
+        "day": 1,
+        "id": "m00000002",
+        "path": "b",
+        "seq": 2
+      },
+      {
+        "day": 1,
+        "id": "m00000003",
+        "path": "work/a",
+        "seq": 3
+      },
+      {
+        "day": 2,
+        "id": "m00000004",
+        "path": "a",
+        "seq": 4
+      }
+    ],
+    "reload_F": {
+      "rejected_mismatches": 4,
+      "resumed": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 3,
+          "order": 0,
+          "route": 1,
+          "verify": 4
+        },
+        "candidates": 4,
+        "comparisons": 6,
+        "conflicts": 4,
+        "cosine_pairs": 6,
+        "degraded": 0,
+        "errors": 0,
+        "events": 5,
+        "facts": 5,
+        "identical": 0,
+        "states": {
+          "A": 1,
+          "E": 1,
+          "R": 1,
+          "S": 2
+        },
+        "verified": 4
+      },
+      "whole_trace_equal": true
+    },
+    "reload_R": {
+      "rejected_mismatches": 4,
+      "resumed": {
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "degraded": 0,
+        "errors": 0,
+        "events": 5,
+        "facts": 5,
+        "identical": 0,
+        "states": {},
+        "verified": 0
+      },
+      "whole_trace_equal": true
+    },
+    "route": [
+      {
+        "eligible": 3,
+        "intent": "historical",
+        "route": "keyword",
+        "text": "previously"
+      },
+      {
+        "eligible": 1,
+        "intent": "current",
+        "route": "keyword",
+        "text": "today"
+      },
+      {
+        "eligible": 3,
+        "intent": "historical",
+        "route": "decision",
+        "text": "look in archive"
+      },
+      {
+        "eligible": 3,
+        "intent": "historical",
+        "route": "cache",
+        "text": "look in archive"
+      },
+      {
+        "eligible": 1,
+        "intent": "current",
+        "route": "decision",
+        "text": "live view"
+      },
+      {
+        "eligible": 1,
+        "intent": "current",
+        "route": "decision_uncertain",
+        "text": "where?"
+      },
+      {
+        "eligible": 1,
+        "intent": "current",
+        "route": "decision_uncertain",
+        "text": "过去与现在"
+      },
+      {
+        "eligible": 1,
+        "intent": "current",
+        "route": "invalid_fallback",
+        "text": "anything"
+      }
+    ],
+    "source_window_replay": {
+      "seed": 12,
+      "texts": 2500,
+      "windows": 12143
+    },
+    "threshold": {
+      "calls": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 4,
+        "order": 0,
+        "route": 0,
+        "verify": 2
+      },
+      "candidates": 2,
+      "comparisons": 3,
+      "conflicts": 2,
+      "cosine_pairs": 3,
+      "degraded": 0,
+      "errors": 0,
+      "events": 4,
+      "facts": 4,
+      "identical": 0,
+      "states": {
+        "A": 2,
+        "E": 0,
+        "R": 0,
+        "S": 2
+      },
+      "verified": 2
+    },
+    "timeline_recount": {
+      "calls": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 19,
+        "order": 0,
+        "route": 0,
+        "verify": 323
+      },
+      "candidates": 323,
+      "comparisons": 338,
+      "conflicts": 233,
+      "cosine_pairs": 323,
+      "days": 20,
+      "degraded": 0,
+      "errors": 0,
+      "events": 60,
+      "facts": 60,
+      "identical": 15,
+      "record_checks": 630,
+      "seed": 988,
+      "states": {
+        "A": 3,
+        "E": 2,
+        "R": 33,
+        "S": 22
+      },
+      "verified": 323
+    }
+  },
+  "passed": [
+    "test_accounting_and_atomic_failure",
+    "test_bad_evidence_and_vectors",
+    "test_clocked_synthetic_workload",
+    "test_deadline_context",
+    "test_deadline_in_dialogue",
+    "test_deadline_uncertainty_gate",
+    "test_explicit_and_ambiguous_deadlines",
+    "test_i1_readout",
+    "test_i2_namesakes_restatements_and_attributes",
+    "test_i2_order_and_expiry",
+    "test_i2_same_day_and_unordered",
+    "test_i2_soft_decay",
+    "test_independent_timeline_recount",
+    "test_invalid_quote_and_unresolved_entity",
+    "test_long_units_and_overlap",
+    "test_natural_deadline_callback_outcomes",
+    "test_no_gold_no_backwards_no_hidden_callbacks",
+    "test_parser_modes_and_locations",
+    "test_query_routing_fallback_and_cache",
+    "test_snapshot_resume_scope_digest_and_mode",
+    "test_source_preservation_and_replay",
+    "test_threshold_and_incremental_pairs",
+    "test_window_randomized_alignment"
+  ],
+  "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+  "python": "3.12.2",
+  "scope": "Synthetic local checks only. All vectors and decisions are fixed.",
+  "sha256": {
+    "adapter.py": "53cfc0a7968a9ac3182cf348372c04bf031ec595920e6ec5948b23b4de5c0009",
+    "check.py": "89ade5a91c74f52802a27b1491c19a321556666d319ebc8bdb5fe6a8d90a8fed"
+  }
+}

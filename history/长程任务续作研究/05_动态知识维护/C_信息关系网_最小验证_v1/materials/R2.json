@@ -1,0 +1,837 @@
+{
+ "id": "R2",
+ "scope": "对外",
+ "goal": "为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。",
+ "incoming": [
+  {
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]",
+   "location": "T5 @ README.md L92",
+   "backing": [
+    {
+     "window": "T5",
+     "commit": "3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a",
+     "path": "README.md",
+     "blob": "369aa45fd7064474f0a8004f54a90cde36c23732",
+     "lines": [
+      {
+       "row": 92,
+       "raw": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。",
+   "location": "T5 @ records/012625_BatchSize/README.md L17–17，按公开数值复算",
+   "backing": [
+    {
+     "window": "T5",
+     "commit": "3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a",
+     "path": "records/012625_BatchSize/README.md",
+     "blob": "cc342619003f2ff51be4d6bad78a6396cdd5937e",
+     "lines": [
+      {
+       "row": 17,
+       "raw": "accs = [3.2806, 3.2771, 3.2829, 3.2813, 3.2789, 3.2774, 3.2798, 3.2759, 3.2794, 3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.277, 3.2775, 3.2784, 3.2782, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2789, 3.2759, 3.2803, 3.278, 3.2782]"
+      }
+     ]
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/README.md",
+     "blob": "45b3df802bfbc6d28de61dd674b8b1b5a9c203b2",
+     "lines": [
+      {
+       "row": 18,
+       "raw": "accs = [3.2806, 3.2829, 3.2813, 3.2789, 3.2798, 3.2794, 3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.2775, 3.2784, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2759, 3.2803, 3.278, 3.2782]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "候选原始日志核对",
+   "role": "一手材料",
+   "text": "提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。",
+   "location": "T4 7c24bc0 与 T5 ca81d64 的目标运行日志",
+   "backing": [
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "02708017bd3e820b5b22567e558eecfa78e2d89f",
+     "sha256": "8634e024a6a88727d8d77e255c280eb3cc189a7682348283f7ff615b8b46c93f",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2806,
+     "ms": 175388
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "cb004a450f5f008b46ab8a83085220bd914f01af",
+     "sha256": "6f6bc64b4cc5a8716de1b2ccd4d6ecfc6c5693bbb7691d2329429dab4685871a",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2759,
+     "ms": 175380
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "06447bbfacc71eef9bd9f2d3dd5bb7c81126578f",
+     "sha256": "8cfb036035233c59c441482d56c24b4f95518bb5190da8f55461c48737daf399",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2829,
+     "ms": 175416
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "3364ae53e27b752226676119fd1f51a4a4f03f84",
+     "sha256": "3c8c8d0d52e2e92a9aac0b608890701a67f71b81cd7f668c8c0f8be35966a46e",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2803,
+     "ms": 175324
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "26176854fb84b888f1955e75ee13b50280f7fbfb",
+     "sha256": "382e1ee4f3dcb239a64e929b6b1304f3fd94f122d9c6b8fd9e4f53b65b6b8d80",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2785,
+     "ms": 175181
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "c5dfc36ebba85c6d2c7934394288b85845e92522",
+     "sha256": "52383d63e66c494837f636981d7ba543edf93a3768c1e355f950f431ff0226a2",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2776,
+     "ms": 175353
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "dfc9e26420c9e5118361e01539d76899e63111fa",
+     "sha256": "405f61f6b92e59ae18911321f9f9d844c34f1648e2c2fdba545c719201408827",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2838,
+     "ms": 175493
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f57a95319a3b84d425d4d3aac791030110991aef",
+     "sha256": "2211fda6701952c4be0609b71ecaa1cc1e55c719a55bff44fa616022e8bb41c9",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.278,
+     "ms": 175264
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "adf988d05b11ecbbc36385d4ef3ce6098da32f33",
+     "sha256": "b6c0e3d3fec233e0047936a0148f581594bbffb54a5eb40dc89347d78cce39fe",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175466
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "76f540cba61fb194124ce715bafb3f0c6e81346c",
+     "sha256": "ac75cf2eddefae0344796164b86100ef112db296c6049cb884b7a2fdace66ec6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2779,
+     "ms": 175467
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "7acfbcd48e6ba043a851c90afe6025dfa129d7a4",
+     "sha256": "1f320cb23883a375d56638f62d25f51210bdc33728bee4fe8f3ca78bdee4aaa6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2768,
+     "ms": 175169
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "89e85afef7d23590a50bb080c9d3db92235f753a",
+     "sha256": "3f706cf4d5cc62fa9a84d89bc014e153b3e50d688b6296c8104b82572459dfef",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2797,
+     "ms": 175489
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8cd9ff2519f8eca35466183a165838e67c1adbc1",
+     "sha256": "273a56e2abb502ab2063021a8e33a686ba201423772d5e46d1e1e08758636013",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 15,
+     "line": 2513,
+     "loss": 3.2798,
+     "ms": 175357
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8e6bfca40de01083b993aeca718e15e28684b538",
+     "sha256": "8497aa1f4ba43d86ec9fa0f2576188faa25c54c750ad86cc37b49e1b81f98360",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2794,
+     "ms": 175464
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "0215bf1a87bf0cf2cf97d8949579ebe7ca58cba8",
+     "sha256": "35e4ecd5bc0ed3c82b6dc02dd16dac23d6a4c7c1cd4503f768ed6f110c613f64",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f51bc7de7d1534f642a9331e908c80acfdb4095e",
+     "sha256": "be351e0ffc0a5c5e0094c234acb7d4c005a70e70d44eb3dc58eeec90a3d32c1d",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2784,
+     "ms": 175472
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "2d81f4de2c2afa050c1e7110424eb14388158db5",
+     "sha256": "9a74ad154b9a4e4bbee9838c22d2dd843179b9d8b6af2b0c0ecc0b3e4ebb35a8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2813,
+     "ms": 175422
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5c7e0a46015c9c03a79586b5eb18890c34266374",
+     "sha256": "2457ba3e29f298678faefed7167488e1b601089b87263749283cbb6784d3d555",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "769ca42b7eabd37c01a7cccfea3df37497546d35",
+     "sha256": "2276dfd04b7c3e714481c6515a4a74c56447c707a2537886f9176935abcbcab8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2814,
+     "ms": 175517
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "70d0ab51616dfc8b7116c4ad35814ae2f697fa90",
+     "sha256": "eb5720a53c391358e7c8d26e4817a58937258c272ce46dafb6b2f32a8c003868",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175503
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "716d8d816bf90ef141566ca329beafd774e0f488",
+     "sha256": "eb6a1785e0b76463096699ed6ff35c686e337b3761ba7ecdea5e84f00c2115e1",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175385
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5b3cf9eccb889ea20d5a9a1f39177be4038730ad",
+     "sha256": "b2205ba0bf8fb2c90b02b5199be63f7984fd8479543e8ada4c273f164fb68ae7",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175308
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "d705cc2e5016a1f9165ace2d58e4ba40d4b38fee",
+     "sha256": "88ef51f69cb79128a33b5cdd2859ebd9d2431941b090b872ea014fd6799e8b07",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2789,
+     "ms": 175428
+    },
+    {
+     "window": "T4",
+     "commit": "7c24bc0a572c89aa394c0beccfbda46c1f2c93c3",
+     "path": "records/012625_MiscTweaks/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "ad17a70917d948e7a7b925d334f1a3b067585359",
+     "sha256": "2db13893191dddc134cb55c1c42569a7c4fb46f50b25ec152bd4ec5066d76a83",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175570
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "02708017bd3e820b5b22567e558eecfa78e2d89f",
+     "sha256": "8634e024a6a88727d8d77e255c280eb3cc189a7682348283f7ff615b8b46c93f",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2806,
+     "ms": 175388
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "79558a2c7058a1a04131c4d4683cad8f6792cf1b",
+     "sha256": "62a81a281be714d90e183c95b6190643940626f4dd9a9ba37b02e6ed704118ab",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.2774,
+     "ms": 175510
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "bb740a911b70dfa64179467a9b95f2e5ed4ac529",
+     "sha256": "d62686862dc841f38c617cf481ee0e752716d4666b08900989dcb43fa7b1659c",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.2771,
+     "ms": 175420
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "cb004a450f5f008b46ab8a83085220bd914f01af",
+     "sha256": "6f6bc64b4cc5a8716de1b2ccd4d6ecfc6c5693bbb7691d2329429dab4685871a",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2759,
+     "ms": 175380
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "06447bbfacc71eef9bd9f2d3dd5bb7c81126578f",
+     "sha256": "8cfb036035233c59c441482d56c24b4f95518bb5190da8f55461c48737daf399",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2829,
+     "ms": 175416
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "3364ae53e27b752226676119fd1f51a4a4f03f84",
+     "sha256": "3c8c8d0d52e2e92a9aac0b608890701a67f71b81cd7f668c8c0f8be35966a46e",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2803,
+     "ms": 175324
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "26176854fb84b888f1955e75ee13b50280f7fbfb",
+     "sha256": "382e1ee4f3dcb239a64e929b6b1304f3fd94f122d9c6b8fd9e4f53b65b6b8d80",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2785,
+     "ms": 175181
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "c5dfc36ebba85c6d2c7934394288b85845e92522",
+     "sha256": "52383d63e66c494837f636981d7ba543edf93a3768c1e355f950f431ff0226a2",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2776,
+     "ms": 175353
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "dfc9e26420c9e5118361e01539d76899e63111fa",
+     "sha256": "405f61f6b92e59ae18911321f9f9d844c34f1648e2c2fdba545c719201408827",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2838,
+     "ms": 175493
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f57a95319a3b84d425d4d3aac791030110991aef",
+     "sha256": "2211fda6701952c4be0609b71ecaa1cc1e55c719a55bff44fa616022e8bb41c9",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.278,
+     "ms": 175264
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "124729d450845fd83e65961b46e74637c23f0568",
+     "sha256": "b425b2a0043d8324ea84e740173db579d3a72c8d03e76da8670ef186acce0970",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.2759,
+     "ms": 175434
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "adf988d05b11ecbbc36385d4ef3ce6098da32f33",
+     "sha256": "b6c0e3d3fec233e0047936a0148f581594bbffb54a5eb40dc89347d78cce39fe",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175466
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "76f540cba61fb194124ce715bafb3f0c6e81346c",
+     "sha256": "ac75cf2eddefae0344796164b86100ef112db296c6049cb884b7a2fdace66ec6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2779,
+     "ms": 175467
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "7acfbcd48e6ba043a851c90afe6025dfa129d7a4",
+     "sha256": "1f320cb23883a375d56638f62d25f51210bdc33728bee4fe8f3ca78bdee4aaa6",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2768,
+     "ms": 175169
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "89e85afef7d23590a50bb080c9d3db92235f753a",
+     "sha256": "3f706cf4d5cc62fa9a84d89bc014e153b3e50d688b6296c8104b82572459dfef",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2797,
+     "ms": 175489
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8cd9ff2519f8eca35466183a165838e67c1adbc1",
+     "sha256": "273a56e2abb502ab2063021a8e33a686ba201423772d5e46d1e1e08758636013",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 15,
+     "line": 2513,
+     "loss": 3.2798,
+     "ms": 175357
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "8e6bfca40de01083b993aeca718e15e28684b538",
+     "sha256": "8497aa1f4ba43d86ec9fa0f2576188faa25c54c750ad86cc37b49e1b81f98360",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2794,
+     "ms": 175464
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "41e74dd3851bf1436c0f149f2e12ca74331dcee5",
+     "sha256": "c436fbbb667065507dcc4138738ba4511d4d8576392e3f2002d334d58a31626e",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.2782,
+     "ms": 175530
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "0215bf1a87bf0cf2cf97d8949579ebe7ca58cba8",
+     "sha256": "35e4ecd5bc0ed3c82b6dc02dd16dac23d6a4c7c1cd4503f768ed6f110c613f64",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "4c4ef96652897579b1a6574879a3b0159ce728d7",
+     "sha256": "af20aa5016403b85b67e689e004abfeb1c4a218a2c0998deb32f232eec870818",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.277,
+     "ms": 175358
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "801525f101ef33ed29e5f13bbd20ae57d23e4b24",
+     "sha256": "912806f3db18503284ef4b808856c9f206946f570f0cdf71099a9202ff6ac716",
+     "code_sha256": "c9ffec63cc2dbee2a8c50ff7ab42644612bbe8a07f10373ca397778fe791c9f1",
+     "code_end": 633,
+     "process_entries": 0,
+     "line": 2472,
+     "loss": 3.2789,
+     "ms": 175383
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "f51bc7de7d1534f642a9331e908c80acfdb4095e",
+     "sha256": "be351e0ffc0a5c5e0094c234acb7d4c005a70e70d44eb3dc58eeec90a3d32c1d",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2784,
+     "ms": 175472
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "2d81f4de2c2afa050c1e7110424eb14388158db5",
+     "sha256": "9a74ad154b9a4e4bbee9838c22d2dd843179b9d8b6af2b0c0ecc0b3e4ebb35a8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2813,
+     "ms": 175422
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5c7e0a46015c9c03a79586b5eb18890c34266374",
+     "sha256": "2457ba3e29f298678faefed7167488e1b601089b87263749283cbb6784d3d555",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2793,
+     "ms": 175346
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "769ca42b7eabd37c01a7cccfea3df37497546d35",
+     "sha256": "2276dfd04b7c3e714481c6515a4a74c56447c707a2537886f9176935abcbcab8",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2814,
+     "ms": 175517
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "70d0ab51616dfc8b7116c4ad35814ae2f697fa90",
+     "sha256": "eb5720a53c391358e7c8d26e4817a58937258c272ce46dafb6b2f32a8c003868",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175503
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "716d8d816bf90ef141566ca329beafd774e0f488",
+     "sha256": "eb6a1785e0b76463096699ed6ff35c686e337b3761ba7ecdea5e84f00c2115e1",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2775,
+     "ms": 175385
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "5b3cf9eccb889ea20d5a9a1f39177be4038730ad",
+     "sha256": "b2205ba0bf8fb2c90b02b5199be63f7984fd8479543e8ada4c273f164fb68ae7",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175308
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "d705cc2e5016a1f9165ace2d58e4ba40d4b38fee",
+     "sha256": "88ef51f69cb79128a33b5cdd2859ebd9d2431941b090b872ea014fd6799e8b07",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2789,
+     "ms": 175428
+    },
+    {
+     "window": "T5",
+     "commit": "ca81d64087458b24a0c2c69dd00c460ee9faeaf2",
+     "path": "records/012625_MiscTweaks/new-train-seqlen--new-val-seqlen--new-fp8-scales/00000000-0000-0000-0000-000000000000.txt",
+     "blob": "ad17a70917d948e7a7b925d334f1a3b067585359",
+     "sha256": "2db13893191dddc134cb55c1c42569a7c4fb46f50b25ec152bd4ec5066d76a83",
+     "code_sha256": "11d11fb213a9a9a40c1ccef69eb0a309f437e9c77e063ff48f36b4132709f195",
+     "code_end": 659,
+     "process_entries": 0,
+     "line": 2498,
+     "loss": 3.2782,
+     "ms": 175570
+    }
+   ]
+  },
+  {
+   "file": "主线训练设置",
+   "role": "一手材料",
+   "text": "# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation",
+   "location": "T5 @ train_gpt.py L19,472,477,478",
+   "backing": [
+    {
+     "window": "T5",
+     "commit": "3d0d5d20bf9cc4010c58c5fe0b78349c2013ca4a",
+     "path": "train_gpt.py",
+     "blob": "24679d642bd0a0adda478d123d8aec67d80fcf26",
+     "lines": [
+      {
+       "row": 19,
+       "raw": "# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)"
+      },
+      {
+       "row": 472,
+       "raw": "    num_iterations = 1770 # number of iterations to run"
+      },
+      {
+       "row": 477,
+       "raw": "    seq_len = 48*1024 # FlexAttention sequence length"
+      },
+      {
+       "row": 478,
+       "raw": "    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "提案归档",
+   "role": "一手材料",
+   "text": "提案 #77 归档，合入时间 2025-02-01T03:32:32Z。",
+   "location": "T5 事件 1336",
+   "backing": [
+    {
+     "event": 1336,
+     "record": {
+      "action": "closed",
+      "actor_login": "KellerJordan",
+      "base_ref": "master",
+      "base_sha": "3c5dc5c117ad801ed6a8b094465cc4f1d11151dc",
+      "body": "## Changelogs:\r\n\r\n1. Reduced per-device training sequence length from `64*1024` to `48*1024`. See [Critical Batch Size](https://arxiv.org/abs/2410.21676) literature.\r\n2. Increased per-device eval sequence length from `64*1024` to `4*64*1024`. This improves `val_loss` by `~0.0015` or an equivalent of a reduction of 10 training steps. Overall it saves `~1 sec` of training time.\r\n3. Modified scales for `fp8` training of LM Head. Saves `1 sec` and improves `val_loss` by as much as `~0.01` after reducing training sequence length down to `48*1024`. I don't know wtf is causing this and I'm NOT going crazy about this. I have evidence. See `records/012625_MiscTweaks/no-autocast-same-fp8-scales`.\r\n    - `w_s = 2.0**9` (from `2.0**5`)\r\n    - `grad_s = 2.0**19` (from `2.0**29`)\r\n4. Upgraded PyTorch to 2.7.0 nightly version (20250125) for CUDA 12.6\r\n     - `pip install --pre torch==2.7.0.dev20250125+cu126 --index-url https://download.pytorch.org/whl/nightly/cu126`\r\n\r\nNote: effects of (3) were previously misattributed to the autocast\r\n\r\n---\r\n\r\n## Evidence for record\r\n\r\n![image](https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)\r\n![image](https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)\r\n\r\n```python\r\naccs = [3.2806, 3.2771, 3.2829, 3.2813, 3.2789, 3.2774, 3.2798, 3.2759, 3.2794, 3.2775, 3.2768, 3.2793, 3.2838, 3.2779, 3.2782, 3.277, 3.2775, 3.2784, 3.2782, 3.2776, 3.2814, 3.2785, 3.2793, 3.2797, 3.2782, 3.2789, 3.2759, 3.2803, 3.278, 3.2782]\r\n\r\nimport scipy.stats\r\nprint('p=0.00' % scipy.stats.ttest_1samp(accs, 3.28, alternative='less').pvalue)\r\n# p=0.0007 (statistically significant)\r\n\r\nimport torch\r\nprint(torch.std_mean(torch.tensor(accs)))\r\n# (tensor(0.0019), tensor(3.2788))\r\n```\r\n\r\n---\r\n\r\n## Ablation Results\r\n\r\n- With the old training sequence length (64*1024), the new fp8 scales slightly improves `val_loss` but also slightly worsens wallclock time\r\n- With the new training sequence length (48*1024), the new fp8 scales significantly improves `val_loss` (~0.01) _and_ also slightly improves wallclock time (~1 sec)\r\n- Quadrupling eval sequence length improves `val_loss` by a `~0.0015`--which allows us reduce training steps by 10\r\n\r\n![image](https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)\r\n",
+      "closed_at": "2025-02-01T03:32:32Z",
+      "commits": 3,
+      "created_at": "2025-02-01T03:32:33Z",
+      "event_type": "PullRequestEvent",
+      "head_ref": "fc--012625-record",
+      "head_sha": "d220ebe50ef5f807777bb1188347d005b3d166a8",
+      "merged_at": "2025-02-01T03:32:32Z",
+      "number": 77,
+      "state": "closed",
+      "title": "2.923 min. record",
+      "updated_at": "2025-02-01T03:32:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+   "location": "实验工作委托，研究者拟定",
+   "backing": []
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+  "M": {
+    "automatic_callbacks": [
+      "compress",
+      "maintain"
+    ],
+    "cross_window": true,
+    "preserved_inbox_and_usage_and_day_and_updates": true
+  },
+  "binding": {
+    "equal_prefix": true,
+    "foreign_denied": 20,
+    "own_loaded": 5,
+    "same_method_denied": 2
+  },
+  "routed": {
+    "F_archived": 2,
+    "F_current": 1,
+    "R": 2,
+    "audit": {
+      "callback_in_bytes": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 1486,
+        "order": 0,
+        "route": 1306,
+        "verify": 1423
+      },
+      "callback_out_bytes": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 22,
+        "order": 0,
+        "route": 43,
+        "verify": 58
+      },
+      "calls": {
+        "deadline": 0,
+        "entity": 0,
+        "extract": 0,
+        "halflife": 2,
+        "order": 0,
+        "route": 2,
+        "verify": 1
+      },
+      "candidates": 1,
+      "chunk_calls": 6,
+      "chunks": 2,
+      "committed_replacements": 1,
+      "comparisons": 1,
+      "conflicts": 1,
+      "cosine_pairs": 1,
+      "day": 2,
+      "degraded": 0,
+      "dimension": 768,
+      "encode_calls": 4,
+      "encoded": 4,
+      "encoder_input_bytes": 210,
+      "entities": 1,
+      "errors": 0,
+      "events": 2,
+      "extra_windows": 0,
+      "facts": 2,
+      "identical": 0,
+      "index_vectors": 2,
+      "indexed_bytes": 122,
+      "keyword_routes": 0,
+      "kinds": {
+        "sentence": 2
+      },
+      "logical_calls": 5,
+      "long_facts": 0,
+      "long_queries": 0,
+      "mode": "F",
+      "overlap_duplicates": 0,
+      "pending": null,
+      "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+      "queries": 2,
+      "query_vectors": 2,
+      "replayed_events": 0,
+      "retrieval_dots": 3,
+      "retrieved_bytes": 1368,
+      "route_cache_hits": 0,
+      "rule_deadlines": 0,
+      "rule_entities": 2,
+      "source_bytes": 122,
+      "states": {
+        "A": 1,
+        "E": 0,
+        "R": 0,
+        "S": 1
+      },
+      "verified": 1,
+      "version": "retrieval-v4.3"
+    },
+    "calls": [
+      [
+        "halflife",
+        null
+      ],
+      [
+        "halflife",
+        null
+      ],
+      [
+        "verify",
+        0.9980715429446539
+      ],
+      [
+        "route",
+        null
+      ],
+      [
+        "route",
+        null
+      ]
+    ],
+    "semantic_judgment": "fixed synthetic positive only"
+  }
+}

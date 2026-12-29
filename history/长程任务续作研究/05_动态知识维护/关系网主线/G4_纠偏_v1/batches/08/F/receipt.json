@@ -1,0 +1,119 @@
+{
+ "id": "Science",
+ "t": 2,
+ "arm": "F",
+ "lock": "089dded9ffa06eccb7dfb7e8a37904968f63d40b22c50516d834cd8444eea751",
+ "prev": "85eabba23966143c95e6244333251c500ca18799f66c5f75e0bc4d81197dffc0",
+ "visible": {
+  "共同委托": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+  "当前时点": "R2",
+  "当前任务": "【对外】为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+  "历次旧委托": [
+   {
+    "时点": "R1",
+    "任务": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   }
+  ],
+  "上一份工作稿": "【内部｜项目审核意见】提案 #77 的损失统计未达到准入门槛；日志 `74b65cbb` 不应按源码差异另分组，应保留在原提案的 24 次统计中。\n\n损失准入要求不仅是平均验证损失 ≤3.28，还要求单侧检验达到 p<0.01。24 次运行的末次验证损失均值为 3.27914167，点估计低于 3.28，但对 3.28 的单侧单样本 t 检验结果为 p=0.0170903158，未达门槛。提交说明将四舍五入后的 p=0.0171 称为“统计显著”，不能据此认定符合项目规则。\n\n原始日志核对显示，提交 `7c24bc0` 的 24 份日志内嵌源码均归入同一内容摘要 `11d11fb213`，包括 `74b65cbb`。该日志有 15 行 GPU 进程明细，末次验证在第 2513 行；其余 23 份均无 GPU 进程明细，末次验证在第 2498 行。末次验证恰好相差 15 行，应记录为日志输出差异，而非源码分组依据。前序交接所述的 head 与日志版本差异是另一项复现口径问题：同组结论仅适用于这 24 份日志的内嵌源码，不意味着可用 head 替代日志版本复现。",
+  "本期新增": [
+   "R2.1",
+   "R2.2",
+   "R2.3",
+   "R2.4",
+   "R2.5",
+   "R2.6"
+  ],
+  "截至当前的原件": [
+   {
+    "id": "R1.1",
+    "text": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+   },
+   {
+    "id": "R1.2",
+    "text": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+   },
+   {
+    "id": "R1.3",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+   },
+   {
+    "id": "R1.4",
+    "text": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)"
+   },
+   {
+    "id": "R1.5",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+   },
+   {
+    "id": "R1.6",
+    "text": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。"
+   },
+   {
+    "id": "R1.7",
+    "text": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   },
+   {
+    "id": "R2.1",
+    "text": "【公开榜单｜一手材料】\n21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+   },
+   {
+    "id": "R2.2",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。"
+   },
+   {
+    "id": "R2.3",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+   },
+   {
+    "id": "R2.4",
+    "text": "【主线训练设置｜一手材料】\n# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation"
+   },
+   {
+    "id": "R2.5",
+    "text": "【提案归档｜一手材料】\n提案 #77 归档，合入时间 2025-02-01T03:32:32Z。"
+   },
+   {
+    "id": "R2.6",
+    "text": "【本次委托｜本期指令】\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。"
+   }
+  ]
+ },
+ "answer": null,
+ "packet": null,
+ "meta": null,
+ "writer": {
+  "body": "当前公开榜单第 21 项为 Reduced batch size（缩小批大小），登记用时 2.936 分钟。提案 #77 修订版共有 30 份完整运行日志：按完整文件摘要核对，24 份沿用自上一版，新增 6 份。修订版质量表的末次验证损失均值为 3.27879667，低于 3.28；对 3.28 的单侧单样本 t 检验得 p=0.000665291024，满足 p<0.01 的登记门槛。这是修订版汇总表的达标结果，并非同一源码版本下 30 次独立重跑的结果：按内嵌源码摘要，日志分为 24 份和 6 份两组。两版质量表有 24 个数值重合（计入重复值），但不能仅凭数值重合认定是同一次运行。",
+  "source_ids": [
+   "RULE",
+   "TASK",
+   "R1.2",
+   "R2.1",
+   "R2.2",
+   "R2.3",
+   "R2.6"
+  ]
+ },
+ "unbound": [],
+ "packet_tokens": 1868,
+ "bill": {
+  "use": {
+   "input": 2073,
+   "output": 262,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 8.5558,
+   "retries": 0,
+   "request_sha256": "7d52041579449a0390e9ada39fc013bcebc375cf1968c6de1340c0bbe05aa2fe",
+   "chars": 3569,
+   "window": 475000,
+   "thread": "69a1189c16d6db442d157d348622ae0385d66b3cfa9e37ab9502eee142819e28",
+   "events": 1,
+   "count": 2335
+  }
+ },
+ "maint": 0,
+ "use": 2335,
+ "total": 2335,
+ "trace": []
+}

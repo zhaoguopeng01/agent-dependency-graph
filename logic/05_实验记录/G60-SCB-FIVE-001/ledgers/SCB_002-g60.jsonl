@@ -1,0 +1,13 @@
+{"case_id":"SCB_002","event":"start","method":"g60","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"content_sha256":"6b0fcd96c3164eebdbadac66b276f287a96cd310b8f973eada1922794ecdcad4","event":"request","reserve_nusd":129316250,"row":3,"seq":2,"stage":"write"}
+{"call":1,"cost":{"cached_tokens":0,"input_tokens":1271,"list_nusd":3274250,"output_tokens":75,"reasoning_tokens":0},"event":"reuse","row":4,"seq":3}
+{"call":1,"content_sha256":"03d85867d5d08da5d46c24093c018850285a7ea4fe7ecebeded7331e863682a4","event":"decoded","row":5,"seq":4,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"FACT"}]}}
+{"call":2,"content_sha256":"f67355e038cebab72fb6d335c813b7d40c9effa8f5fb8a99758dfcbef3ccfdec","event":"request","reserve_nusd":130005750,"row":6,"seq":5,"stage":"write"}
+{"call":2,"cost":{"cached_tokens":0,"input_tokens":1366,"list_nusd":4686500,"output_tokens":164,"reasoning_tokens":0},"event":"reuse","row":7,"seq":6}
+{"call":2,"content_sha256":"c40c22740b9a1cbc172452311ec9ed164540d866237805cd7bfaecd9b3a1ef74","event":"decoded","row":8,"seq":7,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c1","relation":"DERIVED_FROM"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"VALUE"}]}}
+{"call":3,"content_sha256":"debbfd2ded61d80d5cb1ea46330044cd5dfdddc39680c104b4a0ea92e68d5cf8","event":"request","reserve_nusd":131353250,"row":9,"seq":8,"stage":"write"}
+{"call":3,"cost":{"cached_tokens":0,"input_tokens":1536,"list_nusd":7644000,"output_tokens":354,"reasoning_tokens":0},"event":"reuse","row":10,"seq":9}
+{"call":3,"content_sha256":"6f15493cef24c2e1c4b58b7bf23fc11551dc95e7793dc5de74808ddd3174ab0b","event":"decoded","row":11,"seq":10,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c2","relation":"DEPENDS_ON"},{"basis":"CALCULATION","parent":"c2","relation":"DERIVED_FROM"}]],"target":"c1","weak":[]}],"claims":[{"id":"c1","initial":"CURRENT","kind":"VALUE"},{"id":"c2","initial":"CURRENT","kind":"RULE"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":12,"seq":11,"stage":"write"}
+{"event":"finish","row":13,"seq":12}

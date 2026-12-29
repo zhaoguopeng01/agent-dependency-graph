@@ -1,0 +1,196 @@
+{
+  "api_keys_loaded": 0,
+  "benchmark_predictions": 0,
+  "cross_over": [
+    {
+      "method": "G5.5",
+      "mock_messages": 12,
+      "prediction": {
+        "alt_support": null,
+        "case_id": "LOCAL_VOLUME_FIXTURE",
+        "invalidated": [
+          "work/claims-0001.md#1",
+          "work/claims-0002.md#1"
+        ],
+        "observations": {
+          "work/claims-0001.md#1": "initial",
+          "work/claims-0002.md#1": "derived"
+        },
+        "run_id": "round-001",
+        "statuses": {
+          "work/claims-0001.md#1": "HISTORICAL",
+          "work/claims-0002.md#1": "STALE"
+        }
+      },
+      "requests": [
+        "aaf0e462f02def8ab3693d4216093111586f09dea1c94146cb492c9b04fe7228",
+        "23c9ba4c22c6d13882214ff2e417b49520061dc69f6199cc3376de5d74ad4c01",
+        "ea18a8132cbe43322c5457b900f1023cea42bc38382ced525e0a99153f0e1458",
+        "dcda028e8ad7f314ca5e76ac2baa3c4bac5f2ba045c19840a1269ff0469b8d82",
+        "dee24b30eb3969741f88aadea1bb022e67accc60960cfeea8dbb540a8923eec0",
+        "63ded9905232443aec235c284a4fd930349abbc9653934e82be9e5aa15ca3d4a",
+        "2e643f7817d3346fce737f9a4d0d2e4cf5b44e09e8db8b6d3ae52867938d1156",
+        "4ab0d2862db3106df802b37c7e88c443ce9b069379e5913974fc0c6cda6ea971",
+        "db999fab3ae18bfea8ed844367337e73a648c38dfc5e7713921d22a94d570741",
+        "23b7c73e29b4699a7a062adef17106f87cdc3ab6afb0c17678515e6378c409d4",
+        "f33867014dc8eda03988e311025a04a28ee0a5f347d66e11c226449025fb63e1",
+        "6e985bb9acb216039ad20c82b4c4348d46aef19027a79fe5f35b2e6c49b39026"
+      ],
+      "run": "round-001"
+    },
+    {
+      "method": "StateGraph",
+      "mock_messages": 10,
+      "prediction": {
+        "alt_support": null,
+        "case_id": "LOCAL_VOLUME_FIXTURE",
+        "invalidated": [
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068"
+        ],
+        "observations": {
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "initial",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "derived"
+        },
+        "run_id": "round-001",
+        "statuses": {
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "HISTORICAL",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "STALE"
+        }
+      },
+      "requests": [
+        "eda29d1b4b0fc83047de6a88ca934596c4984f7d78af257f85495921a9de0ed2",
+        "66d18274b22cfbd3247758e3e9c7662ced929d29670fa9c223afb78202b04d5d",
+        "a5a77a0d0b71dcb76384f4f2902df31a1997f0c7ddac920eaebba26700a428bc",
+        "1afa6a0c9f6679281840f9fe747d220ed0e0d6fcd8bb65a57b36a648ed281285",
+        "00ffed1fae920b30d1c076820f96295d78f23f5208a55a355c1d358414c3b582",
+        "60958a92ee945f1924eb3478d4924ae77ce3a523cd8be752adc2626b667f093b",
+        "4723612fdefb36be7cb0c703003bf67a3f1962f75dc8c9aabeaa284586bd4da8",
+        "9489a0f35f447d8e0cfd87a9d929c699095fcae69e93260ac412f1a058ab42e6",
+        "0926516301f2e06cf4107f45f500d7603492b1516ae6eced0f491c50b6d4b327",
+        "947728b182e9dc12241117b9422b59b13b83cbcc6310c5f8ba1fec91c954c26a"
+      ],
+      "run": "round-001"
+    },
+    {
+      "method": "StateGraph",
+      "mock_messages": 10,
+      "prediction": {
+        "alt_support": null,
+        "case_id": "LOCAL_VOLUME_FIXTURE",
+        "invalidated": [
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068"
+        ],
+        "observations": {
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "initial",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "derived"
+        },
+        "run_id": "round-002",
+        "statuses": {
+          "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "HISTORICAL",
+          "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "STALE"
+        }
+      },
+      "requests": [
+        "eda29d1b4b0fc83047de6a88ca934596c4984f7d78af257f85495921a9de0ed2",
+        "66d18274b22cfbd3247758e3e9c7662ced929d29670fa9c223afb78202b04d5d",
+        "a5a77a0d0b71dcb76384f4f2902df31a1997f0c7ddac920eaebba26700a428bc",
+        "1afa6a0c9f6679281840f9fe747d220ed0e0d6fcd8bb65a57b36a648ed281285",
+        "00ffed1fae920b30d1c076820f96295d78f23f5208a55a355c1d358414c3b582",
+        "60958a92ee945f1924eb3478d4924ae77ce3a523cd8be752adc2626b667f093b",
+        "4723612fdefb36be7cb0c703003bf67a3f1962f75dc8c9aabeaa284586bd4da8",
+        "9489a0f35f447d8e0cfd87a9d929c699095fcae69e93260ac412f1a058ab42e6",
+        "0926516301f2e06cf4107f45f500d7603492b1516ae6eced0f491c50b6d4b327",
+        "947728b182e9dc12241117b9422b59b13b83cbcc6310c5f8ba1fec91c954c26a"
+      ],
+      "run": "round-002"
+    },
+    {
+      "method": "G5.5",
+      "mock_messages": 12,
+      "prediction": {
+        "alt_support": null,
+        "case_id": "LOCAL_VOLUME_FIXTURE",
+        "invalidated": [
+          "work/claims-0001.md#1",
+          "work/claims-0002.md#1"
+        ],
+        "observations": {
+          "work/claims-0001.md#1": "initial",
+          "work/claims-0002.md#1": "derived"
+        },
+        "run_id": "round-002",
+        "statuses": {
+          "work/claims-0001.md#1": "HISTORICAL",
+          "work/claims-0002.md#1": "STALE"
+        }
+      },
+      "requests": [
+        "aaf0e462f02def8ab3693d4216093111586f09dea1c94146cb492c9b04fe7228",
+        "23c9ba4c22c6d13882214ff2e417b49520061dc69f6199cc3376de5d74ad4c01",
+        "ea18a8132cbe43322c5457b900f1023cea42bc38382ced525e0a99153f0e1458",
+        "dcda028e8ad7f314ca5e76ac2baa3c4bac5f2ba045c19840a1269ff0469b8d82",
+        "dee24b30eb3969741f88aadea1bb022e67accc60960cfeea8dbb540a8923eec0",
+        "63ded9905232443aec235c284a4fd930349abbc9653934e82be9e5aa15ca3d4a",
+        "2e643f7817d3346fce737f9a4d0d2e4cf5b44e09e8db8b6d3ae52867938d1156",
+        "4ab0d2862db3106df802b37c7e88c443ce9b069379e5913974fc0c6cda6ea971",
+        "db999fab3ae18bfea8ed844367337e73a648c38dfc5e7713921d22a94d570741",
+        "23b7c73e29b4699a7a062adef17106f87cdc3ab6afb0c17678515e6378c409d4",
+        "f33867014dc8eda03988e311025a04a28ee0a5f347d66e11c226449025fb63e1",
+        "6e985bb9acb216039ad20c82b4c4348d46aef19027a79fe5f35b2e6c49b39026"
+      ],
+      "run": "round-002"
+    }
+  ],
+  "fake_ledger_sha256": "cf87121f7f4d5acf61f41041ceb6b99704bd3fb5192630fda3ecb63d96a4ca69",
+  "ledger_verified_before_references": true,
+  "model": {
+    "automatic_retries": 0,
+    "endpoint": "/v1/responses",
+    "input_nusd_per_token": 1750,
+    "max_output_tokens": 8192,
+    "max_transport_attempts": 3,
+    "output": "json_object",
+    "output_nusd_per_token": 14000,
+    "reasoning_effort": "none",
+    "repair_attempts": 0,
+    "service_tier": "default",
+    "snapshot": "gpt-5.2-2025-12-11",
+    "store": false,
+    "temperature": "default",
+    "transport": "mock"
+  },
+  "model_calls": 0,
+  "network_requests": 0,
+  "paired_receipts": {
+    "G5.5": "979a7a1c2103adaadba83ffb56efc2ac0207f86602645fe60fa811888170f389",
+    "StateGraph": "926d0236f95700dfbac6f996462bfc22c7dee4cbc184c22c13404e13b0ba0b92"
+  },
+  "real_spend_usd": 0,
+  "release": {
+    "G5.5": "d4fe25c9e3acc7ac27c18bd736c030aaaa8b6dc4c2cfb9a691103cd5a9bc4721",
+    "StateGraph": "b38df2ea46d12b187be6face455e3e41d5d7aa1309646ce240e6216013b78cea"
+  },
+  "same_counts": true,
+  "same_original_replies_and_predictions": true,
+  "scope": "synthetic_in_process_http_only",
+  "synthetic_checks": {
+    "actual_benchmark_predictions": 0,
+    "arithmetic": true,
+    "artificial_cases": 50,
+    "depth_counts": [
+      10,
+      15,
+      15,
+      10
+    ],
+    "label_and_row_permutation_invariant": true,
+    "model_calls": 0,
+    "observations_per_side": 100,
+    "passed": true,
+    "runs": 2,
+    "scope": "synthetic_scoring_only",
+    "tamper_rejected_before_reference_access": true
+  }
+}

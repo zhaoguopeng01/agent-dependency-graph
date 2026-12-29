@@ -1,0 +1,86 @@
+{
+  "binaries": {
+    "original": {
+      "arch": "arm64",
+      "bytes": 1047251664,
+      "mode": "0400",
+      "sha256": "2aacc6668fee636176a57d0d3ca027013724c3d45fd4d02451ecb10c7a94e53f",
+      "signature": "adhoc,linker-signed",
+      "signature_verified": true
+    },
+    "research": {
+      "arch": "arm64",
+      "bytes": 1047332256,
+      "mode": "0400",
+      "sha256": "d71f3f8fcbf6134aecf10692f19d42ca815da3c88f765c659b40b7c4913fac98",
+      "signature": "adhoc,linker-signed",
+      "signature_verified": true
+    }
+  },
+  "cargo_lock": "97eee1480e5c568a8fab252c2bbb39e0903d975addc416e37880ef7408f21048",
+  "changed": {
+    "codex-rs/core/src/config/mod.rs": {
+      "new": "ddf40d88b8e1bf1b6bef988219fe64a597ac26ee5dae975d2df20510b39003d8",
+      "old": "1579b1cc3e50e13b026465b7e061e4c614f4d5237b9ad34681ea391e9db759c1"
+    },
+    "codex-rs/core/src/g52.rs": {
+      "new": "4ec0361a31f17e01318480441fc10d46a4342ab4db03ed15a60b048c5c19eac9",
+      "old": null
+    },
+    "codex-rs/core/src/lib.rs": {
+      "new": "45e5df0ef6501b2726afdfd0f38fef9cffd37748aaf339f3527ace32fa939a63",
+      "old": "adf1f0d733abf4eb95508de2cc131b3c31680f007d5a3e1a21e650be95460ee8"
+    },
+    "codex-rs/core/src/session/turn.rs": {
+      "new": "c0edabddf4dc8ed3a3d4122e430e313b49782955ffe4a9b9a00744808a90083c",
+      "old": "b992bf22860f3c6beb56b5f52507b03513f8e40576f251d84722a6a4738f9116"
+    }
+  },
+  "codex_version": "0.179.0",
+  "compiler": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "dep_archive_count": 1347,
+  "files": {
+    "A": 11274,
+    "D": 11275
+  },
+  "forward_patch": "e096bbc04c4ec7e028dd2513c8c180a68fb032fd5f7d50f1b3194ec46eec66f0",
+  "logs": {
+    "original": {
+      "diagnostics": [
+        "unused variable include_internal",
+        "large __eh_frame section may affect exception handling performance"
+      ],
+      "finished": "Finished `dev` profile [unoptimized] target(s) in 4m 25s",
+      "sha256": "7f58963f806cc106ebec0dc89c94a897e45da988467ee8ae07f9bc7ad5216739",
+      "warning_count": 4
+    },
+    "research": {
+      "diagnostics": [
+        "unused variable include_internal",
+        "large __eh_frame section may affect exception handling performance"
+      ],
+      "finished": "Finished `dev` profile [unoptimized] target(s) in 1m 54s",
+      "sha256": "acc850e172a8a4eda9fa7e277c5b62c3b24a51a9669cd3089d73b32d887689a2",
+      "warning_count": 4
+    }
+  },
+  "mode": "cargo build --frozen -j 4 -p codex-cli --bin codex",
+  "recorded_utc": "2026-12-22T04:07:41.875724+00:00",
+  "reverse_patch": "7e1877fd491b2c12d4fec968bdb7bc0a2b95be666a02e642016b049712340b8b",
+  "sandbox": {
+    "app_read_exception": "Xcode developer tools and SDK",
+    "network": "deny",
+    "nice_increment": 10,
+    "template_sha256": "eba46b3d6600ba9e25bf54cdfd54badf39f62fdd69b5b360577dc95f297505be",
+    "user_files": "deny",
+    "write_scope": "private build tree"
+  },
+  "source_archive": "ac62c1484c5b9622a84d49c51836d93e2c4d24c5b0e230c7b88cdc9f0cd9be0b",
+  "source_new": "8a4a6a98c62c3d081c55249557ed2006e6a4bc4adfc7059b0633ccf7eba7ee40",
+  "source_old": "3ddb57949610adf6c1732a9f90e27cb4a1417347dab9bfc60a3fc17fb562e8ef",
+  "target": "aarch64-apple-darwin",
+  "tools": {
+    "audit_pair.py": "18cba9d030dc182dfcc325def7910a903b91aebce984533c1edb65031af62806",
+    "build_isolated.py": "8cee6e1b99db82c2538cc1880edcd5e65fda5a3d6dc81d14e64e6d8e9d0b8556"
+  }
+}

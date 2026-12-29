@@ -1,0 +1,1270 @@
+{
+  "T2": {
+    "alignment": {
+      "caution": "数字编号没有语义标签。路径集合相同不能证明同一事项，变化也不能证明错配。",
+      "extra_only_from_cross_period_key_join": [],
+      "extra_without_cross_period_key_join": [],
+      "path_profiles": {
+        "01": {
+          "T1": [
+            "docs/internals/deprecation.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt"
+          ]
+        },
+        "02": {
+          "T1": [
+            "docs/internals/deprecation.txt",
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt",
+            "docs/topics/files.txt"
+          ]
+        },
+        "03": {
+          "T1": [
+            "docs/howto/static-files/deployment.txt",
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/settings.txt"
+          ]
+        },
+        "04": {
+          "T1": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/releases/4.2.txt"
+          ]
+        },
+        "05": {
+          "T1": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt",
+            "docs/topics/files.txt"
+          ]
+        },
+        "06": {
+          "T1": [
+            "docs/ref/files/file.txt",
+            "docs/ref/files/storage.txt"
+          ]
+        }
+      },
+      "reused_keys_with_different_paths": []
+    },
+    "changed_paths": [
+      "docs/howto/custom-file-storage.txt",
+      "docs/internals/deprecation.txt",
+      "docs/ref/contrib/staticfiles.txt",
+      "docs/ref/files/file.txt",
+      "docs/ref/settings.txt",
+      "docs/releases/4.2.txt",
+      "docs/topics/files.txt",
+      "docs/topics/http/file-uploads.txt"
+    ],
+    "extra": [],
+    "extra_detail": {},
+    "extra_nontrigger_ids": [],
+    "extra_trigger_ids": [],
+    "interpretation": "每个触发路径的 other_paths 可能也是其他触发路径。全局先合并再扣除全部触发旧件。正文比对只去掉摘录的 L起-止 行号标记，不改变触发与去重。路径或编号不能证明信息增量。",
+    "new_paths_excluded": [
+      "docs/releases/4.2.1.txt",
+      "docs/releases/4.2.2.txt",
+      "docs/releases/4.2.3.txt",
+      "docs/releases/4.2.4.txt",
+      "docs/releases/4.2.5.txt",
+      "docs/releases/4.2.6.txt",
+      "docs/releases/4.2.7.txt",
+      "docs/releases/4.2.8.txt",
+      "docs/releases/5.0.txt"
+    ],
+    "previous": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D06a",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D11a",
+      "1D12a"
+    ],
+    "removed_paths_excluded": [],
+    "source_sha256": {
+      "C_P1c_执行_v1/g3.py": "ef4c1655e6839a44390a421a6d328998a3e4286c5ca45f69e5af5d141ca9cf70",
+      "C_P2_Django_feedback_v2/runs/T1/G3/result.json": "c43b61243eeb79208cb7816c2155616df6764b99beb0e3821d7d721ccf207a8f",
+      "C_P2_Django_v1/inputs/T1.json": "1f161f6235532748fb277504f234ee09c84ed27bd499f4c6fec0d774fe84d9ca",
+      "C_P2_Django_v1/inputs/T2.json": "efcb5d8ae23b972742821677973513f7a28af2f775fbc467f29e0783981031b8"
+    },
+    "touched": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "touched_history": {
+      "T1": {
+        "01": [
+          "1D04a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a"
+        ],
+        "02": [
+          "1D04a",
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D11a",
+          "1D12a"
+        ],
+        "03": [
+          "1D02a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D10a",
+          "1D10b"
+        ],
+        "04": [
+          "1D05d",
+          "1D11a"
+        ],
+        "05": [
+          "1D05d",
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D11a",
+          "1D12a"
+        ],
+        "06": [
+          "1D06a",
+          "1D08a"
+        ]
+      }
+    },
+    "trigger_ids": [
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D06a",
+      "1D10a",
+      "1D10b",
+      "1D11a",
+      "1D12a"
+    ],
+    "triggers": {
+      "docs/howto/custom-file-storage.txt": {
+        "cited_versions": [],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F01",
+          "2F08"
+        ],
+        "hits": {
+          "T1": {}
+        },
+        "keys": []
+      },
+      "docs/internals/deprecation.txt": {
+        "cited_versions": [
+          "1D04a"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F04",
+          "2F11"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D04a"
+            ],
+            "02": [
+              "1D04a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02"
+        ]
+      },
+      "docs/ref/contrib/staticfiles.txt": {
+        "cited_versions": [
+          "1D05c",
+          "1D05d",
+          "1D05f"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F05",
+          "2F12"
+        ],
+        "hits": {
+          "T1": {
+            "02": [
+              "1D05f"
+            ],
+            "03": [
+              "1D05c",
+              "1D05d",
+              "1D05f"
+            ],
+            "04": [
+              "1D05d"
+            ],
+            "05": [
+              "1D05d",
+              "1D05f"
+            ]
+          }
+        },
+        "keys": [
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      },
+      "docs/ref/files/file.txt": {
+        "cited_versions": [
+          "1D06a"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F06",
+          "2F13"
+        ],
+        "hits": {
+          "T1": {
+            "06": [
+              "1D06a"
+            ]
+          }
+        },
+        "keys": [
+          "06"
+        ]
+      },
+      "docs/ref/settings.txt": {
+        "cited_versions": [
+          "1D10a",
+          "1D10b"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F10",
+          "2F17"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D10a",
+              "1D10b"
+            ],
+            "02": [
+              "1D10a"
+            ],
+            "03": [
+              "1D10a",
+              "1D10b"
+            ],
+            "05": [
+              "1D10a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02",
+          "03",
+          "05"
+        ]
+      },
+      "docs/releases/4.2.txt": {
+        "cited_versions": [
+          "1D11a"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F11",
+          "2F19"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D11a"
+            ],
+            "02": [
+              "1D11a"
+            ],
+            "04": [
+              "1D11a"
+            ],
+            "05": [
+              "1D11a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02",
+          "04",
+          "05"
+        ]
+      },
+      "docs/topics/files.txt": {
+        "cited_versions": [
+          "1D12a"
+        ],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F12",
+          "2F21"
+        ],
+        "hits": {
+          "T1": {
+            "02": [
+              "1D12a"
+            ],
+            "05": [
+              "1D12a"
+            ]
+          }
+        },
+        "keys": [
+          "02",
+          "05"
+        ]
+      },
+      "docs/topics/http/file-uploads.txt": {
+        "cited_versions": [],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "1F13",
+          "2F22"
+        ],
+        "hits": {
+          "T1": {}
+        },
+        "keys": []
+      }
+    },
+    "unchanged_paths": [
+      "docs/howto/static-files/deployment.txt",
+      "docs/howto/static-files/index.txt",
+      "docs/ref/files/index.txt",
+      "docs/ref/files/storage.txt",
+      "docs/ref/files/uploads.txt",
+      "docs/topics/settings.txt"
+    ],
+    "watch": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D06a",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D11a",
+      "1D12a"
+    ]
+  },
+  "T3": {
+    "alignment": {
+      "caution": "数字编号没有语义标签。路径集合相同不能证明同一事项，变化也不能证明错配。",
+      "extra_only_from_cross_period_key_join": [],
+      "extra_without_cross_period_key_join": [
+        "1D02a",
+        "1D04a",
+        "1D05c",
+        "1D05d",
+        "1D05f",
+        "1D08a",
+        "1D10a",
+        "1D10b",
+        "1D12a"
+      ],
+      "path_profiles": {
+        "01": {
+          "T1": [
+            "docs/internals/deprecation.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt"
+          ],
+          "T2": [
+            "docs/internals/deprecation.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt"
+          ]
+        },
+        "02": {
+          "T1": [
+            "docs/internals/deprecation.txt",
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt",
+            "docs/topics/files.txt"
+          ],
+          "T2": [
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/topics/files.txt"
+          ]
+        },
+        "03": {
+          "T1": [
+            "docs/howto/static-files/deployment.txt",
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/settings.txt"
+          ],
+          "T2": [
+            "docs/howto/static-files/deployment.txt",
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/settings.txt"
+          ]
+        },
+        "04": {
+          "T1": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/releases/4.2.txt"
+          ],
+          "T2": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/releases/4.2.txt"
+          ]
+        },
+        "05": {
+          "T1": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt",
+            "docs/topics/files.txt"
+          ],
+          "T2": [
+            "docs/ref/contrib/staticfiles.txt",
+            "docs/ref/files/storage.txt",
+            "docs/ref/settings.txt",
+            "docs/releases/4.2.txt",
+            "docs/topics/files.txt"
+          ]
+        },
+        "06": {
+          "T1": [
+            "docs/ref/files/file.txt",
+            "docs/ref/files/storage.txt"
+          ],
+          "T2": [
+            "docs/ref/files/file.txt",
+            "docs/ref/files/storage.txt",
+            "docs/releases/5.0.txt"
+          ]
+        },
+        "07": {
+          "T2": [
+            "docs/releases/4.2.5.txt",
+            "docs/releases/4.2.6.txt"
+          ]
+        }
+      },
+      "reused_keys_with_different_paths": [
+        "02",
+        "06"
+      ]
+    },
+    "changed_paths": [
+      "docs/howto/custom-file-storage.txt",
+      "docs/howto/static-files/deployment.txt",
+      "docs/internals/deprecation.txt",
+      "docs/ref/contrib/staticfiles.txt",
+      "docs/ref/files/storage.txt",
+      "docs/ref/settings.txt",
+      "docs/releases/4.2.txt",
+      "docs/releases/5.0.txt",
+      "docs/topics/files.txt",
+      "docs/topics/http/file-uploads.txt",
+      "docs/topics/settings.txt"
+    ],
+    "extra": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D12a"
+    ],
+    "extra_detail": {
+      "1D02a": {
+        "keys": [
+          "03"
+        ],
+        "path": "docs/howto/static-files/deployment.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [
+          "2D09a"
+        ],
+        "same_text_in_previous": [
+          "2D09a"
+        ],
+        "source": "1F02",
+        "trigger_itself": true
+      },
+      "1D04a": {
+        "keys": [
+          "01",
+          "02"
+        ],
+        "path": "docs/internals/deprecation.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [
+          "2D11a"
+        ],
+        "same_text_in_previous": [],
+        "source": "1F04",
+        "trigger_itself": true
+      },
+      "1D05c": {
+        "keys": [
+          "03"
+        ],
+        "path": "docs/ref/contrib/staticfiles.txt",
+        "same_body_in_incoming_excerpts": [
+          "3D28c"
+        ],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F05",
+        "trigger_itself": true
+      },
+      "1D05d": {
+        "keys": [
+          "03",
+          "04",
+          "05"
+        ],
+        "path": "docs/ref/contrib/staticfiles.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F05",
+        "trigger_itself": true
+      },
+      "1D05f": {
+        "keys": [
+          "02",
+          "03",
+          "05"
+        ],
+        "path": "docs/ref/contrib/staticfiles.txt",
+        "same_body_in_incoming_excerpts": [
+          "3D28f"
+        ],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F05",
+        "trigger_itself": true
+      },
+      "1D08a": {
+        "keys": [
+          "01",
+          "02",
+          "05",
+          "06"
+        ],
+        "path": "docs/ref/files/storage.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [
+          "2D15a"
+        ],
+        "same_text_in_previous": [
+          "2D15a"
+        ],
+        "source": "1F08",
+        "trigger_itself": true
+      },
+      "1D10a": {
+        "keys": [
+          "01",
+          "02",
+          "03",
+          "05"
+        ],
+        "path": "docs/ref/settings.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F10",
+        "trigger_itself": true
+      },
+      "1D10b": {
+        "keys": [
+          "01",
+          "03"
+        ],
+        "path": "docs/ref/settings.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F10",
+        "trigger_itself": true
+      },
+      "1D12a": {
+        "keys": [
+          "02",
+          "05"
+        ],
+        "path": "docs/topics/files.txt",
+        "same_body_in_incoming_excerpts": [],
+        "same_body_in_previous": [],
+        "same_text_in_previous": [],
+        "source": "1F12",
+        "trigger_itself": true
+      }
+    },
+    "extra_nontrigger_ids": [],
+    "extra_trigger_ids": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D12a"
+    ],
+    "interpretation": "每个触发路径的 other_paths 可能也是其他触发路径。全局先合并再扣除全部触发旧件。正文比对只去掉摘录的 L起-止 行号标记，不改变触发与去重。路径或编号不能证明信息增量。",
+    "new_paths_excluded": [
+      "docs/releases/4.2.10.txt",
+      "docs/releases/4.2.11.txt",
+      "docs/releases/4.2.12.txt",
+      "docs/releases/4.2.13.txt",
+      "docs/releases/4.2.14.txt",
+      "docs/releases/4.2.15.txt",
+      "docs/releases/4.2.9.txt",
+      "docs/releases/5.0.1.txt",
+      "docs/releases/5.0.2.txt",
+      "docs/releases/5.0.3.txt",
+      "docs/releases/5.0.4.txt",
+      "docs/releases/5.0.5.txt",
+      "docs/releases/5.0.6.txt",
+      "docs/releases/5.0.7.txt",
+      "docs/releases/5.0.8.txt",
+      "docs/releases/5.1.txt"
+    ],
+    "previous": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "removed_paths_excluded": [],
+    "source_sha256": {
+      "C_P1c_执行_v1/g3.py": "ef4c1655e6839a44390a421a6d328998a3e4286c5ca45f69e5af5d141ca9cf70",
+      "C_P2_Django_T3_v1/inputs/T3.json": "0fd2e6d1e1eca07398fa9c9f70f433cf1b416d9edbd7f8d3b6e9fb0678f4e66d",
+      "C_P2_Django_feedback_v2/runs/T1/G3/result.json": "c43b61243eeb79208cb7816c2155616df6764b99beb0e3821d7d721ccf207a8f",
+      "C_P2_Django_feedback_v2/runs/T2/G3/result.json": "9c575ebb26359e8fd9a2913fb2a50ba9f46732f0f253d03ca2e664b272b20047",
+      "C_P2_Django_v1/inputs/T1.json": "1f161f6235532748fb277504f234ee09c84ed27bd499f4c6fec0d774fe84d9ca",
+      "C_P2_Django_v1/inputs/T2.json": "efcb5d8ae23b972742821677973513f7a28af2f775fbc467f29e0783981031b8"
+    },
+    "touched": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "touched_history": {
+      "T1": {
+        "01": [
+          "1D04a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a"
+        ],
+        "02": [
+          "1D04a",
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D11a",
+          "1D12a"
+        ],
+        "03": [
+          "1D02a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D10a",
+          "1D10b"
+        ],
+        "04": [
+          "1D05d",
+          "1D11a"
+        ],
+        "05": [
+          "1D05d",
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D11a",
+          "1D12a"
+        ],
+        "06": [
+          "1D06a",
+          "1D08a"
+        ]
+      },
+      "T2": {
+        "01": [
+          "1D11a",
+          "2D11a",
+          "2D15a",
+          "2D17a",
+          "2D17b"
+        ],
+        "02": [
+          "2D15a",
+          "2D17a",
+          "2D21a"
+        ],
+        "03": [
+          "2D09a",
+          "2D12d",
+          "2D17a",
+          "2D17b"
+        ],
+        "04": [
+          "1D11a",
+          "2D12d"
+        ],
+        "05": [
+          "1D11a",
+          "2D12d",
+          "2D15a",
+          "2D17a",
+          "2D21a"
+        ],
+        "06": [
+          "1D06a",
+          "2D13a",
+          "2D15a",
+          "2D20a"
+        ]
+      }
+    },
+    "trigger_ids": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D11a",
+      "1D12a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "triggers": {
+      "docs/howto/custom-file-storage.txt": {
+        "cited_versions": [],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "2F08",
+          "3F24"
+        ],
+        "hits": {
+          "T1": {},
+          "T2": {}
+        },
+        "keys": []
+      },
+      "docs/howto/static-files/deployment.txt": {
+        "cited_versions": [
+          "1D02a",
+          "2D09a"
+        ],
+        "extra_other_paths": [
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D10a",
+          "1D10b"
+        ],
+        "extra_same_path": [
+          "1D02a"
+        ],
+        "full_pair": [
+          "2F09",
+          "3F25"
+        ],
+        "hits": {
+          "T1": {
+            "03": [
+              "1D02a"
+            ]
+          },
+          "T2": {
+            "03": [
+              "2D09a"
+            ]
+          }
+        },
+        "keys": [
+          "03"
+        ]
+      },
+      "docs/internals/deprecation.txt": {
+        "cited_versions": [
+          "1D04a",
+          "2D11a"
+        ],
+        "extra_other_paths": [
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D12a"
+        ],
+        "extra_same_path": [
+          "1D04a"
+        ],
+        "full_pair": [
+          "2F11",
+          "3F27"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D04a"
+            ],
+            "02": [
+              "1D04a"
+            ]
+          },
+          "T2": {
+            "01": [
+              "2D11a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02"
+        ]
+      },
+      "docs/ref/contrib/staticfiles.txt": {
+        "cited_versions": [
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "2D12d"
+        ],
+        "extra_other_paths": [
+          "1D02a",
+          "1D04a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D12a"
+        ],
+        "extra_same_path": [
+          "1D05c",
+          "1D05d",
+          "1D05f"
+        ],
+        "full_pair": [
+          "2F12",
+          "3F28"
+        ],
+        "hits": {
+          "T1": {
+            "02": [
+              "1D05f"
+            ],
+            "03": [
+              "1D05c",
+              "1D05d",
+              "1D05f"
+            ],
+            "04": [
+              "1D05d"
+            ],
+            "05": [
+              "1D05d",
+              "1D05f"
+            ]
+          },
+          "T2": {
+            "03": [
+              "2D12d"
+            ],
+            "04": [
+              "2D12d"
+            ],
+            "05": [
+              "2D12d"
+            ]
+          }
+        },
+        "keys": [
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      },
+      "docs/ref/files/storage.txt": {
+        "cited_versions": [
+          "1D08a",
+          "2D15a"
+        ],
+        "extra_other_paths": [
+          "1D04a",
+          "1D05d",
+          "1D05f",
+          "1D10a",
+          "1D10b",
+          "1D12a"
+        ],
+        "extra_same_path": [
+          "1D08a"
+        ],
+        "full_pair": [
+          "2F15",
+          "3F31"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D08a"
+            ],
+            "02": [
+              "1D08a"
+            ],
+            "05": [
+              "1D08a"
+            ],
+            "06": [
+              "1D08a"
+            ]
+          },
+          "T2": {
+            "01": [
+              "2D15a"
+            ],
+            "02": [
+              "2D15a"
+            ],
+            "05": [
+              "2D15a"
+            ],
+            "06": [
+              "2D15a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02",
+          "05",
+          "06"
+        ]
+      },
+      "docs/ref/settings.txt": {
+        "cited_versions": [
+          "1D10a",
+          "1D10b",
+          "2D17a",
+          "2D17b"
+        ],
+        "extra_other_paths": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D08a",
+          "1D12a"
+        ],
+        "extra_same_path": [
+          "1D10a",
+          "1D10b"
+        ],
+        "full_pair": [
+          "2F17",
+          "3F33"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D10a",
+              "1D10b"
+            ],
+            "02": [
+              "1D10a"
+            ],
+            "03": [
+              "1D10a",
+              "1D10b"
+            ],
+            "05": [
+              "1D10a"
+            ]
+          },
+          "T2": {
+            "01": [
+              "2D17a",
+              "2D17b"
+            ],
+            "02": [
+              "2D17a"
+            ],
+            "03": [
+              "2D17a",
+              "2D17b"
+            ],
+            "05": [
+              "2D17a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02",
+          "03",
+          "05"
+        ]
+      },
+      "docs/releases/4.2.txt": {
+        "cited_versions": [
+          "1D11a"
+        ],
+        "extra_other_paths": [
+          "1D04a",
+          "1D05d",
+          "1D05f",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D12a"
+        ],
+        "extra_same_path": [],
+        "full_pair": [
+          "2F19",
+          "3F34"
+        ],
+        "hits": {
+          "T1": {
+            "01": [
+              "1D11a"
+            ],
+            "02": [
+              "1D11a"
+            ],
+            "04": [
+              "1D11a"
+            ],
+            "05": [
+              "1D11a"
+            ]
+          },
+          "T2": {
+            "01": [
+              "1D11a"
+            ],
+            "04": [
+              "1D11a"
+            ],
+            "05": [
+              "1D11a"
+            ]
+          }
+        },
+        "keys": [
+          "01",
+          "02",
+          "04",
+          "05"
+        ]
+      },
+      "docs/releases/5.0.txt": {
+        "cited_versions": [
+          "2D20a"
+        ],
+        "extra_other_paths": [
+          "1D08a"
+        ],
+        "extra_same_path": [],
+        "full_pair": [
+          "2F20",
+          "3F35"
+        ],
+        "hits": {
+          "T1": {},
+          "T2": {
+            "06": [
+              "2D20a"
+            ]
+          }
+        },
+        "keys": [
+          "06"
+        ]
+      },
+      "docs/topics/files.txt": {
+        "cited_versions": [
+          "1D12a",
+          "2D21a"
+        ],
+        "extra_other_paths": [
+          "1D04a",
+          "1D05d",
+          "1D05f",
+          "1D08a",
+          "1D10a"
+        ],
+        "extra_same_path": [
+          "1D12a"
+        ],
+        "full_pair": [
+          "2F21",
+          "3F37"
+        ],
+        "hits": {
+          "T1": {
+            "02": [
+              "1D12a"
+            ],
+            "05": [
+              "1D12a"
+            ]
+          },
+          "T2": {
+            "02": [
+              "2D21a"
+            ],
+            "05": [
+              "2D21a"
+            ]
+          }
+        },
+        "keys": [
+          "02",
+          "05"
+        ]
+      },
+      "docs/topics/http/file-uploads.txt": {
+        "cited_versions": [],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "2F22",
+          "3F38"
+        ],
+        "hits": {
+          "T1": {},
+          "T2": {}
+        },
+        "keys": []
+      },
+      "docs/topics/settings.txt": {
+        "cited_versions": [],
+        "extra_other_paths": [],
+        "extra_same_path": [],
+        "full_pair": [
+          "2F23",
+          "3F39"
+        ],
+        "hits": {
+          "T1": {},
+          "T2": {}
+        },
+        "keys": []
+      }
+    },
+    "unchanged_paths": [
+      "docs/howto/static-files/index.txt",
+      "docs/ref/files/file.txt",
+      "docs/ref/files/index.txt",
+      "docs/ref/files/uploads.txt",
+      "docs/releases/4.2.1.txt",
+      "docs/releases/4.2.2.txt",
+      "docs/releases/4.2.3.txt",
+      "docs/releases/4.2.4.txt",
+      "docs/releases/4.2.5.txt",
+      "docs/releases/4.2.6.txt",
+      "docs/releases/4.2.7.txt",
+      "docs/releases/4.2.8.txt"
+    ],
+    "watch": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D06a",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D11a",
+      "1D12a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ]
+  }
+}

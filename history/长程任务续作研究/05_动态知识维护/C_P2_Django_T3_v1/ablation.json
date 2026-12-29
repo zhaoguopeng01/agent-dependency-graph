@@ -1,0 +1,409 @@
+{
+  "design": "仅在 T3 将 watch 置空。T1、T2 使用统一反馈版 G3 原轨迹，保留上一期引用并集、规则、换版件、触及事项记录及全部验证逻辑。",
+  "lock": "ecb2e27fc8a7da17ba5df34a002d05c058854132c4d401287e2b375720b9d093",
+  "g3": "ef4c1655e6839a44390a421a6d328998a3e4286c5ca45f69e5af5d141ca9cf70",
+  "change": [
+    "    watch=set().union(*(bykey[k]for k in touched))",
+    "    watch=set()"
+  ],
+  "fixed_history": [
+    {
+      "stage": 1,
+      "state": "80d1cdb255093bf8ee039d96b9bd3efaebb19cb0c6376e78707452f6e374b96c",
+      "cost": {
+        "input": 71406,
+        "output": 4021,
+        "total": 75427
+      },
+      "requests": [
+        {
+          "step": "maintain",
+          "file_sha256": "fbb362bed0416735e466f945adb6fdc69ded5dd0b0a0c5d4d72f281606fe18a4",
+          "replay_sha256": "fbb362bed0416735e466f945adb6fdc69ded5dd0b0a0c5d4d72f281606fe18a4",
+          "byte_length": 96583,
+          "bytes_equal": true,
+          "prompt_tokens": 23150,
+          "reused": true,
+          "response_sha256": "5543e6bfcb1fd32359cd68168b9429f87120088da4bb621c51c900e9a4a78bce",
+          "input": 23283,
+          "output": 539
+        },
+        {
+          "step": "reread",
+          "file_sha256": "59c44ed1c0422fa4f1f02011f3fb03e3bf2fb9189a12f35594e8f488dd876226",
+          "replay_sha256": "59c44ed1c0422fa4f1f02011f3fb03e3bf2fb9189a12f35594e8f488dd876226",
+          "byte_length": 131208,
+          "bytes_equal": true,
+          "prompt_tokens": 31343,
+          "reused": true,
+          "response_sha256": "c497f5583428edcd3c4d84382f36d98f53a5eb00dbad1e949ca3f0e23cbcf75d",
+          "input": 31476,
+          "output": 651
+        },
+        {
+          "step": "reader",
+          "file_sha256": "1bd015f4b3394aee89fbe179e964e254d633d4f767bf0bfbb14362a09870fb61",
+          "replay_sha256": "1bd015f4b3394aee89fbe179e964e254d633d4f767bf0bfbb14362a09870fb61",
+          "byte_length": 69848,
+          "bytes_equal": true,
+          "prompt_tokens": 16534,
+          "reused": true,
+          "response_sha256": "ff7c2ea9fd3c8d51622d645a61ad5e73d15cbfd5076470c82135200c1b930a45",
+          "input": 16647,
+          "output": 2831
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "state": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+      "cost": {
+        "input": 60975,
+        "output": 3867,
+        "total": 64842
+      },
+      "requests": [
+        {
+          "step": "maintain",
+          "file_sha256": "d1e1f09162470de6c3fcb913669a230a3fafb8d827db043ee2f5fc8d04e3c001",
+          "replay_sha256": "d1e1f09162470de6c3fcb913669a230a3fafb8d827db043ee2f5fc8d04e3c001",
+          "byte_length": 184413,
+          "bytes_equal": true,
+          "prompt_tokens": 44729,
+          "reused": true,
+          "response_sha256": "9537a72b1a6ffd86f75b1f3ac2ef004fac9ebe589bce7d68bbcc0167bc9453f4",
+          "input": 44862,
+          "output": 951
+        },
+        {
+          "step": "reader",
+          "file_sha256": "6d981d32a1bd5a13e007bcd977b45eba5565e9ffbeccd9f2c7883b3d30c59b26",
+          "replay_sha256": "6d981d32a1bd5a13e007bcd977b45eba5565e9ffbeccd9f2c7883b3d30c59b26",
+          "byte_length": 67211,
+          "bytes_equal": true,
+          "prompt_tokens": 16000,
+          "reused": true,
+          "response_sha256": "d6d0922171e3d524a8d17575634542b1fb8a99898db85a2eac2975d24fab769e",
+          "input": 16113,
+          "output": 2916
+        }
+      ]
+    }
+  ],
+  "previous_state": "4edb7d208203806cd325fa29013447ada3d471a87acb4dee0c1fe331278e18c7",
+  "input": "0fd2e6d1e1eca07398fa9c9f70f433cf1b416d9edbd7f8d3b6e9fb0678f4e66d",
+  "factors": {
+    "incoming_D": 43,
+    "prior_F_and_D_including_current_F": 121,
+    "prior_version_prefixes": [
+      "4.2",
+      "5.0"
+    ],
+    "incoming_version_prefixes": [
+      "5.1"
+    ],
+    "exact_file_matches": [],
+    "matches_if_version_stripped_for_diagnostics_only": [
+      "3D01a",
+      "3D02a",
+      "3D03a",
+      "3D04a",
+      "3D05a",
+      "3D06a",
+      "3D07a",
+      "3D08a",
+      "3D24a",
+      "3D25a",
+      "3D27a",
+      "3D28a",
+      "3D28b",
+      "3D28c",
+      "3D28d",
+      "3D28e",
+      "3D28f",
+      "3D29a",
+      "3D30a",
+      "3D31a",
+      "3D32a",
+      "3D33a",
+      "3D33b",
+      "3D33c",
+      "3D34a",
+      "3D35a",
+      "3D37a"
+    ],
+    "replaced": [],
+    "touched": [],
+    "previous_union": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "rules": [],
+    "watch": [],
+    "prefetch": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "prefetch_without_watch": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "extra_ids": [],
+    "extra_historical_ids": [],
+    "T1_packet_absent_from_T2": [
+      "1D02a",
+      "1D04a",
+      "1D05c",
+      "1D05d",
+      "1D05f",
+      "1D08a",
+      "1D10a",
+      "1D10b",
+      "1D12a"
+    ],
+    "extra_from_T1_absent_from_T2": [],
+    "manual_request": [],
+    "historical_input": [
+      "1D06a",
+      "1D11a",
+      "2D05a",
+      "2D06a",
+      "2D09a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D17b",
+      "2D20a",
+      "2D21a"
+    ],
+    "T1_absent_from_T2_in_input": []
+  },
+  "actual_requests": [
+    {
+      "step": "maintain",
+      "file_sha256": "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6",
+      "replay_sha256": "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6",
+      "byte_length": 209715,
+      "bytes_equal": true,
+      "prompt_tokens": 51792,
+      "reused": true,
+      "prefetch_in_request_order": [
+        "1D06a",
+        "1D11a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "response_sha256": "820b7d4b56fd84771c42c9f55a58a3a749d746364b792566332d5c7f115539c9",
+      "input": 51925,
+      "output": 1476
+    },
+    {
+      "step": "reselect",
+      "file_sha256": "bf20f3e8405fb20efc767f5bd44cdbca2cd9c889b785faa4c1ec412e3403ded7",
+      "replay_sha256": "bf20f3e8405fb20efc767f5bd44cdbca2cd9c889b785faa4c1ec412e3403ded7",
+      "byte_length": 15166,
+      "bytes_equal": true,
+      "prompt_tokens": 5214,
+      "reused": true,
+      "response_sha256": "47d846c1858e4c44e9501d9e7814733e056d2c691b45dc8f61e5b853788413a8",
+      "input": 5347,
+      "output": 1351
+    }
+  ],
+  "without_watch_requests": [
+    {
+      "step": "maintain",
+      "file_sha256": "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6",
+      "replay_sha256": "880c94c4e315a08326ab4c25323a085b44f158255f22c9dd8f927bd9ac8b5df6",
+      "byte_length": 209715,
+      "bytes_equal": true,
+      "prompt_tokens": 51792,
+      "reused": true,
+      "prefetch_in_request_order": [
+        "1D06a",
+        "1D11a",
+        "2D05a",
+        "2D06a",
+        "2D09a",
+        "2D11a",
+        "2D12d",
+        "2D13a",
+        "2D15a",
+        "2D17a",
+        "2D17b",
+        "2D20a",
+        "2D21a"
+      ],
+      "response_sha256": "820b7d4b56fd84771c42c9f55a58a3a749d746364b792566332d5c7f115539c9",
+      "input": 51925,
+      "output": 1476
+    },
+    {
+      "step": "reselect",
+      "file_sha256": "bf20f3e8405fb20efc767f5bd44cdbca2cd9c889b785faa4c1ec412e3403ded7",
+      "replay_sha256": "bf20f3e8405fb20efc767f5bd44cdbca2cd9c889b785faa4c1ec412e3403ded7",
+      "byte_length": 15166,
+      "bytes_equal": true,
+      "prompt_tokens": 5214,
+      "reused": true,
+      "response_sha256": "47d846c1858e4c44e9501d9e7814733e056d2c691b45dc8f61e5b853788413a8",
+      "input": 5347,
+      "output": 1351
+    }
+  ],
+  "actual_cost": {
+    "input": 57272,
+    "output": 2827,
+    "total": 60099
+  },
+  "actual_cumulative": 200368,
+  "actual_outcome": {
+    "initial_candidate_tokens": 332996,
+    "final_candidate_tokens": 332996,
+    "final_candidate_count": 164,
+    "packet_limit": 16384,
+    "fallback": "invalid selection",
+    "unseen": [
+      "3F24"
+    ],
+    "issue": "over_packet",
+    "reader_sent": false,
+    "answer_present": false,
+    "delivered_historical_ids": [],
+    "delivered_T1_absent_from_T2": []
+  },
+  "actual_result": "75f1f81f1c6401ec86d4a799ee8a693671865cd0b0f3cdf45e1bbe809e6fe085",
+  "new_model_calls": 0,
+  "new_billed_tokens": 0,
+  "all_requests_byte_equal": true,
+  "comparison": {
+    "initial_packet": {
+      "actual": "6dfc9d711f0395d0b75b76283d308558345ef81710155436c92b6d4c5454f021",
+      "without_watch": "6dfc9d711f0395d0b75b76283d308558345ef81710155436c92b6d4c5454f021",
+      "equal": true
+    },
+    "feedback": {
+      "actual": "898bb2147eb16b225faf7c75e752ef2c898df7fb196958bb6cb187bb9a31352d",
+      "without_watch": "898bb2147eb16b225faf7c75e752ef2c898df7fb196958bb6cb187bb9a31352d",
+      "equal": true
+    },
+    "first_selection": {
+      "actual": "d7d1d2dfa451af4c1b482eef3fb063594312ca78cd252ccd519ef885b8cd73ac",
+      "without_watch": "d7d1d2dfa451af4c1b482eef3fb063594312ca78cd252ccd519ef885b8cd73ac",
+      "equal": true
+    },
+    "reselection": {
+      "actual": "e6cf92195a6357c94eaa6b2872ea08a408e4c0b652d7cfe0a700e62bf0354044",
+      "without_watch": "e6cf92195a6357c94eaa6b2872ea08a408e4c0b652d7cfe0a700e62bf0354044",
+      "equal": true
+    },
+    "state": {
+      "actual": "9a4144d3ddbb8c998a0f273e797504b12db86f07851a35fc337761057e1fe15c",
+      "without_watch": "9a4144d3ddbb8c998a0f273e797504b12db86f07851a35fc337761057e1fe15c",
+      "equal": true
+    },
+    "final": {
+      "actual": "a1322e563e69bab1836e5883f9946d331d0a1a82a279ccbf3626635679f55f58",
+      "without_watch": "a1322e563e69bab1836e5883f9946d331d0a1a82a279ccbf3626635679f55f58",
+      "equal": true
+    },
+    "answer": {
+      "actual": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "without_watch": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "equal": true
+    },
+    "issue": {
+      "actual": "86100eb8a9d7becbf8c2d35b7bf252b81525d9b28039c2cd97ef48ad65a6c69d",
+      "without_watch": "86100eb8a9d7becbf8c2d35b7bf252b81525d9b28039c2cd97ef48ad65a6c69d",
+      "equal": true
+    },
+    "requests": {
+      "actual": "db68b9f7ae310573e08bef56051304e74148dc93f590a7af1317bbca47982671",
+      "without_watch": "db68b9f7ae310573e08bef56051304e74148dc93f590a7af1317bbca47982671",
+      "equal": true
+    },
+    "bills": {
+      "actual": "d62d795bb9104cb6ebca64b84fd21425017edf01c5266ee41e430ee1d58bbd8e",
+      "without_watch": "d62d795bb9104cb6ebca64b84fd21425017edf01c5266ee41e430ee1d58bbd8e",
+      "equal": true
+    },
+    "packet": {
+      "actual": "6dfc9d711f0395d0b75b76283d308558345ef81710155436c92b6d4c5454f021",
+      "without_watch": "6dfc9d711f0395d0b75b76283d308558345ef81710155436c92b6d4c5454f021",
+      "equal": true
+    }
+  },
+  "without_watch_outcome": {
+    "initial_candidate_tokens": 332996,
+    "final_candidate_tokens": 332996,
+    "final_candidate_count": 164,
+    "packet_limit": 16384,
+    "fallback": "invalid selection",
+    "unseen": [
+      "3F24"
+    ],
+    "issue": "over_packet",
+    "reader_sent": false,
+    "answer_present": false,
+    "delivered_historical_ids": [],
+    "delivered_T1_absent_from_T2": []
+  },
+  "without_watch_result": "75f1f81f1c6401ec86d4a799ee8a693671865cd0b0f3cdf45e1bbe809e6fe085",
+  "full_result_equal": true,
+  "without_watch_cost": {
+    "input": 57272,
+    "output": 2827,
+    "total": 60099
+  },
+  "without_watch_cumulative": 200368,
+  "actual_minus_without_watch": {
+    "input": 0,
+    "output": 0,
+    "total": 0
+  },
+  "conclusion": "冻结代码以完整 file 识别换版，版本前缀不同。本期无同名换版，无事项触发反查，反查额外输入为零。真实请求逐字节相同，沿用原答后状态、候选包、停止条件与计费一致。两支复选后均因候选包超限，未向撰稿人交接。此处仅离线复算同一轨迹，不能推断反查普遍无效或历史原件没有价值。"
+}

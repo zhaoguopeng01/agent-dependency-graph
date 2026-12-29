@@ -1,0 +1,142 @@
+{
+ "trace": {
+  "t": 6,
+  "checks": "full unindexed proof reconstruction agrees",
+  "G_rows": 86,
+  "new_or_rechecked": 14,
+  "live_use_dependencies": 14,
+  "inherited_dependencies": 12,
+  "new_declared": 2,
+  "new_groups": {
+   "AT2024hfs/Swope演化核查": [
+    [
+     "AT2024hfs/JD2460426.582-Swope-i",
+     "AT2024hfs/JD2460428.520-Swope-i"
+    ]
+   ]
+  },
+  "old_proofs_visited": [],
+  "additional_holds": {},
+  "scan_lines": 7,
+  "subscription_lines": 5,
+  "additional_lines": [],
+  "common_hits": [
+   "T5/data.md#16",
+   "T5/data.md#17",
+   "T5/data.md#19",
+   "T5/record.md#3",
+   "T5/record.md#5"
+  ],
+  "same_input": true,
+  "same_raw": true,
+  "differences": [],
+  "flat_sim_tokens": 16351,
+  "actual_tokens": 16351,
+  "actual_GH_equal_material": true,
+  "actual_GH_equal_request": true,
+  "actual_GH_equal_files": true,
+  "bad_pins": []
+ },
+ "costs": {
+  "R": {
+   "t": 6,
+   "arm": "R",
+   "input": 40979,
+   "output": 1577,
+   "reason": 60,
+   "cached": 0,
+   "wall": 40.5047,
+   "retries": 0,
+   "calls": 2,
+   "write": 42556,
+   "total": 42556,
+   "opening": 16288,
+   "delivered": 10180,
+   "CPU": 0.86794,
+   "end_to_end": 41.0976,
+   "state_bytes": 3,
+   "ledger_bytes": 2,
+   "tool_ops": 8,
+   "peak": 25103,
+   "raw_initial": {
+    "prior": 17,
+    "new": 2
+   },
+   "raw_initial_tokens": {
+    "prior": 10710,
+    "new": 1466
+   }
+  },
+  "H": {
+   "t": 6,
+   "arm": "H",
+   "input": 96402,
+   "output": 4733,
+   "reason": 277,
+   "cached": 0,
+   "wall": 111.94080000000001,
+   "retries": 0,
+   "calls": 4,
+   "extract": 60906,
+   "write": 40229,
+   "total": 101135,
+   "opening": 16351,
+   "delivered": 7213,
+   "CPU": 1.70707,
+   "end_to_end": 113.09380000000002,
+   "state_bytes": 53830,
+   "ledger_bytes": 53200,
+   "tool_ops": 2,
+   "peak": 30556,
+   "raw_initial": {
+    "new": 3,
+    "prior": 2
+   },
+   "raw_initial_tokens": {
+    "new": 1657,
+    "prior": 503
+   }
+  },
+  "G": {
+   "t": 6,
+   "arm": "G",
+   "input": 96402,
+   "output": 4733,
+   "reason": 277,
+   "cached": 0,
+   "wall": 111.94080000000001,
+   "retries": 0,
+   "calls": 4,
+   "extract": 60906,
+   "write": 40229,
+   "total": 101135,
+   "opening": 16351,
+   "delivered": 7213,
+   "CPU": 0.47293,
+   "end_to_end": 72.80059999999999,
+   "state_bytes": 550510,
+   "ledger_bytes": 53200,
+   "tool_ops": 2,
+   "peak": 30556,
+   "raw_initial": {
+    "new": 3,
+    "prior": 2
+   },
+   "raw_initial_tokens": {
+    "new": 1657,
+    "prior": 503
+   }
+  }
+ },
+ "actual": {
+  "input": 137381,
+  "output": 6310,
+  "cached": 0,
+  "reason": 337,
+  "wall": 152.4455,
+  "retries": 0,
+  "count": 6,
+  "elapsed": 113.7387,
+  "total": 143691
+ }
+}

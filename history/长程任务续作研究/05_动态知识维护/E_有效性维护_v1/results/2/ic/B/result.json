@@ -1,0 +1,78 @@
+{
+ "answer": {
+  "handoff": "IceCube 在以 240518A 警报时刻为中心的 1000 秒内检索了 90% 定位包容区，未发现额外轨迹型中微子候选；两日检验 p=0.72，无显著超额。这是合作组内部检验，不是外部后援或源确认。截至本班末，目录中未见挂接该警报的外部观测报告。EP240518a 的 X 射线观测及其误差框内的 GSP 光学非检出针对独立触发；若后续有报告主张关联，须核实时间、空间重合及实际覆盖范围，不能将候选耀发星或光学上限视为对应体确认。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "B",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 9096,
+   "events": 1,
+   "input": 3466,
+   "output": 338,
+   "part": "359a66766ebcd59d41bafacb4ae7aedda029ed9f06e463adb7548f216e3b59ce",
+   "reason": 61,
+   "request_sha256": "359a66766ebcd59d41bafacb4ae7aedda029ed9f06e463adb7548f216e3b59ce",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "77b4e69ff2663c4d6a6cc9bc614fe4ecc8a8c87072a69cb4d32f73a4ea4a3f3a",
+   "wall": 11.8451,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 2425,
+ "period": 2,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 3804,
+ "trace": [
+  "359a66766ebcd59d41bafacb4ae7aedda029ed9f06e463adb7548f216e3b59ce"
+ ]
+}

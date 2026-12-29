@@ -1,0 +1,365 @@
+{
+  "utc": "2026-12-17T16:09:55.060985+00:00",
+  "archive": "272d0a13f547f07d6f930c7cb7af2942ebd1669ec3d2a2c15f99efe47f49ea58",
+  "files": {
+    "tc.lock.json": "2bca58f152c6e7dc91f6e31f88ba47a850aa1acc13f6f913a99b5c2f151fb4e1",
+    "sources.json": "1d7e3281b9e203000d6c3426cea7b6171c407bb45d014aedc6b548185c3b001b",
+    "cw_diffs.py": "b2a0a794a12b47f6980ae31355c4c6901a48511b2bfb688463fa59003c6e3a32",
+    "cw_scan.py": "21cd7648375ce80dfaaf428e834781adf653c1bf349ba1e49b32ea024c8ccb91",
+    "revision_sources.py": "e59ad124e899247cdf71ffcd4b57fa7cd17d5f053c9a6d655e6577a0d5bde1b4",
+    "revision_tasks.py": "c6955526f0893377471d9d5d9d64f5eff9d56c001bd8b7c3e5bce750f2b10e78",
+    "revision_run.py": "0413775c5183b9ab2de2d906138f067a58eb5e1f3e9955ad5862589460cfd27f",
+    "revision_prepare.py": "10898c6ce87757bf1d2f4bd481fa3ae6b0d2a3860bde2772b9392f68f8f266f8",
+    "revision_score.py": "b1ee27123055cab354bf7252a6733e11719b341424d1096cc6d3acddc4271838",
+    "revision_protocol.md": "02ba86a72946ffbe59dde76b9bbb7a1ee4589c45e54fd152589d010bdb84fef9",
+    "cw_local/projections.json": "45b1da6e8673d417a63639c052b25616c78ba8c5250651915a82378e36b5b6e0",
+    "cw_local/requests/R8/reversed.json": "901d1fa2b8b2aabd3d6936f114655d1e547a4c19a39dadacd5003fcb515d1e2c",
+    "cw_local/requests/R8/archive.json": "9bed64ba88a826147b7ea704c606286bf81881a49b9ddbcf08e19554ecf8c93b",
+    "cw_local/requests/R8/highlight.json": "d070fe31b8f51681dae514de667a48938d5e1666100f102b6db3723cb6b4b9cb",
+    "cw_local/requests/R8/background.json": "da19394b99b762cd53650ffd63f735cbe6653cd7617f2d8262b3e2abbc71ef15",
+    "cw_local/requests/R8/live.json": "57e3957416f7ade7a4e13d4f460e3ff7de534f96fdcc46a9dc03b0499302d8d0",
+    "cw_local/requests/R8/recent.json": "40a2c072ec0d403e1b2fb293e80c3fe02f2c37f666f7006231fced33df078b98",
+    "cw_local/requests/R7/highlight.json": "c24f936c62a6f5fd1ac470cbea06ab5856d81cb8867f440e2f992513b05d498f",
+    "cw_local/requests/R7/background.json": "344f803d00b7f59417c25eca680473d0ac3ae574b5a3951fcfc9b2663dd9c71c",
+    "cw_local/requests/R7/reversed.json": "98c3712384fa85a9eaaab80c4663c5b4645bf36f215743b81cb20f71ae22c9d3",
+    "cw_local/requests/R7/archive.json": "1acf90af1bca79dda7a6736b07ef9239839bd1360687ee8b06590acd12ed535b",
+    "cw_local/requests/R7/recent.json": "f5b76ac76650898db939627a20cf284e6b5d347ad278a07b90f38d0bfafeb8b5",
+    "cw_local/requests/R7/live.json": "8ede14fd8dd2872e6f14ac5ef99e06cbd8008fc82aa180218679cd57bea5c657",
+    "cw_local/requests/R3/live.json": "f535a1a468505c7026319fe3ad05895dacb3c265d8b8dae7fbee07cff3a98fed",
+    "cw_local/requests/R3/background.json": "4949627d8c587c0a661ff0b744e938c0f92afbe1972a58a1293ec74215dc2ceb",
+    "cw_local/requests/R3/highlight.json": "7d4dea1e0ce2436c55e00fbc448b999cf2871ef9fbfa3371957f7992bd1a9816",
+    "cw_local/requests/R3/reversed.json": "dbea16ba699721a5f1582975be2c5a0ec954417719e945eca9d5a03bff82e0ba",
+    "cw_local/requests/R3/archive.json": "b769e59f557090c8a330128e1def2b1bb88f13e4869b3a62530f415515e802e9",
+    "cw_local/requests/R3/recent.json": "6f4f1220805ae9370d09acf89c1999e34694216d8f14daa07cdfaf8c4ab6c9b5",
+    "cw_local/requests/R1/recent.json": "8b5c62835e13e92028f7a8aa2889be5d24bf7bdd02fb0a722200eb98da44e511",
+    "cw_local/requests/R1/background.json": "16810d192e4923b8fea8c318982db975bc01e3b76794dc40040d9c34132d6d46",
+    "cw_local/requests/R1/archive.json": "62700915bf6b76ce7f9edb80444572bdc92d8233d8eb02dd69b7e48ccf193426",
+    "cw_local/requests/R1/live.json": "8572e799267ea97d4e7ce07224e41237ad0e08a6c261811c8698f4b6625c7fb2",
+    "cw_local/requests/R1/highlight.json": "921387774502fd936775178941ce29ffabc26718e1e7cb3129ca2f72f944e07c",
+    "cw_local/requests/R1/reversed.json": "19922244aa35fa7a438324c668e11cc58164d28146d668a81c2213f037389835",
+    "cw_local/requests/R4/highlight.json": "30c50f5cc4a44c1163bccd014e13646991d1defdd9b5ee0229d01a9015ab10ad",
+    "cw_local/requests/R4/background.json": "32a7a12791a06d4fe4191a1a08e25f191de2a8df0d75f5d64a7e7efeeb907efb",
+    "cw_local/requests/R4/archive.json": "a7006cf90e55fbf3ac780c58b6d8c504553e3e6a95f79000d38d8007433dc042",
+    "cw_local/requests/R4/recent.json": "4b9f220bb03fc00e6018be8f4fa87c4f4b91ae0a35c1d105a2f68b9acbac3e32",
+    "cw_local/requests/R4/reversed.json": "43a46eb62d15dab24e4542a540ad58b73549e53fb96eabe8f95918531e37047d",
+    "cw_local/requests/R4/live.json": "a3bcea0d26fe5d549195da0569a143ba41a7c5766d38514972e3b3d51c00199d",
+    "cw_local/requests/R2/live.json": "33a0729beddfefd7cb6e9e0cd180f2bd6362dc5f7ee8b96ee65640b2db962c40",
+    "cw_local/requests/R2/recent.json": "c970ef11718b588b2679125c984bd14c0977ca340d26764d5911b598914c49f7",
+    "cw_local/requests/R2/archive.json": "111fa0d61a1eab29973601204342e38ea16ade96b5ed2be66c2e2e8e51580a33",
+    "cw_local/requests/R2/highlight.json": "520d75b4d54d06780e3d5525968bc72bd40f81e3c060806d0fd5eb6f19b24e33",
+    "cw_local/requests/R2/reversed.json": "fbca72b98a6b5aad9703d0031ae2993e6e228d80fef17cca87b62a651a83afa0",
+    "cw_local/requests/R2/background.json": "98ac34625f7b10027ca3895ee248936af9c85d0836074f4ae8fa57ce1be80d8a",
+    "cw_local/requests/R6/recent.json": "7a3bfec5f2a3e62bbf7f8933e5c96957cb787f19634e4b3e150d55bd4aeb2c8b",
+    "cw_local/requests/R6/archive.json": "f785e4cc7a908ce7882d83991d6947ef4737d39f8fd1816fb697653623c24da7",
+    "cw_local/requests/R6/live.json": "c22dc86f98575e74ce86299c06aeda86c06a20d141d5f245ecb56f039025a14b",
+    "cw_local/requests/R6/reversed.json": "555f08f2cd4b1e7691f8c79df6cae8c3c8efc1bc2bb52cc5b21bf8475270d3e1",
+    "cw_local/requests/R6/highlight.json": "3b3df20ca4e0cddbbb7b78b0b55e6a1e8efdef1661dd9251373c321beffe5309",
+    "cw_local/requests/R6/background.json": "5f6b2d15395aa1e0cb6ecbe46cedaeaace30feed247d85cd7970da5c46012f8f",
+    "cw_local/requests/R5/archive.json": "785e1822bc83dd975f163f1e32a85677c4eb00e7ab4ef406e26b706f18fe80e4",
+    "cw_local/requests/R5/reversed.json": "efd1542afc044cf5548086aa2e1da0099dabd3238928b8d2f816398fdd746cc9",
+    "cw_local/requests/R5/live.json": "c7ff2011c5fa05ba91ab58d06a944d68efdabe44e12444485cce0c08fca75d4b",
+    "cw_local/requests/R5/highlight.json": "2c49e4aec82f11d81e4a3497e1a39b1eb1ffa0b3d94f01e30e8b7391726ff16e",
+    "cw_local/requests/R5/recent.json": "cd1921a5facf77a0fbc6b0660694ed8da71c39cf59b46aa636d01773bcb146fb",
+    "cw_local/requests/R5/background.json": "3739ab6ac666cb9b6291023c7083ea38db141736a6d4877658793dab794ea65a"
+  },
+  "schedule": [
+    [
+      "R8",
+      "reversed"
+    ],
+    [
+      "R8",
+      "archive"
+    ],
+    [
+      "R8",
+      "highlight"
+    ],
+    [
+      "R8",
+      "background"
+    ],
+    [
+      "R8",
+      "live"
+    ],
+    [
+      "R8",
+      "recent"
+    ],
+    [
+      "R7",
+      "highlight"
+    ],
+    [
+      "R7",
+      "background"
+    ],
+    [
+      "R7",
+      "reversed"
+    ],
+    [
+      "R7",
+      "archive"
+    ],
+    [
+      "R7",
+      "recent"
+    ],
+    [
+      "R7",
+      "live"
+    ],
+    [
+      "R3",
+      "live"
+    ],
+    [
+      "R3",
+      "background"
+    ],
+    [
+      "R3",
+      "highlight"
+    ],
+    [
+      "R3",
+      "reversed"
+    ],
+    [
+      "R3",
+      "archive"
+    ],
+    [
+      "R3",
+      "recent"
+    ],
+    [
+      "R1",
+      "recent"
+    ],
+    [
+      "R1",
+      "background"
+    ],
+    [
+      "R1",
+      "archive"
+    ],
+    [
+      "R1",
+      "live"
+    ],
+    [
+      "R1",
+      "highlight"
+    ],
+    [
+      "R1",
+      "reversed"
+    ],
+    [
+      "R4",
+      "highlight"
+    ],
+    [
+      "R4",
+      "background"
+    ],
+    [
+      "R4",
+      "archive"
+    ],
+    [
+      "R4",
+      "recent"
+    ],
+    [
+      "R4",
+      "reversed"
+    ],
+    [
+      "R4",
+      "live"
+    ],
+    [
+      "R2",
+      "live"
+    ],
+    [
+      "R2",
+      "recent"
+    ],
+    [
+      "R2",
+      "archive"
+    ],
+    [
+      "R2",
+      "highlight"
+    ],
+    [
+      "R2",
+      "reversed"
+    ],
+    [
+      "R2",
+      "background"
+    ],
+    [
+      "R6",
+      "recent"
+    ],
+    [
+      "R6",
+      "archive"
+    ],
+    [
+      "R6",
+      "live"
+    ],
+    [
+      "R6",
+      "reversed"
+    ],
+    [
+      "R6",
+      "highlight"
+    ],
+    [
+      "R6",
+      "background"
+    ],
+    [
+      "R5",
+      "archive"
+    ],
+    [
+      "R5",
+      "reversed"
+    ],
+    [
+      "R5",
+      "live"
+    ],
+    [
+      "R5",
+      "highlight"
+    ],
+    [
+      "R5",
+      "recent"
+    ],
+    [
+      "R5",
+      "background"
+    ]
+  ],
+  "profiles": [
+    {
+      "id": "R8",
+      "versions": {
+        "live": 4,
+        "recent": 6,
+        "archive": 14,
+        "reversed": 14,
+        "highlight": 14,
+        "background": 14
+      },
+      "extra": 333,
+      "archive_chars": 5754
+    },
+    {
+      "id": "R7",
+      "versions": {
+        "live": 1,
+        "recent": 2,
+        "archive": 8,
+        "reversed": 8,
+        "highlight": 8,
+        "background": 8
+      },
+      "extra": 609,
+      "archive_chars": 4334
+    },
+    {
+      "id": "R3",
+      "versions": {
+        "live": 1,
+        "recent": 2,
+        "archive": 9,
+        "reversed": 9,
+        "highlight": 9,
+        "background": 9
+      },
+      "extra": 258,
+      "archive_chars": 5705
+    },
+    {
+      "id": "R1",
+      "versions": {
+        "live": 1,
+        "recent": 2,
+        "archive": 7,
+        "reversed": 7,
+        "highlight": 7,
+        "background": 7
+      },
+      "extra": 365,
+      "archive_chars": 3956
+    },
+    {
+      "id": "R4",
+      "versions": {
+        "live": 3,
+        "recent": 5,
+        "archive": 9,
+        "reversed": 9,
+        "highlight": 9,
+        "background": 9
+      },
+      "extra": 481,
+      "archive_chars": 2704
+    },
+    {
+      "id": "R2",
+      "versions": {
+        "live": 1,
+        "recent": 2,
+        "archive": 11,
+        "reversed": 11,
+        "highlight": 11,
+        "background": 11
+      },
+      "extra": 267,
+      "archive_chars": 5164
+    },
+    {
+      "id": "R6",
+      "versions": {
+        "live": 1,
+        "recent": 2,
+        "archive": 4,
+        "reversed": 4,
+        "highlight": 4,
+        "background": 4
+      },
+      "extra": 345,
+      "archive_chars": 2997
+    },
+    {
+      "id": "R5",
+      "versions": {
+        "live": 4,
+        "recent": 6,
+        "archive": 8,
+        "reversed": 8,
+        "highlight": 8,
+        "background": 8
+      },
+      "extra": 271,
+      "archive_chars": 2271
+    }
+  ]
+}

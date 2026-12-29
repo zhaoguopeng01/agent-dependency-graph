@@ -1,0 +1,12 @@
+{"case_id":"SCB_007","event":"start","method":"stategraph","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"event":"request","reserve_nusd":124936000,"row":3,"seq":2,"stage":"extract"}
+{"attempt":1,"call":1,"event":"dispatch","row":4,"seq":3}
+{"attempt":1,"call":1,"cost":{"cached_tokens":0,"input_tokens":850,"list_nusd":3545500,"output_tokens":147,"reasoning_tokens":0},"event":"received","ms":2711,"row":5,"seq":4,"status":"completed"}
+{"call":1,"event":"decoded","row":6,"seq":5,"source":"actual"}
+{"call":2,"event":"request","reserve_nusd":125034000,"row":7,"seq":6,"stage":"extract"}
+{"attempt":1,"call":2,"event":"dispatch","row":8,"seq":7}
+{"attempt":1,"call":2,"cost":{"cached_tokens":0,"input_tokens":860,"list_nusd":7553000,"output_tokens":432,"reasoning_tokens":0},"event":"received","ms":6184,"row":9,"seq":8,"status":"completed"}
+{"call":2,"event":"decoded","row":10,"seq":9,"source":"actual"}
+{"code":"validation","error_type":"ValueError","event":"failure","row":11,"seq":10,"stage":"extract"}
+{"event":"finish","row":12,"seq":11}

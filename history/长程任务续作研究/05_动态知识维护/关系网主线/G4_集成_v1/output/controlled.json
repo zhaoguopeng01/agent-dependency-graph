@@ -1,0 +1,190 @@
+{
+  "replace_source_only": [
+    {
+      "key": [
+        "item",
+        "number"
+      ],
+      "before": {
+        "value": 85,
+        "sources": [
+          "doc1"
+        ],
+        "status": "valid",
+        "scope": "all",
+        "time": 1,
+        "event": "source1"
+      },
+      "after": {
+        "value": 85,
+        "sources": [
+          "doc2"
+        ],
+        "status": "valid",
+        "scope": "all",
+        "time": 2,
+        "event": "same-value"
+      },
+      "changes": [
+        "sources"
+      ]
+    }
+  ],
+  "same_value_new_scope": [
+    {
+      "key": [
+        "item",
+        "number"
+      ],
+      "before": {
+        "value": 85,
+        "sources": [
+          "doc2"
+        ],
+        "status": "valid",
+        "scope": "all",
+        "time": 2,
+        "event": "same-value"
+      },
+      "after": {
+        "value": 85,
+        "sources": [
+          "doc2"
+        ],
+        "status": "valid",
+        "scope": "restricted",
+        "time": 3,
+        "event": "narrow"
+      },
+      "changes": [
+        "scope"
+      ]
+    }
+  ],
+  "repeat": true,
+  "withdraw": [
+    {
+      "key": [
+        "item",
+        "number"
+      ],
+      "before": {
+        "value": 85,
+        "sources": [
+          "doc2"
+        ],
+        "status": "valid",
+        "scope": "restricted",
+        "time": 3,
+        "event": "narrow"
+      },
+      "after": {
+        "value": null,
+        "sources": [
+          "revoked"
+        ],
+        "status": "revoked",
+        "scope": null,
+        "time": 5,
+        "event": "expired"
+      },
+      "changes": [
+        "scope",
+        "sources",
+        "status",
+        "value"
+      ]
+    }
+  ],
+  "restore": [
+    {
+      "key": [
+        "item",
+        "number"
+      ],
+      "before": {
+        "value": null,
+        "sources": [
+          "revoked"
+        ],
+        "status": "revoked",
+        "scope": null,
+        "time": 5,
+        "event": "expired"
+      },
+      "after": {
+        "value": 85,
+        "sources": [
+          "doc3"
+        ],
+        "status": "valid",
+        "scope": "restricted",
+        "time": 6,
+        "event": "restore"
+      },
+      "changes": [
+        "scope",
+        "sources",
+        "status",
+        "value"
+      ]
+    }
+  ],
+  "interrupted_partial_arrival": {
+    "event": "revision",
+    "time": 8,
+    "patch": [
+      {
+        "key": [
+          "item",
+          "number"
+        ],
+        "before": {
+          "value": 85,
+          "sources": [
+            "doc3"
+          ],
+          "status": "valid",
+          "scope": "restricted",
+          "time": 6,
+          "event": "restore"
+        },
+        "after": {
+          "value": 87,
+          "sources": [
+            "8a"
+          ],
+          "status": "valid",
+          "scope": "restricted",
+          "time": 8,
+          "event": "revision"
+        },
+        "changes": [
+          "sources",
+          "value"
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "item",
+        "8a"
+      ]
+    ],
+    "references": [],
+    "resolved": [
+      [
+        "item",
+        "7",
+        "8a"
+      ]
+    ],
+    "links": []
+  },
+  "unlinked_ban_and_expiry": [
+    "GO",
+    "HOLD",
+    "GO"
+  ],
+  "different_object_and_map_version": true
+}

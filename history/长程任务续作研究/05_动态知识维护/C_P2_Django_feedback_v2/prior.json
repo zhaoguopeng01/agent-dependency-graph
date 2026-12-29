@@ -1,0 +1,1669 @@
+{
+  "source": "C_P2_Django_v1",
+  "manifest_sha256": "63d052ea73b6f5f897d7e9c546f3440aa7e389ffd82e28f2e0fa44373055eb67",
+  "model": {
+    "name": "gpt-6.2-sol",
+    "effort": "medium",
+    "client": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5"
+  },
+  "budget": {
+    "total": 128000,
+    "packet": 16384,
+    "body": 4096
+  },
+  "notes": [
+    "仅供事后对照，不进入维护、撰稿或盲评。原长度沿用冻结的 o200k_base 计量。",
+    "主成本按每次输入加输出计算，含缓存输入与失败请求。交接包长度不另外计费。",
+    "主结果 V 和 A 为预算内交接与成稿。停写时 selected 仅列争议件，B4 复原件另列。",
+    "诊断 nativeV 沿用原语义评分，A 只统计实际追加成稿。未送写为 null，合计 combined 含主成本。"
+  ],
+  "summary": {
+    "all": {
+      "main": {
+        "n": 10,
+        "issued": 0,
+        "V": 0,
+        "A": 0,
+        "maint": 832516,
+        "reader": 0,
+        "total": 832516,
+        "budget_over": 31845,
+        "issues": {
+          "over_packet": 8,
+          "budget": 1,
+          "hold": 1
+        },
+        "calls": 27
+      },
+      "diagnostic": {
+        "issued": 8,
+        "nativeV_sent": 8,
+        "A": 7,
+        "reader": 196760,
+        "calls": 8
+      },
+      "combined": 1029276
+    },
+    "stages": {
+      "T1": {
+        "main": {
+          "n": 5,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 378606,
+          "reader": 0,
+          "total": 378606,
+          "budget_over": 0,
+          "issues": {
+            "over_packet": 5,
+            "budget": 0,
+            "hold": 0
+          },
+          "calls": 13
+        },
+        "diagnostic": {
+          "issued": 5,
+          "nativeV_sent": 5,
+          "A": 4,
+          "reader": 121700,
+          "calls": 5
+        },
+        "combined": 500306
+      },
+      "T2": {
+        "main": {
+          "n": 5,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 453910,
+          "reader": 0,
+          "total": 453910,
+          "budget_over": 31845,
+          "issues": {
+            "over_packet": 3,
+            "budget": 1,
+            "hold": 1
+          },
+          "calls": 14
+        },
+        "diagnostic": {
+          "issued": 3,
+          "nativeV_sent": 3,
+          "A": 3,
+          "reader": 75060,
+          "calls": 3
+        },
+        "combined": 528970
+      }
+    },
+    "arms": {
+      "B3": {
+        "main": {
+          "n": 2,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 178748,
+          "reader": 0,
+          "total": 178748,
+          "budget_over": 0,
+          "issues": {
+            "over_packet": 2,
+            "budget": 0,
+            "hold": 0
+          },
+          "calls": 4
+        },
+        "diagnostic": {
+          "issued": 2,
+          "nativeV_sent": 2,
+          "A": 2,
+          "reader": 44260,
+          "calls": 2
+        },
+        "combined": 223008
+      },
+      "B4": {
+        "main": {
+          "n": 2,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 243559,
+          "reader": 0,
+          "total": 243559,
+          "budget_over": 31845,
+          "issues": {
+            "over_packet": 1,
+            "budget": 1,
+            "hold": 0
+          },
+          "calls": 13
+        },
+        "diagnostic": {
+          "issued": 1,
+          "nativeV_sent": 1,
+          "A": 1,
+          "reader": 21330,
+          "calls": 1
+        },
+        "combined": 264889
+      },
+      "G0": {
+        "main": {
+          "n": 2,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 91952,
+          "reader": 0,
+          "total": 91952,
+          "budget_over": 0,
+          "issues": {
+            "over_packet": 1,
+            "budget": 0,
+            "hold": 1
+          },
+          "calls": 3
+        },
+        "diagnostic": {
+          "issued": 1,
+          "nativeV_sent": 1,
+          "A": 1,
+          "reader": 24635,
+          "calls": 1
+        },
+        "combined": 116587
+      },
+      "G2": {
+        "main": {
+          "n": 2,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 178047,
+          "reader": 0,
+          "total": 178047,
+          "budget_over": 0,
+          "issues": {
+            "over_packet": 2,
+            "budget": 0,
+            "hold": 0
+          },
+          "calls": 4
+        },
+        "diagnostic": {
+          "issued": 2,
+          "nativeV_sent": 2,
+          "A": 1,
+          "reader": 51731,
+          "calls": 2
+        },
+        "combined": 229778
+      },
+      "G3": {
+        "main": {
+          "n": 2,
+          "issued": 0,
+          "V": 0,
+          "A": 0,
+          "maint": 140210,
+          "reader": 0,
+          "total": 140210,
+          "budget_over": 0,
+          "issues": {
+            "over_packet": 2,
+            "budget": 0,
+            "hold": 0
+          },
+          "calls": 3
+        },
+        "diagnostic": {
+          "issued": 2,
+          "nativeV_sent": 2,
+          "A": 2,
+          "reader": 54804,
+          "calls": 2
+        },
+        "combined": 195014
+      }
+    }
+  },
+  "main": {
+    "T1": {
+      "B3": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 20851,
+        "body": null,
+        "maint": 88884,
+        "reader": 0,
+        "total": 88884,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T1/B3/result.json",
+        "sha": "b511bd4dc517e0dab49e92aca0dffe0d0d2812dd028079467c6b00fef747e4df",
+        "issued": false,
+        "reread": [
+          "1F10",
+          "1F11",
+          "1F14"
+        ],
+        "old_read": [],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 19782,
+        "note": 1060,
+        "over": 4467,
+        "selected": [
+          "1F14",
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "num_docs": 13,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 22727,
+          "reread": 66157
+        },
+        "usage": {
+          "input": 85212,
+          "output": 3672,
+          "reason": 191,
+          "cached": 0,
+          "wall": 60.85,
+          "retries": 0,
+          "n": 2,
+          "tokens": 88884
+        },
+        "packet_role": "candidate"
+      },
+      "B4": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 17647,
+        "body": null,
+        "maint": 83714,
+        "reader": 0,
+        "total": 83714,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T1/B4/result.json",
+        "sha": "f1a587594a4d03b7fedcc27ba93352d8da9dde245cd75c915de4fd80d000103d",
+        "issued": false,
+        "reread": [
+          "1F14",
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05a",
+          "1D05b",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D09a",
+          "1D10a",
+          "1D10b",
+          "1D10c",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_read": [],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 16087,
+        "note": 1548,
+        "over": 1263,
+        "selected": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "num_docs": 12,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "encode00": 7954,
+          "encode01": 8697,
+          "encode02": 11114,
+          "encode03": 10851,
+          "maintain": 9679,
+          "reread": 35419
+        },
+        "usage": {
+          "input": 74163,
+          "output": 9551,
+          "reason": 286,
+          "cached": 0,
+          "wall": 165.97,
+          "retries": 0,
+          "n": 6,
+          "tokens": 83714
+        },
+        "packet_role": "candidate"
+      },
+      "G0": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 21686,
+        "body": null,
+        "maint": 26472,
+        "reader": 0,
+        "total": 26472,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T1/G0/result.json",
+        "sha": "5af12cb7ea54405ce1e9023c1f5b5f8c08aaad9940f4c3f668bb572233ad8d80",
+        "issued": false,
+        "reread": [],
+        "old_read": [],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 21686,
+        "note": 0,
+        "over": 5302,
+        "selected": [
+          "1D02a",
+          "1D12a",
+          "1D11a",
+          "1D04a",
+          "1D05d",
+          "1D05f",
+          "1D05e",
+          "1D10c",
+          "1D10b",
+          "1D05c",
+          "1D07a",
+          "1D05b",
+          "1D09a",
+          "1D01a",
+          "1D08a",
+          "1D06a",
+          "1D10a",
+          "1D05a"
+        ],
+        "num_docs": 18,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 26472
+        },
+        "usage": {
+          "input": 22644,
+          "output": 3828,
+          "reason": 669,
+          "cached": 0,
+          "wall": 58.16,
+          "retries": 0,
+          "n": 1,
+          "tokens": 26472
+        },
+        "packet_role": "candidate",
+        "blocks": [],
+        "engine_selected": [
+          "command1",
+          "1D02a",
+          "1D12a",
+          "1D11a",
+          "1D04a",
+          "1D05d",
+          "1D05f",
+          "1D05e",
+          "1D10c",
+          "1D10b",
+          "1D05c",
+          "1D07a",
+          "1D05b",
+          "1D09a",
+          "1D01a",
+          "1D08a",
+          "1D06a",
+          "1D10a",
+          "1D05a"
+        ]
+      },
+      "G2": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 22992,
+        "body": null,
+        "maint": 91121,
+        "reader": 0,
+        "total": 91121,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T1/G2/result.json",
+        "sha": "89ee06727455ec9c4dc6128807ce57099d0e0b8047edd54bece496361b7a14cb",
+        "issued": false,
+        "reread": [
+          "1F06",
+          "1F10",
+          "1F11",
+          "1F14"
+        ],
+        "old_read": [],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 19782,
+        "note": 3123,
+        "over": 6608,
+        "selected": [
+          "1F14",
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "num_docs": 13,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 22869,
+          "reread": 68252
+        },
+        "usage": {
+          "input": 86837,
+          "output": 4284,
+          "reason": 171,
+          "cached": 0,
+          "wall": 67.44,
+          "retries": 0,
+          "n": 2,
+          "tokens": 91121
+        },
+        "packet_role": "candidate"
+      },
+      "G3": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 22004,
+        "body": null,
+        "maint": 88415,
+        "reader": 0,
+        "total": 88415,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T1/G3/result.json",
+        "sha": "b669c1d6a97dfc3fe4c5d752b686c72d3fed32ebefd343996b91045235df80ba",
+        "issued": false,
+        "reread": [
+          "1F03",
+          "1F10",
+          "1F11",
+          "1F14"
+        ],
+        "old_read": [],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 21667,
+        "note": 315,
+        "over": 5620,
+        "selected": [
+          "1F03",
+          "1F14",
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "num_docs": 14,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 23003,
+          "reread": 65412
+        },
+        "usage": {
+          "input": 87582,
+          "output": 833,
+          "reason": 331,
+          "cached": 0,
+          "wall": 19.43,
+          "retries": 0,
+          "n": 2,
+          "tokens": 88415
+        },
+        "packet_role": "candidate"
+      }
+    },
+    "T2": {
+      "B3": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 17101,
+        "body": null,
+        "maint": 89864,
+        "reader": 0,
+        "total": 89864,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T2/B3/result.json",
+        "sha": "262ba4c8ed852a0673bcc98151da555f618dbf88b1e2e1b40c611768080a37c9",
+        "issued": false,
+        "reread": [
+          "1D04a",
+          "1D05d",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "2F20",
+          "2F22",
+          "2F23"
+        ],
+        "old_read": [
+          "1D04a",
+          "1D05d",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 16343,
+        "note": 750,
+        "over": 717,
+        "selected": [
+          "1D06a",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "num_docs": 14,
+        "old_selected": [
+          "1D06a",
+          "1D11a"
+        ],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 30791,
+          "reread": 59073
+        },
+        "usage": {
+          "input": 85858,
+          "output": 4006,
+          "reason": 315,
+          "cached": 0,
+          "wall": 63.95,
+          "retries": 0,
+          "n": 2,
+          "tokens": 89864
+        },
+        "packet_role": "candidate"
+      },
+      "B4": {
+        "issue": "budget",
+        "V": false,
+        "A": false,
+        "packet": null,
+        "body": null,
+        "maint": 159845,
+        "reader": 0,
+        "total": 159845,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T2/B4/result.json",
+        "sha": "28cf0c7bc5b674421c04fbfc22838a4b937b573838ef3ca6504465b24ed1d48f",
+        "issued": false,
+        "reread": [
+          "1F13",
+          "1F14",
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D09a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "2F22",
+          "2F23",
+          "2D01a",
+          "2D02a",
+          "2D03a",
+          "2D04a",
+          "2D05a",
+          "2D06a",
+          "2D07a",
+          "2D08a",
+          "2D09a",
+          "2D11a",
+          "2D12c",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D16a",
+          "2D17a",
+          "2D17b",
+          "2D18a",
+          "2D19a",
+          "2D20a",
+          "2D21a"
+        ],
+        "old_read": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D09a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F13",
+          "1F14"
+        ],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": null,
+        "note": null,
+        "over": null,
+        "selected": [],
+        "num_docs": 0,
+        "old_selected": [],
+        "old_in_citations": [],
+        "budget_over": 31845,
+        "fees": {
+          "encode00": 12585,
+          "encode01": 14193,
+          "encode02": 14496,
+          "encode03": 14743,
+          "encode04": 10370,
+          "maintain": 18259,
+          "reread": 75199
+        },
+        "usage": {
+          "input": 146010,
+          "output": 13835,
+          "reason": 754,
+          "cached": 17664,
+          "wall": 224.19,
+          "retries": 0,
+          "n": 7,
+          "tokens": 159845
+        },
+        "packet_role": "absent",
+        "prev_hash_audit": {
+          "frozen_state_sha256": "37d65bf6707c77b57f86976be36f9ac621622d07b256a3f188ff4221d52957eb",
+          "recorded_prev_hash": "4d0d7f6be8612fe196b3c9d9368612c28a668abb88e098a458dd8a7622d3e202",
+          "superseded": [
+            "u_0001",
+            "u_0007",
+            "u_0010",
+            "u_0013",
+            "u_0014",
+            "u_0017",
+            "u_0018",
+            "u_0021",
+            "u_0022",
+            "u_0023",
+            "u_0024",
+            "u_0026",
+            "u_0028",
+            "u_0029",
+            "u_0030"
+          ],
+          "rechecked": [
+            "u_0031"
+          ],
+          "explanation": "T1 文件哈希一致。旧版在 T2 调用后计算 prev_hash，重放共享元数据改动后与记录相符。"
+        }
+      },
+      "G0": {
+        "issue": "hold",
+        "V": false,
+        "A": false,
+        "packet": 6024,
+        "body": null,
+        "maint": 65480,
+        "reader": 0,
+        "total": 65480,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T2/G0/result.json",
+        "sha": "95b6b2a443c49c8035d73a90650eb7b8d85ba3c77a08b7f9282377726ce3d55d",
+        "issued": false,
+        "reread": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05a",
+          "1D05b",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D07a",
+          "1D08a",
+          "1D09a",
+          "1D10a",
+          "1D10b",
+          "1D10c",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_read": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05a",
+          "1D05b",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D07a",
+          "1D08a",
+          "1D09a",
+          "1D10a",
+          "1D10b",
+          "1D10c",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 5960,
+        "note": 62,
+        "over": 0,
+        "selected": [
+          "1D12a",
+          "2D17a",
+          "2D21a"
+        ],
+        "num_docs": 3,
+        "old_selected": [
+          "1D12a"
+        ],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 57745,
+          "review": 7735
+        },
+        "usage": {
+          "input": 57380,
+          "output": 8100,
+          "reason": 561,
+          "cached": 0,
+          "wall": 121.82,
+          "retries": 0,
+          "n": 2,
+          "tokens": 65480
+        },
+        "packet_role": "dispute_only",
+        "blocks": [
+          "1D12a",
+          "2D17a",
+          "2D21a"
+        ],
+        "engine_selected": []
+      },
+      "G2": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 21574,
+        "body": null,
+        "maint": 86926,
+        "reader": 0,
+        "total": 86926,
+        "prefetch": [],
+        "used": [],
+        "path": "runs/T2/G2/result.json",
+        "sha": "9a87879620954cc34ba26754b0588a811403f7b983e7abb64c5cb489c892ba31",
+        "issued": false,
+        "reread": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "2F20",
+          "2F22",
+          "2F23"
+        ],
+        "old_read": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b"
+        ],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 17617,
+        "note": 3835,
+        "over": 5190,
+        "selected": [
+          "1D05d",
+          "1D06a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D18a",
+          "2D19a",
+          "2D20a"
+        ],
+        "num_docs": 16,
+        "old_selected": [
+          "1D05d",
+          "1D06a"
+        ],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 31349,
+          "reread": 55577
+        },
+        "usage": {
+          "input": 81257,
+          "output": 5669,
+          "reason": 561,
+          "cached": 0,
+          "wall": 88.87,
+          "retries": 0,
+          "n": 2,
+          "tokens": 86926
+        },
+        "packet_role": "candidate"
+      },
+      "G3": {
+        "issue": "over_packet",
+        "V": false,
+        "A": false,
+        "packet": 25667,
+        "body": null,
+        "maint": 51795,
+        "reader": 0,
+        "total": 51795,
+        "prefetch": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F03",
+          "1F14"
+        ],
+        "used": [],
+        "path": "runs/T2/G3/result.json",
+        "sha": "53a210d7b04af82e5c2360e4071d277eacbc4cbd9354ac5a85c092681e1f835f",
+        "issued": false,
+        "reread": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F03",
+          "1F14"
+        ],
+        "old_read": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F03",
+          "1F14"
+        ],
+        "old_sent": [],
+        "old_used": [],
+        "doc_only": 25259,
+        "note": 380,
+        "over": 9283,
+        "selected": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D08a",
+          "2D09a",
+          "2D11a",
+          "2D12c",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "num_docs": 20,
+        "old_selected": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a"
+        ],
+        "old_in_citations": [],
+        "budget_over": 0,
+        "fees": {
+          "maintain": 51795
+        },
+        "usage": {
+          "input": 49838,
+          "output": 1957,
+          "reason": 1314,
+          "cached": 0,
+          "wall": 30.99,
+          "retries": 0,
+          "n": 1,
+          "tokens": 51795
+        },
+        "packet_role": "candidate",
+        "additional_by_backtracking": []
+      }
+    }
+  },
+  "diagnostic": {
+    "T1": {
+      "B3": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 2570,
+        "used": [
+          "1F14",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "cited": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F14"
+        ],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 23984,
+        "combined": 112868,
+        "usage": {
+          "input": 21285,
+          "output": 2699,
+          "reason": 0,
+          "cached": 0,
+          "wall": 44.55,
+          "retries": 0,
+          "n": 1,
+          "tokens": 23984
+        },
+        "path": "uncut/T1/B3/result.json",
+        "code": [
+          {
+            "start": 12,
+            "ok": true
+          },
+          {
+            "start": 27,
+            "ok": true
+          },
+          {
+            "start": 43,
+            "ok": true
+          }
+        ]
+      },
+      "B4": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 3104,
+        "used": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "cited": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05e",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 21330,
+        "combined": 105044,
+        "usage": {
+          "input": 18081,
+          "output": 3249,
+          "reason": 0,
+          "cached": 0,
+          "wall": 51.57,
+          "retries": 0,
+          "n": 1,
+          "tokens": 21330
+        },
+        "path": "uncut/T1/B4/result.json",
+        "code": [
+          {
+            "start": 10,
+            "ok": true
+          }
+        ]
+      },
+      "G0": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 2227,
+        "used": [
+          "1D11a",
+          "1D04a",
+          "1D10a",
+          "1D08a",
+          "1D05f",
+          "1D05d",
+          "1D05c",
+          "1D02a",
+          "1D12a",
+          "1D06a"
+        ],
+        "cited": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D11a",
+          "1D12a"
+        ],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 24635,
+        "combined": 51107,
+        "usage": {
+          "input": 22120,
+          "output": 2515,
+          "reason": 160,
+          "cached": 0,
+          "wall": 39.08,
+          "retries": 0,
+          "n": 1,
+          "tokens": 24635
+        },
+        "path": "uncut/T1/G0/result.json",
+        "code": [
+          {
+            "start": 10,
+            "ok": true
+          }
+        ]
+      },
+      "G2": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": false,
+        "size": 2731,
+        "used": [
+          "1D11a",
+          "1D04a",
+          "1D10a",
+          "1D10b",
+          "1F14",
+          "1D08a",
+          "1D02a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D12a",
+          "1D06a"
+        ],
+        "cited": [
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F14"
+        ],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 26318,
+        "combined": 117439,
+        "usage": {
+          "input": 23426,
+          "output": 2892,
+          "reason": 0,
+          "cached": 0,
+          "wall": 44.19,
+          "retries": 0,
+          "n": 1,
+          "tokens": 26318
+        },
+        "path": "uncut/T1/G2/result.json",
+        "code": [
+          {
+            "start": 14,
+            "ok": true
+          },
+          {
+            "start": 41,
+            "ok": false,
+            "detail": "unexpected indent (<unknown>, line 3)",
+            "line": 43
+          }
+        ]
+      },
+      "G3": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 2653,
+        "used": [
+          "1D04a",
+          "1D11a",
+          "1D10a",
+          "1D10b",
+          "1F14",
+          "1D08a",
+          "1D01a",
+          "1D12a",
+          "1D05f",
+          "1F03",
+          "1D05c",
+          "1D05d",
+          "1D02a",
+          "1D06a"
+        ],
+        "cited": [
+          "1D01a",
+          "1D02a",
+          "1D04a",
+          "1D05c",
+          "1D05d",
+          "1D05f",
+          "1D06a",
+          "1D08a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "1D12a",
+          "1F03",
+          "1F14"
+        ],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 25433,
+        "combined": 113848,
+        "usage": {
+          "input": 22438,
+          "output": 2995,
+          "reason": 192,
+          "cached": 0,
+          "wall": 45.81,
+          "retries": 0,
+          "n": 1,
+          "tokens": 25433
+        },
+        "path": "uncut/T1/G3/result.json",
+        "code": [
+          {
+            "start": 12,
+            "ok": true
+          }
+        ]
+      }
+    },
+    "T2": {
+      "B3": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 2614,
+        "used": [
+          "1D06a",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "cited": [
+          "1D06a",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "old_used": [
+          "1D06a",
+          "1D11a"
+        ],
+        "old_in_citations": [
+          "1D06a",
+          "1D11a"
+        ],
+        "reader": 20276,
+        "combined": 110140,
+        "usage": {
+          "input": 17537,
+          "output": 2739,
+          "reason": 0,
+          "cached": 0,
+          "wall": 61.34,
+          "retries": 0,
+          "n": 1,
+          "tokens": 20276
+        },
+        "path": "uncut/T2/B3/result.json",
+        "code": [
+          {
+            "start": 12,
+            "ok": true
+          }
+        ]
+      },
+      "B4": {
+        "kind": "no_candidate",
+        "issued": false,
+        "nativeV": false,
+        "A": null,
+        "size": null,
+        "used": [],
+        "cited": [],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 0,
+        "combined": 159845,
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "reason": 0,
+          "cached": 0,
+          "wall": 0,
+          "retries": 0,
+          "n": 0,
+          "tokens": 0
+        },
+        "path": "uncut/T2/B4/result.json",
+        "code": []
+      },
+      "G0": {
+        "kind": "no_candidate",
+        "issued": false,
+        "nativeV": false,
+        "A": null,
+        "size": null,
+        "used": [],
+        "cited": [],
+        "old_used": [],
+        "old_in_citations": [],
+        "reader": 0,
+        "combined": 65480,
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "reason": 0,
+          "cached": 0,
+          "wall": 0,
+          "retries": 0,
+          "n": 0,
+          "tokens": 0
+        },
+        "path": "uncut/T2/G0/result.json",
+        "code": []
+      },
+      "G2": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 3264,
+        "used": [
+          "1D05d",
+          "1D06a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D18a",
+          "2D19a",
+          "2D20a"
+        ],
+        "cited": [
+          "1D05d",
+          "1D06a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D18a",
+          "2D19a",
+          "2D20a"
+        ],
+        "old_used": [
+          "1D05d",
+          "1D06a"
+        ],
+        "old_in_citations": [
+          "1D05d",
+          "1D06a"
+        ],
+        "reader": 25413,
+        "combined": 112339,
+        "usage": {
+          "input": 22010,
+          "output": 3403,
+          "reason": 0,
+          "cached": 0,
+          "wall": 52.61,
+          "retries": 0,
+          "n": 1,
+          "tokens": 25413
+        },
+        "path": "uncut/T2/G2/result.json",
+        "code": [
+          {
+            "start": 8,
+            "ok": true
+          },
+          {
+            "start": 38,
+            "ok": true
+          }
+        ]
+      },
+      "G3": {
+        "kind": "supplement",
+        "issued": true,
+        "nativeV": true,
+        "A": true,
+        "size": 2945,
+        "used": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12c",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "cited": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a",
+          "2D01a",
+          "2D05a",
+          "2D06a",
+          "2D09a",
+          "2D11a",
+          "2D12c",
+          "2D12d",
+          "2D12f",
+          "2D13a",
+          "2D15a",
+          "2D17a",
+          "2D17b",
+          "2D20a",
+          "2D21a"
+        ],
+        "old_used": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a"
+        ],
+        "old_in_citations": [
+          "1D05d",
+          "1D06a",
+          "1D10a",
+          "1D10b",
+          "1D11a"
+        ],
+        "reader": 29371,
+        "combined": 81166,
+        "usage": {
+          "input": 26103,
+          "output": 3268,
+          "reason": 125,
+          "cached": 0,
+          "wall": 51.02,
+          "retries": 0,
+          "n": 1,
+          "tokens": 29371
+        },
+        "path": "uncut/T2/G3/result.json",
+        "code": []
+      }
+    }
+  },
+  "residual_B4": {
+    "not_committed": true,
+    "before": 84646,
+    "after": 159845,
+    "last_part": "reread",
+    "selected": [
+      "1D06a",
+      "1D11a",
+      "2F22",
+      "2D01a",
+      "2D05a",
+      "2D06a",
+      "2D11a",
+      "2D12d",
+      "2D13a",
+      "2D15a",
+      "2D17a",
+      "2D18a",
+      "2D20a"
+    ],
+    "size": 17711,
+    "issued": false,
+    "num_docs": 13,
+    "old_selected": [
+      "1D06a",
+      "1D11a"
+    ],
+    "over": 1327
+  }
+}

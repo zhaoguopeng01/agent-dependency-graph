@@ -1,0 +1,22 @@
+# Local compatibility choices for macOS arm64, CPython 3.12. Not authors' exact versions.
+networkx==3.5
+numpy==2.2.6
+pandas==2.2.3
+pydantic==2.11.7
+PyYAML==6.0.2
+rich==14.1.0
+scikit-learn==1.6.1
+scipy==1.15.3
+tqdm==4.67.1
+pytest==8.4.2
+setuptools==80.9.0
+wheel==0.45.1
+jsonschema==4.25.1
+# Frozen Graphiti import dependencies, for upstream offline mocks only
+python-dotenv==1.2.3
+neo4j==6.2.0
+openai==3.2.0
+tenacity==9.1.4
+posthog==7.39.1
+httpx==0.28.1
+httpcore==1.0.9

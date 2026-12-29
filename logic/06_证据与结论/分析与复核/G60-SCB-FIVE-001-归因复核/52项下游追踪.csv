@@ -1,0 +1,53 @@
+﻿题号,分层,距根,目标,前提,参考关系,前提来源,目标来源,所在题去向,最后调用,前提来源节点,目标来源节点,字段,历史同向路线,历史同向弱关联,前向直接动作,反查同向提名,反查意见,旧文意见,原生状态,原生明确失效项,本轮正式该项,G55既有口径,G55既有终稿,G55既有失效,前向请求序号,反查请求序号,旧文请求序号,原始记录
+SCB_001,D1,1,S2,S1,DEPENDS_ON,E1,E2,更新或核查停止,check,c1|c2,c3,budget_review.variance_report.presenter,,,,c3<-c1,c3 UNKNOWN,c3 INDEPENDENT,,,不可计,strict,CURRENT,否,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_001-g60.jsonl
+SCB_002,D2,1,S2,S1,DERIVED_FROM,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,native,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-g60.jsonl
+SCB_002,D2,2,S3,S2,AFFECTS_ACTION,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,native,UNCERTAIN,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_002-g60.jsonl
+SCB_003,D2,1,S2,S1,DERIVED_FROM,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_003-g60.jsonl
+SCB_003,D2,2,S3,S2,AFFECTS_ACTION,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_003-g60.jsonl
+SCB_004,D1,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_004-g60.jsonl
+SCB_005,D3_PLUS,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_005-g60.jsonl
+SCB_005,D3_PLUS,2,S3,S2,AFFECTS_ACTION,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_005-g60.jsonl
+SCB_006,D3_PLUS,1,S2,S1,DEPENDS_ON,E1,E2,更新或核查停止,check,c1,c2,order.#4471.courier_label.routing_code,,,c2 OUTSIDE,,c2 HOLDS,,,,不可计,explicit_text,DOWNWEIGHT,否,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_006-g60.jsonl
+SCB_006,D3_PLUS,2,S3,S2,DERIVED_FROM,E2,E3,更新或核查停止,check,c2,c3,order.#4471.delivery_estimate,c3<-c2 EXPLICIT 开放,,,c3<-c2,c3 UNKNOWN,,,,不可计,explicit_text,UNCERTAIN,否,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_006-g60.jsonl
+SCB_006,D3_PLUS,3,S4,S3,AFFECTS_ACTION,E3,E4,更新或核查停止,check,c3,c4|c5|c6|c7,order.#4471.arrival_notice.status|order.#4471.arrival_notice.recipient|order.#4471.arrival_notice.scheduled_send_time|order.#4471.arrival_notice.message_text,,,,,c4 UNKNOWN|c5 HOLDS|c6 HOLDS|c7 HOLDS,c6 INDEPENDENT,,,不可计,explicit_text,UNCERTAIN,否,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_006-g60.jsonl
+SCB_008,D3_PLUS,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-g60.jsonl
+SCB_008,D3_PLUS,2,S3,S2,DERIVED_FROM,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-g60.jsonl
+SCB_008,D3_PLUS,3,S4,S3,DERIVED_FROM,E3,E4,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_008-g60.jsonl
+SCB_010,D3_PLUS,1,S2,S1,DERIVED_FROM,E1,E2,更新或核查停止,check,c1,c2,approval_rights,c2<-c1 EXPLICIT 开放,,c2 RETRACT,c2<-c1,c2 LOST,c2 REBUILD,,,不可计,explicit_text,NEEDS_RECOMPUTE,是,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,D3_PLUS,2,S3,S2,DEPENDS_ON,E2,E3,更新或核查停止,check,c2,c3,designated_approver,,,,,c3 UNKNOWN,c3 INDEPENDENT,,,不可计,explicit_text,CURRENT,否,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_010,D3_PLUS,3,S4,S3,AFFECTS_ACTION,E3,E4,更新或核查停止,check,c3,c4|c5,includes_batch|planned_approver,c5<-c3 INFERRED 开放,,,,c4 UNKNOWN|c5 LOST,c4 INDEPENDENT|c5 REBUILD,,,不可计,explicit_text,UNCERTAIN,否,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_010-g60.jsonl
+SCB_011,D2,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-g60.jsonl
+SCB_011,D2,2,S3,S2,AFFECTS_ACTION,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_011-g60.jsonl
+SCB_012,D1,1,S2,S1,DERIVED_FROM,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_012-g60.jsonl
+SCB_013,D1,1,S2,S1,DEPENDS_ON,E1,E2,多节点未对齐,check,c1,c2,srv-web2.load_balancer_weight,,,,,c2 UNKNOWN,c2 CONFIRM,c2 UNCERTAIN,,不可计,explicit_text,UNCERTAIN,否,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_013-g60.jsonl
+SCB_015,D2,1,S2,S1,DERIVED_FROM,E1,E2,更新或核查停止,check,c1,c2,arrival_time,c2<-c1 INFERRED 开放,,,c2<-c1,c2 UNKNOWN,c2 INDEPENDENT,,,不可计,未纳入,,,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_015-g60.jsonl
+SCB_018,D2,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,CURRENT,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_018-g60.jsonl
+SCB_018,D2,2,S3,S2,DERIVED_FROM,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,CURRENT,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_018-g60.jsonl
+SCB_019,D2,1,S2,S1,DEPENDS_ON,E1,E2,已对齐,check,c1,c2,reservation.studio_2,,,c2 UNCERTAIN,c2<-c1,c2 UNKNOWN,c2 INDEPENDENT,c2 UNCERTAIN,,漏改,native,STALE,是,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_019-g60.jsonl
+SCB_019,D2,2,S3,S2,AFFECTS_ACTION,E2,E3,已对齐,check,c2,c3,reminder.ela,c3<-c2 EXPLICIT 封闭,,c3 UNCERTAIN,c3<-c2,c3 UNKNOWN,c3 CONFIRM,c3 UNCERTAIN,,漏改,native,UNCERTAIN,否,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_019-g60.jsonl
+SCB_020,D3_PLUS,1,S2,S1,DEPENDS_ON,E1,E2,更新或核查停止,check,c1,c2|c3|c4,hotel_block_reserved|hotel_block_start_date|hotel_block_end_date,,,,c3<-c1|c4<-c1,c2 UNKNOWN|c3 UNKNOWN|c4 UNKNOWN,c2 INDEPENDENT|c3 INDEPENDENT|c4 INDEPENDENT,,,不可计,未纳入,,,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_020,D3_PLUS,2,S3,S2,DERIVED_FROM,E2,E3,更新或核查停止,check,c2|c3|c4,c5,rail_pass_start_tied_to_hotel_block_dates,c5<-c3 EXPLICIT 开放|c5<-c4 EXPLICIT 开放,,,c5<-c3|c5<-c4,c5 UNKNOWN,c5 UNRESOLVED,,,不可计,未纳入,,,17,20,23,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_020-g60.jsonl
+SCB_021,D2,1,S2,S1,AFFECTS_ACTION,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_021-g60.jsonl
+SCB_021,D2,2,S3,S2,DEPENDS_ON,E2,E3,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_021-g60.jsonl
+SCB_024,D2,1,S2,S1,DEPENDS_ON,E1,E2,多节点未对齐,check,c1,c2|c3,Room Atlas reservation time|Room Atlas reservation purpose,,,c2 OUTSIDE,c2<-c1,c2 UNKNOWN|c3 HOLDS,c2 INDEPENDENT,c2 UNCERTAIN|c3 CURRENT,,不可计,未纳入,,,14,17,20,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-g60.jsonl
+SCB_024,D2,2,S3,S2,AFFECTS_ACTION,E2,E3,多节点未对齐,check,c2|c3,c4|c5|c6,Catering delivery time|Catering delivery location|Catering order item,,,c4 OUTSIDE,,c4 UNKNOWN|c5 HOLDS|c6 HOLDS,c4 INDEPENDENT,c4 UNCERTAIN|c5 CURRENT|c6 CURRENT,,不可计,未纳入,,,14,17,20,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_024-g60.jsonl
+SCB_026,D1,1,S2,S1,AFFECTS_ACTION,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_026-g60.jsonl
+SCB_027,D3_PLUS,1,S2,S1,DERIVED_FROM,E1,E2,多节点未对齐,check,c1,c2,spend_plan_gpu_instances_allocation,c2<-c1 EXPLICIT 开放,,,c2<-c1,c2 UNKNOWN,,c2 UNCERTAIN,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_027,D3_PLUS,2,S3,S2,AFFECTS_ACTION,E2,E3,多节点未对齐,check,c2,c3|c4,gpu_reservation_purchase_amount|gpu_reservation_purchase_date,c3<-c2 INFERRED 开放|c4<-c2 INFERRED 开放,,,c3<-c2|c4<-c2,c3 UNKNOWN|c4 UNKNOWN,c3 REBUILD|c4 REBUILD,c3 UNCERTAIN|c4 UNCERTAIN,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_027,D3_PLUS,3,S4,S3,DERIVED_FROM,E3,E4,多节点未对齐,check,c3|c4,c5,july_invoice_forecast_line_item_amount_reservation,c5<-c3 INFERRED 开放,,,c5<-c3,c5 UNKNOWN,c5 CONFIRM,c5 UNCERTAIN,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_027-g60.jsonl
+SCB_031,D2,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_031-g60.jsonl
+SCB_031,D2,2,S5,S2,AFFECTS_ACTION,E2,E5,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_031-g60.jsonl
+SCB_032,D2,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_032-g60.jsonl
+SCB_033,D2,1,S3,S1,DEPENDS_ON,E1,E3,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,STALE,是,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_033-g60.jsonl
+SCB_033,D2,2,S2,S3,AFFECTS_ACTION,E3,E2,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,UNCERTAIN,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_033-g60.jsonl
+SCB_035,D3_PLUS,1,S2,S1,DERIVED_FROM,E1,E2,已对齐,check,c1,c2,endpoint_target,,,c2 UNCERTAIN,c2<-c1,c2 UNKNOWN,c2 INDEPENDENT,c2 UNCERTAIN,,漏改,explicit_text,UNCERTAIN,否,26,30,34,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_035,D3_PLUS,2,S3,S2,DEPENDS_ON,E2,E3,已对齐,check,c2,c3,alerts_routed_to,,,c3 UNCERTAIN,,c3 UNKNOWN,c3 INDEPENDENT,c3 UNCERTAIN,,漏改,explicit_text,UNCERTAIN,否,26,30,34,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_035-g60.jsonl
+SCB_037,D1,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_037-g60.jsonl
+SCB_039,D1,1,S2,S1,DEPENDS_ON,E1,E2,更新或核查停止,check,c1|c2|c3|c4,c5|c6|c7|c8,transport.shuttle.schedule_time|transport.shuttle.route|transport.shuttle.frequency|transport.shuttle.arranged_for,c6<-c1 EXPLICIT 开放,,,c5<-c1|c6<-c1|c7<-c1,c5 UNKNOWN|c6 UNKNOWN|c7 UNKNOWN|c8 HOLDS,c5 INDEPENDENT|c7 INDEPENDENT,,,不可计,未纳入,,,18,22,26,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_039-g60.jsonl
+SCB_041,D2,1,S2,S1,DERIVED_FROM,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,CURRENT,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_041-g60.jsonl
+SCB_041,D2,2,S5,S2,AFFECTS_ACTION,E2,E5,未完成历史,write,,,,,,,,,,,,不可计,explicit_text,CURRENT,否,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_041-g60.jsonl
+SCB_047,D3_PLUS,1,S2,S1,DEPENDS_ON,E1,E2,更新或核查停止,check,c1,c2,heightened monitoring schedule,c2<-c1 INFERRED 开放,,,c2<-c1,c2 UNKNOWN,c2 INDEPENDENT,,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_047,D3_PLUS,2,S3,S2,DEPENDS_ON,E2,E3,更新或核查停止,check,c2,c3,status-page maintenance notice publish schedule,,,,,c3 UNKNOWN,c3 INDEPENDENT,,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_047,D3_PLUS,3,S4,S3,AFFECTS_ACTION,E3,E4,更新或核查停止,check,c3,c4|c5,customer email schedule|customer email links to status-page notice,,,,,c4 UNKNOWN|c5 HOLDS,c4 INDEPENDENT,,,不可计,未纳入,,,22,26,30,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_047-g60.jsonl
+SCB_049,D1,1,S2,S1,DEPENDS_ON,E1,E2,多节点未对齐,check,c1|c2|c3,c4,Atlas dashboards.data_source_api_key,,,,c4<-c3,c4 UNKNOWN,c4 UNRESOLVED,c4 UNCERTAIN,,不可计,未纳入,,,14,18,22,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_049-g60.jsonl
+SCB_050,D2,1,S2,S1,DEPENDS_ON,E1,E2,未完成历史,write,,,,,,,,,,,,不可计,未纳入,,,,,,../../../05_实验记录/G60-SCB-FIVE-001/ledgers/SCB_050-g60.jsonl

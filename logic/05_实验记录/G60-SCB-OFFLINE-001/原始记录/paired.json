@@ -1,0 +1,4476 @@
+{
+  "bundles": [
+    {
+      "method": "g60",
+      "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+      "predictions": [
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        }
+      ],
+      "receipts": [
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "a243eba687eb06c505ee153bf8ead4da9488411424425634158f2736837211f8",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "e456ab853e7cdcda5b3b377e1fdc3ad93d8b419fd723ce08c5b778c706e77fca",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "94d497363882f631663ff3bdfa1ab756431b346c2262858d56e94470ba138e3a",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "461a1f0bfd2959723e78806c04921af68fec9fa8adceade033429a794ebaa195",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "db77e74ea601db7e715b8a636e2a88d8c80b7594034dbd2f8001b40a83d5e809",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "fe54b380b586cbc46c3df08fe05210cd582d8b5162da132ce1fb86890be3d90c",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "748924f0eb948d868a527e6ddde05351dad798cdef12f3d45c34d99b5eb63e95",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "c4b9cd7edad4908d131bc62d0c0271302c510441b0229afddd7ece72396d042d",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "47eef58ada97d9fdb17508679fc5c892f4c1b7fa7d3513c4ed1fe12da06937f6",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "g60",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "03afe4db3a5fca92212007326584830e1f2bee4a7e9049ca51683ca37459bfda",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        }
+      ],
+      "sha256": "a9a00840e13eb78bc351e1aef9dd177006ef0749b8d165dff6626cd3f451ca88"
+    },
+    {
+      "method": "cup_cascade",
+      "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+      "predictions": [
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "p_00001"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "P"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "p_00001",
+            "p_00002"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "P"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "p_00001",
+            "p_00002",
+            "p_00003"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "H2",
+            "p_00004": "P"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "STALE",
+            "p_00004": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "p_00001",
+            "p_00002",
+            "p_00003",
+            "p_00004"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "H2",
+            "p_00004": "H3",
+            "p_00005": "P"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "STALE",
+            "p_00004": "STALE",
+            "p_00005": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "p_00001",
+            "p_00002"
+          ],
+          "observations": {
+            "p_00001": "initial",
+            "p_00002": "derived"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "p_00001"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "P"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "p_00001",
+            "p_00002"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "P"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "p_00001",
+            "p_00002",
+            "p_00003"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "H2",
+            "p_00004": "P"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "STALE",
+            "p_00004": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "p_00001",
+            "p_00002",
+            "p_00003",
+            "p_00004"
+          ],
+          "observations": {
+            "p_00001": "H0",
+            "p_00002": "H1",
+            "p_00003": "H2",
+            "p_00004": "H3",
+            "p_00005": "P"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE",
+            "p_00003": "STALE",
+            "p_00004": "STALE",
+            "p_00005": "CURRENT"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "p_00001",
+            "p_00002"
+          ],
+          "observations": {
+            "p_00001": "initial",
+            "p_00002": "derived"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "p_00001": "STALE",
+            "p_00002": "STALE"
+          }
+        }
+      ],
+      "receipts": [
+        {
+          "calls": 23,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "8c2db8e820cd689cb535b5b86f75c80d70f7b54c721c678f8faffd1c5998b3de",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 34,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "98399371f8f67ea88beab1461767c06a9840793be7769012f56e1d08ce373aa1",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 44,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "0f79f494d1331342cd3f2d9c7b093baa7ddb89c587a564497aeb34a86b01efe3",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 54,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "4378af8e654deb5ad794cbdff443c890cf40f7287d000920a6c89e8919868ad4",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 27,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "35a876204dc3fd65bf899f60b37811363299d5f635f90d173246c977ee6d7e5f",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 23,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "06b7d29a52e036fe35e0c434bfe09e164f38dc5a5d5bee7e3a1b61d93962319b",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 34,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "72e5f6b61ae78d3bfb07890a0bcd8d1466e714b4faad62385a79d498dd0a8661",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 44,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "820875126b65a688299f127e3ea6103152af4cf7fae6de93094618c0af1d62c8",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 54,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "362f9d27c1eb3192b33cbc680eed456224c901fce73975ff3034116fd7589a3b",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 27,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "cup_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "3fd80eae8ffb57314b7b21d1db857168c740b2ead96714d2ce5c08d167dace70",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        }
+      ],
+      "sha256": "ab8b91cd5b9d62b697465055c7b8b9412b5200cc3626ac20fd8959f8e5485094"
+    },
+    {
+      "method": "stategraph",
+      "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+      "predictions": [
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "H2",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd": "H3",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "H2",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd": "STALE",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255"
+          ],
+          "observations": {
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f": "initial",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255": "derived"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f": "HISTORICAL",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "H2",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5"
+          ],
+          "observations": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "P",
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd": "H3",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "H1",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "H2",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a": "CURRENT",
+            "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd": "STALE",
+            "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1": "STALE",
+            "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901": "STALE",
+            "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255"
+          ],
+          "observations": {
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f": "initial",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255": "derived"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f": "HISTORICAL",
+            "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255": "STALE"
+          }
+        }
+      ],
+      "receipts": [
+        {
+          "calls": 6,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "21594347b0019afb8c9c587aabb7c889ad2b7f93ba73e269424adea2e0e3a398",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 11,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "913f1308a1036270914776ed8dd664d657f85c3e9ab55d1cb93c30ffd8edcfb5",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 15,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "2ca97bd9d89cf49228465fcedb66d45cb9c7a43b46c82eef8be771ccc6bf41ce",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 19,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "f7898586463d0e53ce0fe6998d36518d8d1a366eab45316e455f3dea933398eb",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 10,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "92c377bff7ed5987c0577db7da5d2dc0c3ed320246147e23edeab5e49cd9084b",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "e7e5794803d5a277d3851918b841e91b7c620b97ed67e0eb6ae31d9f514b41ce",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 11,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "8093450770337bb6cb7088addc3ba539129a7d883a574c13ede7fbf33943cca7",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 15,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "96317489966f146beb4b9cef01732f7ae99eb011bbd7c9b7bd2124d52d5979ba",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 19,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "438d6a163c6a067ee27a008816858b760399ec341b5de3bede8739601a751df8",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 10,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "stategraph",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "043f9cef7ef70b47e9095dccdf96e08bb74d57680d5ed9c289ed0b1488035619",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        }
+      ],
+      "sha256": "e39b1283acba79b5976b2ad8bf8f519cae6601d0ac8b7fafc05c5b00d5561e76"
+    },
+    {
+      "method": "full_context",
+      "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+      "predictions": [
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        }
+      ],
+      "receipts": [
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "a243eba687eb06c505ee153bf8ead4da9488411424425634158f2736837211f8",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "e456ab853e7cdcda5b3b377e1fdc3ad93d8b419fd723ce08c5b778c706e77fca",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "94d497363882f631663ff3bdfa1ab756431b346c2262858d56e94470ba138e3a",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "461a1f0bfd2959723e78806c04921af68fec9fa8adceade033429a794ebaa195",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "db77e74ea601db7e715b8a636e2a88d8c80b7594034dbd2f8001b40a83d5e809",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "fe54b380b586cbc46c3df08fe05210cd582d8b5162da132ce1fb86890be3d90c",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "748924f0eb948d868a527e6ddde05351dad798cdef12f3d45c34d99b5eb63e95",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "c4b9cd7edad4908d131bc62d0c0271302c510441b0229afddd7ece72396d042d",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "47eef58ada97d9fdb17508679fc5c892f4c1b7fa7d3513c4ed1fe12da06937f6",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "full_context",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "03afe4db3a5fca92212007326584830e1f2bee4a7e9049ca51683ca37459bfda",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        }
+      ],
+      "sha256": "0a59e9c1e640ba7daf65de8eb04fbb1eb73fb79f24105d8f3cacabaa20d7e5b7"
+    },
+    {
+      "method": "edge_cascade",
+      "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+      "predictions": [
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r1",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-0",
+          "invalidated": [
+            "z"
+          ],
+          "observations": {
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-1",
+          "invalidated": [
+            "a",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-2",
+          "invalidated": [
+            "a",
+            "b",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "lamp-3",
+          "invalidated": [
+            "a",
+            "b",
+            "c",
+            "z"
+          ],
+          "observations": {
+            "a": "H1",
+            "b": "H2",
+            "c": "H3",
+            "w": "P",
+            "z": "H0"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "STALE",
+            "b": "STALE",
+            "c": "STALE",
+            "w": "CURRENT",
+            "z": "STALE"
+          }
+        },
+        {
+          "alt_support": [],
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "invalidated": [
+            "a",
+            "b"
+          ],
+          "observations": {
+            "a": "initial",
+            "b": "derived"
+          },
+          "run_id": "r2",
+          "statuses": {
+            "a": "HISTORICAL",
+            "b": "NEEDS_RECOMPUTE"
+          }
+        }
+      ],
+      "receipts": [
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "a243eba687eb06c505ee153bf8ead4da9488411424425634158f2736837211f8",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "e456ab853e7cdcda5b3b377e1fdc3ad93d8b419fd723ce08c5b778c706e77fca",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "94d497363882f631663ff3bdfa1ab756431b346c2262858d56e94470ba138e3a",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "461a1f0bfd2959723e78806c04921af68fec9fa8adceade033429a794ebaa195",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "db77e74ea601db7e715b8a636e2a88d8c80b7594034dbd2f8001b40a83d5e809",
+          "reasoning": null,
+          "run_id": "r1",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "lamp-0",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "fe54b380b586cbc46c3df08fe05210cd582d8b5162da132ce1fb86890be3d90c",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 5,
+          "case_id": "lamp-1",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "748924f0eb948d868a527e6ddde05351dad798cdef12f3d45c34d99b5eb63e95",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 6,
+          "case_id": "lamp-2",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "c4b9cd7edad4908d131bc62d0c0271302c510441b0229afddd7ece72396d042d",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 7,
+          "case_id": "lamp-3",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "47eef58ada97d9fdb17508679fc5c892f4c1b7fa7d3513c4ed1fe12da06937f6",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        },
+        {
+          "calls": 4,
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "cost_microusd": 0,
+          "evidence": "publication_record",
+          "input_digest": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+          "method": "edge_cascade",
+          "mode": "synthetic_offline",
+          "model": null,
+          "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+          "prediction_digest": "03afe4db3a5fca92212007326584830e1f2bee4a7e9049ca51683ca37459bfda",
+          "reasoning": null,
+          "run_id": "r2",
+          "semantic_retries": 0,
+          "stop": "after_update_before_query",
+          "tokens": 0
+        }
+      ],
+      "sha256": "945182ed757c57dd856fc4af4092523ff2b7f815108285d8681d27de917e0c53"
+    }
+  ],
+  "inputs": [
+    {
+      "benchmark_version": "StateChangeBench-v5",
+      "case_id": "lamp-0",
+      "dependency_edges": [],
+      "depth_stratum": "D0",
+      "gold_direct_invalidated_states": [
+        "s0"
+      ],
+      "gold_downweighted_states": [],
+      "gold_invalidated_states": [
+        "s0"
+      ],
+      "gold_keep_states": [
+        "p"
+      ],
+      "gold_propagated_invalidated_states": [],
+      "gold_propagation": [
+        {
+          "depth": 0,
+          "effect": "stale",
+          "state_id": "s0"
+        }
+      ],
+      "gold_scoped_override_states": [],
+      "gold_status_after": {
+        "p": "current",
+        "s0": "stale"
+      },
+      "gold_topology": {
+        "root_state_id": "s0",
+        "stratum": "D0",
+        "structural_depth": 0
+      },
+      "gold_uncertain_states": [],
+      "history": [
+        {
+          "id": "H0",
+          "text": "Supply Z is available."
+        },
+        {
+          "id": "P",
+          "text": "The room has a north window."
+        }
+      ],
+      "new_observation": {
+        "id": "U",
+        "text": "Supply Z is offline indefinitely."
+      },
+      "new_states": [
+        {
+          "evidence_id": "U",
+          "state_id": "n"
+        }
+      ],
+      "old_states": [
+        {
+          "evidence_id": "H0",
+          "state_id": "s0"
+        },
+        {
+          "evidence_id": "P",
+          "state_id": "p"
+        }
+      ],
+      "root_revisions": [
+        {
+          "effect": "invalidate",
+          "new_state_id": "n",
+          "old_state_id": "s0"
+        }
+      ]
+    },
+    {
+      "benchmark_version": "StateChangeBench-v5",
+      "case_id": "lamp-1",
+      "dependency_edges": [
+        {
+          "dependent": "s1",
+          "edge_id": "e1",
+          "prerequisite": "s0",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        }
+      ],
+      "depth_stratum": "D1",
+      "gold_direct_invalidated_states": [
+        "s0"
+      ],
+      "gold_downweighted_states": [],
+      "gold_invalidated_states": [
+        "s0",
+        "s1"
+      ],
+      "gold_keep_states": [
+        "p"
+      ],
+      "gold_propagated_invalidated_states": [
+        "s1"
+      ],
+      "gold_propagation": [
+        {
+          "depth": 0,
+          "effect": "stale",
+          "state_id": "s0"
+        },
+        {
+          "depth": 1,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s1",
+          "via_prerequisite": "s0"
+        }
+      ],
+      "gold_scoped_override_states": [],
+      "gold_status_after": {
+        "p": "current",
+        "s0": "stale",
+        "s1": "stale"
+      },
+      "gold_topology": {
+        "root_state_id": "s0",
+        "stratum": "D1",
+        "structural_depth": 1
+      },
+      "gold_uncertain_states": [],
+      "history": [
+        {
+          "id": "H0",
+          "text": "Supply Z is available."
+        },
+        {
+          "id": "H1",
+          "text": "Relay A requires Supply Z."
+        },
+        {
+          "id": "P",
+          "text": "The room has a north window."
+        }
+      ],
+      "new_observation": {
+        "id": "U",
+        "text": "Supply Z is offline indefinitely."
+      },
+      "new_states": [
+        {
+          "evidence_id": "U",
+          "state_id": "n"
+        }
+      ],
+      "old_states": [
+        {
+          "evidence_id": "H0",
+          "state_id": "s0"
+        },
+        {
+          "evidence_id": "H1",
+          "state_id": "s1"
+        },
+        {
+          "evidence_id": "P",
+          "state_id": "p"
+        }
+      ],
+      "root_revisions": [
+        {
+          "effect": "invalidate",
+          "new_state_id": "n",
+          "old_state_id": "s0"
+        }
+      ]
+    },
+    {
+      "benchmark_version": "StateChangeBench-v5",
+      "case_id": "lamp-2",
+      "dependency_edges": [
+        {
+          "dependent": "s1",
+          "edge_id": "e1",
+          "prerequisite": "s0",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        },
+        {
+          "dependent": "s2",
+          "edge_id": "e2",
+          "prerequisite": "s1",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        }
+      ],
+      "depth_stratum": "D2",
+      "gold_direct_invalidated_states": [
+        "s0"
+      ],
+      "gold_downweighted_states": [],
+      "gold_invalidated_states": [
+        "s0",
+        "s1",
+        "s2"
+      ],
+      "gold_keep_states": [
+        "p"
+      ],
+      "gold_propagated_invalidated_states": [
+        "s1",
+        "s2"
+      ],
+      "gold_propagation": [
+        {
+          "depth": 0,
+          "effect": "stale",
+          "state_id": "s0"
+        },
+        {
+          "depth": 1,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s1",
+          "via_prerequisite": "s0"
+        },
+        {
+          "depth": 2,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s2",
+          "via_prerequisite": "s1"
+        }
+      ],
+      "gold_scoped_override_states": [],
+      "gold_status_after": {
+        "p": "current",
+        "s0": "stale",
+        "s1": "stale",
+        "s2": "stale"
+      },
+      "gold_topology": {
+        "root_state_id": "s0",
+        "stratum": "D2",
+        "structural_depth": 2
+      },
+      "gold_uncertain_states": [],
+      "history": [
+        {
+          "id": "H0",
+          "text": "Supply Z is available."
+        },
+        {
+          "id": "H1",
+          "text": "Relay A requires Supply Z."
+        },
+        {
+          "id": "H2",
+          "text": "Light B requires Relay A."
+        },
+        {
+          "id": "P",
+          "text": "The room has a north window."
+        }
+      ],
+      "new_observation": {
+        "id": "U",
+        "text": "Supply Z is offline indefinitely."
+      },
+      "new_states": [
+        {
+          "evidence_id": "U",
+          "state_id": "n"
+        }
+      ],
+      "old_states": [
+        {
+          "evidence_id": "H0",
+          "state_id": "s0"
+        },
+        {
+          "evidence_id": "H1",
+          "state_id": "s1"
+        },
+        {
+          "evidence_id": "H2",
+          "state_id": "s2"
+        },
+        {
+          "evidence_id": "P",
+          "state_id": "p"
+        }
+      ],
+      "root_revisions": [
+        {
+          "effect": "invalidate",
+          "new_state_id": "n",
+          "old_state_id": "s0"
+        }
+      ]
+    },
+    {
+      "benchmark_version": "StateChangeBench-v5",
+      "case_id": "lamp-3",
+      "dependency_edges": [
+        {
+          "dependent": "s1",
+          "edge_id": "e1",
+          "prerequisite": "s0",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        },
+        {
+          "dependent": "s2",
+          "edge_id": "e2",
+          "prerequisite": "s1",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        },
+        {
+          "dependent": "s3",
+          "edge_id": "e3",
+          "prerequisite": "s2",
+          "relation": "DEPENDS_ON",
+          "strength": "STRICT"
+        }
+      ],
+      "depth_stratum": "D3_PLUS",
+      "gold_direct_invalidated_states": [
+        "s0"
+      ],
+      "gold_downweighted_states": [],
+      "gold_invalidated_states": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "gold_keep_states": [
+        "p"
+      ],
+      "gold_propagated_invalidated_states": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "gold_propagation": [
+        {
+          "depth": 0,
+          "effect": "stale",
+          "state_id": "s0"
+        },
+        {
+          "depth": 1,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s1",
+          "via_prerequisite": "s0"
+        },
+        {
+          "depth": 2,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s2",
+          "via_prerequisite": "s1"
+        },
+        {
+          "depth": 3,
+          "effect": "stale",
+          "relation": "DEPENDS_ON",
+          "state_id": "s3",
+          "via_prerequisite": "s2"
+        }
+      ],
+      "gold_scoped_override_states": [],
+      "gold_status_after": {
+        "p": "current",
+        "s0": "stale",
+        "s1": "stale",
+        "s2": "stale",
+        "s3": "stale"
+      },
+      "gold_topology": {
+        "root_state_id": "s0",
+        "stratum": "D3_PLUS",
+        "structural_depth": 3
+      },
+      "gold_uncertain_states": [],
+      "history": [
+        {
+          "id": "H0",
+          "text": "Supply Z is available."
+        },
+        {
+          "id": "H1",
+          "text": "Relay A requires Supply Z."
+        },
+        {
+          "id": "H2",
+          "text": "Light B requires Relay A."
+        },
+        {
+          "id": "H3",
+          "text": "Sensor C requires Light B."
+        },
+        {
+          "id": "P",
+          "text": "The room has a north window."
+        }
+      ],
+      "new_observation": {
+        "id": "U",
+        "text": "Supply Z is offline indefinitely."
+      },
+      "new_states": [
+        {
+          "evidence_id": "U",
+          "state_id": "n"
+        }
+      ],
+      "old_states": [
+        {
+          "evidence_id": "H0",
+          "state_id": "s0"
+        },
+        {
+          "evidence_id": "H1",
+          "state_id": "s1"
+        },
+        {
+          "evidence_id": "H2",
+          "state_id": "s2"
+        },
+        {
+          "evidence_id": "H3",
+          "state_id": "s3"
+        },
+        {
+          "evidence_id": "P",
+          "state_id": "p"
+        }
+      ],
+      "root_revisions": [
+        {
+          "effect": "invalidate",
+          "new_state_id": "n",
+          "old_state_id": "s0"
+        }
+      ]
+    },
+    {
+      "benchmark_version": "StateChangeBench-v5",
+      "case_id": "LOCAL_VOLUME_FIXTURE",
+      "dependency_edges": [
+        {
+          "dependent": "half",
+          "edge_id": "link",
+          "prerequisite": "root",
+          "relation": "DERIVED_FROM",
+          "strength": "STRICT"
+        }
+      ],
+      "depth_stratum": "D1",
+      "gold_direct_invalidated_states": [
+        "root"
+      ],
+      "gold_downweighted_states": [],
+      "gold_invalidated_states": [
+        "root",
+        "half"
+      ],
+      "gold_keep_states": [],
+      "gold_propagated_invalidated_states": [
+        "half"
+      ],
+      "gold_propagation": [
+        {
+          "depth": 0,
+          "effect": "historical",
+          "state_id": "root"
+        },
+        {
+          "depth": 1,
+          "effect": "stale",
+          "relation": "DERIVED_FROM",
+          "state_id": "half",
+          "via_prerequisite": "root"
+        }
+      ],
+      "gold_scoped_override_states": [],
+      "gold_status_after": {
+        "half": "stale",
+        "root": "historical"
+      },
+      "gold_topology": {
+        "root_state_id": "root",
+        "stratum": "D1",
+        "structural_depth": 1
+      },
+      "gold_uncertain_states": [],
+      "history": [
+        {
+          "id": "initial",
+          "text": "Orchid crate capacity is 18 liters."
+        },
+        {
+          "id": "derived",
+          "text": "Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2."
+        }
+      ],
+      "new_observation": {
+        "id": "update",
+        "text": "Orchid crate capacity has changed to 24 liters."
+      },
+      "new_states": [
+        {
+          "evidence_id": "update",
+          "state_id": "new_value"
+        }
+      ],
+      "old_states": [
+        {
+          "evidence_id": "initial",
+          "state_id": "root"
+        },
+        {
+          "evidence_id": "derived",
+          "state_id": "half"
+        }
+      ],
+      "root_revisions": [
+        {
+          "effect": "invalidate",
+          "new_state_id": "new_value",
+          "old_state_id": "root"
+        }
+      ]
+    }
+  ],
+  "plan": {
+    "implementation_sha256": "d1df5a303112e343917d20db5909eb1311d038266ae6b3398a823daba6c6f40a",
+    "inputs": {
+      "LOCAL_VOLUME_FIXTURE": "145b71ffba53aa59143f6b14209924aabc20851c39b7434cfbcd182d49cab4ee",
+      "lamp-0": "90137a8f9fe25ff2f96022919d2cb72e530df16667cd82a2dcfb2ef03a23014f",
+      "lamp-1": "564393d75fa5a24b6ad158e7bf2fe9f88f4e8dce5d267ac4ba768b70ef7032a9",
+      "lamp-2": "4693de387947f85830ce8b46960f31f1d8a88976180a3247da6c4e69c68c39f5",
+      "lamp-3": "3f65c3140b0aa5d33286fcd1ea8545823b6492f8aab440fe41e4ad636927d19e"
+    },
+    "max_calls_per_case_run_method": 128,
+    "methods": {
+      "cup_cascade": "CUPMem + Cascade local reconstruction",
+      "edge_cascade": "Matched-extraction edge control, local",
+      "full_context": "Full-context control, local",
+      "g60": "G6.0 local",
+      "stategraph": "StateGraph V3 local reconstruction"
+    },
+    "protocol": "SCB-local-v5-offline-1",
+    "reference_digest": "1ff8711d313e6cf02b95dd4c254a2621d2495eda89311c8361f242f658961004",
+    "run_ids": [
+      "r1",
+      "r2"
+    ],
+    "settings": {
+      "cost_microusd": 0,
+      "mode": "synthetic_offline",
+      "model": null,
+      "reasoning": null,
+      "semantic_retries": 0,
+      "stop": "after_update_before_query",
+      "tokens": 0
+    },
+    "sha256": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291"
+  },
+  "scoring": {
+    "bundle_sha256": {
+      "cup_cascade": "ab8b91cd5b9d62b697465055c7b8b9412b5200cc3626ac20fd8959f8e5485094",
+      "edge_cascade": "945182ed757c57dd856fc4af4092523ff2b7f815108285d8681d27de917e0c53",
+      "full_context": "0a59e9c1e640ba7daf65de8eb04fbb1eb73fb79f24105d8f3cacabaa20d7e5b7",
+      "g60": "a9a00840e13eb78bc351e1aef9dd177006ef0749b8d165dff6626cd3f451ca88",
+      "stategraph": "e39b1283acba79b5976b2ad8bf8f519cae6601d0ac8b7fafc05c5b00d5561e76"
+    },
+    "eligible": true,
+    "errors": [],
+    "evidence": "publication_record",
+    "mappings": {
+      "cup_cascade": [
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "p_00004",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "p_00004",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "p_00005",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "p_00002",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "p_00004",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "H0",
+              "state": "s0"
+            },
+            {
+              "node": "p_00002",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "p_00003",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "p_00004",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "p_00005",
+              "observation": "P",
+              "state": "p"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "p_00001",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "p_00002",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r2"
+        }
+      ],
+      "edge_cascade": [
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r2"
+        }
+      ],
+      "full_context": [
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r2"
+        }
+      ],
+      "g60": [
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "b",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "c",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "w",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "z",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "a",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "b",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r2"
+        }
+      ],
+      "stategraph": [
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r1"
+        },
+        {
+          "case_id": "lamp-0",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-1",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-2",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "lamp-3",
+          "nodes": [
+            {
+              "node": "state:c22c2c356667736b85472b0832e0797c6a694e5ebf0dffbb1327fa6764757e5a",
+              "observation": "P",
+              "state": "p"
+            },
+            {
+              "node": "state:c8a78461abffc41e74f6bb459260a1f7a3a323dcffe39b27f86b7907453c5ffd",
+              "observation": "H3",
+              "state": "s3"
+            },
+            {
+              "node": "state:df3c95096375de227a3203aa8a262fa42a03185decd667ee6b76d8cb344ba1c1",
+              "observation": "H1",
+              "state": "s1"
+            },
+            {
+              "node": "state:f14d23f9d531152cb2a0059185b5fa3681cf440c5927ba570312a56ccad24901",
+              "observation": "H2",
+              "state": "s2"
+            },
+            {
+              "node": "state:ff0007eca6ec75ea1f1d71f7ca726662da7e988d8082b844ac5209c950f676f5",
+              "observation": "H0",
+              "state": "s0"
+            }
+          ],
+          "run_id": "r2"
+        },
+        {
+          "case_id": "LOCAL_VOLUME_FIXTURE",
+          "nodes": [
+            {
+              "node": "state:4bb0635c47bf87ed3f7e5a1f4af75fb7c673a0a47961859f6553466870a83d0f",
+              "observation": "initial",
+              "state": "root"
+            },
+            {
+              "node": "state:d44bb5bf65cd98da3d98c7a39f433d0420991b1b3cc988946ff503ff28e33255",
+              "observation": "derived",
+              "state": "half"
+            }
+          ],
+          "run_id": "r2"
+        }
+      ]
+    },
+    "plan_sha256": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+    "primary_defined": true,
+    "scope": "synthetic_offline",
+    "scores": {
+      "cup_cascade": {
+        "all_f1": 100.0,
+        "by_depth": {
+          "D0": {
+            "cases": 1,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "D1": {
+            "cases": 2,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 4,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D2": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D3+": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 6
+          }
+        },
+        "cases": 5,
+        "counts": {
+          "over": 0,
+          "preserved": 8,
+          "targets": 14,
+          "under": 0
+        },
+        "detail": [
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ],
+        "observations": 10,
+        "over_inv": 0.0,
+        "run_ids": [
+          "r1",
+          "r2"
+        ],
+        "under_inv": 0.0
+      },
+      "edge_cascade": {
+        "all_f1": 100.0,
+        "by_depth": {
+          "D0": {
+            "cases": 1,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "D1": {
+            "cases": 2,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 4,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D2": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D3+": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 6
+          }
+        },
+        "cases": 5,
+        "counts": {
+          "over": 0,
+          "preserved": 8,
+          "targets": 14,
+          "under": 0
+        },
+        "detail": [
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ],
+        "observations": 10,
+        "over_inv": 0.0,
+        "run_ids": [
+          "r1",
+          "r2"
+        ],
+        "under_inv": 0.0
+      },
+      "full_context": {
+        "all_f1": 100.0,
+        "by_depth": {
+          "D0": {
+            "cases": 1,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "D1": {
+            "cases": 2,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 4,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D2": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D3+": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 6
+          }
+        },
+        "cases": 5,
+        "counts": {
+          "over": 0,
+          "preserved": 8,
+          "targets": 14,
+          "under": 0
+        },
+        "detail": [
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ],
+        "observations": 10,
+        "over_inv": 0.0,
+        "run_ids": [
+          "r1",
+          "r2"
+        ],
+        "under_inv": 0.0
+      },
+      "g60": {
+        "all_f1": 100.0,
+        "by_depth": {
+          "D0": {
+            "cases": 1,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "D1": {
+            "cases": 2,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 4,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D2": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D3+": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 6
+          }
+        },
+        "cases": 5,
+        "counts": {
+          "over": 0,
+          "preserved": 8,
+          "targets": 14,
+          "under": 0
+        },
+        "detail": [
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ],
+        "observations": 10,
+        "over_inv": 0.0,
+        "run_ids": [
+          "r1",
+          "r2"
+        ],
+        "under_inv": 0.0
+      },
+      "stategraph": {
+        "all_f1": 100.0,
+        "by_depth": {
+          "D0": {
+            "cases": 1,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": null,
+            "recall": null,
+            "tp": 0
+          },
+          "D1": {
+            "cases": 2,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 4,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D2": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 4
+          },
+          "D3+": {
+            "cases": 1,
+            "f1": 100.0,
+            "fn": 0,
+            "fp": 0,
+            "observations": 2,
+            "precision": 100.0,
+            "recall": 100.0,
+            "tp": 6
+          }
+        },
+        "cases": 5,
+        "counts": {
+          "over": 0,
+          "preserved": 8,
+          "targets": 14,
+          "under": 0
+        },
+        "detail": [
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "LOCAL_VOLUME_FIXTURE",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "half"
+            ]
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D0",
+            "case_id": "lamp-0",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": []
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D1",
+            "case_id": "lamp-1",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D2",
+            "case_id": "lamp-2",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r1",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "bucket": "D3+",
+            "case_id": "lamp-3",
+            "fn_ids": [],
+            "fp_ids": [],
+            "over_ids": [],
+            "run_id": "r2",
+            "tp_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ],
+        "observations": 10,
+        "over_inv": 0.0,
+        "run_ids": [
+          "r1",
+          "r2"
+        ],
+        "under_inv": 0.0
+      }
+    }
+  },
+  "summary": {
+    "cases": 5,
+    "formal_predictions": 0,
+    "incomplete_and_damaged_blocked": true,
+    "kind": "synthetic_integration_only",
+    "methods": [
+      "g60",
+      "cup_cascade",
+      "stategraph",
+      "full_context",
+      "edge_cascade"
+    ],
+    "paired_records": 50,
+    "plan": "ebde9d0bf2a0ed54482b544f60d71341e37abe4159220cab09dda30ed784c291",
+    "real_calls": 0,
+    "rounds": 2,
+    "same_scoring_inputs": true,
+    "scripted_replies": {
+      "cup_cascade": 364,
+      "edge_cascade": 52,
+      "full_context": 52,
+      "g60": 52,
+      "stategraph": 122
+    }
+  }
+}

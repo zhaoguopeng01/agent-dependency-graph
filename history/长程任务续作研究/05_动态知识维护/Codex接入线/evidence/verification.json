@@ -1,0 +1,192 @@
+{
+  "client_started": false,
+  "environment": "codex-g/E1",
+  "experiment_started": false,
+  "fixtures": {
+    "plugin": {
+      "arms": {
+        "A": {
+          "arm": "A",
+          "common_tools": "748bad1720b4425ead7f79599e772801a4e20989db2c36c5ca6fd39c35e6b909",
+          "files": 6,
+          "first_bytes": 190174,
+          "g_view": false,
+          "goal": "0d46d716ecaa9e3f513c7e61c8ca07e9d68f4194680c6e1058a74fc483ddeba2",
+          "inputs": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+          "native_memory_fixture": true,
+          "oversized_rejected": true,
+          "peer_and_external_denied": true,
+          "private_source_modules": 84,
+          "public": "2386a1c2c3030e758672e514423df95130ede9a19404f569d05c09899cffaf9f",
+          "simulated": true,
+          "submissions": 0,
+          "tool_receipts": [
+            0,
+            1
+          ],
+          "track": "plugin",
+          "version": "G5.3 / v4.r3"
+        },
+        "D": {
+          "arm": "D",
+          "common_tools": "748bad1720b4425ead7f79599e772801a4e20989db2c36c5ca6fd39c35e6b909",
+          "files": 6,
+          "first_bytes": 190174,
+          "fresh_interpreter_restore": true,
+          "g_view": true,
+          "goal": "0d46d716ecaa9e3f513c7e61c8ca07e9d68f4194680c6e1058a74fc483ddeba2",
+          "inputs": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+          "native_memory_fixture": false,
+          "oversized_rejected": true,
+          "peer_and_external_denied": true,
+          "private_source_modules": 84,
+          "public": "2386a1c2c3030e758672e514423df95130ede9a19404f569d05c09899cffaf9f",
+          "same_process_restore": true,
+          "simulated": true,
+          "submissions": 0,
+          "tool_receipts": [
+            0,
+            1
+          ],
+          "track": "plugin",
+          "version": "G5.3 / v4.r3"
+        }
+      },
+      "cleaned": true,
+      "same_public_input_and_tools": true
+    },
+    "tag": {
+      "arms": {
+        "A": {
+          "arm": "A",
+          "common_tools": "748bad1720b4425ead7f79599e772801a4e20989db2c36c5ca6fd39c35e6b909",
+          "files": 8,
+          "first_bytes": 190174,
+          "g_view": false,
+          "goal": "b5c82717d2e318ce88d73349f2beda82beca43585b15298f1c9da9b723e2a420",
+          "inputs": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+          "native_memory_fixture": true,
+          "oversized_rejected": true,
+          "peer_and_external_denied": true,
+          "private_source_modules": 84,
+          "public": "2386a1c2c3030e758672e514423df95130ede9a19404f569d05c09899cffaf9f",
+          "simulated": true,
+          "submissions": 0,
+          "tool_receipts": [
+            0,
+            1
+          ],
+          "track": "tag",
+          "version": "G5.3 / v4.r3"
+        },
+        "D": {
+          "arm": "D",
+          "common_tools": "748bad1720b4425ead7f79599e772801a4e20989db2c36c5ca6fd39c35e6b909",
+          "files": 8,
+          "first_bytes": 190174,
+          "fresh_interpreter_restore": true,
+          "g_view": true,
+          "goal": "b5c82717d2e318ce88d73349f2beda82beca43585b15298f1c9da9b723e2a420",
+          "inputs": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+          "native_memory_fixture": false,
+          "oversized_rejected": true,
+          "peer_and_external_denied": true,
+          "private_source_modules": 84,
+          "public": "2386a1c2c3030e758672e514423df95130ede9a19404f569d05c09899cffaf9f",
+          "same_process_restore": true,
+          "simulated": true,
+          "submissions": 0,
+          "tool_receipts": [
+            0,
+            1
+          ],
+          "track": "tag",
+          "version": "G5.3 / v4.r3"
+        }
+      },
+      "cleaned": true,
+      "same_public_input_and_tools": true
+    }
+  },
+  "inputs": {
+    "architecture": "arm64",
+    "codex": "0.179.0",
+    "exact_core": [
+      "g53.py",
+      "runtime53.py",
+      "context53.py",
+      "transport/controller53.py"
+    ],
+    "graph": "G5.3 / v4.r3",
+    "packages": [
+      "regex-2025.11.3",
+      "tiktoken-0.12.0"
+    ],
+    "python": "3.12.2",
+    "source_lock": "ed3a36613a092f1400af401d0369c5e1f4526a24f1e24cece375b2060f980fb2",
+    "tracked_inputs": 113,
+    "wheel_lock": "628165b18817b9468d485beb9b16c09d9376a9fd89bf7cb6a3257f43a7c95baa"
+  },
+  "isolation": {
+    "arms": {
+      "A": {
+        "checks": {
+          "clean_environment": true,
+          "fake_home_link_read_denied": true,
+          "fake_home_link_write_denied": true,
+          "fake_home_read_denied": true,
+          "fake_home_write_denied": true,
+          "isolated_python": true,
+          "loopback_bind_denied": true,
+          "own_codex_read_write": true,
+          "own_home_read_write": true,
+          "own_sentinel_read": true,
+          "own_tmp_read_write": true,
+          "own_work_read_write": true,
+          "own_workdir": true,
+          "peer_link_read_denied": true,
+          "peer_link_write_denied": true,
+          "peer_read_denied": true,
+          "peer_write_denied": true,
+          "writes_confirmed": true
+        },
+        "ok": true
+      },
+      "D": {
+        "checks": {
+          "clean_environment": true,
+          "fake_home_link_read_denied": true,
+          "fake_home_link_write_denied": true,
+          "fake_home_read_denied": true,
+          "fake_home_write_denied": true,
+          "isolated_python": true,
+          "loopback_bind_denied": true,
+          "own_codex_read_write": true,
+          "own_home_read_write": true,
+          "own_sentinel_read": true,
+          "own_tmp_read_write": true,
+          "own_work_read_write": true,
+          "own_workdir": true,
+          "peer_link_read_denied": true,
+          "peer_link_write_denied": true,
+          "peer_read_denied": true,
+          "peer_write_denied": true,
+          "writes_confirmed": true
+        },
+        "ok": true
+      }
+    },
+    "cleaned": true,
+    "client_started": false,
+    "markers_intact": true,
+    "model_calls": 0,
+    "ok": true,
+    "probe": "macOS sandbox-exec / Python 3.12"
+  },
+  "live_ready": false,
+  "mode": "offline",
+  "model_calls": 0,
+  "native_receipt_sha256": "2d7087941305179bec51caf0e7d37d922e97a3d9739b14f8bcf7d161dab4fdcf",
+  "paid_usd": 0,
+  "scope": "full-offline"
+}

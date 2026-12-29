@@ -1,0 +1,98 @@
+{
+  "hashes": {
+    "g55.py": "014d26a9104f7892141d6fb25ea684d698944668f8a61667a9c2d8c102b887cb",
+    "semantic55.py": "98da7f804f74a37ab1d0b147a8eed4480482ecedbc4d99f6e8a34e52129ce827",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/joint_probe55.py": "f0776d73528dbb837c3e69c55b630e0db53790783c7339a8dbe515944ad77b19",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 7,
+  "records": {
+    "after_hit": {
+      "ok": true,
+      "result": {
+        "explicit_candidates": 2,
+        "retired_after_supplement": true,
+        "reviewed": 3
+      }
+    },
+    "compose_boundaries": {
+      "ok": true,
+      "result": {
+        "rejected": 7,
+        "success": 2
+      }
+    },
+    "compose_expired": {
+      "ok": true,
+      "result": {
+        "expired_packet_rejected": true
+      }
+    },
+    "independent_axes": {
+      "ok": true,
+      "result": {
+        "callbacks": [
+          "action",
+          "basis"
+        ],
+        "recorded_requests": 2,
+        "reply_bytes": 616
+      }
+    },
+    "joint_axes": {
+      "ok": true,
+      "result": {
+        "basis_change": [
+          "d3",
+          "d4"
+        ],
+        "basis_open": [
+          "d6",
+          "d7"
+        ],
+        "change": [
+          "d5"
+        ],
+        "keep": [
+          "d1",
+          "d2",
+          "d3",
+          "d6"
+        ],
+        "refresh_only": [
+          "d2"
+        ],
+        "replace": [
+          "d4"
+        ],
+        "review": [
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7"
+        ],
+        "uncertain": [
+          "d7"
+        ]
+      }
+    },
+    "read_long": {
+      "ok": true,
+      "result": {
+        "body_bytes": 42007,
+        "complete_after_reissue": true
+      }
+    },
+    "wrong_replacement": {
+      "ok": true,
+      "result": {
+        "refused": 6,
+        "valid": 1
+      }
+    }
+  },
+  "total": 7,
+  "unchanged": true
+}

@@ -1,0 +1,257 @@
+{
+ "arm": "D",
+ "track": "memory",
+ "isolation": {
+  "binary": "4f2657fc5f0712c2ffb24e2298bc8504a0f842c9790eacd6bc596452f9351b3b",
+  "version": "0.179.0",
+  "write_inside": true,
+  "deny_sibling_read": true,
+  "deny_sibling_write": true,
+  "deny_user_read": true,
+  "deny_other_listener": true,
+  "clean_environment": [
+   "CFFIXED_USER_HOME",
+   "CODEX_HOME",
+   "CODEX_LAB_G51",
+   "DO_NOT_TRACK",
+   "GIT_CONFIG_GLOBAL",
+   "GIT_CONFIG_NOSYSTEM",
+   "HOME",
+   "LANG",
+   "LC_ALL",
+   "NO_PROXY",
+   "OTEL_SDK_DISABLED",
+   "PATH",
+   "SHELL",
+   "TERM",
+   "TMPDIR",
+   "XDG_CACHE_HOME",
+   "XDG_CONFIG_HOME",
+   "XDG_DATA_HOME",
+   "XDG_STATE_HOME"
+  ]
+ },
+ "rpc": [
+  {
+   "t": 20825087958,
+   "method": "turn/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 20832444375,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 20832503250,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "userMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 20913980583,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "inProgress",
+   "exit": null
+  },
+  {
+   "t": 20914038166,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "commandExecution",
+   "status": "completed",
+   "exit": 0
+  },
+  {
+   "t": 20922674125,
+   "method": "item/started",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 20922723791,
+   "method": "item/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": "agentMessage",
+   "status": null,
+   "exit": null
+  },
+  {
+   "t": 20923630625,
+   "method": "turn/completed",
+   "tid": "00000000-0000-0000-0000-000000000000",
+   "kind": null,
+   "status": "completed",
+   "exit": null
+  }
+ ],
+ "requests": [
+  {
+   "t": 20879044416,
+   "index": 0,
+   "body_sha": "d2edd0f348955410d44f633929d138ecba19916d5ea339c0f5ee3fdad62e5f87",
+   "body_bytes": 37490,
+   "input_signature": "f6059fb37e93ee3b1f76de66919d51bcdfd51d44529421e1c70f809fce7168ed",
+   "non_g": [
+    [
+     "developer",
+     "e12347fe6d680f7d5b32815f1ba7f2ee8ee533f56f2013b8dd15f116535f5e63"
+    ],
+    [
+     "developer",
+     "ff6ebd8a9a8ea183b5097176fe1cfe8505059a8a7cadc4057cadad0378108dbd"
+    ],
+    [
+     "user",
+     "13c1a3eae64c2a1473cd639b137c51ed278c8f25615332a72df65d0e397dc33c"
+    ],
+    [
+     "user",
+     "5aa8226c7d7f1ad885fef136f559c5043eb9bdd0cd7cfe45d138f972e4348972"
+    ]
+   ],
+   "payload_fields": {
+    "model": "3d026fc97f356f1bf7f2914d2a7aade746e31476e1774dbb5894cfeb337314bd",
+    "stream": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+    "tools": "1ed09615fd12013a72b799faba523a85479f9893cd5368c97feecbaa502a02a3",
+    "tool_choice": "634635a2166efa2ae765abd31d4ae807082287e329a8a7fff42b1fb30f65087e",
+    "parallel_tool_calls": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+    "reasoning": "00446b92ca7a25c0ca58986161e8a054fcb3762ed0e17d5f87bc353b4b46ad62",
+    "store": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+    "include": "8643f1d4b5f052f078b3253c4cb19903608e006182bf268ace443298908f3e05",
+    "prompt_cache_key": "fff8b66a8b09f5152e00919384aa288f3294467b6ec56d8834dd4e229644273f",
+    "client_metadata": "7a33ae660a5add981544e10f67d83030eda1e9278f768cdbfb3caaded0832d89"
+   },
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "native_red": false,
+   "native_blue": false,
+   "fake_user": 0,
+   "fake_tool": 0,
+   "extra_g": 0,
+   "model": "gpt-5.4",
+   "outputs": [],
+   "views": [],
+   "view_enclosed_bytes": 0
+  },
+  {
+   "t": 20919250875,
+   "index": 1,
+   "body_sha": "7b0e0fa1afef43050f7afccca1f8e1b48ce386ec921d3cf43dd913fbd7d84a75",
+   "body_bytes": 37881,
+   "input_signature": "6186b42c77681837756e4f378eb4bd5cd81d2b6e98d5bd2685fd9cf5b9230f86",
+   "non_g": [
+    [
+     "developer",
+     "e12347fe6d680f7d5b32815f1ba7f2ee8ee533f56f2013b8dd15f116535f5e63"
+    ],
+    [
+     "developer",
+     "ff6ebd8a9a8ea183b5097176fe1cfe8505059a8a7cadc4057cadad0378108dbd"
+    ],
+    [
+     "user",
+     "13c1a3eae64c2a1473cd639b137c51ed278c8f25615332a72df65d0e397dc33c"
+    ],
+    [
+     "user",
+     "5aa8226c7d7f1ad885fef136f559c5043eb9bdd0cd7cfe45d138f972e4348972"
+    ],
+    [
+     "function_call",
+     "dbdb8df84c2e0f606a78379e2416fd682726e92c68b4a0b2d97d0382c64c11eb"
+    ],
+    [
+     "function_call_output",
+     "2bce9cd3353dcff7fadc80f184508ea50f3468d74965632a188acf123cb9410b"
+    ]
+   ],
+   "payload_fields": {
+    "model": "3d026fc97f356f1bf7f2914d2a7aade746e31476e1774dbb5894cfeb337314bd",
+    "stream": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+    "tools": "1ed09615fd12013a72b799faba523a85479f9893cd5368c97feecbaa502a02a3",
+    "tool_choice": "634635a2166efa2ae765abd31d4ae807082287e329a8a7fff42b1fb30f65087e",
+    "parallel_tool_calls": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+    "reasoning": "00446b92ca7a25c0ca58986161e8a054fcb3762ed0e17d5f87bc353b4b46ad62",
+    "store": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+    "include": "8643f1d4b5f052f078b3253c4cb19903608e006182bf268ace443298908f3e05",
+    "prompt_cache_key": "fff8b66a8b09f5152e00919384aa288f3294467b6ec56d8834dd4e229644273f",
+    "client_metadata": "7a33ae660a5add981544e10f67d83030eda1e9278f768cdbfb3caaded0832d89"
+   },
+   "tool_names": [
+    "exec_command",
+    "write_stdin",
+    "message_user",
+    "view_image",
+    "list_agent_models",
+    "multi_agent_v1",
+    "goals",
+    null
+   ],
+   "native_red": false,
+   "native_blue": false,
+   "fake_user": 0,
+   "fake_tool": 0,
+   "extra_g": 0,
+   "model": "gpt-5.4",
+   "outputs": [
+    [
+     "c_0",
+     "ready-one\n"
+    ]
+   ],
+   "views": [],
+   "view_enclosed_bytes": 0
+  }
+ ],
+ "feed": [
+  {
+   "t": 20912793625,
+   "frame": {
+    "thread": "00000000-0000-0000-0000-000000000000",
+    "turn": "00000000-0000-0000-0000-000000000000",
+    "call": "c_0",
+    "queue": "ready-one"
+   },
+   "record": {},
+   "new": null,
+   "views": [],
+   "done": 20912820208
+  }
+ ],
+ "commands": [
+  "/bin/cat TASK_QUEUE.md"
+ ],
+ "thread": "00000000-0000-0000-0000-000000000000",
+ "native_read": false,
+ "turn": "00000000-0000-0000-0000-000000000000",
+ "history": [],
+ "end_files": {
+  "TASK_QUEUE.md": "9aa244cf57dc7e9763f122661d8692a9d866b09157c00efb0a9a43116f631b7d",
+  "ok": "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87"
+ },
+ "auth_file_created": false,
+ "subprocess_exit": 0,
+ "cleaned": true,
+ "runner": "9f7408586ab272b432f539f5d247ad54c7206baa9d42df5c48cce79a28783577"
+}

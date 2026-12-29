@@ -1,0 +1,67 @@
+{
+  "日期": "2026-12-20",
+  "上一登记": "登记快照_v3.json",
+  "开发候选": "G4-rc3",
+  "方法父本": "G4-rc2",
+  "兼容父本": "G3.3-U",
+  "默认版本变更": false,
+  "本次范围": "仅开发旧档。九条路径，八个情景，十五个任务时点。两支共用一次首期。",
+  "修订": {
+    "G4-rc2.r1": "T01字段范围表达，离线",
+    "G4-rc3": "开放文本主试，复用同一 Network AB",
+    "G4-rc3.r1": "局部定义原文定位，可选，诊断",
+    "G4-rc3.r2": "有界维护提示，独立修订分支",
+    "G4-rc3.r3": "按期引用视图，离线"
+  },
+  "模型": "gpt-6.2-sol medium",
+  "试验内独立会话": 60,
+  "试验内词元": 258055,
+  "主试通过时点": {
+    "F": 11,
+    "G": 10
+  },
+  "整条通过": {
+    "F": 5,
+    "G": 4
+  },
+  "超限未送写": [
+    "9",
+    "13"
+  ],
+  "单列修订": {
+    "9": {
+      "code": "811d16aae3",
+      "passed": true
+    },
+    "13": {
+      "code": "0eedad827c",
+      "passed": true
+    }
+  },
+  "未启动": [
+    "Qwen",
+    "新项目",
+    "正式论文集",
+    "综合候选切换"
+  ],
+  "核对": {
+    "登记快照_v3.json": "97d82eace46ea729451b6f2d1dc2a45c5f8f303ae9ceba66cbe6b5dbca4aa433",
+    "G4_T01_v1/SHA256SUMS": "aabd033e518304ff6f0a3257cb533bc482dc087beb8ae3264385a09be246f375",
+    "G4_集成_v1/SHA256SUMS": "e51db6f2ca317c0dfc81d643a2e7549f426940039cb69e448e515bbfcf266453",
+    "G4_集成_v1/core.py": "e485e67d201c72b1cef87da4e72f2f37820250ef88d51ba3c67c0a195b3c4ec6",
+    "G4_纠偏_v1/lock.json": "089dded9ffa06eccb7dfb7e8a37904968f63d40b22c50516d834cd8444eea751",
+    "G4_纠偏_v1/scope.py": "7ddcb5c66be29fc0b922450de26aacf0a4460eabb09484784a8a1fe6eda1a7d2",
+    "G4_纠偏_v1/claims.py": "b8be651e03849f52ccb95fdbcf99c4ce69a52b9c1b3be2049858762627268fc8",
+    "G4_纠偏_v1/run.py": "e6ddf4d590f28ee594fe639ecc0e0ea171f256b54b98213450119eb23538cbb7",
+    "G4_纠偏_v1/bounded.py": "9546e63ef79e3fd707a1cf695487287c3c59d6d14e802d42c6b8cd21b504a87f",
+    "G4_纠偏_v1/repair.py": "b9331dc95086a77f3b894fc1631426dc50589f7303605ea91602edaa7147945a",
+    "G4_纠偏_v1/current.py": "0dfd8d876511d84ec4ac4b22a474692051c0d54e94b2834137c97361e095dd07",
+    "G4_纠偏_v1/fork.py": "0900d4b870b8a95b6cae5897df420865702e7ee921340f231498d1bba71043d5",
+    "G4_纠偏_v1/outcomes.json": "01d868d09cc0429a9d3443844eb958a5c24c541655595005b743b105f181b428",
+    "G4_纠偏_v1/usage_totals.json": "e0f241c8d7a901128ac771b726e9a3d831973ad64d0540ce3eb82cd25d0ac834",
+    "G4_纠偏_v1/metrics.json": "fc564daaf6cb9fd9ded0cc6985820f35fffda1b3085359f7cbf6f5484bbe953b",
+    "G4_纠偏_v1/SHA256SUMS": "899f5230bc0dfd0cdb6d975a16903493491ea4e13fd06cb733d15ea17f2122aa",
+    "G4_纠偏_v1/00_阶段把关.md": "7d9ae2ec9dc73bbfd77ebf32cf18767664ec2ea539cb3e6062ec592a5053a907",
+    "G4_纠偏_v1/verify.py": "fc801d3c9eea4b042e9aaa7851f9ea9413e78421b124ca084fe9d87c8be016b2"
+  }
+}

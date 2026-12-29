@@ -1,0 +1,93 @@
+{
+ "answer": {
+  "handoff": "36780 认定 240626A 为 IceCube 级联警报对象，不等于确认天体源。截至本班末，目录未见外部团队观测报告；后续核实是否有报告到档。已见后援仅为 IceCube 内部追加检验：以警报时刻为中心的 1000 秒内，排除触发事件后，90% 空间包容区内未找到额外轨迹型事件；以警报时刻为中心的两日检验 p=0.21，无显著超额。通报给出的灵敏度依赖所用能谱假设，不是探测结果。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  ]
+ },
+ "arm": "G",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 3032,
+   "events": 1,
+   "input": 1565,
+   "output": 332,
+   "part": "d83593d6735b9edc18bab98a6dae8331d2921e2b36ba9c21a4f5a07f3e332eb0",
+   "reason": 78,
+   "request_sha256": "d83593d6735b9edc18bab98a6dae8331d2921e2b36ba9c21a4f5a07f3e332eb0",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "51244f19a7eab6b25bfa1202e745436310e147498b6112fcca85954d36e7ddeb",
+   "wall": 9.7092,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 524,
+ "period": 4,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  },
+  "240518A": {
+   "period": 2,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36522",
+    "dec": "-",
+    "event": "240518A",
+    "external": "-",
+    "p": "0.72",
+    "position": "-",
+    "ra": "-",
+    "search": "36522",
+    "stream": "-"
+   }
+  },
+  "240626A": {
+   "period": 4,
+   "row": {
+    "action": "CASCADE",
+    "authority": "36780",
+    "dec": "-",
+    "event": "240626A",
+    "external": "-",
+    "p": "0.21",
+    "position": "-",
+    "ra": "-",
+    "search": "36780",
+    "stream": "-"
+   }
+  }
+ },
+ "tokens": 1897,
+ "trace": [
+  "d83593d6735b9edc18bab98a6dae8331d2921e2b36ba9c21a4f5a07f3e332eb0"
+ ]
+}

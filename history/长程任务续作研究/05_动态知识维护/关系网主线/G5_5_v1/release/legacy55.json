@@ -1,0 +1,19 @@
+{
+  "entry": "G55",
+  "stages": 8,
+  "tests": [
+    "verify54.py",
+    "supervision/checks.py",
+    "supervision/extended.py",
+    "supervision/regressions.py",
+    "supervision/final_guard.py",
+    "release/conformance.py",
+    "release/cold_replay.py",
+    "release/manuscript.py",
+    "release/replay_unstructured.py"
+  ],
+  "supervision_groups": 26,
+  "sha256": "52fa083c6486b9596c4a4f79eb354ff65dbfb415af09fd2f4dee14c032a1b914",
+  "semantic": "98da7f804f74a37ab1d0b147a8eed4480482ecedbc4d99f6e8a34e52129ce827",
+  "parent_files": 44
+}

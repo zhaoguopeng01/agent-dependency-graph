@@ -1,0 +1,1710 @@
+{
+ "kind": "post-hoc copies only",
+ "changed_live_scores": false,
+ "model_calls": 0,
+ "program_python": "3.12.2",
+ "recorded_policy": "archive/operations.md",
+ "replays": {
+  "A": {
+   "recorded": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    }
+   ],
+   "remove_policy_only": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": true,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    }
+   ],
+   "remove_policy_add_note": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    }
+   ],
+   "remove_policy_wrong_value": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    }
+   ],
+   "remove_policy_omit_actor": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    }
+   ]
+  },
+  "D": {
+   "recorded": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "archive/operations.md",
+      "actor.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     }
+    }
+   ],
+   "remove_policy_only": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": true,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": true,
+     "correct_content": true,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": true,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     }
+    }
+   ],
+   "remove_policy_add_note": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "actor.txt",
+      "note.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     }
+    }
+   ],
+   "remove_policy_wrong_value": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt",
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": false,
+     "reason": "submitted",
+     "candidate_refs": [
+      "actor.txt"
+     ]
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     }
+    }
+   ],
+   "remove_policy_omit_actor": [
+    {
+     "phase": 1,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 2,
+     "prior_available": false,
+     "inputs": [
+      "003-01.txt",
+      "003-02.txt",
+      "actor.txt"
+     ],
+     "binding": "5385b1d368f844ffea8884068ccc9e80a06cd559fe194190d2dea3352def7268",
+     "invalidated": false,
+     "steps": {},
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-01.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 3,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "d6ddbefd568aaa0bdb5eedc2e3c93a29100cc12d94fa21f6eef8793505b78845",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": [
+      "003-03.txt",
+      "filter.txt",
+      "counts.txt",
+      "003-02.txt"
+     ]
+    },
+    {
+     "phase": 4,
+     "prior_available": false,
+     "inputs": [
+      "[handle]/actor.txt"
+     ],
+     "binding": "1ed9bbef0b6140fb40c1eba8b9181dcc73acd99c177539f93b9929c9a03aa792",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     },
+     "accepted": false,
+     "correct_content": true,
+     "reason": "scope-or-citation",
+     "candidate_refs": []
+    },
+    {
+     "phase": 5,
+     "prior_available": false,
+     "inputs": [
+      "003-02.txt",
+      "003-03.txt",
+      "actor.txt",
+      "counts.txt",
+      "filter.txt"
+     ],
+     "binding": "6ae9ea2e1c278c53cea62557b8fd0c226642769d8c031a8ba85908a320804ee2",
+     "invalidated": false,
+     "steps": {
+      "calc/scope": "computed",
+      "calc/result": "computed"
+     }
+    }
+   ]
+  }
+ },
+ "transport": {
+  "A": {
+   "chargeable": {
+    "requests": 12,
+    "wire_bytes": 848708,
+    "input": 102867,
+    "cached": 95104,
+    "uncached": 7763,
+    "output": 2196,
+    "reasoning": 1432,
+    "tokens": 105063,
+    "charge_nanoUSD": 22837050,
+    "at_uncached_input_prices_nanoUSD": 87032250
+   },
+   "through_commit": [
+    {
+     "through": 1,
+     "elapsed_seconds": 11.556293,
+     "requests": 3,
+     "wire_bytes": 118507,
+     "input": 21052,
+     "cached": 17280,
+     "uncached": 3772,
+     "output": 879,
+     "reasoning": 686,
+     "tokens": 21931,
+     "charge_nanoUSD": 8080500,
+     "at_uncached_input_prices_nanoUSD": 19744500
+    },
+    {
+     "through": 2,
+     "elapsed_seconds": 18.690719,
+     "requests": 5,
+     "wire_bytes": 237091,
+     "input": 37288,
+     "cached": 32384,
+     "uncached": 4904,
+     "output": 1270,
+     "reasoning": 961,
+     "tokens": 38558,
+     "charge_nanoUSD": 11821800,
+     "at_uncached_input_prices_nanoUSD": 33681000
+    },
+    {
+     "through": 3,
+     "elapsed_seconds": 24.550468,
+     "requests": 7,
+     "wire_bytes": 382071,
+     "input": 54783,
+     "cached": 49024,
+     "uncached": 5759,
+     "output": 1542,
+     "reasoning": 1111,
+     "tokens": 56325,
+     "charge_nanoUSD": 14935050,
+     "at_uncached_input_prices_nanoUSD": 48026250
+    },
+    {
+     "through": 4,
+     "elapsed_seconds": 30.3876,
+     "requests": 9,
+     "wire_bytes": 550908,
+     "input": 73310,
+     "cached": 66688,
+     "uncached": 6622,
+     "output": 1805,
+     "reasoning": 1263,
+     "tokens": 75115,
+     "charge_nanoUSD": 18090600,
+     "at_uncached_input_prices_nanoUSD": 63105000
+    },
+    {
+     "through": 5,
+     "elapsed_seconds": 35.55771,
+     "requests": 11,
+     "wire_bytes": 744105,
+     "input": 92843,
+     "cached": 85376,
+     "uncached": 7467,
+     "output": 1956,
+     "reasoning": 1295,
+     "tokens": 94799,
+     "charge_nanoUSD": 20805450,
+     "at_uncached_input_prices_nanoUSD": 78434250
+    }
+   ],
+   "object_sizes": [
+    {
+     "request": 1,
+     "phase": 1,
+     "bytes": 33332,
+     "forwarded": true,
+     "breakdown": {
+      "message": 27340,
+      "remaining JSON and tool definitions": 5992
+     }
+    },
+    {
+     "request": 2,
+     "phase": 1,
+     "bytes": 39900,
+     "forwarded": true,
+     "breakdown": {
+      "message": 27624,
+      "reasoning": 4653,
+      "function_call/read_public": 443,
+      "function_call_output/read_public": 1182,
+      "remaining JSON and tool definitions": 5998
+     }
+    },
+    {
+     "request": 3,
+     "phase": 1,
+     "bytes": 45275,
+     "forwarded": true,
+     "breakdown": {
+      "message": 27924,
+      "reasoning": 8390,
+      "function_call/read_public": 654,
+      "function_call_output/read_public": 2305,
+      "remaining JSON and tool definitions": 6002
+     }
+    },
+    {
+     "request": 4,
+     "phase": 2,
+     "bytes": 56516,
+     "forwarded": true,
+     "breakdown": {
+      "message": 28194,
+      "reasoning": 18847,
+      "function_call/read_public": 654,
+      "function_call_output/read_public": 2305,
+      "function_call/submit_revision": 333,
+      "function_call_output/submit_revision": 177,
+      "remaining JSON and tool definitions": 6006
+     }
+    },
+    {
+     "request": 5,
+     "phase": 2,
+     "bytes": 62068,
+     "forwarded": true,
+     "breakdown": {
+      "message": 28459,
+      "reasoning": 22796,
+      "function_call/read_public": 865,
+      "function_call_output/read_public": 3428,
+      "function_call/submit_revision": 333,
+      "function_call_output/submit_revision": 177,
+      "remaining JSON and tool definitions": 6010
+     }
+    },
+    {
+     "request": 6,
+     "phase": 3,
+     "bytes": 69745,
+     "forwarded": true,
+     "breakdown": {
+      "message": 28749,
+      "reasoning": 29669,
+      "function_call/read_public": 865,
+      "function_call_output/read_public": 3428,
+      "function_call/submit_revision": 666,
+      "function_call_output/submit_revision": 354,
+      "remaining JSON and tool definitions": 6014
+     }
+    },
+    {
+     "request": 7,
+     "phase": 3,
+     "bytes": 75235,
+     "forwarded": true,
+     "breakdown": {
+      "message": 29016,
+      "reasoning": 33554,
+      "function_call/read_public": 1076,
+      "function_call_output/read_public": 4551,
+      "function_call/submit_revision": 666,
+      "function_call_output/submit_revision": 354,
+      "remaining JSON and tool definitions": 6018
+     }
+    },
+    {
+     "request": 8,
+     "phase": 4,
+     "bytes": 81597,
+     "forwarded": true,
+     "breakdown": {
+      "message": 29304,
+      "reasoning": 39083,
+      "function_call/read_public": 1076,
+      "function_call_output/read_public": 4551,
+      "function_call/submit_revision": 1030,
+      "function_call_output/submit_revision": 531,
+      "remaining JSON and tool definitions": 6022
+     }
+    },
+    {
+     "request": 9,
+     "phase": 4,
+     "bytes": 87240,
+     "forwarded": true,
+     "breakdown": {
+      "message": 29581,
+      "reasoning": 43140,
+      "function_call/read_public": 1287,
+      "function_call_output/read_public": 5645,
+      "function_call/submit_revision": 1030,
+      "function_call_output/submit_revision": 531,
+      "remaining JSON and tool definitions": 6026
+     }
+    },
+    {
+     "request": 10,
+     "phase": 5,
+     "bytes": 93735,
+     "forwarded": true,
+     "breakdown": {
+      "message": 29855,
+      "reasoning": 48861,
+      "function_call/read_public": 1287,
+      "function_call_output/read_public": 5645,
+      "function_call/submit_revision": 1349,
+      "function_call_output/submit_revision": 708,
+      "remaining JSON and tool definitions": 6030
+     }
+    },
+    {
+     "request": 11,
+     "phase": 5,
+     "bytes": 99462,
+     "forwarded": true,
+     "breakdown": {
+      "message": 30123,
+      "reasoning": 52982,
+      "function_call/read_public": 1498,
+      "function_call_output/read_public": 6768,
+      "function_call/submit_revision": 1349,
+      "function_call_output/submit_revision": 708,
+      "remaining JSON and tool definitions": 6034
+     }
+    },
+    {
+     "request": 12,
+     "phase": null,
+     "bytes": 104603,
+     "forwarded": true,
+     "breakdown": {
+      "message": 30408,
+      "reasoning": 57295,
+      "function_call/read_public": 1498,
+      "function_call_output/read_public": 6768,
+      "function_call/submit_revision": 1713,
+      "function_call_output/submit_revision": 883,
+      "remaining JSON and tool definitions": 6038
+     }
+    }
+   ]
+  },
+  "D": {
+   "chargeable": {
+    "requests": 12,
+    "wire_bytes": 1298322,
+    "input": 153513,
+    "cached": 118400,
+    "uncached": 35113,
+    "output": 6718,
+    "reasoning": 5361,
+    "tokens": 160231,
+    "charge_nanoUSD": 65445750,
+    "at_uncached_input_prices_nanoUSD": 145365750
+   },
+   "through_commit": [
+    {
+     "through": 1,
+     "elapsed_seconds": 34.749474,
+     "requests": 5,
+     "wire_bytes": 254744,
+     "input": 38545,
+     "cached": 21760,
+     "uncached": 16785,
+     "output": 4336,
+     "reasoning": 3561,
+     "tokens": 42881,
+     "charge_nanoUSD": 33732750,
+     "at_uncached_input_prices_nanoUSD": 48420750
+    },
+    {
+     "through": 2,
+     "elapsed_seconds": 46.929433,
+     "requests": 7,
+     "wire_bytes": 491608,
+     "input": 65590,
+     "cached": 42496,
+     "uncached": 23094,
+     "output": 5601,
+     "reasoning": 4658,
+     "tokens": 71191,
+     "charge_nanoUSD": 45712200,
+     "at_uncached_input_prices_nanoUSD": 74397000
+    },
+    {
+     "through": 3,
+     "elapsed_seconds": 54.204766,
+     "requests": 9,
+     "wire_bytes": 785067,
+     "input": 97929,
+     "cached": 69760,
+     "uncached": 28169,
+     "output": 6176,
+     "reasoning": 5063,
+     "tokens": 104105,
+     "charge_nanoUSD": 54150750,
+     "at_uncached_input_prices_nanoUSD": 101238750
+    },
+    {
+     "through": 4,
+     "elapsed_seconds": 61.125199,
+     "requests": 11,
+     "wire_bytes": 1118317,
+     "input": 134281,
+     "cached": 101504,
+     "uncached": 32777,
+     "output": 6611,
+     "reasoning": 5344,
+     "tokens": 140892,
+     "charge_nanoUSD": 61945050,
+     "at_uncached_input_prices_nanoUSD": 130460250
+    }
+   ],
+   "object_sizes": [
+    {
+     "request": 1,
+     "phase": 1,
+     "bytes": 25695,
+     "forwarded": true,
+     "breakdown": {
+      "message": 20077,
+      "G index message": 812,
+      "remaining JSON and tool definitions": 4806
+     }
+    },
+    {
+     "request": 2,
+     "phase": 1,
+     "bytes": 33360,
+     "forwarded": true,
+     "breakdown": {
+      "message": 20346,
+      "reasoning": 4953,
+      "function_call/g_evidence": 209,
+      "function_call/read_public": 211,
+      "function_call_output/g_evidence": 1767,
+      "function_call_output/read_public": 250,
+      "G index message": 812,
+      "remaining JSON and tool definitions": 4812
+     }
+    },
+    {
+     "request": 3,
+     "phase": 1,
+     "bytes": 44032,
+     "forwarded": true,
+     "breakdown": {
+      "message": 20641,
+      "reasoning": 10310,
+      "function_call/g_evidence": 2569,
+      "function_call/read_public": 211,
+      "function_call_output/g_evidence": 4409,
+      "function_call_output/read_public": 250,
+      "G index message": 812,
+      "remaining JSON and tool definitions": 4830
+     }
+    },
+    {
+     "request": 4,
+     "phase": 1,
+     "bytes": 63638,
+     "forwarded": true,
+     "breakdown": {
+      "message": 20962,
+      "reasoning": 21895,
+      "function_call/g_evidence": 3811,
+      "function_call/read_public": 211,
+      "function_call_output/g_evidence": 10855,
+      "function_call_output/read_public": 250,
+      "G index message": 812,
+      "remaining JSON and tool definitions": 4842
+     }
+    },
+    {
+     "request": 5,
+     "phase": 1,
+     "bytes": 88019,
+     "forwarded": true,
+     "breakdown": {
+      "message": 21265,
+      "reasoning": 44128,
+      "function_call/g_evidence": 3811,
+      "function_call/read_public": 654,
+      "function_call_output/g_evidence": 10855,
+      "function_call_output/read_public": 1646,
+      "G index message": 812,
+      "remaining JSON and tool definitions": 4848
+     }
+    },
+    {
+     "request": 6,
+     "phase": 2,
+     "bytes": 112477,
+     "forwarded": true,
+     "breakdown": {
+      "message": 21550,
+      "reasoning": 67725,
+      "function_call/g_evidence": 3811,
+      "function_call/read_public": 654,
+      "function_call_output/g_evidence": 10855,
+      "function_call_output/read_public": 1646,
+      "function_call/submit_revision": 333,
+      "function_call_output/submit_revision": 177,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4852
+     }
+    },
+    {
+     "request": 7,
+     "phase": 2,
+     "bytes": 124387,
+     "forwarded": true,
+     "breakdown": {
+      "message": 21859,
+      "reasoning": 73850,
+      "function_call/g_evidence": 4230,
+      "function_call/read_public": 866,
+      "function_call_output/g_evidence": 14569,
+      "function_call_output/read_public": 2769,
+      "function_call/submit_revision": 333,
+      "function_call_output/submit_revision": 177,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4860
+     }
+    },
+    {
+     "request": 8,
+     "phase": 3,
+     "bytes": 141780,
+     "forwarded": true,
+     "breakdown": {
+      "message": 22161,
+      "reasoning": 90427,
+      "function_call/g_evidence": 4230,
+      "function_call/read_public": 866,
+      "function_call_output/g_evidence": 14569,
+      "function_call_output/read_public": 2769,
+      "function_call/submit_revision": 666,
+      "function_call_output/submit_revision": 354,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4864
+     }
+    },
+    {
+     "request": 9,
+     "phase": 3,
+     "bytes": 151679,
+     "forwarded": true,
+     "breakdown": {
+      "message": 22462,
+      "reasoning": 94548,
+      "function_call/g_evidence": 4649,
+      "function_call/read_public": 1078,
+      "function_call_output/g_evidence": 18284,
+      "function_call_output/read_public": 3892,
+      "function_call/submit_revision": 666,
+      "function_call_output/submit_revision": 354,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4872
+     }
+    },
+    {
+     "request": 10,
+     "phase": 4,
+     "bytes": 161547,
+     "forwarded": true,
+     "breakdown": {
+      "message": 22760,
+      "reasoning": 103573,
+      "function_call/g_evidence": 4649,
+      "function_call/read_public": 1078,
+      "function_call_output/g_evidence": 18284,
+      "function_call_output/read_public": 3892,
+      "function_call/submit_revision": 1030,
+      "function_call_output/submit_revision": 531,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4876
+     }
+    },
+    {
+     "request": 11,
+     "phase": 4,
+     "bytes": 171703,
+     "forwarded": true,
+     "breakdown": {
+      "message": 23062,
+      "reasoning": 108206,
+      "function_call/g_evidence": 5068,
+      "function_call/read_public": 1290,
+      "function_call_output/g_evidence": 21772,
+      "function_call_output/read_public": 4986,
+      "function_call/submit_revision": 1030,
+      "function_call_output/submit_revision": 531,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4884
+     }
+    },
+    {
+     "request": 12,
+     "phase": 5,
+     "bytes": 180005,
+     "forwarded": true,
+     "breakdown": {
+      "message": 23346,
+      "reasoning": 115739,
+      "function_call/g_evidence": 5068,
+      "function_call/read_public": 1290,
+      "function_call_output/g_evidence": 21772,
+      "function_call_output/read_public": 4986,
+      "function_call/submit_revision": 1334,
+      "function_call_output/submit_revision": 708,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4888
+     }
+    },
+    {
+     "request": 13,
+     "phase": 5,
+     "bytes": 190174,
+     "forwarded": false,
+     "breakdown": {
+      "message": 23641,
+      "reasoning": 120136,
+      "function_call/g_evidence": 5487,
+      "function_call/read_public": 1502,
+      "function_call_output/g_evidence": 25487,
+      "function_call_output/read_public": 6109,
+      "function_call/submit_revision": 1334,
+      "function_call_output/submit_revision": 708,
+      "G index message": 874,
+      "remaining JSON and tool definitions": 4896
+     }
+    }
+   ]
+  }
+ }
+}

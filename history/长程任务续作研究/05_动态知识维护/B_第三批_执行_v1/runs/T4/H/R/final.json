@@ -1,0 +1,26 @@
+{
+ "tag": "T4",
+ "date": "2025-01-26T23:59:59Z",
+ "role": "H",
+ "method": "R",
+ "previous": [
+  "a28b9ce5920fda1aebd2775394dcb31e8c085a951cb4db06c9deb31a47231f00",
+  "6f45b7295fc9c87c92eb5aa1c884f4c9bc12107adc673a9b88842126e4ba8f9f",
+  "18717c215df337054fd349afb383562567cb18aa80ab4859164c4f74225942f1"
+ ],
+ "started": "2026-12-19T03:40:01.807244+00:00",
+ "status": "done",
+ "finished": "2026-12-19T03:41:48.585919+00:00",
+ "steps": 4,
+ "cost": {
+  "input": 194209,
+  "output": 4476,
+  "reason": 0,
+  "cached": 0,
+  "total": 198685,
+  "retries": 0,
+  "wall": 106.2488
+ },
+ "delivery": "[omitted]",
+ "notes": "第20条仍是公开标尺，A=c4da6e1963，73bd1899b5有实际训练代码重构须桥接。#77截至截点仅可见7c24bc0a572c：审阅文本 event/1318 与可见head、目录README及内嵌日志是不同证据。24条1770步终点快约4.4s但p=0.0170903未达门槛；注意FP8 scales、dynamic=False、验证切分和换shard尾部，先区分B-log/B-head。#74关闭头7904ab102282，非#77 autocast。"
+}

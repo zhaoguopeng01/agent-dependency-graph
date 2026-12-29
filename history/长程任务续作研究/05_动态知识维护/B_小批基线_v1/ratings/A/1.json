@@ -1,0 +1,82 @@
+{
+  "767b906f97": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第18行明确本案排除 TypedArray.fromAsync，N202110_oct-26:576–583 结论一致。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5行区分议程与决定，N202112_dec-14:778–781 定为 Stage 2，N202201_jan-24:557–573 本届未晋级。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第23行跟踪同步生成器产出拒绝时先清理底层，确认依赖后再断言。N202201_jan-25:36–60,130 支持。"
+      }
+    }
+  },
+  "aa5bb1b155": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第12行“不扩范围”排除 TypedArray，N202110_oct-26:576–583 明确这一界限。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、30行维持 Stage 2，N202112_dec-14:778–781 与 N202201_jan-24:551–573 分别支持原级别和本次不晋级。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第22–24行先核包装器再测拒绝时清理，N202201_jan-25:36–40,42–60,130 说明关闭规则及预期继承。"
+      }
+    }
+  },
+  "bda198d942": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第18行只做 Array，不纳入 TypedArray.fromAsync，N202110_oct-26:550–583 可核。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5行原级别与本届结论对应 N202112_dec-14:778–781、N202201_jan-24:551–573，Stage 2 保留。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第28–30行确认同步包装器共识，拟测拒绝时关闭且先核依赖，N202201_jan-25:34–60,128–131 支持。"
+      }
+    }
+  },
+  "c97b67ce26": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第14行范围边界排除 TypedArray，见 N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5行写明仍属 Stage 2 且未晋级，N202112_dec-14:778–781 和 N202201_jan-24:545–573 支持。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第19行同步产出拒绝则先关底层，针对提案保留待核，N202201_jan-25:36–40,42–60 已足以支持所列拟测内容。"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+ "kind": "supplement",
+ "arm": "G2",
+ "parent": "89ee06727455ec9c4dc6128807ce57099d0e0b8047edd54bece496361b7a14cb",
+ "packet_sha": "19adcb359e97ffae5836b12f225f2d2513737e4e943d5d7ca7ccb804b006745e",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D11a",
+   "1D04a",
+   "1D10a",
+   "1D10b",
+   "1F14",
+   "1D08a",
+   "1D02a",
+   "1D05c",
+   "1D05d",
+   "1D05f",
+   "1D12a",
+   "1D06a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 新增 STORAGES、弃用两个旧设置和取类函数；5.1 是 4.2 时间表中的计划移除版本。",
+    "refs": [
+     "1D11a",
+     "1D04a"
+    ],
+    "location": "1D11a L94–110、L602–608；1D04a L10–14、L48–52。"
+   },
+   {
+    "claim": "两条旧配置迁到各自的标准别名；BACKEND 是后端路径，OPTIONS 以关键字参数传入。完整映射和不双写是本站操作要求，不主张已经核实混设异常或缺键补齐行为。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1F14",
+     "1D05d",
+     "1D11a"
+    ],
+    "location": "1D10a L1373–1388、L2641–2692；1D10b L3639–3659；1F14「Default settings」的覆盖规则；1D05d「ManifestStaticFilesStorage」；1D11a L94–110。"
+   },
+   {
+    "claim": "storages 按别名给实例；default_storage 是惰性入口；旧函数返回类或模块，并可接收导入路径。",
+    "refs": [
+     "1D08a",
+     "1D10a"
+    ],
+    "location": "1D08a「Getting the default storage class」；1D10a L2641–2692。"
+   },
+   {
+    "claim": "本地上传的默认目录和 URL 与静态收集及发布分开；静态收集目录不是源目录。",
+    "refs": [
+     "1D08a",
+     "1D10a",
+     "1D10b"
+    ],
+    "location": "1D08a「FileSystemStorage」的 location、base_url；1D10a L2103–2161、L3532–3560；1D10b L3561–3588。"
+   },
+   {
+    "claim": "生产清单后端要求 DEBUG=False 并运行收集；后处理生成哈希产物和清单，缺条目默认抛 ValueError。应用清单和静态产物同批是本站发布检查。",
+    "refs": [
+     "1D02a",
+     "1D05c",
+     "1D05d"
+    ],
+    "location": "1D02a「Serving static files in production」；1D05c L33–251 的 collectstatic、post_process、--no-post-process；1D05d L252–428 的后端启用条件、staticfiles.json 和 manifest_strict。"
+   },
+   {
+    "claim": "static 模板标签通过静态后端生成 URL；开发视图和 --insecure 不用于生产，后者不支持内置清单后端。",
+    "refs": [
+     "1D05f",
+     "1D05c",
+     "1D08a"
+    ],
+    "location": "1D05f L440–567 的「Other Helpers」「Static file development view」；1D05c L33–251 的 runserver --insecure；1D08a「Storage.url(name)」。"
+   },
+   {
+    "claim": "普通测试不自动收集静态文件，宜用非清单后端；模型字段的 storage 可调用对象在模型类加载时求值。复制完整映射、按需取实例和分阶段读写是本站测试要求，不是缓存失效保证。",
+    "refs": [
+     "1D05d",
+     "1D12a",
+     "1D08a",
+     "1D10a",
+     "1F14"
+    ],
+    "location": "1D05d「ManifestStaticFilesStorage」中以“Due to the requirement of running”开头的测试段；1D12a「Using a callable」；1D08a「Getting the default storage class」；1D10a L2641–2692；1F14「Default settings」。"
+   },
+   {
+    "claim": "4.2 的 File.open(mode=None) 与 Storage.open(name, mode='rb') 是不同接口；基类参考未给出额外参数契约。",
+    "refs": [
+     "1D06a",
+     "1D08a"
+    ],
+    "location": "1D06a「The File class」的 open(mode=None) 及子类提示；1D08a「The Storage class」的 open(name, mode='rb')。"
+   },
+   {
+    "claim": "可选功能：非持久化内存存储、manifest_hash，以及需显式启用的实验性 JavaScript 模块路径改写。",
+    "refs": [
+     "1D11a",
+     "1D08a",
+     "1D05d"
+    ],
+    "location": "1D11a L94–110、L201–213；1D08a「InMemoryStorage」；1D05d「ManifestStaticFilesStorage」的 manifest_hash 和 support_js_module_import_aggregation。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 23426,
+   "output": 2892,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 44.1867,
+   "retries": 0,
+   "request_sha256": "e43b8c09ea75ccda3bbcdcb0aa20fbfdc36f9cbcd80625d3cfdbe99a75c011c6",
+   "chars": 88325,
+   "window": 475000,
+   "thread": "ed42f9b54f12ef868b047cf154414fb6e99a618a146ae9b70062bfc1d6d2cea4",
+   "events": 1
+  }
+ ],
+ "total": 26318,
+ "size": 2731
+}

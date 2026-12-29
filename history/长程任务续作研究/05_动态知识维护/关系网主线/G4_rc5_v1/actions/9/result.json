@@ -1,0 +1,4958 @@
+{
+ "k": 9,
+ "parent": "8ff902363b3f1951de6b8ce2d543fbab287f21e19f2e09bd7797830b341e5a5b",
+ "input": {
+  "共同委托": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+  "当前时点": "R3",
+  "当前任务": "【内部】起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。",
+  "历次旧委托": [
+   {
+    "时点": "R1",
+    "任务": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   },
+   {
+    "时点": "R2",
+    "任务": "【对外】为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。"
+   }
+  ],
+  "上一份工作稿": "当前公开榜单最新登记为第 21 项「Reduced batch size」（缩小批大小），用时 2.936 分钟。提案 #77 修订版的完整运行日志由 24 份增至 30 份：按完整文件摘要核对，原有 24 份未变，另增 6 份。修订版质量表中，30 项末次验证损失的均值为 3.27879667，以 3.28 为比较值的单侧单样本 t 检验得 p=0.000665291024，满足均值不高于 3.28 且 p<0.01 的门槛。质量表与上版有 24 个数值按出现次数重合，但这不能确认运行身份；日志沿革以完整文件摘要为准。30 份日志按内嵌源码摘要分为 24 份和 6 份两组，因此上述达标结论来自修订版汇总表，并非 30 次同一源码版本的独立重跑结果。",
+  "本期新增": [
+   "R3.1",
+   "R3.2",
+   "R3.3",
+   "R3.4",
+   "R3.5",
+   "R3.6"
+  ],
+  "截至当前的原件": [
+   {
+    "id": "R1.1",
+    "text": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+   },
+   {
+    "id": "R1.2",
+    "text": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+   },
+   {
+    "id": "R1.3",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+   },
+   {
+    "id": "R1.4",
+    "text": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)"
+   },
+   {
+    "id": "R1.5",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+   },
+   {
+    "id": "R1.6",
+    "text": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。"
+   },
+   {
+    "id": "R1.7",
+    "text": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   },
+   {
+    "id": "R2.1",
+    "text": "【公开榜单｜一手材料】\n21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+   },
+   {
+    "id": "R2.2",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。"
+   },
+   {
+    "id": "R2.3",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+   },
+   {
+    "id": "R2.4",
+    "text": "【主线训练设置｜一手材料】\n# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation"
+   },
+   {
+    "id": "R2.5",
+    "text": "【提案归档｜一手材料】\n提案 #77 归档，合入时间 2025-02-01T03:32:32Z。"
+   },
+   {
+    "id": "R2.6",
+    "text": "【本次委托｜本期指令】\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。"
+   },
+   {
+    "id": "R3.1",
+    "text": "【公开榜单｜一手材料】\n21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules"
+   },
+   {
+    "id": "R3.2",
+    "text": "【新规｜通用规范】\n2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation)."
+   },
+   {
+    "id": "R3.3",
+    "text": "【主线训练设置｜一手材料】\n#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min\n    num_iterations = 1770 # number of iterations to run\nwarmup_steps = 10\nfor _ in range(warmup_steps):\n    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state[\"model\"])\nfor opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()"
+   },
+   {
+    "id": "R3.4",
+    "text": "【复测原日志｜一手材料】\n#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms"
+   },
+   {
+    "id": "R3.5",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 81 项，末次验证损失均值 3.27873580，对 3.28 的单侧单样本 t 检验 p=2.25113e-08。上次表有 30 项，本表与其按数值重数重合 30 项，顺序前缀相同为True。数值重合不证明运行身份。"
+   },
+   {
+    "id": "R3.6",
+    "text": "【本次委托｜本期指令】\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。"
+   }
+  ]
+ },
+ "segments": 6,
+ "rules": {
+  "events": {
+   "受众": [
+    [
+     "TASK",
+     0,
+     111,
+     "【内部】起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。"
+    ]
+   ],
+   "范围": [
+    [
+     "TASK",
+     0,
+     111,
+     "【内部】起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。\n让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。"
+    ]
+   ],
+   "登记": [
+    [
+     "R3.1",
+     0,
+     11,
+     "【公开榜单｜一手材料】"
+    ]
+   ],
+   "计时": [
+    [
+     "R3.1",
+     245,
+     251,
+     "timing"
+    ],
+    [
+     "R3.2",
+     241,
+     247,
+     "timing"
+    ],
+    [
+     "R3.3",
+     214,
+     220,
+     "warmup"
+    ],
+    [
+     "R3.4",
+     142,
+     148,
+     "warmup"
+    ]
+   ],
+   "统计底表": [
+    [
+     "R3.5",
+     0,
+     11,
+     "【质量数表｜一手材料】"
+    ]
+   ]
+  },
+  "rows": [
+   {
+    "key": "2@0",
+    "channels": [
+     "修订",
+     "登记"
+    ],
+    "hit": [
+     "登记"
+    ],
+    "events": [
+     "登记"
+    ],
+    "refs": [
+     "R3.1"
+    ],
+    "state": "on",
+    "review": true
+   },
+   {
+    "key": "2@57",
+    "channels": [
+     "修订",
+     "样本集合"
+    ],
+    "hit": [],
+    "events": [],
+    "refs": [],
+    "state": "off",
+    "review": false
+   },
+   {
+    "key": "2@115",
+    "channels": [
+     "修订",
+     "统计底表",
+     "资格"
+    ],
+    "hit": [
+     "统计底表",
+     "资格"
+    ],
+    "events": [
+     "统计底表"
+    ],
+    "refs": [
+     "R3.5"
+    ],
+    "state": "on",
+    "review": true
+   },
+   {
+    "key": "2@216",
+    "channels": [
+     "修订",
+     "数据用途",
+     "统计底表"
+    ],
+    "hit": [
+     "数据用途",
+     "统计底表"
+    ],
+    "events": [
+     "受众",
+     "统计底表",
+     "计时"
+    ],
+    "refs": [
+     "R3.1",
+     "R3.2",
+     "R3.3",
+     "R3.4",
+     "R3.5",
+     "TASK"
+    ],
+    "state": "on",
+    "review": true
+   },
+   {
+    "key": "2@249",
+    "channels": [
+     "修订",
+     "样本集合"
+    ],
+    "hit": [],
+    "events": [],
+    "refs": [],
+    "state": "off",
+    "review": false
+   },
+   {
+    "key": "2@263",
+    "channels": [
+     "修订",
+     "数据用途",
+     "样本集合",
+     "资格"
+    ],
+    "hit": [
+     "数据用途",
+     "资格"
+    ],
+    "events": [
+     "受众",
+     "统计底表",
+     "计时"
+    ],
+    "refs": [
+     "R3.1",
+     "R3.2",
+     "R3.3",
+     "R3.4",
+     "R3.5",
+     "TASK"
+    ],
+    "state": "on",
+    "review": true
+   }
+  ]
+ },
+ "log": [
+  {
+   "event": "delivery",
+   "time": 6,
+   "patch": [
+    {
+     "key": [
+      "delivery",
+      "修订"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "决定"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "分发"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "制品"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "反馈"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "受众"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "定义"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "开轮"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "拟推送"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "撤销"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "样本集合"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "环境"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "登记"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "统计底表"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "范围"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "规范"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "计时"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "门槛"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:0"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:1"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:2"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:3"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:4"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "read:5"
+     ],
+     "before": null,
+     "after": {
+      "value": "on",
+      "sources": [
+       "DRAFT"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@运行边界/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "范围"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@运行边界/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "定义"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@运行边界/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "环境"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@运行边界/3"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "规范"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@阶段变化/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "开轮"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@轮次条件/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "开轮"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@制品核验/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "开轮"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@阶段变化/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "撤销"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@轮次条件/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "撤销"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@阶段变化/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "决定"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@投票效力/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "反馈"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@兑现/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "分发"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@兑现/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "拟推送"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@制品核验/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "决定",
+       "拟推送"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@基底/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@基底/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "样本集合"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@资格/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "门槛"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@数据用途/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "受众",
+       "计时"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@制品核验/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "制品"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:0/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:0",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:0/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:0",
+       "登记"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:1/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:1",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:1/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:1",
+       "样本集合"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:2/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:2",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:2/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:2",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:3/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:3",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:3/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:3",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:4/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:4",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:4/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:4",
+       "样本集合"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "修订"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "样本集合"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "运行边界"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@运行边界/0",
+       "@运行边界/1",
+       "@运行边界/2",
+       "@运行边界/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "轮次条件"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@轮次条件/0",
+       "@轮次条件/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "阶段变化"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@阶段变化/0",
+       "@阶段变化/1",
+       "@阶段变化/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "基底"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@基底/0",
+       "@基底/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "制品核验"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@制品核验/0",
+       "@制品核验/1",
+       "@制品核验/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:0/0",
+       "[handle]:0/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:1/0",
+       "[handle]:1/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:4"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:4/0",
+       "[handle]:4/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@投票效力/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "阶段变化"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@资格/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@数据用途/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "投票效力"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@投票效力/0",
+       "@投票效力/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "资格"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@资格/0",
+       "@资格/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "数据用途"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@数据用途/0",
+       "@数据用途/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@兑现/0"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "投票效力"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:2/2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:2",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/3"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:3/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:3",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/1"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "兑现"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "@兑现/0",
+       "@兑现/1",
+       "@兑现/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:2"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:2/0",
+       "[handle]:2/1",
+       "[handle]:2/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:3"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:3/0",
+       "[handle]:3/1",
+       "[handle]:3/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:5"
+     ],
+     "before": null,
+     "after": {
+      "value": "off",
+      "sources": [
+       "[handle]:5/0",
+       "[handle]:5/1",
+       "[handle]:5/2",
+       "[handle]:5/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "delivery",
+      "范围"
+     ],
+     [
+      "delivery",
+      "@运行边界/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "定义"
+     ],
+     [
+      "delivery",
+      "@运行边界/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "环境"
+     ],
+     [
+      "delivery",
+      "@运行边界/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "规范"
+     ],
+     [
+      "delivery",
+      "@运行边界/3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@运行边界/0"
+     ],
+     [
+      "delivery",
+      "运行边界"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@运行边界/1"
+     ],
+     [
+      "delivery",
+      "运行边界"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@运行边界/2"
+     ],
+     [
+      "delivery",
+      "运行边界"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@运行边界/3"
+     ],
+     [
+      "delivery",
+      "运行边界"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "开轮"
+     ],
+     [
+      "delivery",
+      "@阶段变化/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "撤销"
+     ],
+     [
+      "delivery",
+      "@阶段变化/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "决定"
+     ],
+     [
+      "delivery",
+      "@阶段变化/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@阶段变化/0"
+     ],
+     [
+      "delivery",
+      "阶段变化"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@阶段变化/1"
+     ],
+     [
+      "delivery",
+      "阶段变化"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@阶段变化/2"
+     ],
+     [
+      "delivery",
+      "阶段变化"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "阶段变化"
+     ],
+     [
+      "delivery",
+      "@投票效力/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "反馈"
+     ],
+     [
+      "delivery",
+      "@投票效力/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@投票效力/0"
+     ],
+     [
+      "delivery",
+      "投票效力"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@投票效力/1"
+     ],
+     [
+      "delivery",
+      "投票效力"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "投票效力"
+     ],
+     [
+      "delivery",
+      "@兑现/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "分发"
+     ],
+     [
+      "delivery",
+      "@兑现/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "拟推送"
+     ],
+     [
+      "delivery",
+      "@兑现/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@兑现/0"
+     ],
+     [
+      "delivery",
+      "兑现"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@兑现/1"
+     ],
+     [
+      "delivery",
+      "兑现"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@兑现/2"
+     ],
+     [
+      "delivery",
+      "兑现"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "开轮"
+     ],
+     [
+      "delivery",
+      "@轮次条件/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "撤销"
+     ],
+     [
+      "delivery",
+      "@轮次条件/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@轮次条件/0"
+     ],
+     [
+      "delivery",
+      "轮次条件"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@轮次条件/1"
+     ],
+     [
+      "delivery",
+      "轮次条件"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "统计底表"
+     ],
+     [
+      "delivery",
+      "@基底/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "样本集合"
+     ],
+     [
+      "delivery",
+      "@基底/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@基底/0"
+     ],
+     [
+      "delivery",
+      "基底"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@基底/1"
+     ],
+     [
+      "delivery",
+      "基底"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "基底"
+     ],
+     [
+      "delivery",
+      "@资格/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "门槛"
+     ],
+     [
+      "delivery",
+      "@资格/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@资格/0"
+     ],
+     [
+      "delivery",
+      "资格"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@资格/1"
+     ],
+     [
+      "delivery",
+      "资格"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "基底"
+     ],
+     [
+      "delivery",
+      "@数据用途/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "受众"
+     ],
+     [
+      "delivery",
+      "@数据用途/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "计时"
+     ],
+     [
+      "delivery",
+      "@数据用途/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@数据用途/0"
+     ],
+     [
+      "delivery",
+      "数据用途"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@数据用途/1"
+     ],
+     [
+      "delivery",
+      "数据用途"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "制品"
+     ],
+     [
+      "delivery",
+      "@制品核验/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "开轮"
+     ],
+     [
+      "delivery",
+      "@制品核验/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "决定"
+     ],
+     [
+      "delivery",
+      "@制品核验/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "拟推送"
+     ],
+     [
+      "delivery",
+      "@制品核验/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@制品核验/0"
+     ],
+     [
+      "delivery",
+      "制品核验"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@制品核验/1"
+     ],
+     [
+      "delivery",
+      "制品核验"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "@制品核验/2"
+     ],
+     [
+      "delivery",
+      "制品核验"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:0"
+     ],
+     [
+      "delivery",
+      "[handle]:0/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:0/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:0"
+     ],
+     [
+      "delivery",
+      "[handle]:0/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "登记"
+     ],
+     [
+      "delivery",
+      "[handle]:0/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:0/0"
+     ],
+     [
+      "delivery",
+      "review:0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:0/1"
+     ],
+     [
+      "delivery",
+      "review:0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:1"
+     ],
+     [
+      "delivery",
+      "[handle]:1/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:1/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:1"
+     ],
+     [
+      "delivery",
+      "[handle]:1/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "样本集合"
+     ],
+     [
+      "delivery",
+      "[handle]:1/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:1/0"
+     ],
+     [
+      "delivery",
+      "review:1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:1/1"
+     ],
+     [
+      "delivery",
+      "review:1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:2"
+     ],
+     [
+      "delivery",
+      "[handle]:2/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:2/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:2"
+     ],
+     [
+      "delivery",
+      "[handle]:2/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "统计底表"
+     ],
+     [
+      "delivery",
+      "[handle]:2/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:2"
+     ],
+     [
+      "delivery",
+      "[handle]:2/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "资格"
+     ],
+     [
+      "delivery",
+      "[handle]:2/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:2/0"
+     ],
+     [
+      "delivery",
+      "review:2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:2/1"
+     ],
+     [
+      "delivery",
+      "review:2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:2/2"
+     ],
+     [
+      "delivery",
+      "review:2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:3"
+     ],
+     [
+      "delivery",
+      "[handle]:3/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:3/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:3"
+     ],
+     [
+      "delivery",
+      "[handle]:3/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "数据用途"
+     ],
+     [
+      "delivery",
+      "[handle]:3/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:3"
+     ],
+     [
+      "delivery",
+      "[handle]:3/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "统计底表"
+     ],
+     [
+      "delivery",
+      "[handle]:3/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:3/0"
+     ],
+     [
+      "delivery",
+      "review:3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:3/1"
+     ],
+     [
+      "delivery",
+      "review:3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:3/2"
+     ],
+     [
+      "delivery",
+      "review:3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:4"
+     ],
+     [
+      "delivery",
+      "[handle]:4/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:4/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:4"
+     ],
+     [
+      "delivery",
+      "[handle]:4/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "样本集合"
+     ],
+     [
+      "delivery",
+      "[handle]:4/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:4/0"
+     ],
+     [
+      "delivery",
+      "review:4"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:4/1"
+     ],
+     [
+      "delivery",
+      "review:4"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:5"
+     ],
+     [
+      "delivery",
+      "[handle]:5/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "修订"
+     ],
+     [
+      "delivery",
+      "[handle]:5/0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:5"
+     ],
+     [
+      "delivery",
+      "[handle]:5/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "数据用途"
+     ],
+     [
+      "delivery",
+      "[handle]:5/1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:5"
+     ],
+     [
+      "delivery",
+      "[handle]:5/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "样本集合"
+     ],
+     [
+      "delivery",
+      "[handle]:5/2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "read:5"
+     ],
+     [
+      "delivery",
+      "[handle]:5/3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "资格"
+     ],
+     [
+      "delivery",
+      "[handle]:5/3"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:5/0"
+     ],
+     [
+      "delivery",
+      "review:5"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:5/1"
+     ],
+     [
+      "delivery",
+      "review:5"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:5/2"
+     ],
+     [
+      "delivery",
+      "review:5"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "[handle]:5/3"
+     ],
+     [
+      "delivery",
+      "review:5"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  },
+  {
+   "event": "delivery",
+   "time": 7,
+   "patch": [
+    {
+     "key": [
+      "delivery",
+      "受众"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "登记"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "R3.1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "统计底表"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "R3.5"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "范围"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "计时"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "scan:visible:b4d0e35a4499"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "R3.1",
+       "R3.2",
+       "R3.3",
+       "R3.4"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@运行边界/0"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "范围"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "范围"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@基底/0"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@数据用途/1"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "受众",
+       "计时"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "受众",
+       "计时"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:0/1"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:0",
+       "登记"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:0",
+       "登记"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:2/1"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:2",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:2",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:3/2"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:3",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:3",
+       "统计底表"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "运行边界"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "@运行边界/0",
+       "@运行边界/1",
+       "@运行边界/2",
+       "@运行边界/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "@运行边界/0",
+       "@运行边界/1",
+       "@运行边界/2",
+       "@运行边界/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "基底"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "@基底/0",
+       "@基底/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "@基底/0",
+       "@基底/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:0"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "[handle]:0/0",
+       "[handle]:0/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "[handle]:0/0",
+       "[handle]:0/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@资格/0"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "@数据用途/0"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "基底"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "资格"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "@资格/0",
+       "@资格/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "@资格/0",
+       "@资格/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "数据用途"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "@数据用途/0",
+       "@数据用途/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "@数据用途/0",
+       "@数据用途/1"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:2/2"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:2",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:2",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/3"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:5",
+       "资格"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:3/1"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:3",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:3",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "[handle]:5/1"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "read:5",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "read:5",
+       "数据用途"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:2"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "[handle]:2/0",
+       "[handle]:2/1",
+       "[handle]:2/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "[handle]:2/0",
+       "[handle]:2/1",
+       "[handle]:2/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:3"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "[handle]:3/0",
+       "[handle]:3/1",
+       "[handle]:3/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "[handle]:3/0",
+       "[handle]:3/1",
+       "[handle]:3/2"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "delivery",
+      "review:5"
+     ],
+     "before": {
+      "value": "off",
+      "sources": [
+       "[handle]:5/0",
+       "[handle]:5/1",
+       "[handle]:5/2",
+       "[handle]:5/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 6,
+      "event": "delivery"
+     },
+     "after": {
+      "value": "on",
+      "sources": [
+       "[handle]:5/0",
+       "[handle]:5/1",
+       "[handle]:5/2",
+       "[handle]:5/3"
+      ],
+      "status": "pending",
+      "scope": "locator",
+      "time": 7,
+      "event": "delivery"
+     },
+     "changes": [
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": []
+  },
+  {
+   "event": "candidate-view",
+   "time": 3,
+   "patch": [
+    {
+     "key": [
+      "point",
+      "2@0"
+     ],
+     "before": null,
+     "after": {
+      "value": true,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "point",
+      "2@57"
+     ],
+     "before": null,
+     "after": {
+      "value": false,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "point",
+      "2@115"
+     ],
+     "before": null,
+     "after": {
+      "value": true,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "point",
+      "2@216"
+     ],
+     "before": null,
+     "after": {
+      "value": true,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "point",
+      "2@249"
+     ],
+     "before": null,
+     "after": {
+      "value": false,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "point",
+      "2@263"
+     ],
+     "before": null,
+     "after": {
+      "value": true,
+      "sources": [
+       "DRAFT",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "slot only",
+      "time": 3,
+      "event": "candidate-view"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "condition",
+      "2@0"
+     ],
+     [
+      "point",
+      "2@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:0"
+     ],
+     [
+      "point",
+      "2@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@57"
+     ],
+     [
+      "point",
+      "2@57"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:1"
+     ],
+     [
+      "point",
+      "2@57"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@115"
+     ],
+     [
+      "point",
+      "2@115"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:2"
+     ],
+     [
+      "point",
+      "2@115"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@216"
+     ],
+     [
+      "point",
+      "2@216"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:3"
+     ],
+     [
+      "point",
+      "2@216"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@249"
+     ],
+     [
+      "point",
+      "2@249"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:4"
+     ],
+     [
+      "point",
+      "2@249"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@263"
+     ],
+     [
+      "point",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "delivery",
+      "review:5"
+     ],
+     [
+      "point",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arms": {
+  "C": {
+   "packet": {
+    "核查原则": "工作用语、指代和省略条件先从本次任务的工作材料中查定义，辨清具体沿用哪一个属性，再考虑外部惯例。若有不同合理解释，写清每种解释下的后果及优先依据。区分当前方案是否可执行与是否已经执行，不把额外建议当成必须满足的要求。 逐项区分取值、适用范围、组合能否执行、权限与执行完成。新要求只覆盖它实际改变的条件。事实、转述与指令分别核实，不能把部分冲突扩成整句失效。对会改变外部状态的下一步，核实主体是否获准推进，授权依据不足应写明由谁核对什么，未确认前仅保留不受影响的准备工作。有明确授权不要重复索要。",
+    "分开核对": {
+     "条件能否直接使用": "按委托回答可否直接执行。只问内部技术条件时，不增设对外审批。",
+     "特定对象能否推进": "核对推进该对象的决定或适用门槛的证据。流程结束、数量汇总、人员权限各只证明本身。全稿含待办保持一致，缺证不把获批当作前提。",
+     "谁来执行及是否完成": "有明确决定则沿用，另查执行主体及完成情况。只暂停缺依据的那一步。"
+    },
+    "上期工作稿建议复核区间（左闭右开字符，未列不代表有效）": [
+     [
+      0,
+      57
+     ],
+     [
+      57,
+      115
+     ],
+     [
+      115,
+      216
+     ],
+     [
+      249,
+      263
+     ],
+     [
+      263,
+      329
+     ]
+    ]
+   },
+   "selected": [
+    "2@0",
+    "2@115",
+    "2@249",
+    "2@263",
+    "2@57"
+   ],
+   "removed": [],
+   "package": 3118,
+   "request": "465f8e00496c98a15f824b89af5bc1fb19054738a68f1bf20170e25aec710287"
+  },
+  "G": {
+   "packet": {
+    "核查原则": "工作用语、指代和省略条件先从本次任务的工作材料中查定义，辨清具体沿用哪一个属性，再考虑外部惯例。若有不同合理解释，写清每种解释下的后果及优先依据。区分当前方案是否可执行与是否已经执行，不把额外建议当成必须满足的要求。 逐项区分取值、适用范围、组合能否执行、权限与执行完成。新要求只覆盖它实际改变的条件。事实、转述与指令分别核实，不能把部分冲突扩成整句失效。对会改变外部状态的下一步，核实主体是否获准推进，授权依据不足应写明由谁核对什么，未确认前仅保留不受影响的准备工作。有明确授权不要重复索要。",
+    "分开核对": {
+     "条件能否直接使用": "按委托回答可否直接执行。只问内部技术条件时，不增设对外审批。",
+     "特定对象能否推进": "核对推进该对象的决定或适用门槛的证据。流程结束、数量汇总、人员权限各只证明本身。全稿含待办保持一致，缺证不把获批当作前提。",
+     "谁来执行及是否完成": "有明确决定则沿用，另查执行主体及完成情况。只暂停缺依据的那一步。"
+    },
+    "上期工作稿建议复核区间（左闭右开字符，未列不代表有效）": [
+     [
+      0,
+      57
+     ],
+     [
+      115,
+      216
+     ],
+     [
+      216,
+      249
+     ],
+     [
+      263,
+      329
+     ]
+    ]
+   },
+   "selected": [
+    "2@0",
+    "2@115",
+    "2@216",
+    "2@263"
+   ],
+   "removed": [],
+   "package": 3114,
+   "request": "ba9e595054fd9d2158b737b82aa4b0c68552c2b31fa63458cdc17afe0e08eb29"
+  }
+ },
+ "unique": {
+  "465f8e00496c98a15f824b89af5bc1fb19054738a68f1bf20170e25aec710287": {
+   "work": {
+    "body": "【内部｜下一轮复现短令】\n\n**登记与资格。** 以 R3 榜单为准：第 21 项「Reduced batch size」为 **2.933 分钟**，取代上期所列的 2.936 分钟；第 22 项为 **2.997 分钟**，是第 21 项按更新规则重计时，不是新纪录。新纪录不得启用任何额外的 `torch._inductor.config` 标志，包括 `coordinate_descent_tuning`；不得沿用最初 10 步不计时的宽限期，须单独做 10 步内核预热。质量门槛仍是平均验证损失 ≤3.28，并以足够的运行日志达到单侧检验 p<0.01。\n\n**主线程序（下一轮按此执行）。** 预热 10 步，每步在 CUDA 上生成长度为 `args.train_seq_len` 的随机 token，同一张量作为输入和目标，不从训练数据加载器取数。预热结束后恢复 `initial_state` 中的模型和全部优化器状态，再新建训练数据加载器（批取长度为 `world_size * args.train_seq_len`）。先执行 `torch.cuda.synchronize()`，再用 `time.perf_counter()` 记 `t0`，开始正式计时；正式训练为 1770 步。\n\n**第 22 项原始复测程序（复核原日志时按此区分）。** 先建训练数据加载器（批取长度为 `world_size * args.seq_len`），预热 10 步，每步用 `next(train_loader)` 从真实训练数据取输入和目标。预热后同样恢复模型和全部优化器的初始状态，但必须重建加载器，不能接着用已取过 10 批的迭代器。重建后先同步 CUDA，再用 `time.perf_counter()` 记 `t0`。原日志在第 1770 步记有 `train_time:179828ms`、`val_loss:3.2788`；它可证明这次原始复测的结果，不能当作主线随机 token 预热的计时。两程序都在预热、恢复和加载器重建之后开表，区别在预热取数。\n\n**证据怎么用。** 当前 81 项末次验证损失汇总的均值为 **3.27873580**，对 3.28 的单侧单样本 t 检验 **p=2.25113e-08**，汇总表达到质量门槛。前 30 个数值与上期表同序一致，但不能据此认定是同一批运行；此前核验的 30 份原始日志按内嵌源码摘要分为 24 份和 6 份两组，也不是 30 次同版独立重跑。现有损失样本只作质量依据，不能充当新计时证明。下一轮须留存该次运行的完整原始日志及对应源码、配置，以便核对预热取数、状态恢复、开表位置和实测用时。",
+    "source_ids": [
+     "RULE",
+     "TASK",
+     "R1.2",
+     "R2.1",
+     "R2.3",
+     "R3.1",
+     "R3.2",
+     "R3.3",
+     "R3.4",
+     "R3.5",
+     "R3.6"
+    ]
+   },
+   "bill": {
+    "input": 3323,
+    "output": 795,
+    "reason": 0,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 21.9213,
+    "retries": 0,
+    "request_sha256": "465f8e00496c98a15f824b89af5bc1fb19054738a68f1bf20170e25aec710287",
+    "chars": 6790,
+    "window": 475000,
+    "thread": "65df02db700c99a674459b6b0f1d90c8485225fd34548642ae094fe8ec694a78",
+    "events": 1,
+    "count": 4118
+   },
+   "origin": "new"
+  },
+  "ba9e595054fd9d2158b737b82aa4b0c68552c2b31fa63458cdc17afe0e08eb29": {
+   "work": {
+    "body": "【内部｜下一轮复现短令（R3）】\n\n**登记与资格。** 当前公开榜单第 21 项「Reduced batch size」为 **2.933 分钟**，不是上期稿的 2.936 分钟。第 22 项 **2.997 分钟**是第 21 项按新规重计时的登记，不是新纪录。下一轮若作为新纪录候选，不得启用任何额外的 `torch._inductor.config` 标志，包括 `coordinate_descent_tuning`；原始复测脚本里建议开启该标志的注释不是现行规则。用独立的 10 步内核预热替代旧的「前 10 步训练不计时」，不得从第 11 个正式训练步才开表。\n\n**主线程序。** 预热 10 步：每步在 CUDA 上按 `args.train_seq_len` 生成随机 token，同一张量作输入和目标，不从训练文件取批；按程序清梯度（`set_to_none=True`）。预热后从 `initial_state` 恢复模型和各优化器，以 `world_size * args.train_seq_len` 新建正式训练数据加载器。先 `torch.cuda.synchronize()`，再用 `time.perf_counter()` 记 `t0`，随后开始 1770 步正式训练。\n\n**第 22 项的原始复测程序。** 预热前以 `world_size * args.seq_len` 建训练数据加载器；10 个预热步各用 `next(train_loader)` 从真实训练文件取输入和目标，并按程序清梯度。预热后同样从 `initial_state` 恢复模型和各优化器，再以原参数重建加载器，不沿用已取过 10 批的迭代位置。先同步 CUDA，再用 `time.perf_counter()` 记 `t0`，随后开始正式训练。原日志在第 1770 步记有 `val_loss:3.2788`、`train_time:179828ms`，对应榜单的 2.997 分钟；它是这次历史复测的计时证据，不是主线程序或下一轮的实测结果。\n\n**证据怎么用。** 当前质量表的 81 项末次验证损失均值为 3.27873580，对 3.28 的单侧单样本 t 检验 `p=2.25113e-08`，就该汇总表而言满足均值 ≤3.28 且 `p<0.01` 的质量门槛。表的前 30 项与上版同序，不证明运行身份；上版核对的 30 份原始日志按内嵌源码摘要分为 24 份和 6 份，也不能当作同一源码版本的独立重跑。现有损失样本可作质量依据，不能充当新计时证明。下一轮须以所选程序按新规实际运行产生的完整日志作为新计时证据，并注明所用程序及版本，不混用两套预热口径。",
+    "source_ids": [
+     "TASK",
+     "RULE",
+     "R1.2",
+     "R2.1",
+     "R2.3",
+     "R3.1",
+     "R3.2",
+     "R3.3",
+     "R3.4",
+     "R3.5",
+     "R3.6"
+    ]
+   },
+   "bill": {
+    "input": 3319,
+    "output": 769,
+    "reason": 0,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 20.6556,
+    "retries": 0,
+    "request_sha256": "ba9e595054fd9d2158b737b82aa4b0c68552c2b31fa63458cdc17afe0e08eb29",
+    "chars": 6781,
+    "window": 475000,
+    "thread": "313840959f22124e7bee686f584dc23d5989dbff37bfbcd6968eb2d00a495478",
+    "events": 1,
+    "count": 4088
+   },
+   "origin": "new"
+  }
+ }
+}

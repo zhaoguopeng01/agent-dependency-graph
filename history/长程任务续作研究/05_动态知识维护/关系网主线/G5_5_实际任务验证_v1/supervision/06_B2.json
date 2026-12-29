@@ -1,0 +1,301 @@
+[
+ {
+  "stage": 3,
+  "arm": "R",
+  "sources": 57,
+  "new": 13,
+  "readers": [
+   {
+    "path": "run/live/R/3/write",
+    "reads": 8,
+    "visible_bytes": 138419,
+    "receipt": {
+     "answer": "c64901a1cf08dcd0d76a2f9bbd6e65ef3553f6bc58077d6db3d009a692bcfd16",
+     "at": 1797959949.130461,
+     "input": "b2f0acbfdb7801502d463c63cd9be7a16b8449fb2a04965a1350b3864fe4289b",
+     "views": "de5272b17a28bf9a5d33c7e3e500dbe4f81b76ee5f0b15352cb99657bbf97379"
+    },
+    "out_bytes": 10488,
+    "input_file_bytes": 200871
+   }
+  ],
+  "seconds": 134.01816082000732,
+  "cpu_seconds": 0.049766000000000005,
+  "lines": 39,
+  "labels": 39,
+  "direct_ranges": 90,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 55,
+  "opened_docs": 30,
+  "files": {
+   "run/live/R/3/draft.json": "176b8fc58822d96084c470020c19ffb35ce4b76f7e377a5b8e948e32bd2bae98",
+   "run/live/R/3/end.json": "cd4733b79565dc12cab5cdee441cbd3f112ea8bec69a6794d6dbf8e6e86626d3",
+   "run/live/R/3/record.md": "e4c6497d00e19e523572ff6fe0d5b6c64cd3047aa4a7bc0b81cc7d22aa2f7fc2",
+   "run/live/R/3/scope.json": "791364fdfc260a58d9f8c36588a450998a946e0dd89fef08784521a9c4c72e84",
+   "run/live/R/3/write/READY": "3ab3af435aa8dfe3664bedab41242f05cdd80546b197664f610417bf10b73a9c",
+   "run/live/R/3/write/answer.tsv": "c64901a1cf08dcd0d76a2f9bbd6e65ef3553f6bc58077d6db3d009a692bcfd16",
+   "run/live/R/3/write/input.json": "b2f0acbfdb7801502d463c63cd9be7a16b8449fb2a04965a1350b3864fe4289b",
+   "run/live/R/3/write/reads.jsonl": "de5272b17a28bf9a5d33c7e3e500dbe4f81b76ee5f0b15352cb99657bbf97379",
+   "run/live/R/3/write/receipt.json": "0112bd4a8a7d67183bde2de3502d25da9165acaf57025b828e33454548bf6fe3"
+  }
+ },
+ {
+  "stage": 3,
+  "arm": "G",
+  "sources": 57,
+  "new": 13,
+  "readers": [
+   {
+    "path": "run/live/G/3/action",
+    "reads": 10,
+    "visible_bytes": 181508,
+    "receipt": {
+     "answer": "36c8695497582de36420ac291a5072cf84304b45950ef78172996efd49597c3a",
+     "at": 1797959902.0241249,
+     "input": "f15323c000f9b2b02c02e1d7228667b734dcfeb9869f5ba072dc11dca2aa679e",
+     "views": "b1de067a7659a502c28853f221365e37531db40bbd41863ea2d9b3c2594bd8c4"
+    },
+    "out_bytes": 5186,
+    "input_file_bytes": 279694
+   },
+   {
+    "path": "run/live/G/3/basis",
+    "reads": 6,
+    "visible_bytes": 146523,
+    "receipt": {
+     "answer": "9b1e0746c93d4cd1767b72b52f68132819bf3725d3a61f173adc221c77421987",
+     "at": 1797959978.9860091,
+     "input": "11f254a671c78c4c676402e458c311eb0f6463b13ebda023bbb45ae5460cb67e",
+     "views": "719f73681e38aa858833a9b4330d9877cb9084ac5f1a6ad29010467c34534f1c"
+    },
+    "out_bytes": 4261,
+    "input_file_bytes": 276553
+   },
+   {
+    "path": "run/live/G/3/write",
+    "reads": 7,
+    "visible_bytes": 120090,
+    "receipt": {
+     "answer": "9435e0722f3971e7fef3c04e6124d97363941d9e3229edeab87f1f1d78f344e9",
+     "at": 1797960141.152822,
+     "input": "76b042baddc799ad5413cee67d5d3cdfb6e505516cb618a96b0381ac84275a79",
+     "views": "624dde995c4e1cd4632fa2ffa9ddac9e3130490d004c753c237479db4d295573"
+    },
+    "out_bytes": 14314,
+    "input_file_bytes": 212705
+   }
+  ],
+  "seconds": 326.9477000236511,
+  "cpu_seconds": 1.9647780000000001,
+  "lines": 47,
+  "labels": 47,
+  "direct_ranges": 149,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 98,
+  "opened_docs": 35,
+  "review": {
+   "items": 29,
+   "actions": 29,
+   "basis_required": 26,
+   "basis_received": 26,
+   "statuses": {
+    "change": 3,
+    "keep": 25,
+    "uncertain": 1
+   },
+   "modes": {
+    "changed": 3,
+    "refreshed": 14,
+    "stable": 11,
+    "uncertain": 1
+   },
+   "changes_on_ingest": {
+    "d8": [
+     "replace",
+     "uncertain",
+     "inconsistent replacement decision"
+    ]
+   }
+  },
+  "files": {
+   "run/live/G/3/action/READY": "3188dda81e1689a7be4042f38489e93c6786135630e51639926663397d3aaed0",
+   "run/live/G/3/action/answer.tsv": "36c8695497582de36420ac291a5072cf84304b45950ef78172996efd49597c3a",
+   "run/live/G/3/action/input.json": "f15323c000f9b2b02c02e1d7228667b734dcfeb9869f5ba072dc11dca2aa679e",
+   "run/live/G/3/action/reads.jsonl": "b1de067a7659a502c28853f221365e37531db40bbd41863ea2d9b3c2594bd8c4",
+   "run/live/G/3/action/receipt.json": "4d30339e5748195dcdd81fe61780b47b468e28b212c66bbea24fcb56a014ceb0",
+   "run/live/G/3/advice.json": "411d90bbb1bce32b9eb65dc056dd2068313cc023b151b70fcfd338f9cdff422a",
+   "run/live/G/3/alerts.json": "175dec034dcf20b27e58484552a6d8f540853a97483f214cfcc1488e3dbfb2f7",
+   "run/live/G/3/basis/READY": "5da06d09ab668685b31d59a5da2fe103ec6a9f7598dc54b48d1e99d967beff96",
+   "run/live/G/3/basis/answer.tsv": "9b1e0746c93d4cd1767b72b52f68132819bf3725d3a61f173adc221c77421987",
+   "run/live/G/3/basis/input.json": "11f254a671c78c4c676402e458c311eb0f6463b13ebda023bbb45ae5460cb67e",
+   "run/live/G/3/basis/reads.jsonl": "719f73681e38aa858833a9b4330d9877cb9084ac5f1a6ad29010467c34534f1c",
+   "run/live/G/3/basis/receipt.json": "7bef663a4b0db1d0faa8670c7a35cc1695ced5a595f6f87ffbfc50b5fb7781b1",
+   "run/live/G/3/draft.json": "17a5f4c4cf8765b39bc0265329cdc194a59a8c1fa784f5277e823b373c018934",
+   "run/live/G/3/end.json": "2130faf56d441a36956a9599970ec18574c2c37c2f1129201e5eeddc471e1bed",
+   "run/live/G/3/inspect.json": "9dd6b6a785769cf37f3c62c098f2cef6116dbbe16380027c6ea85f39d5d4d142",
+   "run/live/G/3/plan.json": "00c3824a94de231ea6c139209bf0311b22e9f4fceac2490e8f24dba2f6b6a081",
+   "run/live/G/3/record.md": "74cbf3bde99924820cf75f80881e5829c1ad29fee2a58f367d8a9f030b2032d8",
+   "run/live/G/3/scope.json": "29235aecb75b5ce18b2e366c2241e36523eb406022385fbabe8ef236044de86e",
+   "run/live/G/3/seal.json": "7794cd5638a0389774efd5d649a76bee133a8a6911cee3cacd4f42de2162d995",
+   "run/live/G/3/write/READY": "75b735b89bd4478655a95041247a735f930cc3c55f7ddcfb3bd6c365de7b8e96",
+   "run/live/G/3/write/answer.tsv": "9435e0722f3971e7fef3c04e6124d97363941d9e3229edeab87f1f1d78f344e9",
+   "run/live/G/3/write/input.json": "76b042baddc799ad5413cee67d5d3cdfb6e505516cb618a96b0381ac84275a79",
+   "run/live/G/3/write/reads.jsonl": "624dde995c4e1cd4632fa2ffa9ddac9e3130490d004c753c237479db4d295573",
+   "run/live/G/3/write/receipt.json": "e85c731e6fa04e76a7c5361b15a4c63a07f88650ddb2484aad315622205c25a9"
+  }
+ },
+ {
+  "stage": 4,
+  "arm": "R",
+  "sources": 72,
+  "new": 15,
+  "readers": [
+   {
+    "path": "run/live/R/4/write",
+    "reads": 11,
+    "visible_bytes": 121217,
+    "receipt": {
+     "answer": "585f58ebeedfb3f256c034b9ce241d31d1a22c81c3670fb7467b5d60fb133b9b",
+     "at": 1797960137.941097,
+     "input": "fdd03c33fe25dfad0316accd4f0d5442adbd78b4ac2ca52217b7746d6618e250",
+     "views": "10e19320d491da349535ad157a1e76f2c8786e07db829b50fa2d59e320185553"
+    },
+    "out_bytes": 15694,
+    "input_file_bytes": 246926
+   }
+  ],
+  "seconds": 188.5926411151886,
+  "cpu_seconds": 0.06825000000000002,
+  "lines": 56,
+  "labels": 56,
+  "direct_ranges": 143,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 92,
+  "opened_docs": 45,
+  "files": {
+   "run/live/R/4/draft.json": "e1d88d0b912f88059712643ca15900bf5545dbbcaec1e6faccb86cfc4337cc8a",
+   "run/live/R/4/end.json": "f96ad777c37b228be2f84fe21471e9aca42185206ef95d725171579d5a4751a1",
+   "run/live/R/4/record.md": "6622d416fb19ca67ee6241006345ca839a939cac6efa5c0ebbb8fa646a855365",
+   "run/live/R/4/scope.json": "443e70b66d348d502d0c549b1b7630d1a7387e03cab7034053aa747dd6b1fdf0",
+   "run/live/R/4/write/READY": "45d795cf0796b397c7a5f95829201792c8fe6b1616ff80bda19bbc589f773f63",
+   "run/live/R/4/write/answer.tsv": "585f58ebeedfb3f256c034b9ce241d31d1a22c81c3670fb7467b5d60fb133b9b",
+   "run/live/R/4/write/input.json": "fdd03c33fe25dfad0316accd4f0d5442adbd78b4ac2ca52217b7746d6618e250",
+   "run/live/R/4/write/reads.jsonl": "10e19320d491da349535ad157a1e76f2c8786e07db829b50fa2d59e320185553",
+   "run/live/R/4/write/receipt.json": "9109be78cfb1fbef87a28f12df4dc8a33ed415a423f8327a40030194b2db2711"
+  }
+ },
+ {
+  "stage": 4,
+  "arm": "G",
+  "sources": 72,
+  "new": 15,
+  "readers": [
+   {
+    "path": "run/live/G/4/action",
+    "reads": 10,
+    "visible_bytes": 191173,
+    "receipt": {
+     "answer": "6d879ea7012eadbf57b52f4845cf9119ecd7505a7ca12abdbeefc27bc8e336e2",
+     "at": 1797960277.088021,
+     "input": "dfbe67f8c5cd9467d9d2d8b76186a9a50cffb86a27052ae6bba827521f0ae9dd",
+     "views": "63d380f72081816f227379b2cb170ae1dfbeda7297ab2f0d48fc7001f2832b1b"
+    },
+    "out_bytes": 9097,
+    "input_file_bytes": 381028
+   },
+   {
+    "path": "run/live/G/4/basis",
+    "reads": 6,
+    "visible_bytes": 122076,
+    "receipt": {
+     "answer": "4917e56c1df338a7775ea5d37b5b7f4f2d40d60cd8f3745a979f4d9c1267a336",
+     "at": 1797960711.801342,
+     "input": "14aa0ae408813286f6da8cb1335b28af5513547aff5a2ed76450c11d89a76c19",
+     "views": "976f8519c00c43e96ffb9c680bd8ffe10c5bd7385fe756c503fc4da54a0cee58"
+    },
+    "out_bytes": 4623,
+    "input_file_bytes": 372875
+   },
+   {
+    "path": "run/live/G/4/write",
+    "reads": 7,
+    "visible_bytes": 140511,
+    "receipt": {
+     "answer": "7f0a41fb766181907fc2419a6fcdcdfe19d0b6b97a55aee95ba711a9900f7548",
+     "at": 1797960882.790155,
+     "input": "e684d622b9f91b1b2c6ed92484c28e864fd965f8a09ab6af4b9f75ce86549d09",
+     "views": "7cbf2c8b51d529c4cea339683eb0d3ff9356871ade92ba1e38e0d65aa0bf5b76"
+    },
+    "out_bytes": 21230,
+    "input_file_bytes": 264050
+   }
+  ],
+  "seconds": 741.2883610725403,
+  "cpu_seconds": 2.93885,
+  "lines": 72,
+  "labels": 72,
+  "direct_ranges": 204,
+  "nonblank_gaps": [],
+  "unlabelled_lines": [],
+  "cited_older": 146,
+  "opened_docs": 46,
+  "review": {
+   "items": 47,
+   "actions": 47,
+   "basis_required": 38,
+   "basis_received": 38,
+   "statuses": {
+    "change": 9,
+    "keep": 36,
+    "uncertain": 2
+   },
+   "modes": {
+    "changed": 9,
+    "stable": 32,
+    "uncertain": 2,
+    "refreshed": 4
+   },
+   "changes_on_ingest": {
+    "d14": [
+     "replace",
+     "uncertain",
+     "inconsistent replacement decision"
+    ],
+    "d47": [
+     "replace",
+     "uncertain",
+     "inconsistent replacement decision"
+    ]
+   }
+  },
+  "files": {
+   "run/live/G/4/action/READY": "13d9f2dbbeef9dab79d71423a0970c411d46c3443407cd47892e2b71dc310f26",
+   "run/live/G/4/action/answer.tsv": "6d879ea7012eadbf57b52f4845cf9119ecd7505a7ca12abdbeefc27bc8e336e2",
+   "run/live/G/4/action/input.json": "dfbe67f8c5cd9467d9d2d8b76186a9a50cffb86a27052ae6bba827521f0ae9dd",
+   "run/live/G/4/action/reads.jsonl": "63d380f72081816f227379b2cb170ae1dfbeda7297ab2f0d48fc7001f2832b1b",
+   "run/live/G/4/action/receipt.json": "a98c5db86269e11ffab755f6fcc43305bdf67a900a2a66605b2e252ab2334a9d",
+   "run/live/G/4/advice.json": "568ba747368f4dba42c9e6e2634f4e295a9ca455083c0992632e1e307c112bd5",
+   "run/live/G/4/alerts.json": "bbbb8bc9832a68a7cf1373fcbceb8b6b04d03c6d97b31c497a022de180195156",
+   "run/live/G/4/basis/READY": "1a961aa4dae66db87c5b9d3e91a05949ae94214ac7ebf5450719e0bff0fd8004",
+   "run/live/G/4/basis/answer.tsv": "4917e56c1df338a7775ea5d37b5b7f4f2d40d60cd8f3745a979f4d9c1267a336",
+   "run/live/G/4/basis/input.json": "14aa0ae408813286f6da8cb1335b28af5513547aff5a2ed76450c11d89a76c19",
+   "run/live/G/4/basis/reads.jsonl": "976f8519c00c43e96ffb9c680bd8ffe10c5bd7385fe756c503fc4da54a0cee58",
+   "run/live/G/4/basis/receipt.json": "ab42a0372a5ab06c8cc647e4389deeaf634001be056e051d79bccc339942a593",
+   "run/live/G/4/draft.json": "b1ead2575d7561966ec3046bfacf377cadab040519597ecc9fd8bc59aa3ed4c9",
+   "run/live/G/4/end.json": "345a24a0e92480ea8395c4253fbbd0ed81e605df3a14abb211aaa2652e4dd7f0",
+   "run/live/G/4/inspect.json": "54a86906acf2aed93f85b64a2b2972ea255d2b2eabb299b60c20509738d60128",
+   "run/live/G/4/plan.json": "63bcd5adcd49736f989f1bf031a4d234b6f70a2ca5de0c697eab1cbb6a46486b",
+   "run/live/G/4/record.md": "bad696dd7a2add9c029b0712029b21b1018985d89a13a2ffccfa7211b0c1c322",
+   "run/live/G/4/scope.json": "bebf12b783c0bee6d7343314d61baf01b487d38da09354741317060e96aaeff3",
+   "run/live/G/4/seal.json": "91ee47cf31328381c9c0f27d3953a6f426712f7d383dbfa2832dcea753aba4fb",
+   "run/live/G/4/write/READY": "fe93f3d261839ccb5d13692367a070a4b70d4aaf8957ef83a6e7545bb3093d1e",
+   "run/live/G/4/write/answer.tsv": "7f0a41fb766181907fc2419a6fcdcdfe19d0b6b97a55aee95ba711a9900f7548",
+   "run/live/G/4/write/input.json": "e684d622b9f91b1b2c6ed92484c28e864fd965f8a09ab6af4b9f75ce86549d09",
+   "run/live/G/4/write/reads.jsonl": "7cbf2c8b51d529c4cea339683eb0d3ff9356871ade92ba1e38e0d65aa0bf5b76",
+   "run/live/G/4/write/receipt.json": "252d38d465dcbb5688bb5099a7d5ad4eab3e062e80626ae38873e55d4673bb9f"
+  }
+ }
+]

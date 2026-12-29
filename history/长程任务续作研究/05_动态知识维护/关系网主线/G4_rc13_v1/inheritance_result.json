@@ -1,0 +1,484 @@
+{
+  "archive": {
+    "registry": "a16e6b25953dcf55e3bc838f57ce21c900afced83ad9b99d39b784887bf416d1",
+    "original_task": "81622c68c88581b3c335591e66bbb1a098628e53b4a871fcf88c46b1d1d15136",
+    "archived_only": true,
+    "prior_manifests": 12,
+    "prior_records": 9361,
+    "registration_entries": {
+      "14": 10,
+      "13": 8,
+      "12": 6,
+      "11": 5,
+      "10": 9,
+      "9": 49,
+      "8": 49,
+      "7": 28,
+      "6": 22,
+      "5": 22,
+      "4": 18,
+      "3": 14,
+      "2": 5
+    },
+    "G4_manifests": {
+      "G4_rc12_v1/SHA256SUMS": 153,
+      "G4_rc11_v1/SHA256SUMS": 194,
+      "G4_rc10_v1/SHA256SUMS": 41,
+      "G4_rc9_v1/SHA256SUMS": 105,
+      "G4_rc8_v1/SHA256SUMS": 559,
+      "G4_rc8_环境补查_v1/SHA256SUMS": 58,
+      "G4_rc8_S240422ed_v1/SHA256SUMS": 519,
+      "G4_rc7_v1/SHA256SUMS": 118,
+      "G4_rc6_v1/SHA256SUMS": 107,
+      "G4_rc5_v1/SHA256SUMS": 97,
+      "G4_rc4_v1/SHA256SUMS": 310,
+      "G4_纠偏_v1/SHA256SUMS": 448,
+      "G4_T01_v1/SHA256SUMS": 119,
+      "G4_集成_v1/SHA256SUMS": 79
+    },
+    "G4_records": 2907,
+    "G3_saved_packet_failures": 3,
+    "design_checks": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14"
+    ]
+  },
+  "new_entry": {
+    "observed": {
+      "G4_集成_v1/core.py": [
+        "Network.commit"
+      ],
+      "G4_rc4_v1/relation4.py": [
+        "units"
+      ],
+      "G4_rc5_v1/directed5.py": [
+        "fuse"
+      ],
+      "G4_rc6_v1/represent6.py": [
+        "atoms"
+      ],
+      "G4_rc6_v1/relations6.py": [
+        "links"
+      ],
+      "G4_rc7_v1/impact7.py": [
+        "use"
+      ],
+      "G4_rc8_v1/maintain8.py": [
+        "Archive.receive",
+        "assess"
+      ],
+      "G4_rc9_v1/graph9.py": [
+        "Graph9.advance",
+        "Graph9._ground"
+      ],
+      "G4_rc10_v1/guard10.py": [
+        "Guard10._advance"
+      ],
+      "G4_rc10_v1/graph10.py": [
+        "Network10.observe"
+      ],
+      "G4_rc10_v1/lookup10.py": [
+        "Evidence10.query"
+      ],
+      "G4_rc11_v1/network11.py": [
+        "merge",
+        "verify_material"
+      ],
+      "G4_rc12_v1/text12.py": [
+        "Text12.extract",
+        "Text12.impacts"
+      ],
+      "G4_rc12_v1/gate12.py": [
+        "UseGraph._advance",
+        "UseGraph.review_use"
+      ],
+      "G4_rc12_v1/network12.py": [
+        "Evidence12._proof"
+      ]
+    },
+    "verified_functions": 20,
+    "aliases": {
+      "copy": "10001"
+    },
+    "disputes": [
+      "drift",
+      "panel"
+    ],
+    "lines": {
+      "10001": [
+        1,
+        2,
+        3
+      ],
+      "10002": [
+        1
+      ]
+    },
+    "after_challenge": []
+  },
+  "migration": {
+    "2": {
+      "held": 21,
+      "cold": 9053,
+      "pending_scope": 44,
+      "reviewed_actions": 0,
+      "modes": [
+        "directory",
+        "first",
+        "original",
+        "shared"
+      ],
+      "reconstructed": true
+    },
+    "6": {
+      "held": 5,
+      "cold": 4486,
+      "pending_scope": 90,
+      "reviewed_actions": 0,
+      "modes": [
+        "directory",
+        "first",
+        "original",
+        "shared"
+      ],
+      "reconstructed": true
+    }
+  },
+  "planner": {
+    "queries": 192,
+    "uses": 27,
+    "scope_batches_including_initial": 3,
+    "scope_items": 1,
+    "steps": [
+      {
+        "t": "01",
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "g",
+          "j",
+          "e",
+          "h",
+          "k",
+          "f",
+          "i",
+          "l"
+        ],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "02",
+        "requests": [],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "03",
+        "requests": [
+          "b"
+        ],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "04",
+        "requests": [
+          "a"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "05",
+        "requests": [
+          "c"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "06",
+        "requests": [
+          "a",
+          "e"
+        ],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "07",
+        "requests": [],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "08",
+        "requests": [
+          "c"
+        ],
+        "queries": 12,
+        "valid": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "09",
+        "requests": [
+          "e"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "10",
+        "requests": [
+          "e"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "11",
+        "requests": [
+          "e",
+          "f"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "12",
+        "requests": [
+          "g"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "13",
+        "requests": [
+          "g",
+          "h"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "14",
+        "requests": [
+          "j",
+          "k"
+        ],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "15",
+        "requests": [],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "t": "16",
+        "requests": [],
+        "queries": 12,
+        "valid": [
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l"
+        ]
+      }
+    ]
+  }
+}

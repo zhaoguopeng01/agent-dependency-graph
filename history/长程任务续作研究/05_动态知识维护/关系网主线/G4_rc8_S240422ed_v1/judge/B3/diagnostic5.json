@@ -1,0 +1,173 @@
+{
+ "trace": {
+  "t": 5,
+  "checks": "full unindexed proof reconstruction agrees",
+  "G_rows": 74,
+  "new_or_rechecked": 19,
+  "live_use_dependencies": 12,
+  "inherited_dependencies": 11,
+  "new_declared": 9,
+  "new_groups": {
+   "AT2024hfq/跨波段配对": [
+    [
+     "AT2024hfq/发现与邻近星系",
+     "AT2024hfq/0425T115754-FXT",
+     "AT2024hfq/0501-DBSP红移"
+    ]
+   ],
+   "AT2024hhs/关联排序": [
+    [
+     "AT2024hhs/0425T023512-z",
+     "AT2024hhs/0426T204024-NOT-z",
+     "EP240426a/VVV核变",
+     "EP240426a/档案射电与中红外",
+     "EP240426a/X255-Swift",
+     "EP240426a/eRASS4-档案"
+    ]
+   ]
+  },
+  "old_proofs_visited": [],
+  "additional_holds": {},
+  "scan_lines": 10,
+  "subscription_lines": 10,
+  "additional_lines": [],
+  "common_hits": [
+   "T4/data.md#15",
+   "T4/data.md#19",
+   "T4/data.md#21",
+   "T4/data.md#34",
+   "T4/record.md#11",
+   "T4/record.md#13",
+   "T4/record.md#3",
+   "T4/record.md#5",
+   "T4/record.md#7",
+   "T4/record.md#9"
+  ],
+  "same_input": true,
+  "same_raw": true,
+  "differences": [],
+  "flat_sim_tokens": 16370,
+  "actual_tokens": 16370,
+  "actual_GH_equal_material": true,
+  "actual_GH_equal_request": true,
+  "actual_GH_equal_files": true,
+  "bad_pins": [
+   [
+    "AT2024hfq/跨波段配对",
+    [
+     "36319 not read"
+    ]
+   ],
+   [
+    "AT2024hhs/关联排序",
+    [
+     "36317 not read",
+     "36325 not read",
+     "36329 not read"
+    ]
+   ]
+  ]
+ },
+ "costs": {
+  "R": {
+   "t": 5,
+   "arm": "R",
+   "input": 67819,
+   "output": 1818,
+   "reason": 122,
+   "cached": 0,
+   "wall": 47.7821,
+   "retries": 0,
+   "calls": 3,
+   "write": 69637,
+   "total": 69637,
+   "opening": 16273,
+   "delivered": 9739,
+   "CPU": 1.27593,
+   "end_to_end": 48.5712,
+   "state_bytes": 3,
+   "ledger_bytes": 2,
+   "tool_ops": 5,
+   "peak": 28247,
+   "raw_initial": {
+    "prior": 10,
+    "new": 8
+   },
+   "raw_initial_tokens": {
+    "prior": 6916,
+    "new": 5288
+   }
+  },
+  "H": {
+   "t": 5,
+   "arm": "H",
+   "input": 96077,
+   "output": 6309,
+   "reason": 263,
+   "cached": 0,
+   "wall": 146.1149,
+   "retries": 0,
+   "calls": 4,
+   "extract": 56645,
+   "write": 45741,
+   "total": 102386,
+   "opening": 16370,
+   "delivered": 6727,
+   "CPU": 1.07902,
+   "end_to_end": 147.3173,
+   "state_bytes": 46150,
+   "ledger_bytes": 45430,
+   "tool_ops": 3,
+   "peak": 29088,
+   "raw_initial": {
+    "new": 10,
+    "prior": 3
+   },
+   "raw_initial_tokens": {
+    "new": 3710,
+    "prior": 549
+   }
+  },
+  "G": {
+   "t": 5,
+   "arm": "G",
+   "input": 96077,
+   "output": 6309,
+   "reason": 263,
+   "cached": 0,
+   "wall": 146.1149,
+   "retries": 0,
+   "calls": 4,
+   "extract": 56645,
+   "write": 45741,
+   "total": 102386,
+   "opening": 16370,
+   "delivered": 6727,
+   "CPU": 1.12798,
+   "end_to_end": 147.348,
+   "state_bytes": 445264,
+   "ledger_bytes": 45430,
+   "tool_ops": 3,
+   "peak": 29088,
+   "raw_initial": {
+    "new": 10,
+    "prior": 3
+   },
+   "raw_initial_tokens": {
+    "new": 3710,
+    "prior": 549
+   }
+  }
+ },
+ "actual": {
+  "input": 163896,
+  "output": 8127,
+  "cached": 0,
+  "reason": 385,
+  "wall": 193.897,
+  "retries": 0,
+  "count": 7,
+  "elapsed": 195.8838,
+  "total": 172023
+ }
+}

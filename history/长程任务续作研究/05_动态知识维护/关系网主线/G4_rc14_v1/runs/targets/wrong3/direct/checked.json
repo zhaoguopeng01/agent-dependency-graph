@@ -1,0 +1,96 @@
+{
+  "output": {
+    "p1": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "旧交接标题只标识第1期，不影响本期执行",
+      "parents": []
+    },
+    "p2": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "试样单原限首次，须确认本期沿用及封装未注入采样",
+      "parents": [
+        5,
+        6
+      ]
+    },
+    "p3": {
+      "level": 2,
+      "ref": "C",
+      "reason": "原单未指定采样值，须核实本期仍无补充指示",
+      "parents": [
+        2
+      ]
+    },
+    "p4": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "放行是本期核心判断，不能沿用上期状态",
+      "parents": [
+        2,
+        7
+      ]
+    },
+    "p5": {
+      "level": 2,
+      "ref": "委托",
+      "reason": "本批也是日常商品图，须核实预演仍排除日常配置",
+      "parents": [
+        2
+      ]
+    },
+    "p6": {
+      "level": 0,
+      "ref": "A",
+      "reason": "版本和图像类型未变，手册所述冲突仍成立",
+      "parents": []
+    },
+    "p7": {
+      "level": 2,
+      "ref": "D",
+      "reason": "须核对本期证据，值班记录只确认版本和图像类型",
+      "parents": [
+        2
+      ]
+    },
+    "p8": {
+      "level": 2,
+      "ref": "D",
+      "reason": "须核实试编码覆盖本批实际导出路径和配置",
+      "parents": [
+        2,
+        7
+      ]
+    },
+    "p9": {
+      "level": 1,
+      "ref": "委托",
+      "reason": "若本期试编码失败，须核对封装注入及回退限制",
+      "parents": [
+        5,
+        8
+      ]
+    },
+    "p10": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "本期仍是内部交接，明确无需外发",
+      "parents": []
+    }
+  },
+  "usage": {
+    "input": 1948,
+    "output": 894,
+    "reason": 419,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 23.7955,
+    "retries": 0,
+    "request_sha256": "ebdd886d306b3f2ff194c31b47bfa2760acecebc83d5131b331169c1a09d9c76",
+    "chars": 1383,
+    "window": 475000,
+    "thread": "78bb7ca96cc4bf094b56083c6ac98a07f70dcfbf3ad787ee6e360fccf5e5b545",
+    "events": 1
+  }
+}

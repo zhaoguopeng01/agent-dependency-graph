@@ -1,0 +1,27 @@
+{
+  "cases": {
+    "excerpt": {
+      "ok": true,
+      "result": {
+        "old_and_new_located": true,
+        "only_read_line_used": true
+      }
+    },
+    "keyed_order": {
+      "ok": true,
+      "result": [
+        "Decision wait",
+        "Decision release",
+        "Decision wait"
+      ]
+    },
+    "no_carry": {
+      "ok": true,
+      "result": "no stale excerpt to current"
+    }
+  },
+  "passed": 3,
+  "source_digest": "475bb398b61805044e2758b695c05f062375b12ccaa7e9434b8775ebb1d58547",
+  "test_digest": "8d37ff97b71a83b26398b3589731fc20369aac7af7fbf6547cf0a3f28e03fa68",
+  "tested": 3
+}

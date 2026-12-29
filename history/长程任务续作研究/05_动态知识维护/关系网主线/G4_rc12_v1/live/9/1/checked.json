@@ -1,0 +1,69 @@
+{
+  "doc": "9",
+  "round": 1,
+  "edges": [
+    {
+      "src": "2@249",
+      "dst": "2@57",
+      "kind": "范围",
+      "basis": "范围 原文 5→2"
+    },
+    {
+      "src": "2@57",
+      "dst": "2@115",
+      "kind": "指代",
+      "basis": "指代 原文 2→3"
+    },
+    {
+      "src": "2@263",
+      "dst": "2@115",
+      "kind": "范围",
+      "basis": "范围 原文 6→3"
+    },
+    {
+      "src": "2@115",
+      "dst": "2@216",
+      "kind": "指代",
+      "basis": "指代 原文 3→4"
+    },
+    {
+      "src": "2@57",
+      "dst": "2@249",
+      "kind": "指代",
+      "basis": "指代 原文 2→5"
+    },
+    {
+      "src": "2@216",
+      "dst": "2@249",
+      "kind": "支撑",
+      "basis": "支撑 原文 4→5"
+    },
+    {
+      "src": "2@57",
+      "dst": "2@263",
+      "kind": "指代",
+      "basis": "指代 原文 2→6"
+    },
+    {
+      "src": "2@115",
+      "dst": "2@263",
+      "kind": "指代",
+      "basis": "指代 原文 3→6"
+    }
+  ],
+  "invalid": [],
+  "usage": {
+    "input": 734,
+    "output": 384,
+    "reason": 345,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 15.1688,
+    "retries": 0,
+    "request_sha256": "f88d4e93b17b64ff4cc106bf3981dc886c0eff10990cef0b39b9c51a5a3ec9d6",
+    "chars": 842,
+    "window": 475000,
+    "thread": "0c6ee799f90fa96500ff9121d072def7d89adada20c9e94e02653f8d8e0216bd",
+    "events": 1
+  }
+}

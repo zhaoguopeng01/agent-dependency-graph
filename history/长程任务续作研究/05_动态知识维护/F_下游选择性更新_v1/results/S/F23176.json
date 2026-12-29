@@ -1,0 +1,88 @@
+{
+ "answer": {
+  "board": [
+   {
+    "action": "OUT",
+    "packages": [
+     "amazon",
+     "openlineage"
+    ]
+   },
+   {
+    "action": "READY",
+    "packages": [
+     "[handle]"
+    ]
+   }
+  ],
+  "live": [],
+  "note": "结果按题名归入本轮，amazon 和 openlineage（原文误拼为 openlinage）已登记撤项，其余获批待公告，现行版本不变。",
+  "todo": [
+   {
+    "action": "OUT",
+    "packages": [
+     "amazon",
+     "openlineage"
+    ]
+   }
+  ]
+ },
+ "bill": {
+  "cached": 0,
+  "chars": 8355,
+  "events": 1,
+  "input": 3180,
+  "output": 130,
+  "part": "8ce06ee9dab69bc1a7acc1709c2a45119c4146d9b8dc0dccd7c8562c27107422",
+  "reason": 0,
+  "request_sha256": "30598935750c0fffebd8cc7ff0fd702a72e0f118eb4f23e32d89719fdef294a9",
+  "retries": 0,
+  "stop": "stop",
+  "thread": "3538711341bcb343e226c0963d57d583e6f5e65718eab4544f20d0528b437603",
+  "wall": 6.1225,
+  "window": 475000
+ },
+ "id": "F23176",
+ "issue": "",
+ "key": "8ce06ee9dab69bc1a7acc1709c2a45119c4146d9b8dc0dccd7c8562c27107422",
+ "kind": "result",
+ "patch": {
+  "board": {
+   "F23129/amazon": "OUT",
+   "F23129/apache-hive": "READY",
+   "F23129/apache-kafka": "READY",
+   "F23129/apache-kylin": "READY",
+   "F23129/apache-spark": "READY",
+   "F23129/apprise": "READY",
+   "F23129/atlassian-jira": "READY",
+   "F23129/celery": "READY",
+   "F23129/cncf-kubernetes": "READY",
+   "F23129/common-compat": "READY",
+   "F23129/common-io": "READY",
+   "F23129/common-sql": "READY",
+   "F23129/databricks": "READY",
+   "F23129/dbt-cloud": "READY",
+   "F23129/discord": "READY",
+   "F23129/docker": "READY",
+   "F23129/google": "READY",
+   "F23129/microsoft-azure": "READY",
+   "F23129/microsoft-winrm": "READY",
+   "F23129/openai": "READY",
+   "F23129/openlineage": "OUT",
+   "F23129/opsgenie": "READY",
+   "F23129/pagerduty": "READY",
+   "F23129/presto": "READY",
+   "F23129/slack": "READY",
+   "F23129/smtp": "READY",
+   "F23129/standard": "READY",
+   "F23129/trino": "READY",
+   "F23129/yandex": "READY"
+  },
+  "live": {},
+  "todo": {
+   "amazon": "F23129/OUT",
+   "openlineage": "F23129/OUT"
+  }
+ },
+ "round": "F23129"
+}

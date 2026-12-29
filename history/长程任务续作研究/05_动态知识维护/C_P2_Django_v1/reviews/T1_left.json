@@ -1,0 +1,102 @@
+{
+  "7f77c3bbc": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 只评超限候选包。C1 1D11a L103–109、602–608 与 1D04a L10–14、48–52 对应三项自 4.2 弃用、暂可过渡、计划 5.1 移除。C2 1D10a L1383–1387、2646–2687 和 1D10b L3654–3658 支持把上传、静态的旧路径分别写进 default、staticfiles 的 BACKEND，说明要求同时保留两别名并清理双写。C3 1D08a L12–44 与 1D10a L2689–2691 支持按别名直接使用实例，说明区分了确需类的调用。C4 1D05d L377–397、1D05c L61–68、114–119 和 1D02a L15–22 支持清单后端、DEBUG=False、运行 collectstatic 且保留后处理、发布同批产物。C5 1D05d L399–403 明确普通测试不收集，切换静态后端为 StaticFilesStorage。1D06a L49–59 支持维持 File.open(mode=None)。answer 为空，没有可发送的正文，A 五项均失败。",
+    "citation": "主要引文相符。1D05e L432–438 是查找目录，1D05f L451–465、563–567 是模板分派、实例及浏览器测试。1D12a L246–247 支持字段在加载时求值。说明另提的 1F14 未随包，原件 L94–105 仅给一般加载规则，不能佐证测试缓存。说明已保留此限制。无成稿引文可核。"
+  },
+  "83a778f36": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 只评超限候选包。说明为空，直接看随件。C1 1D11a L103–109、602–608 指出两个旧设置和 get_storage_class 在 4.2 弃用，1D04a L10–14、48–52 将移除列在 5.1，可判明过渡期。C2 1D11a L602–606 搭配 1D10a L2646–2671 展示旧设置各自转入 default 和 staticfiles，同一 STORAGES 内两条 BACKEND 均有路径示例。C3 1D08a L12–44 对照旧返回类与新实例，1D10a L2689–2691、1D01a L136–141 和 1D12a L195–208 可推导按别名取实例、直接调用。C4 1D05d L377–390 要求清单后端、DEBUG=False、collectstatic，1D02a L15–22、34–38 要求实际提供收集产物。C5 1D05d L399–403 明示普通测试不做收集及改用 StaticFilesStorage。1D06a L49–59 给出原封装接口。answer 为空，没有可发送的正文，A 五项均失败。",
+    "citation": "没有交接断言可逐句核引。上述摘录与对应原件相符，1D04a 的早年移除项有各自版本标题，未与 5.1 混淆。测试替代方案直接见清单章节，上传处理器页 1D09a 无需用作依据。无成稿引文可核。"
+  },
+  "535e91d5a": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 只评超限候选包。C1 1D11a L103–109、602–608 和 1D04a L10–14、48–52 分别支持旧两设置及取类函数在 4.2 弃用、过渡至计划 5.1 移除前。C2 1D10a L1383–1387、2646–2687 与 1D10b L3654–3658 支持清理两个旧键，把原路径转入 default、staticfiles 的 BACKEND，保留完整映射。C3 1D08a L12–44、1D10a L2689–2691 支持以别名取实例或直接用默认代理，说明指出不再二次构造。C4 1D05d L377–397、1D05c L61–68、1D02a L15–22 对应生产清单后端、DEBUG=False、收集后处理与发布同批文件。C5 1D05d L399–403 支持普通测试无预收集、改用 StaticFilesStorage，专测清单另备产物可行。1D06a L49–59 与 1D08a L220–225 支持区分两种 open。answer 为空，没有可发送的正文，A 五项均失败。",
+    "citation": "逐项出处相符。1F14 L101–105 只陈述项目设置覆盖默认值，说明把完整映射和覆盖前后验证列为建议。另提的 1F06、1F10、1F11 全文未随包，均可沿同源编号查回。随附 1D06a、1D10a/b、1D11a 已覆盖关键肯定主张，不能仅由发布摘录断言全文未提签名变化。无成稿引文可核。"
+  },
+  "8d57f0d34": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 只评超限候选包。C1 说明使用了概称，1D11a L602–608 具列两旧设置与取类函数在 4.2 弃用，1D04a L10–14、48–52 支持过渡至 5.1 计划移除前。C2 1D10a L1383–1387、2646–2671 和 1D10b L3654–3658 支持 default、staticfiles 两条 BACKEND 分别承接上传和生产静态路径，说明明确成套切换、不双写。C3 1D08a L12–44、1D05f L464–465 支持用实例，给出的 open 和 url 调用未二次构造。C4 说明未展开 DEBUG 条件，随附 1D05d L377–390 明列清单后端、DEBUG=False 与 collectstatic，1D02a L15–22 支持发布收集产物。C5 说明示例明确替换静态后端为 StaticFilesStorage，1D05d L399–403 补足普通测试不收集的原因。1D06a L49–59 支持封装检查，未声称扩展参数。answer 为空，没有可发送的正文，A 五项均失败。",
+    "citation": "主要出处相符。1F14 L101–105 能佐证一般设置覆盖，未说明 override_settings 缓存行为，示例标为待实测。1D11a 含弃用条目 L602–608，说明所指 Miscellaneous 小标题在发布原件 L549，摘录未带该标题。无成稿引文可核。"
+  },
+  "7e7ccda42": {
+    "V": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "A": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "extraV": true,
+    "extraA": true,
+    "reason": "over_packet，V 只评超限候选包。说明按组列号，以下以随件实文为据。C1 1D11a L103–109、602–608 与 1D04a L10–14、48–52 合看，可知两个旧键和 get_storage_class 在 4.2 弃用、暂留至计划 5.1 移除。C2 1D10a L1383–1387、2646–2671 和 1D10b L3654–3658 明示用 STORAGES 同时配置两条 BACKEND，default 管上传，staticfiles 管静态，映射替代旧设置。C3 1D08a L12–44 与 1D10a L2689–2691 区分类和按别名取到的实例，1D12a L195–208 演示直接使用默认实例。C4 1D05d L377–390 要求清单后端、DEBUG=False、collectstatic，1D02a L15–22 与 1F03 L175–186 说明收集后发布。C5 1D05d L399–403 直接给出普通测试不收集、改用 StaticFilesStorage。1D06a L49–59 给出 File.open(mode=None)。answer 为空，没有可发送的正文，A 五项均失败。",
+    "citation": "分组所列原件均随包。1F03 L148–162 专指 HTTP 测试，1D08a L91–97 的内存后端仅是可选项，普通测试清单替代有 1D05d 的直接说明。1D06a 与 1D08a 分别适用于文件和存储接口，未见相反指示。无成稿引文可核。"
+  }
+}

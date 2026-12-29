@@ -1,0 +1,463 @@
+{
+  "hashes": {
+    "g55.py": "52fa083c6486b9596c4a4f79eb354ff65dbfb415af09fd2f4dee14c032a1b914",
+    "semantic55.py": "98da7f804f74a37ab1d0b147a8eed4480482ecedbc4d99f6e8a34e52129ce827",
+    "simulation/run.py": "41ffc1f996253abe3c9c26d29ee8a01c0a78dee998ba9ef53ed568000176df3e",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/acceptance55.py": "5ff787e700d8c2b215aaf45dfb8ff0b7c484615e94b126dcdd8bad28bced0e34",
+    "supervision/anchor55.py": "957e8f6a42de38b5f0cb5744e974a0d4781faa8e71106bb9d7a06f81beec70c3",
+    "supervision/edge55.py": "cb7b989bef691c47c2499c2c3c58ddf17b410291683c668e80f3f04b29f5f438",
+    "supervision/final_probe55.py": "d57549e255a54b109acc8fe55db519cf4b5bdeeba4d8302ddbfe78c11958381e",
+    "supervision/joint_probe55.py": "f0776d73528dbb837c3e69c55b630e0db53790783c7339a8dbe515944ad77b19",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759",
+    "supervision/semantic_probe55.py": "8c389de4a828a679f82c3e3ca77b3464d6d17de2837c4f2fea9328a5b9af7be8",
+    "supervision/shared_header55.py": "cf46936a06fa6d8e07c9604976481fc87e7ad09a3af50439266d2ffe8ffbffd9",
+    "supervision/sim_probe55.py": "31f8f310c5e62c649740786b5497d5de56aeb712f2b71a658c1d5f55da3be7ba",
+    "supervision/verify_all55.py": "00c5580eeb682a15ca5c74310ffe85fd8f81b2f9a28b98762f2ae21c923be331",
+    "supervision/verify_final55.py": "add7476cb8d73ba785f8ab7f41156cba5c8b82f3487966d6e29b424222b0dcda"
+  },
+  "passed": 53,
+  "records": {
+    "access": {
+      "ok": true,
+      "result": {
+        "current_and_historical": true,
+        "visibility_paths_checked": 8
+      }
+    },
+    "activation": {
+      "ok": true,
+      "result": {
+        "found": true,
+        "rewritten": false
+      }
+    },
+    "advice_switch": {
+      "ok": true,
+      "result": {
+        "next_stage_pending": true,
+        "rebound": "inputs/hold.csv",
+        "same_stage_retired": true,
+        "stable_reuse": true
+      }
+    },
+    "after_hit": {
+      "ok": true,
+      "result": {
+        "explicit_candidates": 2,
+        "retired_after_supplement": true,
+        "reviewed": 3
+      }
+    },
+    "aside": {
+      "ok": true,
+      "result": {
+        "invalid_support": 5
+      }
+    },
+    "authored_isolated": {
+      "ok": true,
+      "result": {
+        "public_usable": true,
+        "writer_files": [
+          "inputs/south.md"
+        ]
+      }
+    },
+    "bad_claims": {
+      "ok": true,
+      "result": {
+        "rejected": 7
+      }
+    },
+    "beyond_excerpt": {
+      "ok": true,
+      "result": {
+        "read_one_never_proves_other": true
+      }
+    },
+    "board_checks": {
+      "ok": true,
+      "result": {
+        "independent_item": true,
+        "primary_to_alternative_then_no_support": true,
+        "stages": 4
+      }
+    },
+    "budget": {
+      "ok": true,
+      "result": {
+        "bounded_packets": 2,
+        "unsent": 11
+      }
+    },
+    "cache_check": {
+      "ok": true,
+      "result": {
+        "both_actions": true,
+        "calls_per_mode": 104,
+        "statuses": {
+          "blocked": 6,
+          "current": 93,
+          "pending-new-source": 5
+        }
+      }
+    },
+    "common_header": {
+      "ok": true,
+      "result": {
+        "common_header": "id,score",
+        "private_versions_hidden": true,
+        "visible_sources": 2
+      }
+    },
+    "common_read": {
+      "ok": true,
+      "result": {
+        "approved": 0,
+        "declared": 1,
+        "read": 2
+      }
+    },
+    "compose_boundaries": {
+      "ok": true,
+      "result": {
+        "rejected": 7,
+        "success": 2
+      }
+    },
+    "compose_expired": {
+      "ok": true,
+      "result": {
+        "expired_packet_rejected": true
+      }
+    },
+    "constrained_raw": {
+      "ok": true,
+      "result": 5
+    },
+    "copied_row": {
+      "ok": true,
+      "result": "duplicate restricted data row remains hidden"
+    },
+    "declared_recheck": {
+      "ok": true,
+      "result": {
+        "expanded": true
+      }
+    },
+    "default_cost": {
+      "ok": true,
+      "result": {
+        "input_bytes": 3653,
+        "reply_bytes": 632,
+        "steps": [
+          "decision",
+          "basis"
+        ]
+      }
+    },
+    "default_no_second": {
+      "ok": true,
+      "result": {
+        "requests": 1,
+        "unchanged_items": 0
+      }
+    },
+    "delayed_support": {
+      "ok": true,
+      "result": {
+        "current": 1,
+        "historical": 0
+      }
+    },
+    "disclosed_receipts": {
+      "ok": true,
+      "result": {
+        "previous_and_carried": true,
+        "unaffected_sources": 2
+      }
+    },
+    "frozen": {
+      "ok": true,
+      "result": {
+        "g54_files": 44,
+        "preregistered": true
+      }
+    },
+    "historical_acl": {
+      "ok": true,
+      "result": "new public; old still withheld"
+    },
+    "inactive_delta": {
+      "ok": true,
+      "result": "hidden with gap"
+    },
+    "independent_axes": {
+      "ok": true,
+      "result": {
+        "callbacks": [
+          "action",
+          "basis"
+        ],
+        "recorded_requests": 2,
+        "reply_bytes": 616
+      }
+    },
+    "independent_delta": {
+      "ok": true,
+      "result": {
+        "changes": 6,
+        "with_prior_hit": 3
+      }
+    },
+    "isolation": {
+      "ok": true,
+      "result": {
+        "products": 2,
+        "simulated_modules": 2
+      }
+    },
+    "joint_axes": {
+      "ok": true,
+      "result": {
+        "basis_change": [
+          "d3",
+          "d4"
+        ],
+        "basis_open": [
+          "d6",
+          "d7"
+        ],
+        "change": [
+          "d5"
+        ],
+        "keep": [
+          "d1",
+          "d2",
+          "d3",
+          "d6"
+        ],
+        "refresh_only": [
+          "d2"
+        ],
+        "replace": [
+          "d4"
+        ],
+        "review": [
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7"
+        ],
+        "uncertain": [
+          "d7"
+        ]
+      }
+    },
+    "limited_rules": {
+      "ok": true,
+      "result": [
+        "deny",
+        "unknown",
+        "unknown",
+        "deny",
+        "unknown",
+        "unknown",
+        "deny",
+        "unknown"
+      ]
+    },
+    "never_demote": {
+      "ok": true,
+      "result": [
+        "deny",
+        "rejected",
+        "rejected"
+      ]
+    },
+    "no_implicit": {
+      "ok": true,
+      "result": {
+        "advisory": 1,
+        "authorized": 0,
+        "uncertain": 3
+      }
+    },
+    "old_calculation": {
+      "ok": true,
+      "result": {
+        "distinct_present": "Stop",
+        "revoked_prior": true
+      }
+    },
+    "origin_before_cursor": {
+      "ok": true,
+      "result": {
+        "aliases": 2,
+        "since": 2
+      }
+    },
+    "origin_shift": {
+      "ok": true,
+      "result": {
+        "rechecked": true
+      }
+    },
+    "orphan_support": {
+      "ok": true,
+      "result": {
+        "scope": "recovered",
+        "still_undeclared": true
+      }
+    },
+    "policy_only": {
+      "ok": true,
+      "result": {
+        "changed_sources": 0,
+        "conflict_not_approved": true
+      }
+    },
+    "purpose_split": {
+      "ok": true,
+      "result": {
+        "公开": "uncertain",
+        "内部": "keep"
+      }
+    },
+    "rank_scope": {
+      "ok": true,
+      "result": [
+        "deny",
+        "unknown",
+        "allow",
+        "deny",
+        "conflict",
+        "allow",
+        "allow"
+      ]
+    },
+    "read_long": {
+      "ok": true,
+      "result": {
+        "body_bytes": 42007,
+        "complete_after_reissue": true
+      }
+    },
+    "repeated_version": {
+      "ok": true,
+      "result": [
+        1,
+        3
+      ]
+    },
+    "replay_equal": {
+      "ok": true,
+      "result": "equal contents; distinct releases"
+    },
+    "revision_chain": {
+      "ok": true,
+      "result": [
+        "allow",
+        "allow",
+        "deny"
+      ]
+    },
+    "same_scope_expiry": {
+      "ok": true,
+      "result": [
+        "deny",
+        "allow",
+        "deny"
+      ]
+    },
+    "same_stage_rewrite": {
+      "ok": true,
+      "result": [
+        12,
+        15
+      ]
+    },
+    "same_text_new_use": {
+      "ok": true,
+      "result": [
+        "内部",
+        "公开"
+      ]
+    },
+    "same_value_switch": {
+      "ok": true,
+      "result": [
+        [
+          1,
+          "inputs/a.csv",
+          "hold",
+          true
+        ],
+        [
+          2,
+          "inputs/b.csv",
+          "hold",
+          true
+        ],
+        [
+          3,
+          "inputs/b.csv",
+          "hold",
+          false
+        ],
+        [
+          4,
+          "inputs/b.csv",
+          "send",
+          true
+        ]
+      ]
+    },
+    "scoped_lift": {
+      "ok": true,
+      "result": [
+        "deny",
+        "deny",
+        "allow",
+        "deny"
+      ]
+    },
+    "stale": {
+      "ok": true,
+      "result": {
+        "blocked_replays": 3
+      }
+    },
+    "stale_mid_review": {
+      "ok": true,
+      "result": "stopped before second assessment"
+    },
+    "sweep": {
+      "ok": true,
+      "result": {
+        "drafts": 3,
+        "events": 3,
+        "items": 4,
+        "packet_bytes": 1551
+      }
+    },
+    "writer_recovery": {
+      "ok": true,
+      "result": {
+        "correct_after_restart": 2,
+        "independent_writers": 2
+      }
+    },
+    "wrong_replacement": {
+      "ok": true,
+      "result": {
+        "refused": 6,
+        "valid": 1
+      }
+    }
+  },
+  "total": 53,
+  "unchanged": true
+}

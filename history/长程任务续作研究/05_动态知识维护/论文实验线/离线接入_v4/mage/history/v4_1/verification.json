@@ -1,0 +1,100 @@
+{
+  "I3": {
+    "checks": 5,
+    "ordered_coverage": [
+      "e5",
+      "e6"
+    ],
+    "restored_occurrence": "private-work@1b",
+    "retained_prefix": "s1",
+    "reused_occurrences": [
+      "e2",
+      "e3"
+    ],
+    "same_observation": "12 件",
+    "same_text_different_coverage": [
+      "s2",
+      "s4"
+    ],
+    "siblings": [
+      "e2",
+      "e4"
+    ]
+  },
+  "I4_local": {
+    "current_work": "Room A for storage.",
+    "decisions": 4,
+    "first_delivery": "Room A for practice.",
+    "journal_entries_after_continuation": 15,
+    "journal_entries_before_restore": 9,
+    "meter": "event count only, no monetary estimate",
+    "notice": "Room A is now reserved for storage.",
+    "restored": "private-work@1",
+    "stage": 2
+  },
+  "diagnostics": {
+    "draft_checks": [
+      "revise",
+      "rejected"
+    ],
+    "negative_review": "unchanged",
+    "proactive_remaining": 3,
+    "wrong_target": "blocked"
+  },
+  "failed_redo": {
+    "automatic_revisions": 1,
+    "checks": 3,
+    "statuses": [
+      "rejected",
+      "rejected",
+      "accepted"
+    ]
+  },
+  "flat_reference": {
+    "active_path_matches": true,
+    "event_history_matches": true,
+    "events": 192,
+    "maintenance_revisions": 21,
+    "proactive_revisions": 19,
+    "reloads": 10,
+    "restores": 61,
+    "review_revisions": 21,
+    "segments": 106,
+    "windows": 8
+  },
+  "passed": true,
+  "recovery": {
+    "generation": [
+      "invalid",
+      "received",
+      "received"
+    ],
+    "maintenance": [
+      "received",
+      "interrupted",
+      "invalid",
+      "received"
+    ],
+    "tool_occurrences_per_run": 1
+  },
+  "revision_limits": {
+    "accepted_proactive_revisions": 12,
+    "blocked_fourth_revisions": 4,
+    "damaged_envelopes_rejected": 2,
+    "raw_tails_retained": 3,
+    "windows": 4
+  },
+  "scope": "offline synthetic receipts and local host only",
+  "threshold_token_receipts": {
+    "8191": [],
+    "8192": [
+      "compress",
+      "maintain"
+    ],
+    "8193": [
+      "compress",
+      "maintain"
+    ]
+  },
+  "trace_sha256": "626c84b7c887b84a9ab84b012afaff5e19bd9c1f68306997ce8b3a058c2e0dfb"
+}

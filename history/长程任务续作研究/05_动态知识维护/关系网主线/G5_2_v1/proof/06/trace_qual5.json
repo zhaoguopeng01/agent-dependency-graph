@@ -1,0 +1,756 @@
+{
+ "before": {
+  "group": "qual4",
+  "qualified_only": false,
+  "overall": {
+   "periods": 8,
+   "complete": 0,
+   "minimum": 21,
+   "located": 4,
+   "candidates": 7,
+   "beyond": 3,
+   "pointer_only": 0,
+   "complete_without_pointers": 0,
+   "conflicts": 5,
+   "all_cost": {
+    "reads": 18,
+    "range_bytes": 5110,
+    "resident_verified": 0,
+    "characters": 5081
+   }
+  },
+  "periods": [
+   {
+    "track": "plugin",
+    "phase": 1,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [],
+    "pointer_only": [],
+    "needed_not_located": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "beyond_minimum": [],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451
+    },
+    "duration_ns": 959209
+   },
+   {
+    "track": "plugin",
+    "phase": 2,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [],
+    "pointer_only": [],
+    "needed_not_located": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "beyond_minimum": [],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451
+    },
+    "duration_ns": 831208
+   },
+   {
+    "track": "plugin",
+    "phase": 3,
+    "expected": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [],
+    "pointer_only": [],
+    "needed_not_located": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "beyond_minimum": [],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451
+    },
+    "duration_ns": 810291
+   },
+   {
+    "track": "plugin",
+    "phase": 4,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [],
+    "pointer_only": [],
+    "needed_not_located": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "beyond_minimum": [],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451
+    },
+    "duration_ns": 802292
+   },
+   {
+    "track": "tag",
+    "phase": 1,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt"
+    ],
+    "pointer_only": [],
+    "needed_not_located": [
+     "actor.txt"
+    ],
+    "beyond_minimum": [],
+    "flags": [
+     "change",
+     "conditional",
+     "potential-conflict"
+    ],
+    "auto_cost": {
+     "reads": 2,
+     "range_bytes": 658,
+     "resident_verified": 0,
+     "characters": 653
+    },
+    "duration_ns": 1079209
+   },
+   {
+    "track": "tag",
+    "phase": 2,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [],
+    "needed_not_located": [
+     "actor.txt"
+    ],
+    "beyond_minimum": [
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "potential-conflict"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656
+    },
+    "duration_ns": 1073166
+   },
+   {
+    "track": "tag",
+    "phase": 3,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [],
+    "needed_not_located": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "beyond_minimum": [
+     "003-01.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "potential-conflict"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656
+    },
+    "duration_ns": 1057333
+   },
+   {
+    "track": "tag",
+    "phase": 4,
+    "expected": [
+     "actor.txt"
+    ],
+    "physical": [],
+    "unavailable": [
+     "actor.txt"
+    ],
+    "candidate": [
+     "003-01.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "potential-conflict"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656
+    },
+    "duration_ns": 1084583
+   },
+   {
+    "track": "tag",
+    "phase": 5,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [],
+    "needed_not_located": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "beyond_minimum": [
+     "003-01.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "potential-conflict"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656
+    },
+    "duration_ns": 1047625
+   }
+  ]
+ },
+ "after": {
+  "group": "qual5",
+  "qualified_only": false,
+  "overall": {
+   "periods": 8,
+   "complete": 8,
+   "minimum": 21,
+   "located": 21,
+   "candidates": 40,
+   "beyond": 19,
+   "pointer_only": 33,
+   "complete_without_pointers": 0,
+   "conflicts": 0,
+   "all_cost": {
+    "reads": 18,
+    "range_bytes": 5110,
+    "resident_verified": 0,
+    "characters": 5081,
+    "referenced_pointers": 45
+   }
+  },
+  "periods": [
+   {
+    "track": "plugin",
+    "phase": 1,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 916084
+   },
+   {
+    "track": "plugin",
+    "phase": 2,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 867166
+   },
+   {
+    "track": "plugin",
+    "phase": 3,
+    "expected": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "001.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "002.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 879458
+   },
+   {
+    "track": "plugin",
+    "phase": 4,
+    "expected": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "physical": [
+     "002.txt",
+     "enabled.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "pointer_only": [
+     "001.txt",
+     "002.txt",
+     "003-02.txt",
+     "enabled.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "001.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change"
+    ],
+    "auto_cost": {
+     "reads": 1,
+     "range_bytes": 452,
+     "resident_verified": 0,
+     "characters": 451,
+     "referenced_pointers": 4
+    },
+    "duration_ns": 887666
+   },
+   {
+    "track": "tag",
+    "phase": 1,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 2,
+     "range_bytes": 658,
+     "resident_verified": 0,
+     "characters": 653,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1448125
+   },
+   {
+    "track": "tag",
+    "phase": 2,
+    "expected": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "physical": [
+     "003-01.txt",
+     "actor.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1649333
+   },
+   {
+    "track": "tag",
+    "phase": 3,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1604458
+   },
+   {
+    "track": "tag",
+    "phase": 4,
+    "expected": [
+     "actor.txt"
+    ],
+    "physical": [],
+    "unavailable": [
+     "actor.txt"
+    ],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional",
+     "unresolved-reference"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 5
+    },
+    "duration_ns": 1585792
+   },
+   {
+    "track": "tag",
+    "phase": 5,
+    "expected": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "physical": [
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "unavailable": [],
+    "candidate": [
+     "003-01.txt",
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt",
+     "filter.txt"
+    ],
+    "pointer_only": [
+     "003-02.txt",
+     "003-03.txt",
+     "actor.txt",
+     "counts.txt"
+    ],
+    "needed_not_located": [],
+    "beyond_minimum": [
+     "003-01.txt",
+     "003-02.txt"
+    ],
+    "flags": [
+     "change",
+     "conditional"
+    ],
+    "auto_cost": {
+     "reads": 3,
+     "range_bytes": 661,
+     "resident_verified": 0,
+     "characters": 656,
+     "referenced_pointers": 6
+    },
+    "duration_ns": 1592583
+   }
+  ]
+ }
+}

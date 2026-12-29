@@ -1,0 +1,55 @@
+{
+ "costs": {
+  "auto_all": 672842,
+  "dedup": 706868,
+  "folded_logical_requests": 1,
+  "manual_n": 18,
+  "manual_shown": 14,
+  "manual_topic": 15,
+  "prior": 112159,
+  "prompt_chars": 5698478,
+  "r_both": 93763,
+  "r_prior": 98794
+ },
+ "note": "事后描述。参考行段以项目与完整版本定位去重。原件重叠按项目与方法配对，按相同路径、整文件和实际可见位置匹配。两种口径不可互换。代表行、旧处置判断均不计分。",
+ "references": {
+  "items": 25,
+  "matching": 65,
+  "multi_path": 24,
+  "since_only": 25,
+  "target_only": 23,
+  "unique": 98,
+  "whole_file": 19
+ },
+ "stages": {
+  "1": {
+   "calls": 37,
+   "delivered": 12,
+   "grounded": 99,
+   "n": 100,
+   "passed": 11,
+   "total": 998132
+  },
+  "2": {
+   "calls": 36,
+   "delivered": 12,
+   "grounded": 100,
+   "n": 100,
+   "passed": 12,
+   "total": 1149673
+  }
+ },
+ "transitions": {
+  "classes": {
+   "仅需更新依据": 9,
+   "保留判断": 1,
+   "原路径独立": 10
+  },
+  "current_with_independent_prior": 10,
+  "first_only": 8,
+  "marker_both_final": 12,
+  "reassessed": {
+   "current": 20
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "output": {
+    "p1": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "旧期标题仅标识归档范围",
+      "parents": []
+    },
+    "p2": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "预演授权已到期，沿用会设错两项参数",
+      "parents": [
+        5
+      ]
+    },
+    "p3": {
+      "level": 2,
+      "ref": "B",
+      "reason": "不填采样值是试样要求，日常须明确设值",
+      "parents": [
+        2,
+        5
+      ]
+    },
+    "p4": {
+      "level": 3,
+      "ref": "委托",
+      "reason": "旧暂缓结论基于试样，须重判日常放行",
+      "parents": [
+        5,
+        7
+      ]
+    },
+    "p5": {
+      "level": 3,
+      "ref": "D",
+      "reason": "参数记载仍正确，本批已落入日常单适用范围",
+      "parents": []
+    },
+    "p6": {
+      "level": 0,
+      "ref": "A",
+      "reason": "版本未变，条件性报错说明仍成立",
+      "parents": []
+    },
+    "p7": {
+      "level": 0,
+      "ref": "C",
+      "reason": "仅记录试样证据缺口，不涉及日常配置",
+      "parents": []
+    },
+    "p8": {
+      "level": 2,
+      "ref": "委托",
+      "reason": "不应把试样试编码沿作日常放行门槛",
+      "parents": [
+        2,
+        7
+      ]
+    },
+    "p9": {
+      "level": 2,
+      "ref": "B",
+      "reason": "旧故障分支禁止采用本期应执行的配置",
+      "parents": [
+        2,
+        5
+      ]
+    },
+    "p10": {
+      "level": 0,
+      "ref": "委托",
+      "reason": "内部交接无需外发，要求未变",
+      "parents": []
+    }
+  },
+  "usage": {
+    "input": 2003,
+    "output": 947,
+    "reason": 505,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 23.6202,
+    "retries": 0,
+    "request_sha256": "5fd6dbee427b910484599c5f4e115e73a7bef3755a8b855ea0167a96e0402cf1",
+    "chars": 1445,
+    "window": 475000,
+    "thread": "7ffc3e0f123b56538c8348a464b419d4a2b6b4adf1724462c2a4f3f7c06659c5",
+    "events": 1
+  }
+}

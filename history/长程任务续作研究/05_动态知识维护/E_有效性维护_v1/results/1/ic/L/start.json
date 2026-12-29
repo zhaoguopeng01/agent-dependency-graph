@@ -1,0 +1,48 @@
+{
+ "evidence": [
+  {
+   "body": "The IceCube Collaboration (http://icecube.wisc.edu/) reports:\n\nIceCube has performed a search [1] for additional track-like muon neutrino events arriving from the direction of IceCube-240424A (https://gcn.nasa.gov/circulars/36283) in a time range of 1000 seconds centered on the alert event time (2024-04-24 01:41:06.000 UTC to 2024-04-24 01:57:46.000 UTC) during which IceCube was collecting good quality data. Excluding the event that prompted the alert, zero track-like events are found within the 90% containment region of IceCube-240424A. The IceCube sensitivity to neutrino point sources with an E^-2.5 spectrum (E^2 dN/dE at 1 TeV) within the locations spanned by the 90% spatial containment region of IceCube-240424A is 1.4e-01 GeV cm^-2 in a 1000 second time window. 90% of events IceCube would detect from a source at this declination with an E^-2.5 spectrum have energies in the approximate energy range between 3e+02 GeV and 2e+05 GeV. \n\nA subsequent search was performed including 2 days of data centered on the alert event time (2024-04-23 01:49:26.000 UTC to 2024-04-25 01:49:26.000 UTC). In this case, we report a p-value of 1.00, consistent with no significant excess of track events. The IceCube sensitivity to neutrino point sources with an E^-2.5 spectrum (E^2 dN/dE at 1 TeV) within the locations spanned by the 90% spatial containment region of IceCube-240424A is 1.6e-01 GeV cm^-2 in a 2 day time window. \n\nThe IceCube Neutrino Observatory is a cubic-kilometer neutrino detector operating at the geographic South Pole, Antarctica. The IceCube realtime alert point of contact can be reached at [email].\n\n[1] IceCube Collaboration, R. Abbasi  et al., ApJ 910 4 (2021)\n",
+   "id": "36309",
+   "title": "IceCube-240424A: Upper limits from a search for additional neutrino events in IceCube",
+   "utc": "2024-04-25T20:37:57.049Z"
+  },
+  {
+   "body": "The IceCube Collaboration (http://icecube.wisc.edu/) reports:\n\nOn 2024-04-24 at 01:49:26.0 UT IceCube detected a track-like event with a high probability of being of astrophysical origin. The event was selected by the ICECUBE_Astrotrack_GOLD alert stream.  The average astrophysical neutrino purity for Gold alerts is 50%. This alert has an estimated false alarm rate of 1.225 events per year due to atmospheric backgrounds. The IceCube detector was in a normal operating state at the time of detection.\n\nAfter the initial automated alert (https://gcn.gsfc.nasa.gov/notices_amon_g_b/139315_50057906.amon), more sophisticated reconstruction algorithms have been applied offline, with the direction refined to:\n\nDate: 2024-04-24\nTime: 01:49:26.0 UT\nRA: 327.08 (+2.06, -1.70 deg  90% PSF containment) J2000\nDec: 3.06 (+1.37, -1.33 deg 90% PSF containment) J2000\n\nWe encourage follow-up by ground and space-based instruments to help identify a possible astrophysical source for the candidate neutrino.\n\nTwo Fermi-LAT sources (listed in the 4FGL-DR4 or 3FHL catalogs) are located in the 90% uncertainty region. The nearest gamma-ray source in either catalog is 4FGL J2149.6+0323 (J2149.8+0322 in the 3FHL catalog) at RA: 327.42 deg and DEC: 3.40 deg (0.5 deg away from the best-fit position). The second one is 4FGL J2146.8+0425 at RA: 326.71 deg and DEC: 4.43 deg, 1.4 deg away from the best-fit position. The former source is associated with a BL Lac object, while the latter is a blazar candidate of uncertain type.\n\nAdditionally, we note that a recent GRB triggered by the Swift Burst Alert Catalog (BAT) on April 19, 2024 (GRB 240419B, detection time 2024-04-19 12:22:52 UT, GCN Circular #36180), is contained within the 90% uncertainty region of the neutrino candidate event, ~1.7 deg from its best-fit position. \n\nThe IceCube Neutrino Observatory is a cubic-kilometer neutrino detector operating at the geographic South Pole, Antarctica. The IceCube realtime alert point of contact can be reached at [email]",
+   "id": "36283",
+   "title": "IceCube-240424A - IceCube observation of a high-energy neutrino candidate track-like event",
+   "utc": "2024-04-24T14:00:19.620Z"
+  },
+  {
+   "body": "D. Akl (AUS), T. Pradier (Unistra/IPHC), T. Jegou du Laz (Caltech), M. Molham (NRIAG), S. Antier (OCA), I. Tosta e Melo (UniCT-DFA), P. Hello (IJCLAB), S. Karpov (FZU), M. Coughlin (UMN), C. Andrade (UMN), P-A Duverne (APC), D. Turpin (CEA-Saclay/Irfu), N. Guessoum (AUS), E. G. Elhosseiny (NRIAG), D. Dornic (CPPM), M. Pillas, J. Dibasso (Berkeley), W. Corradi, N. Sasaki, F. Navarete, L. De Almeida, L. Fraga (LNA), Z. Benkhaldoun, A. Kaeouch (OUCA, KNC) on behalf of GRANDMA collaboration:\n\nWe observed the localization region of the neutrino event IceCube-240424A (Zegarelli, GCN 36283; Mand, GCN 36309) primarily at the location of the gamma-ray source Fermi J2151.3+0220 (Garrappa et. al, GCN 36349; RA: 327.83 deg, DEC: 2.34 deg). We considered T0 as 2024-04-24 01:49:26.0 UT.\n\nWe did not find any optical counterpart in our images within a 10 arcmin radius around the J2151.3+0220 position for the ASO telescope, and within a 5 arcmin radius for the OPD telescope.\n\nIn the following table, we report a subset of the preliminary photometry of our observations of J2151.3+0220. Upper limits are reported in the Vega system.\n\n| T-T0 [day] |      MJD       | Telescope | Exposure  | Filter | Upperlimit (5 sig.) | \n+------------+----------------+-----------+-----------+--------+---------------------+\n|    6.07    | 60430.15036744 |    ASO    |  17x180s  |   L    |         21.8        |  \n|    7.19    | 60431.26727265 |    OPD    |  10x180s  |   R    |         20.8        |\n|    7.21    | 60431.28910205 |    OPD    |  10x200s  |   R    |         21.1        |\n|    7.24    | 60431.31329227 |    OPD    |  12x250s  |   R    |         21.4        |\n\nASO and OPD data have been calibrated in V and in R, respectively, using the Gaia DR3 Synphot catalog\n\nAll the data have been reduced by a single data processing pipeline STDPIPE (Karpov et al., 2022).\n\nGRANDMA is a worldwide coordinated telescope network (grandma.ijclab.in2p3.fr) devoted to the observation of transients in the context of multi-messenger astrophysics (Antier et al. 2020 MNRAS497, 5518). Kilonova-Catcher (KNC) is the citizen science program of GRANDMA (http://kilonovacatcher.in2p3.fr/).",
+   "id": "36396",
+   "title": "IceCube-240424A: GRANDMA Optical Upper Limit of Fermi J2151.3+0220",
+   "utc": "2024-05-05T10:09:59.411Z"
+  }
+ ],
+ "inbox": {
+  "240424A": [
+   [
+    "36283",
+    "2024-04-24T14:00:19",
+    "IceCube-240424A - IceCube observation of a high-energy neutrino candidate track-like event"
+   ],
+   [
+    "36309",
+    "2024-04-25T20:37:57",
+    "IceCube-240424A: Upper limits from a search for additional neutrino events in IceCube"
+   ],
+   [
+    "36349",
+    "2024-04-29T19:18:19",
+    "Fermi-LAT gamma-ray observations of IceCube-240424A"
+   ],
+   [
+    "36396",
+    "2024-05-05T10:09:59",
+    "IceCube-240424A: GRANDMA Optical Upper Limit of Fermi J2151.3+0220"
+   ]
+  ]
+ },
+ "more": false,
+ "prior": {}
+}

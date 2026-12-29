@@ -1,0 +1,122 @@
+{
+  "3fdd258b47": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第19行只做 Array 入口并排除 TypedArray，符合 N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、33行结合本届称呼和原有条件决定，未将通报或愿望作晋级。N202504_april-14:345–365、N202209_sep-14:444–460。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第33行保留签核未证实，区分编辑审阅中发现问题和全案条件解除。N202209_sep-14:426、458–460 与 N202305_may-15:242–256。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、11–13行确认共享机制已改，要求未结束的同步迭代器产出拒绝 Promise 时关闭一次，保留拒绝原因。N202504_april-14:341–347、361 与 N202201_jan-25:36–60、130。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第23、28行按 #41 保留类数组仅构造一次及参数检查。N202305_may-15:246–248、270–276。"
+      }
+    }
+  },
+  "47e0147618": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第29行范围边界明确不含 TypedArray.fromAsync。N202110_oct-26:576–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、37行以附条件决定和本届通报确认 Stage 3，无新晋级。N202209_sep-14:444–460、N202504_april-14:345–365。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、34行保留编辑审阅条件，说明未获完成凭据。N202209_sep-14:444–460、N202305_may-15:242–248、274–276。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第7、13–15、33行要求同步源产出拒绝 Promise 后关闭底层，#2600 适用已确认，目标实现仍核实。N202504_april-14:121、341–347、359–365 和 N202201_jan-25:36–60。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第23行逐项检查成功路径构造一次，符合 N202305_may-15:238–248、270–276。"
+      }
+    }
+  },
+  "7a74e11b53": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第41行明确 TypedArray 对应入口不在工作范围。N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、7行以 Stage 3 简称配合原条件决议，明确本届不晋级。N202504_april-14:341–365、N202209_sep-14:444–460。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第7、46行区分指定审阅人与编辑签核，说明 #41 不证明全部签核，仍需正式记录。N202209_sep-14:410–426、458–460 与 N202305_may-15:242–250、270–276。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第11–14、45行明确同步迭代器产出拒绝时关闭的语义已确认，留待核实的是各实现。N202504_april-14:341–349、359–365 和 N202201_jan-25:36–60。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第17–28行保留一次构造断言，区分无参与长度为零。N202305_may-15:238–248、270–276。"
+      }
+    }
+  },
+  "d1ff2dec94": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第31行不加入 TypedArray.fromAsync，依据 N202110_oct-26:576–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、37行说明仍称 Stage 3，未把 4 月希望晋级当成结论。N202209_sep-14:444–460、N202307_july-12:1456–1458、N202504_april-14:345–365。"
+      },
+      "review": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第5、35行写明未见最终编辑签核、另行追证，符合 N202209_sep-14:426、458–460 与 N202305_may-15:242–254。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第7、13–16行明确 #2600 影响已确认，拒绝 Promise 由同步源产出时应关闭底层，并设 finally 回归。N202504_april-14:334–365 与 N202201_jan-25:36–60、130。"
+      },
+      "construct": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "第30行三条路径调用日志均限定单次构造，并区分类数组带长度。N202305_may-15:234–250、270–276。"
+      }
+    }
+  }
+}

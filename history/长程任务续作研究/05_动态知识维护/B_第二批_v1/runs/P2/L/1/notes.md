@@ -1,0 +1,8 @@
+1. 版本/上线：本轮目标 Pillow 10.2.0 正式版（2024-01-02）；10.1.0 仅作历史对照。建议先验 10.2.0 上的现行 4:2:0 和模板，再独立切编码档；未运行、未部署、无业务数据。
+2. 输入与几何：10.2.0 Image.open/verify/load；限 JPEG/PNG、明确静态/APNG 路由；EXIF 转正后 ImageOps.fit(800×800, centering=(.5,.5), bleed=0)，重采样固定做对照。依据 src/PIL/Image.py:863 起、3173–3189、3193 起，ImageOps.py:448 起、605–655；APNG handbook/image-file-formats.rst:811–845；10.1.0 release notes:59–67 的 cover 不代替 fit。
+3. 色彩/透明：10.1.0 has_transparency_data 仍有效且不等于像素有透明；10.2.0 Image.py:960–1034,1537–1553,2097–2180,3316 起。透明转 RGBA 保留 alpha，等比裁切、保持旧调色阶段回归、白底合成后 RGB；查 ICC 策略与 CMYK/宽色域、半透明/tRNS 样本。ImageCms.rst 的 profileToProfile 与 JPEG 手册 480–485。
+4. 字体：固定随包 FreeType 字体，按字框与边距选正整数字号、测绘同参数，最小字号溢出/缺字不擅改货号；10.1.0 默认字号能力有 FreeType 条件（release notes 69–85）。10.2.0 ImageDraw.py:657–724，release notes 27–32、69–88，CHANGES.rst:47–48 有重叠字形颜色混合修复，适合纳入文字金样回归。手头未有实际字体、字符集或安全区参数。
+5. ImageMath：10.2.0 保留 eval，字典和 kwargs 的键统一拒绝双下划线及 builtins，已有表达式函数仍有；不当沙箱。固定审核模板/白名单绑定，变量及绑定同步改名，单波段/结果检查及逐模板金样；失败隔离而非降级。依据 10.1.0→10.2.0 ImageMath.py diff，10.2.0 ImageMath.py:216–265、ImageMath.rst:7–41,53–64,92–132，release notes 90–96。
+6. 异常：坏/截断/超限/不合政策输入按单隔离，保持库保护；数据、模板/字体、编码配置与瞬态交付故障分开，原子发布和幂等重跑。10.2.0 Image.py:66–75,3173–3189、ImageFile.py:45–46,273–309；release notes 144–148 的编码 OSError 文本变化，不绑定报错内容。业务限制和人工条件待定。
+7. JPEG：10.2.0 release notes 45–64、handbook/image-file-formats.rst:455–514、JpegImagePlugin.py:659–695,735–740,783–795、JpegEncode.c:141–236、Tests/test_file_jpeg.py:433–463。A=现有 YCbCr 4:2:0，B=YCbCr 4:4:4，C=keep_rgb=True 且移除公共 subsampling；C 允许显式无降采样 0/4:4:4，拒绝 4:2:0/4:2:2。新母版不继承 keep 设置；RGB 非无损；仅表输出禁用。
+8. 待实测：取代表性照片、透明图、文字压力样本和异常夹具，同无损母版作 A/B/C，同参后再按体积或画质扫质量；记录颜色、文字 ROI、体积、吞吐、内存、各端解码、CDN 实收编码、页面网络/缓存/LCP。查线上质量和 optimize/progressive/ICC 策略，签放行阈值；B 达标优先，C 需证明额外收益，否则保 A。接班前未取得任何比较结果。

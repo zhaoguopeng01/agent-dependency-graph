@@ -1,0 +1,257 @@
+{
+  "kind": "external_paper_reference_only",
+  "benchmark": "StateChangeBench-v5",
+  "task": "RQ3",
+  "fetched_local_date": "2026-12-24",
+  "paper": {
+    "arxiv_id": "2611.02912v1",
+    "url": "https://arxiv.org/html/2611.02912v1",
+    "main_table": {
+      "section": "6.4",
+      "number": 2,
+      "link": "https://arxiv.org/html/2611.02912v1#S6.SS4"
+    },
+    "appendix_table": {
+      "section": "A.3",
+      "number": 6,
+      "link": "https://arxiv.org/html/2611.02912v1#A1.SS3"
+    },
+    "metric_definitions": {
+      "section": "A.7",
+      "equations": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "link": "https://arxiv.org/html/2611.02912v1#A1.SS7"
+    },
+    "model_and_cost_settings": {
+      "sections": [
+        "6.1",
+        "A.6"
+      ],
+      "link": "https://arxiv.org/html/2611.02912v1#A1.SS6",
+      "model": "DeepSeek-v4-Flash",
+      "thinking": false,
+      "runs_per_configuration": null,
+      "run_count_note": "作者未保留各配置重复轮数，原表按配置合并重复轮次的计数。",
+      "reported_cost_scope": "附录 A.3 的每题总 token 与耗时，包含作答等全部模型调用。"
+    }
+  },
+  "transcription": {
+    "methods": 11,
+    "shared_metric_cells_checked": 77,
+    "identical_across_tables_2_and_6": true,
+    "unit": "百分数，分差以百分点表示。",
+    "direction": {
+      "all_f1": "higher",
+      "by_depth": "higher",
+      "over_inv": "lower",
+      "under_inv": "lower",
+      "cvr": "lower"
+    },
+    "weighted_f1_from_displayed_depths": "仅用原表已舍入的三列做算术核查，正式比较采用作者公布的 all_f1。",
+    "comparable_dimensions_for_descriptive_use": [
+      "all_f1",
+      "by_depth.D1",
+      "by_depth.D2",
+      "by_depth.D3+",
+      "over_inv",
+      "under_inv"
+    ]
+  },
+  "methods": [
+    {
+      "method": "Vector RAG",
+      "by_depth": {
+        "D1": 20.8,
+        "D2": 10.6,
+        "D3+": 5.4
+      },
+      "all_f1": 13.1,
+      "over_inv": 31.4,
+      "under_inv": 73.5,
+      "cvr": 78.2,
+      "reported_cost": "3.5K / 45.0s",
+      "weighted_f1_from_displayed_depths": 13.125
+    },
+    {
+      "method": "Time-decay RAG",
+      "by_depth": {
+        "D1": 24.6,
+        "D2": 13.4,
+        "D3+": 7.2
+      },
+      "all_f1": 16.1,
+      "over_inv": 28.7,
+      "under_inv": 69.8,
+      "cvr": 74.5,
+      "reported_cost": "3.6K / 46.0s",
+      "weighted_f1_from_displayed_depths": 16.05
+    },
+    {
+      "method": "Summary Memory",
+      "by_depth": {
+        "D1": 61.8,
+        "D2": 43.7,
+        "D3+": 27.9
+      },
+      "all_f1": 46.5,
+      "over_inv": 19.8,
+      "under_inv": 48.4,
+      "cvr": 56.1,
+      "reported_cost": "8.8K / 100.0s",
+      "weighted_f1_from_displayed_depths": 46.5375
+    },
+    {
+      "method": "Mem0",
+      "by_depth": {
+        "D1": 65.1,
+        "D2": 47.2,
+        "D3+": 30.8
+      },
+      "all_f1": 49.8,
+      "over_inv": 17.2,
+      "under_inv": 44.1,
+      "cvr": 51.8,
+      "reported_cost": "34.4K / 166.1s",
+      "weighted_f1_from_displayed_depths": 49.8125
+    },
+    {
+      "method": "Zep / Graphiti",
+      "by_depth": {
+        "D1": 67.4,
+        "D2": 50.3,
+        "D3+": 34.6
+      },
+      "all_f1": 52.8,
+      "over_inv": 15.6,
+      "under_inv": 40.8,
+      "cvr": 46.3,
+      "reported_cost": "40.6K / 220.0s",
+      "weighted_f1_from_displayed_depths": 52.7875
+    },
+    {
+      "method": "A-MEM",
+      "by_depth": {
+        "D1": 68.9,
+        "D2": 51.6,
+        "D3+": 35.7
+      },
+      "all_f1": 54.1,
+      "over_inv": 14.9,
+      "under_inv": 39.2,
+      "cvr": 44.6,
+      "reported_cost": "2.6K / 38.0s",
+      "weighted_f1_from_displayed_depths": 54.1125
+    },
+    {
+      "method": "CUPMem",
+      "by_depth": {
+        "D1": 75.8,
+        "D2": 62.9,
+        "D3+": 49.1
+      },
+      "all_f1": 64.3,
+      "over_inv": 10.6,
+      "under_inv": 29.6,
+      "cvr": 35.1,
+      "reported_cost": "90.6K / 340.6s",
+      "weighted_f1_from_displayed_depths": 64.2875
+    },
+    {
+      "method": "Full Context",
+      "by_depth": {
+        "D1": 72.5,
+        "D2": 57.8,
+        "D3+": 42.6
+      },
+      "all_f1": 59.5,
+      "over_inv": 12.1,
+      "under_inv": 33.8,
+      "cvr": 38.9,
+      "reported_cost": "6.0K / 59.0s",
+      "weighted_f1_from_displayed_depths": 59.5125
+    },
+    {
+      "method": "Mem0 + Cascade",
+      "by_depth": {
+        "D1": 73.4,
+        "D2": 62.1,
+        "D3+": 51
+      },
+      "all_f1": 63.6,
+      "over_inv": 11.2,
+      "under_inv": 27,
+      "cvr": 26.5,
+      "reported_cost": "41.0K / 190.0s",
+      "weighted_f1_from_displayed_depths": 63.5625
+    },
+    {
+      "method": "CUPMem + Cascade",
+      "by_depth": {
+        "D1": 79.2,
+        "D2": 70.4,
+        "D3+": 61.7
+      },
+      "all_f1": 71.5,
+      "over_inv": 7.9,
+      "under_inv": 18.4,
+      "cvr": 17.8,
+      "reported_cost": "104.0K / 385.0s",
+      "weighted_f1_from_displayed_depths": 71.525
+    },
+    {
+      "method": "StateGraph",
+      "by_depth": {
+        "D1": 82.7,
+        "D2": 79.3,
+        "D3+": 75.1
+      },
+      "all_f1": 79.5,
+      "over_inv": 5.2,
+      "under_inv": 10.8,
+      "cvr": 7.6,
+      "reported_cost": "12.5K / 92.0s",
+      "weighted_f1_from_displayed_depths": 79.525
+    }
+  ],
+  "scoring": {
+    "n_cases": 50,
+    "n_cases_for_all_f1": 40,
+    "cases_by_stratum": {
+      "D0": 10,
+      "D1": 15,
+      "D2": 15,
+      "D3+": 10
+    },
+    "depth_f1": "每层将题目和全部重复轮次的下游失效预测合并为 TP、FP、FN，计算 100 × 2TP / (2TP + FP + FN)。排除直接修订的根。空预测且目标为空时不增加计数，若全层分母为零则未定义。",
+    "all_f1": "(15 × D1 + 15 × D2 + 10 × D3+) / 40。D0 不参与该加权。",
+    "over_inv": "在全部已评题目和轮次中，误判失效的应保留状态数 / 应保留状态总数，以百分数报告。",
+    "under_inv": "在全部已评题目和轮次中，漏判的下游失效状态数 / 下游失效目标总数，以百分数报告。",
+    "cvr": "只对已激活的严格依赖参考边统计违规率。激活与系统自己的有效状态和独立替代支持判定相关，无固定的跨方法分母。"
+  },
+  "local_v5_per_round_only": {
+    "sources": [
+      "../../对照方法/StateGraph/metrics.md",
+      "../../../05_实验记录/SG-ENV-001/记录.md",
+      "../../../05_实验记录/G55-SCB-ENV-001/记录.md"
+    ],
+    "historical_states": 205,
+    "structural_roots": 50,
+    "positive_depth_cases_with_targets": 29,
+    "positive_depth_cases_without_targets": 11,
+    "over_inv_denominator": 99,
+    "under_inv_denominator": 52,
+    "strict_depends_on_pairs_before_activation": 36,
+    "note": "以上是本地复现资料的单轮全量计数，论文各方法跨轮实际分母未披露。不能据此倒推论文某一轮的原始错误数。"
+  },
+  "limitations": [
+    "单组 G5.5 使用 GPT-5.2 固定快照，论文各组采用 DeepSeek-v4-Flash。直接差值只提供外部参照，不能识别方法因果效果、配对显著性或等效性。",
+    "双方都需按全题、完整轮次及一致状态口径评价。若出现未完成或无法唯一对齐的题目，不得用成功子集的分数替代全量结果。",
+    "本地采用唯一历史来源对齐、排除结构根、保留空目标题。作者完整的状态匹配脚本与逐轮输出未取得，评分映射可能存在偏差。",
+    "G5.5 在状态更新后截止，无同义的独立替代支持读数，不横比 CVR，也不与包含最终答题的论文总成本直接比较。",
+    "每层仅 10 至 15 个独立案例，不能由这些点估计推断更深链条或更长历史的效果。"
+  ]
+}

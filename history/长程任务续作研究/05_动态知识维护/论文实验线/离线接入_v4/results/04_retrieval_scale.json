@@ -1,0 +1,3244 @@
+{
+  "adapter": "53cfc0a7968a9ac3182cf348372c04bf031ec595920e6ec5948b23b4de5c0009",
+  "encoder": {
+    "batch": 24,
+    "cpu_threads": 4,
+    "dtype": "torch.float32",
+    "inference": "attention-mask mean, L2",
+    "load_ms": 244.552,
+    "loading_info": {
+      "error_msgs": [],
+      "mismatched_keys": [],
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "model": "facebook/contriever-msmarco",
+    "parameters": 109482240,
+    "rev": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+    "training": false
+  },
+  "encoder_fingerprint": "141d2a0446e981d03c2e9d4c32b53d3780fd0160493d1366baa4fe7f5faf3ab8",
+  "parity": {
+    "detailed_top10_equal": true,
+    "queries": 4,
+    "records_per_method": 26,
+    "same_units": true,
+    "summary": [
+      {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 30,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 30,
+        "encoded": 30,
+        "encoder_input_bytes": 2066,
+        "entities": 0,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 1967,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 26
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 4,
+        "query_vectors": 4,
+        "replayed_events": 0,
+        "retrieval_dots": 104,
+        "retrieved_bytes": 17161,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 1967,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 20071,
+          "order": 0,
+          "route": 0,
+          "verify": 4451
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 286,
+          "order": 0,
+          "route": 0,
+          "verify": 180
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 26,
+          "order": 0,
+          "route": 0,
+          "verify": 3
+        },
+        "candidates": 3,
+        "chunk_calls": 56,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 26,
+        "conflicts": 0,
+        "cosine_pairs": 26,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 30,
+        "encoded": 30,
+        "encoder_input_bytes": 2066,
+        "entities": 10,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 1967,
+        "keyword_routes": 4,
+        "kinds": {
+          "sentence": 26
+        },
+        "logical_calls": 29,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 4,
+        "query_vectors": 4,
+        "replayed_events": 0,
+        "retrieval_dots": 104,
+        "retrieved_bytes": 19281,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 26,
+        "source_bytes": 1967,
+        "states": {
+          "A": 26,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 3,
+        "version": "retrieval-v4.3"
+      }
+    ],
+    "top10_digest": "9a41760549172c1b8f50f7b5d72b8b97eb565beff8ba9a7fd601587793d78887"
+  },
+  "runs": [
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 36,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 36,
+        "encoder_input_bytes": 13437,
+        "entities": 0,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 12886,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 26
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 260,
+        "retrieved_bytes": 132778,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 12912,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 42,
+      "event_hash": "d342edacaa7440e81fd63ca2beb0a3e7ae28ab54d9e81353c305eecca7b7da70",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1088.306,
+        "cpu_ms": 1770.658,
+        "elapsed_ms": 1411.706,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1363.561,
+          "strings": 36,
+          "wordpieces": 2798
+        },
+        "process_maxrss_macos_bytes": 1001046016
+      },
+      "independent": null,
+      "lines": 168,
+      "method": "R",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 34872,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 10,
+          "facts": 10,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 13,
+          "facts": 13,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 17,
+          "facts": 17,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 20,
+          "facts": 20,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 23,
+          "facts": 23,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 26,
+          "facts": 26,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 475121
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 129753,
+          "order": 0,
+          "route": 6641,
+          "verify": 17800
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1848,
+          "order": 0,
+          "route": 200,
+          "verify": 720
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 168,
+          "order": 0,
+          "route": 10,
+          "verify": 12
+        },
+        "candidates": 12,
+        "chunk_calls": 204,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 252,
+        "conflicts": 0,
+        "cosine_pairs": 252,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 178,
+        "encoder_input_bytes": 13295,
+        "entities": 42,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 168,
+        "identical": 0,
+        "index_vectors": 168,
+        "indexed_bytes": 12744,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 168
+        },
+        "logical_calls": 190,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 1680,
+        "retrieved_bytes": 48369,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 168,
+        "source_bytes": 12912,
+        "states": {
+          "A": 168,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 12,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 324
+        },
+        "fixed_reply": {
+          "halflife": 840,
+          "route": 50,
+          "verify": 192
+        },
+        "in_payload": {
+          "halflife": 30328,
+          "route": 1340,
+          "verify": 3851
+        }
+      },
+      "entities": 42,
+      "event_hash": "d342edacaa7440e81fd63ca2beb0a3e7ae28ab54d9e81353c305eecca7b7da70",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1354.128,
+        "cpu_ms": 2111.886,
+        "elapsed_ms": 1713.26,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1532.606,
+          "strings": 178,
+          "wordpieces": 3082
+        },
+        "process_maxrss_macos_bytes": 1009385472
+      },
+      "independent": {
+        "candidates": 12,
+        "distance_to_cut": 0.04568266384212194,
+        "pairs": 252,
+        "quantiles": {
+          "max": 0.997441,
+          "min": 0.36446,
+          "p25": 0.430598,
+          "p50": 0.463456,
+          "p75": 0.493653
+        },
+        "subject_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "lines": 168,
+      "method": "F",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 16625,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 6,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 28
+        },
+        {
+          "candidates": 1,
+          "comparisons": 20,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 50
+        },
+        {
+          "candidates": 3,
+          "comparisons": 41,
+          "day": 3,
+          "events": 10,
+          "facts": 70,
+          "logical_calls": 73
+        },
+        {
+          "candidates": 4,
+          "comparisons": 74,
+          "day": 4,
+          "events": 13,
+          "facts": 90,
+          "logical_calls": 94
+        },
+        {
+          "candidates": 6,
+          "comparisons": 116,
+          "day": 5,
+          "events": 17,
+          "facts": 114,
+          "logical_calls": 120
+        },
+        {
+          "candidates": 7,
+          "comparisons": 157,
+          "day": 6,
+          "events": 20,
+          "facts": 132,
+          "logical_calls": 139
+        },
+        {
+          "candidates": 8,
+          "comparisons": 201,
+          "day": 7,
+          "events": 23,
+          "facts": 150,
+          "logical_calls": 158
+        },
+        {
+          "candidates": 12,
+          "comparisons": 252,
+          "day": 8,
+          "events": 26,
+          "facts": 168,
+          "logical_calls": 180
+        }
+      ],
+      "storage_bytes": 2878497
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 36,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 36,
+        "encoder_input_bytes": 13437,
+        "entities": 0,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 12886,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 26
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 260,
+        "retrieved_bytes": 132776,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 12912,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 12,
+      "event_hash": "b4ebec841b86aaa40f9f92970033262ae421d142d175617b5fcd4e777d392c9c",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1117.091,
+        "cpu_ms": 1796.381,
+        "elapsed_ms": 1440.27,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1392.198,
+          "strings": 36,
+          "wordpieces": 2798
+        },
+        "process_maxrss_macos_bytes": 1009385472
+      },
+      "independent": null,
+      "lines": 168,
+      "method": "R",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 34750,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 10,
+          "facts": 10,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 13,
+          "facts": 13,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 17,
+          "facts": 17,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 20,
+          "facts": 20,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 23,
+          "facts": 23,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 26,
+          "facts": 26,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 475235
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 129753,
+          "order": 0,
+          "route": 6641,
+          "verify": 127466
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1848,
+          "order": 0,
+          "route": 200,
+          "verify": 5160
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 168,
+          "order": 0,
+          "route": 10,
+          "verify": 86
+        },
+        "candidates": 86,
+        "chunk_calls": 204,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 1092,
+        "conflicts": 0,
+        "cosine_pairs": 1092,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 178,
+        "encoder_input_bytes": 13295,
+        "entities": 12,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 168,
+        "identical": 0,
+        "index_vectors": 168,
+        "indexed_bytes": 12744,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 168
+        },
+        "logical_calls": 264,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 1680,
+        "retrieved_bytes": 48349,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 168,
+        "source_bytes": 12912,
+        "states": {
+          "A": 168,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 86,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 840,
+          "route": 50,
+          "verify": 1376
+        },
+        "in_payload": {
+          "halflife": 30328,
+          "route": 1340,
+          "verify": 27606
+        }
+      },
+      "entities": 12,
+      "event_hash": "b4ebec841b86aaa40f9f92970033262ae421d142d175617b5fcd4e777d392c9c",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1391.465,
+        "cpu_ms": 2152.236,
+        "elapsed_ms": 1748.981,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1548.46,
+          "strings": 178,
+          "wordpieces": 3082
+        },
+        "process_maxrss_macos_bytes": 1009500160
+      },
+      "independent": {
+        "candidates": 86,
+        "distance_to_cut": 0.03759664140140928,
+        "pairs": 1092,
+        "quantiles": {
+          "max": 0.998997,
+          "min": 0.35453,
+          "p25": 0.434694,
+          "p50": 0.468883,
+          "p75": 0.510978
+        },
+        "subject_sizes": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "lines": 168,
+      "method": "F",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 16517,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 1,
+          "comparisons": 27,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 29
+        },
+        {
+          "candidates": 5,
+          "comparisons": 91,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 54
+        },
+        {
+          "candidates": 14,
+          "comparisons": 185,
+          "day": 3,
+          "events": 10,
+          "facts": 70,
+          "logical_calls": 84
+        },
+        {
+          "candidates": 28,
+          "comparisons": 324,
+          "day": 4,
+          "events": 13,
+          "facts": 90,
+          "logical_calls": 118
+        },
+        {
+          "candidates": 40,
+          "comparisons": 508,
+          "day": 5,
+          "events": 17,
+          "facts": 114,
+          "logical_calls": 154
+        },
+        {
+          "candidates": 53,
+          "comparisons": 684,
+          "day": 6,
+          "events": 20,
+          "facts": 132,
+          "logical_calls": 185
+        },
+        {
+          "candidates": 67,
+          "comparisons": 870,
+          "day": 7,
+          "events": 23,
+          "facts": 150,
+          "logical_calls": 217
+        },
+        {
+          "candidates": 86,
+          "comparisons": 1092,
+          "day": 8,
+          "events": 26,
+          "facts": 168,
+          "logical_calls": 254
+        }
+      ],
+      "storage_bytes": 2898516
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 36,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 36,
+        "encoder_input_bytes": 13437,
+        "entities": 0,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 12886,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 26
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 260,
+        "retrieved_bytes": 132776,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 12912,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 3,
+      "event_hash": "cbf50f66bd8bcf85f92eb97ada6e3aae5d6d8b3e5fd2b804badd40fe369f4bd3",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1077.972,
+        "cpu_ms": 1753.745,
+        "elapsed_ms": 1400.613,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1353.033,
+          "strings": 36,
+          "wordpieces": 2798
+        },
+        "process_maxrss_macos_bytes": 1009500160
+      },
+      "independent": null,
+      "lines": 168,
+      "method": "R",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 34896,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 10,
+          "facts": 10,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 13,
+          "facts": 13,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 17,
+          "facts": 17,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 20,
+          "facts": 20,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 23,
+          "facts": 23,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 26,
+          "facts": 26,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 475145
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 129753,
+          "order": 0,
+          "route": 6641,
+          "verify": 576288
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1848,
+          "order": 0,
+          "route": 200,
+          "verify": 23340
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 168,
+          "order": 0,
+          "route": 10,
+          "verify": 389
+        },
+        "candidates": 389,
+        "chunk_calls": 204,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 4620,
+        "conflicts": 0,
+        "cosine_pairs": 4620,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 178,
+        "encoder_input_bytes": 13295,
+        "entities": 3,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 168,
+        "identical": 0,
+        "index_vectors": 168,
+        "indexed_bytes": 12744,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 168
+        },
+        "logical_calls": 567,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 1680,
+        "retrieved_bytes": 48313,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 168,
+        "source_bytes": 12912,
+        "states": {
+          "A": 168,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 389,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 840,
+          "route": 50,
+          "verify": 6224
+        },
+        "in_payload": {
+          "halflife": 30328,
+          "route": 1340,
+          "verify": 124795
+        }
+      },
+      "entities": 3,
+      "event_hash": "cbf50f66bd8bcf85f92eb97ada6e3aae5d6d8b3e5fd2b804badd40fe369f4bd3",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1475.171,
+        "cpu_ms": 2251.772,
+        "elapsed_ms": 1851.93,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1578.795,
+          "strings": 178,
+          "wordpieces": 3082
+        },
+        "process_maxrss_macos_bytes": 1013415936
+      },
+      "independent": {
+        "candidates": 389,
+        "distance_to_cut": 0.04199965739208489,
+        "pairs": 4620,
+        "quantiles": {
+          "max": 0.999315,
+          "min": 0.363626,
+          "p25": 0.441629,
+          "p50": 0.472056,
+          "p75": 0.514947
+        },
+        "subject_sizes": [
+          56,
+          56,
+          56
+        ]
+      },
+      "lines": 168,
+      "method": "F",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 16702,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 11,
+          "comparisons": 121,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 39
+        },
+        {
+          "candidates": 30,
+          "comparisons": 377,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 79
+        },
+        {
+          "candidates": 67,
+          "comparisons": 791,
+          "day": 3,
+          "events": 10,
+          "facts": 70,
+          "logical_calls": 137
+        },
+        {
+          "candidates": 116,
+          "comparisons": 1318,
+          "day": 4,
+          "events": 13,
+          "facts": 90,
+          "logical_calls": 206
+        },
+        {
+          "candidates": 186,
+          "comparisons": 2128,
+          "day": 5,
+          "events": 17,
+          "facts": 114,
+          "logical_calls": 300
+        },
+        {
+          "candidates": 237,
+          "comparisons": 2845,
+          "day": 6,
+          "events": 20,
+          "facts": 132,
+          "logical_calls": 369
+        },
+        {
+          "candidates": 301,
+          "comparisons": 3678,
+          "day": 7,
+          "events": 23,
+          "facts": 150,
+          "logical_calls": 451
+        },
+        {
+          "candidates": 389,
+          "comparisons": 4620,
+          "day": 8,
+          "events": 26,
+          "facts": 168,
+          "logical_calls": 557
+        }
+      ],
+      "storage_bytes": 2979494
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 36,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 36,
+        "encoder_input_bytes": 13437,
+        "entities": 0,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 26,
+        "identical": 0,
+        "index_vectors": 26,
+        "indexed_bytes": 12886,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 26
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 260,
+        "retrieved_bytes": 132770,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 12912,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 1,
+      "event_hash": "11d2ee13b02aca6b08dd69474b673a20271ffcd6fb1293e24159c895c49225e7",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1135.245,
+        "cpu_ms": 1800.57,
+        "elapsed_ms": 1451.941,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1403.739,
+          "strings": 36,
+          "wordpieces": 2798
+        },
+        "process_maxrss_macos_bytes": 1023344640
+      },
+      "independent": null,
+      "lines": 168,
+      "method": "R",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 34794,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 10,
+          "facts": 10,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 13,
+          "facts": 13,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 17,
+          "facts": 17,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 20,
+          "facts": 20,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 23,
+          "facts": 23,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 26,
+          "facts": 26,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 475240
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 129753,
+          "order": 0,
+          "route": 6641,
+          "verify": 1763958
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1848,
+          "order": 0,
+          "route": 200,
+          "verify": 71460
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 168,
+          "order": 0,
+          "route": 10,
+          "verify": 1191
+        },
+        "candidates": 1191,
+        "chunk_calls": 204,
+        "chunks": 26,
+        "committed_replacements": 0,
+        "comparisons": 14028,
+        "conflicts": 0,
+        "cosine_pairs": 14028,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 36,
+        "encoded": 178,
+        "encoder_input_bytes": 13295,
+        "entities": 1,
+        "errors": 0,
+        "events": 26,
+        "extra_windows": 0,
+        "facts": 168,
+        "identical": 0,
+        "index_vectors": 168,
+        "indexed_bytes": 12744,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 168
+        },
+        "logical_calls": 1369,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 10,
+        "query_vectors": 10,
+        "replayed_events": 0,
+        "retrieval_dots": 1680,
+        "retrieved_bytes": 48336,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 168,
+        "source_bytes": 12912,
+        "states": {
+          "A": 168,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 1191,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 840,
+          "route": 50,
+          "verify": 19056
+        },
+        "in_payload": {
+          "halflife": 30328,
+          "route": 1340,
+          "verify": 382322
+        }
+      },
+      "entities": 1,
+      "event_hash": "11d2ee13b02aca6b08dd69474b673a20271ffcd6fb1293e24159c895c49225e7",
+      "files": 26,
+      "hardware": {
+        "build_ms": 1649.717,
+        "cpu_ms": 2423.35,
+        "elapsed_ms": 2021.271,
+        "encoding": {
+          "batches": 36,
+          "encode_ms": 1558.171,
+          "strings": 178,
+          "wordpieces": 3082
+        },
+        "process_maxrss_macos_bytes": 1024655360
+      },
+      "independent": {
+        "candidates": 1191,
+        "distance_to_cut": 0.0450307097733007,
+        "pairs": 14028,
+        "quantiles": {
+          "max": 0.99953,
+          "min": 0.363626,
+          "p25": 0.440582,
+          "p50": 0.469274,
+          "p75": 0.51352
+        },
+        "subject_sizes": [
+          168
+        ]
+      },
+      "lines": 168,
+      "method": "F",
+      "raw_o200k": 2732,
+      "restores": 1,
+      "retrieved_o200k": 16608,
+      "shape": "transfer",
+      "stages": [
+        {
+          "candidates": 28,
+          "comparisons": 378,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 56
+        },
+        {
+          "candidates": 98,
+          "comparisons": 1176,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 147
+        },
+        {
+          "candidates": 207,
+          "comparisons": 2415,
+          "day": 3,
+          "events": 10,
+          "facts": 70,
+          "logical_calls": 277
+        },
+        {
+          "candidates": 360,
+          "comparisons": 4005,
+          "day": 4,
+          "events": 13,
+          "facts": 90,
+          "logical_calls": 450
+        },
+        {
+          "candidates": 593,
+          "comparisons": 6441,
+          "day": 5,
+          "events": 17,
+          "facts": 114,
+          "logical_calls": 707
+        },
+        {
+          "candidates": 752,
+          "comparisons": 8646,
+          "day": 6,
+          "events": 20,
+          "facts": 132,
+          "logical_calls": 884
+        },
+        {
+          "candidates": 935,
+          "comparisons": 11175,
+          "day": 7,
+          "events": 23,
+          "facts": 150,
+          "logical_calls": 1085
+        },
+        {
+          "candidates": 1191,
+          "comparisons": 14028,
+          "day": 8,
+          "events": 26,
+          "facts": 168,
+          "logical_calls": 1359
+        }
+      ],
+      "storage_bytes": 3193586
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 78,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 78,
+        "encoder_input_bytes": 16455,
+        "entities": 0,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 28,
+        "identical": 0,
+        "index_vectors": 28,
+        "indexed_bytes": 13664,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 28
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 1400,
+        "retrieved_bytes": 637493,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 13692,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 42,
+      "event_hash": "bf2d6d56226163454a6b7909a71fca2b394a10d86725e7cc5e90e196e94b9829",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1161.452,
+        "cpu_ms": 3193.084,
+        "elapsed_ms": 2747.53,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2621.853,
+          "strings": 78,
+          "wordpieces": 3521
+        },
+        "process_maxrss_macos_bytes": 1024835584
+      },
+      "independent": null,
+      "lines": 178,
+      "method": "R",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 167396,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 11,
+          "facts": 11,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 14,
+          "facts": 14,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 18,
+          "facts": 18,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 21,
+          "facts": 21,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 25,
+          "facts": 25,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 28,
+          "facts": 28,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 557305
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 137503,
+          "order": 0,
+          "route": 33241,
+          "verify": 29657
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1958,
+          "order": 0,
+          "route": 1000,
+          "verify": 1200
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 178,
+          "order": 0,
+          "route": 50,
+          "verify": 20
+        },
+        "candidates": 20,
+        "chunk_calls": 256,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 292,
+        "conflicts": 0,
+        "cosine_pairs": 292,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 228,
+        "encoder_input_bytes": 16305,
+        "entities": 42,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 178,
+        "identical": 0,
+        "index_vectors": 178,
+        "indexed_bytes": 13514,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 178
+        },
+        "logical_calls": 248,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 8900,
+        "retrieved_bytes": 241704,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 178,
+        "source_bytes": 13692,
+        "states": {
+          "A": 178,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 20,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 890,
+          "route": 250,
+          "verify": 320
+        },
+        "in_payload": {
+          "halflife": 32138,
+          "route": 6700,
+          "verify": 6424
+        }
+      },
+      "entities": 42,
+      "event_hash": "bf2d6d56226163454a6b7909a71fca2b394a10d86725e7cc5e90e196e94b9829",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1482.641,
+        "cpu_ms": 3734.979,
+        "elapsed_ms": 3268.011,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2989.34,
+          "strings": 228,
+          "wordpieces": 3821
+        },
+        "process_maxrss_macos_bytes": 1025540096
+      },
+      "independent": {
+        "candidates": 20,
+        "distance_to_cut": 0.04720628068282151,
+        "pairs": 292,
+        "quantiles": {
+          "max": 0.998977,
+          "min": 0.368603,
+          "p25": 0.445622,
+          "p50": 0.465677,
+          "p75": 0.507687
+        },
+        "subject_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "lines": 178,
+      "method": "F",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 82719,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 1,
+          "comparisons": 7,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 29
+        },
+        {
+          "candidates": 3,
+          "comparisons": 23,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 52
+        },
+        {
+          "candidates": 7,
+          "comparisons": 53,
+          "day": 3,
+          "events": 11,
+          "facts": 76,
+          "logical_calls": 83
+        },
+        {
+          "candidates": 7,
+          "comparisons": 84,
+          "day": 4,
+          "events": 14,
+          "facts": 94,
+          "logical_calls": 101
+        },
+        {
+          "candidates": 10,
+          "comparisons": 132,
+          "day": 5,
+          "events": 18,
+          "facts": 118,
+          "logical_calls": 128
+        },
+        {
+          "candidates": 14,
+          "comparisons": 171,
+          "day": 6,
+          "events": 21,
+          "facts": 136,
+          "logical_calls": 150
+        },
+        {
+          "candidates": 16,
+          "comparisons": 236,
+          "day": 7,
+          "events": 25,
+          "facts": 160,
+          "logical_calls": 176
+        },
+        {
+          "candidates": 20,
+          "comparisons": 292,
+          "day": 8,
+          "events": 28,
+          "facts": 178,
+          "logical_calls": 198
+        }
+      ],
+      "storage_bytes": 3109912
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 78,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 78,
+        "encoder_input_bytes": 16455,
+        "entities": 0,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 28,
+        "identical": 0,
+        "index_vectors": 28,
+        "indexed_bytes": 13664,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 28
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 1400,
+        "retrieved_bytes": 639232,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 13692,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 12,
+      "event_hash": "9d39be1c0efe72bb5dfb2ec451fd614dc149a64ba251ccacab84da7cd3aa42c6",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1164.685,
+        "cpu_ms": 3206.939,
+        "elapsed_ms": 2759.343,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2632.993,
+          "strings": 78,
+          "wordpieces": 3521
+        },
+        "process_maxrss_macos_bytes": 1026621440
+      },
+      "independent": null,
+      "lines": 178,
+      "method": "R",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 167562,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 11,
+          "facts": 11,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 14,
+          "facts": 14,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 18,
+          "facts": 18,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 21,
+          "facts": 21,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 25,
+          "facts": 25,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 28,
+          "facts": 28,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 557161
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 137503,
+          "order": 0,
+          "route": 33241,
+          "verify": 161502
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1958,
+          "order": 0,
+          "route": 1000,
+          "verify": 6540
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 178,
+          "order": 0,
+          "route": 50,
+          "verify": 109
+        },
+        "candidates": 109,
+        "chunk_calls": 256,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 1232,
+        "conflicts": 0,
+        "cosine_pairs": 1232,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 228,
+        "encoder_input_bytes": 16305,
+        "entities": 12,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 178,
+        "identical": 0,
+        "index_vectors": 178,
+        "indexed_bytes": 13514,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 178
+        },
+        "logical_calls": 337,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 8900,
+        "retrieved_bytes": 241596,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 178,
+        "source_bytes": 13692,
+        "states": {
+          "A": 178,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 109,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 890,
+          "route": 250,
+          "verify": 1744
+        },
+        "in_payload": {
+          "halflife": 32138,
+          "route": 6700,
+          "verify": 35028
+        }
+      },
+      "entities": 12,
+      "event_hash": "9d39be1c0efe72bb5dfb2ec451fd614dc149a64ba251ccacab84da7cd3aa42c6",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1491.64,
+        "cpu_ms": 3701.614,
+        "elapsed_ms": 3199.673,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2902.459,
+          "strings": 228,
+          "wordpieces": 3821
+        },
+        "process_maxrss_macos_bytes": 1052819456
+      },
+      "independent": {
+        "candidates": 109,
+        "distance_to_cut": 0.04206051087528406,
+        "pairs": 1232,
+        "quantiles": {
+          "max": 0.998988,
+          "min": 0.359826,
+          "p25": 0.435192,
+          "p50": 0.468297,
+          "p75": 0.516054
+        },
+        "subject_sizes": [
+          14,
+          14,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "lines": 178,
+      "method": "F",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 82828,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 4,
+          "comparisons": 34,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 32
+        },
+        {
+          "candidates": 11,
+          "comparisons": 94,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 60
+        },
+        {
+          "candidates": 31,
+          "comparisons": 227,
+          "day": 3,
+          "events": 11,
+          "facts": 76,
+          "logical_calls": 107
+        },
+        {
+          "candidates": 37,
+          "comparisons": 353,
+          "day": 4,
+          "events": 14,
+          "facts": 94,
+          "logical_calls": 131
+        },
+        {
+          "candidates": 54,
+          "comparisons": 556,
+          "day": 5,
+          "events": 18,
+          "facts": 118,
+          "logical_calls": 172
+        },
+        {
+          "candidates": 71,
+          "comparisons": 740,
+          "day": 6,
+          "events": 21,
+          "facts": 136,
+          "logical_calls": 207
+        },
+        {
+          "candidates": 92,
+          "comparisons": 994,
+          "day": 7,
+          "events": 25,
+          "facts": 160,
+          "logical_calls": 252
+        },
+        {
+          "candidates": 109,
+          "comparisons": 1232,
+          "day": 8,
+          "events": 28,
+          "facts": 178,
+          "logical_calls": 287
+        }
+      ],
+      "storage_bytes": 3134207
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 78,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 78,
+        "encoder_input_bytes": 16455,
+        "entities": 0,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 28,
+        "identical": 0,
+        "index_vectors": 28,
+        "indexed_bytes": 13664,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 28
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 1400,
+        "retrieved_bytes": 639057,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 13692,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 3,
+      "event_hash": "4da4514eff5c10737a7bd95a12acd7b6edff1ab3a7160a1c41d56974d4478363",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1246.754,
+        "cpu_ms": 3289.81,
+        "elapsed_ms": 2854.098,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2727.216,
+          "strings": 78,
+          "wordpieces": 3521
+        },
+        "process_maxrss_macos_bytes": 1056063488
+      },
+      "independent": null,
+      "lines": 178,
+      "method": "R",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 167309,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 11,
+          "facts": 11,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 14,
+          "facts": 14,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 18,
+          "facts": 18,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 21,
+          "facts": 21,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 25,
+          "facts": 25,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 28,
+          "facts": 28,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 557229
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 137503,
+          "order": 0,
+          "route": 33241,
+          "verify": 619015
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1958,
+          "order": 0,
+          "route": 1000,
+          "verify": 25080
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 178,
+          "order": 0,
+          "route": 50,
+          "verify": 418
+        },
+        "candidates": 418,
+        "chunk_calls": 256,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 5192,
+        "conflicts": 0,
+        "cosine_pairs": 5192,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 228,
+        "encoder_input_bytes": 16305,
+        "entities": 3,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 178,
+        "identical": 0,
+        "index_vectors": 178,
+        "indexed_bytes": 13514,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 178
+        },
+        "logical_calls": 646,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 8900,
+        "retrieved_bytes": 241639,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 178,
+        "source_bytes": 13692,
+        "states": {
+          "A": 178,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 418,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 890,
+          "route": 250,
+          "verify": 6688
+        },
+        "in_payload": {
+          "halflife": 32138,
+          "route": 6700,
+          "verify": 134249
+        }
+      },
+      "entities": 3,
+      "event_hash": "4da4514eff5c10737a7bd95a12acd7b6edff1ab3a7160a1c41d56974d4478363",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1568.632,
+        "cpu_ms": 3672.084,
+        "elapsed_ms": 3197.97,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2825.886,
+          "strings": 228,
+          "wordpieces": 3821
+        },
+        "process_maxrss_macos_bytes": 1059291136
+      },
+      "independent": {
+        "candidates": 418,
+        "distance_to_cut": 0.046487242360699677,
+        "pairs": 5192,
+        "quantiles": {
+          "max": 0.999133,
+          "min": 0.37166,
+          "p25": 0.439339,
+          "p50": 0.470685,
+          "p75": 0.513577
+        },
+        "subject_sizes": [
+          59,
+          59,
+          60
+        ]
+      },
+      "lines": 178,
+      "method": "F",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 82531,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 13,
+          "comparisons": 131,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 41
+        },
+        {
+          "candidates": 33,
+          "comparisons": 393,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 82
+        },
+        {
+          "candidates": 91,
+          "comparisons": 935,
+          "day": 3,
+          "events": 11,
+          "facts": 76,
+          "logical_calls": 167
+        },
+        {
+          "candidates": 133,
+          "comparisons": 1470,
+          "day": 4,
+          "events": 14,
+          "facts": 94,
+          "logical_calls": 227
+        },
+        {
+          "candidates": 202,
+          "comparisons": 2279,
+          "day": 5,
+          "events": 18,
+          "facts": 118,
+          "logical_calls": 320
+        },
+        {
+          "candidates": 260,
+          "comparisons": 3035,
+          "day": 6,
+          "events": 21,
+          "facts": 136,
+          "logical_calls": 396
+        },
+        {
+          "candidates": 345,
+          "comparisons": 4192,
+          "day": 7,
+          "events": 25,
+          "facts": 160,
+          "logical_calls": 505
+        },
+        {
+          "candidates": 418,
+          "comparisons": 5192,
+          "day": 8,
+          "events": 28,
+          "facts": 178,
+          "logical_calls": 596
+        }
+      ],
+      "storage_bytes": 3216979
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 0,
+          "order": 0,
+          "route": 0,
+          "verify": 0
+        },
+        "candidates": 0,
+        "chunk_calls": 78,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 0,
+        "conflicts": 0,
+        "cosine_pairs": 0,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 78,
+        "encoder_input_bytes": 16455,
+        "entities": 0,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 28,
+        "identical": 0,
+        "index_vectors": 28,
+        "indexed_bytes": 13664,
+        "keyword_routes": 0,
+        "kinds": {
+          "chunk": 28
+        },
+        "logical_calls": 0,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "R",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 1400,
+        "retrieved_bytes": 639236,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 0,
+        "source_bytes": 13692,
+        "states": {},
+        "verified": 0,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {},
+        "fixed_reply": {},
+        "in_payload": {}
+      },
+      "entities": 1,
+      "event_hash": "7d3442fd9ec4175280d3bfd3607e4540f8fbcf9d46e7358aec4b3bb79c9e088a",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1139.435,
+        "cpu_ms": 3145.663,
+        "elapsed_ms": 2716.309,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2590.751,
+          "strings": 78,
+          "wordpieces": 3521
+        },
+        "process_maxrss_macos_bytes": 1059291136
+      },
+      "independent": null,
+      "lines": 178,
+      "method": "R",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 167754,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 1,
+          "events": 4,
+          "facts": 4,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 2,
+          "events": 7,
+          "facts": 7,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 3,
+          "events": 11,
+          "facts": 11,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 4,
+          "events": 14,
+          "facts": 14,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 5,
+          "events": 18,
+          "facts": 18,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 6,
+          "events": 21,
+          "facts": 21,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 7,
+          "events": 25,
+          "facts": 25,
+          "logical_calls": 0
+        },
+        {
+          "candidates": 0,
+          "comparisons": 0,
+          "day": 8,
+          "events": 28,
+          "facts": 28,
+          "logical_calls": 0
+        }
+      ],
+      "storage_bytes": 557169
+    },
+    {
+      "audit": {
+        "callback_in_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 137503,
+          "order": 0,
+          "route": 33241,
+          "verify": 1962972
+        },
+        "callback_out_bytes": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 1958,
+          "order": 0,
+          "route": 1000,
+          "verify": 79500
+        },
+        "calls": {
+          "deadline": 0,
+          "entity": 0,
+          "extract": 0,
+          "halflife": 178,
+          "order": 0,
+          "route": 50,
+          "verify": 1325
+        },
+        "candidates": 1325,
+        "chunk_calls": 256,
+        "chunks": 28,
+        "committed_replacements": 0,
+        "comparisons": 15753,
+        "conflicts": 0,
+        "cosine_pairs": 15753,
+        "day": 8,
+        "degraded": 0,
+        "dimension": 768,
+        "encode_calls": 78,
+        "encoded": 228,
+        "encoder_input_bytes": 16305,
+        "entities": 1,
+        "errors": 0,
+        "events": 28,
+        "extra_windows": 0,
+        "facts": 178,
+        "identical": 0,
+        "index_vectors": 178,
+        "indexed_bytes": 13514,
+        "keyword_routes": 0,
+        "kinds": {
+          "sentence": 178
+        },
+        "logical_calls": 1553,
+        "long_facts": 0,
+        "long_queries": 0,
+        "mode": "F",
+        "overlap_duplicates": 0,
+        "pending": null,
+        "prompt_id": "3d351d1bc1a5b801b9a132d2cce3a3298c7e8ed2add7228c392ab30bbd2ab1ae",
+        "queries": 50,
+        "query_vectors": 50,
+        "replayed_events": 0,
+        "retrieval_dots": 8900,
+        "retrieved_bytes": 241617,
+        "route_cache_hits": 0,
+        "rule_deadlines": 0,
+        "rule_entities": 178,
+        "source_bytes": 13692,
+        "states": {
+          "A": 178,
+          "E": 0,
+          "R": 0,
+          "S": 0
+        },
+        "verified": 1325,
+        "version": "retrieval-v4.3"
+      },
+      "auxiliary_o200k": {
+        "biggest_payload": {
+          "halflife": 184,
+          "route": 134,
+          "verify": 328
+        },
+        "fixed_reply": {
+          "halflife": 890,
+          "route": 250,
+          "verify": 21200
+        },
+        "in_payload": {
+          "halflife": 32138,
+          "route": 6700,
+          "verify": 425463
+        }
+      },
+      "entities": 1,
+      "event_hash": "7d3442fd9ec4175280d3bfd3607e4540f8fbcf9d46e7358aec4b3bb79c9e088a",
+      "files": 28,
+      "hardware": {
+        "build_ms": 1763.376,
+        "cpu_ms": 3865.198,
+        "elapsed_ms": 3381.58,
+        "encoding": {
+          "batches": 78,
+          "encode_ms": 2796.881,
+          "strings": 228,
+          "wordpieces": 3821
+        },
+        "process_maxrss_macos_bytes": 1063288832
+      },
+      "independent": {
+        "candidates": 1325,
+        "distance_to_cut": 0.0450307097733007,
+        "pairs": 15753,
+        "quantiles": {
+          "max": 0.99953,
+          "min": 0.363626,
+          "p25": 0.439738,
+          "p50": 0.46941,
+          "p75": 0.512583
+        },
+        "subject_sizes": [
+          178
+        ]
+      },
+      "lines": 178,
+      "method": "F",
+      "raw_o200k": 2897,
+      "restores": 1,
+      "retrieved_o200k": 83115,
+      "shape": "ongoing",
+      "stages": [
+        {
+          "candidates": 28,
+          "comparisons": 378,
+          "day": 1,
+          "events": 4,
+          "facts": 28,
+          "logical_calls": 56
+        },
+        {
+          "candidates": 98,
+          "comparisons": 1176,
+          "day": 2,
+          "events": 7,
+          "facts": 49,
+          "logical_calls": 147
+        },
+        {
+          "candidates": 257,
+          "comparisons": 2850,
+          "day": 3,
+          "events": 11,
+          "facts": 76,
+          "logical_calls": 333
+        },
+        {
+          "candidates": 395,
+          "comparisons": 4371,
+          "day": 4,
+          "events": 14,
+          "facts": 94,
+          "logical_calls": 489
+        },
+        {
+          "candidates": 628,
+          "comparisons": 6903,
+          "day": 5,
+          "events": 18,
+          "facts": 118,
+          "logical_calls": 746
+        },
+        {
+          "candidates": 788,
+          "comparisons": 9180,
+          "day": 6,
+          "events": 21,
+          "facts": 136,
+          "logical_calls": 924
+        },
+        {
+          "candidates": 1066,
+          "comparisons": 12720,
+          "day": 7,
+          "events": 25,
+          "facts": 160,
+          "logical_calls": 1226
+        },
+        {
+          "candidates": 1325,
+          "comparisons": 15753,
+          "day": 8,
+          "events": 28,
+          "facts": 178,
+          "logical_calls": 1503
+        }
+      ],
+      "storage_bytes": 3459187
+    }
+  ],
+  "scope": "public-scale neutral field notes, not scored materials. Constant clock and negative conflict replies. No live semantic or billed calls."
+}

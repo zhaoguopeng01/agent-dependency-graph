@@ -1,0 +1,122 @@
+{
+ "kind": "supplement",
+ "arm": "G2",
+ "parent": "9a87879620954cc34ba26754b0588a811403f7b983e7abb64c5cb489c892ba31",
+ "packet_sha": "2a3f667f80df62561ec0bf9cf81693b1524e64611240cd5ce766b02f5cb4a730",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D05d",
+   "1D06a",
+   "2D01a",
+   "2D05a",
+   "2D06a",
+   "2D09a",
+   "2D11a",
+   "2D12d",
+   "2D12f",
+   "2D13a",
+   "2D15a",
+   "2D17a",
+   "2D17b",
+   "2D18a",
+   "2D19a",
+   "2D20a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 引入 STORAGES 并弃用三个旧入口；5.0 仍记录它们，5.1 是计划移除版本。",
+    "refs": [
+     "2D19a",
+     "2D17a",
+     "2D17b",
+     "2D15a",
+     "2D11a"
+    ],
+    "location": "2D19a L99–115、615–621；2D17a L1334–1349；2D17b L3570–3590；2D15a「Getting the default storage class」；2D11a L58–62、96–100（5.1 时间表）。"
+   },
+   {
+    "claim": "双别名的用途和默认值、OPTIONS 的关键字传递、显式配置不合并；注册表返回实例，默认代理惰性访问。",
+    "refs": [
+     "2D17a",
+     "2D15a"
+    ],
+    "location": "2D17a L2609–2665，含「Is my value merged with the default value?」；2D15a「Getting the default storage class」中 storages、DefaultStorage、default_storage、get_storage_class 条目。完整映射覆盖、按需取实例和成套切换是本站操作要求。"
+   },
+   {
+    "claim": "4.2.5 修复旧键同步问题，4.2.6 修复 4.2.5 的旧键测试覆盖回归。",
+    "refs": [
+     "2D05a",
+     "2D06a"
+    ],
+    "location": "2D05a「Bugfixes」#34773；2D06a「Bugfixes」#34821，原文「caused the main STORAGES to mutate」。两条均不证明双写可靠或特定混设异常。"
+   },
+   {
+    "claim": "4.2.1 多文件上传表单修复及逐文件验证要求；4.2.8 加入 Python 3.12 兼容性。",
+    "refs": [
+     "2D01a",
+     "2D18a"
+    ],
+    "location": "2D01a「CVE-2023-31047」小节，含原字段只验证最后一个文件、widget 的 ValueError 和 allow_multiple_selected 说明；2D18a 开头「adds compatibility with Python 3.12」。"
+   },
+   {
+    "claim": "本地上传的默认位置和 URL；本地静态收集目录、URL 及媒体与静态的分离要求。",
+    "refs": [
+     "2D15a",
+     "2D17a",
+     "2D17b"
+    ],
+    "location": "2D15a「The FileSystemStorage class」location、base_url；2D17a L2078–2136；2D17b L3463–3519。"
+   },
+   {
+    "claim": "两版清单后端的生产条件、后处理、清单与严格模式；普通测试不收集，宜用普通静态后端。",
+    "refs": [
+     "1D05d",
+     "2D12d",
+     "2D09a",
+     "2D12f"
+    ],
+    "location": "1D05d L252–428、2D12d L252–434 的 Storages，含 post_process、manifest_strict 和普通测试说明；2D09a「Serving static files in production」及本地、专用服务器、云/CDN 小节；2D12f L446–573 的「Other Helpers」「Static file development view」。配套发布、隔离集成测试与验收是本站要求。"
+   },
+   {
+    "claim": "File.open 两版签名、保留语义和 5.0 参数转交；Storage.open 是另一个接口。",
+    "refs": [
+     "1D06a",
+     "2D13a",
+     "2D20a",
+     "2D15a"
+    ],
+    "location": "1D06a、2D13a「The File class」下 open 与子类提示；2D20a L332–337「File Storage」；2D15a「The Storage class」open(name, mode='rb')。"
+   },
+   {
+    "claim": "内存后端非持久化；manifest_hash、实验性模块改写、source-map 注释与 integrity 的适用说明。",
+    "refs": [
+     "2D15a",
+     "2D19a",
+     "1D05d",
+     "2D12d"
+    ],
+    "location": "2D15a「The InMemoryStorage class」；2D19a L99–115、206–218；1D05d L252–428 与 2D12d L252–434 的 ManifestStaticFilesStorage 均列「Source map comments in CSS and JavaScript files」，不据此推断 JS 支持首次进入哪个补丁；2D12d 另见「Usage of the integrity HTML attribute with local files」。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 22010,
+   "output": 3403,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 52.6055,
+   "retries": 0,
+   "request_sha256": "de3c1e45d77013f55039c43dcd573378a5c33b70fb65249e5617af4bba17d29d",
+   "chars": 79160,
+   "window": 475000,
+   "thread": "68f06b71b6191ca0fd95ec1011649179997aeb43507ad5954a6778001cf55d3b",
+   "events": 1
+  }
+ ],
+ "total": 25413,
+ "size": 3264
+}

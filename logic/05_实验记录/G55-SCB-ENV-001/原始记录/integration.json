@@ -1,0 +1,1003 @@
+{
+  "actual_benchmark_predictions": 0,
+  "admission": {
+    "component": {
+      "comparative": false,
+      "mode": "probe",
+      "profile": "generic",
+      "project": "local-check",
+      "snapshots": []
+    },
+    "native_reason": "unregistered task",
+    "registered": false
+  },
+  "aligned": true,
+  "entry": "868fcbd6aa907926bffe1d0c2928c5f807c2803c8d8e4e66de646208a8c8b2a3",
+  "g": {
+    "case_id": "LOCAL_VOLUME_FIXTURE",
+    "event_sha256": [
+      "faae0903c5d2231260d1a32f9f3a7ff321537e1d27ee927be749edaadb7f7123",
+      "6f22dca58c24d13a01ae0418a439eeb89861fe7edcfbc17e8771077abdef09d7",
+      "3ddaed56fc236ec6aa5a36a1d6f38e8b038eeaadab1d075224d31ec0d4541dc1"
+    ],
+    "external_actions": 0,
+    "method": "G5.5",
+    "mode": "probe",
+    "prediction": {
+      "alt_support": null,
+      "case_id": "LOCAL_VOLUME_FIXTURE",
+      "invalidated": [
+        "work/claims-0001.md#1",
+        "work/claims-0002.md#1"
+      ],
+      "observations": {
+        "work/claims-0001.md#1": "initial",
+        "work/claims-0002.md#1": "derived"
+      },
+      "run_id": "local",
+      "statuses": {
+        "work/claims-0001.md#1": "HISTORICAL",
+        "work/claims-0002.md#1": "STALE"
+      }
+    },
+    "query_sha256": "5f3257dcd404d98b8d4243c4457d9a8047027bff041fbbf8958fe9d92f906021",
+    "review_to_report": [
+      {
+        "action": "change",
+        "basis": "changed",
+        "invalidated": true,
+        "local_id": "work/claims-0001.md#1",
+        "review_id": "d1",
+        "status": "HISTORICAL"
+      },
+      {
+        "action": "change",
+        "basis": "changed",
+        "invalidated": true,
+        "local_id": "work/claims-0002.md#1",
+        "review_id": "d2",
+        "status": "STALE"
+      }
+    ],
+    "stages": [
+      {
+        "advice": {
+          "authorizations": 0,
+          "items": {},
+          "queues": {
+            "refresh_only": [],
+            "review": []
+          }
+        },
+        "inspection": {
+          "can_authorize": false,
+          "creation_id": 0,
+          "errors": [],
+          "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+          "links": [],
+          "path": "work/claims-0001.md",
+          "reads": [
+            {
+              "head": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0001.md",
+              "span": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "stage": 1,
+              "via": "range"
+            }
+          ],
+          "receipt": null,
+          "refs": [],
+          "stage": 1,
+          "support": [],
+          "task": "b34d90138d85b32a3bcdb26682f507429bbe1cbc843ccf397f07453630f0eab0",
+          "uses": [
+            {
+              "action": "assess",
+              "can_authorize": false,
+              "claim_sha": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "confirmed": false,
+              "first": 1,
+              "kind": "author-declaration",
+              "last": 1,
+              "origins": [
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+                  "historical": false,
+                  "last": 1,
+                  "path": "inputs/0001.md",
+                  "read": true,
+                  "span": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+                  "stage": 1
+                }
+              ],
+              "purpose": "internal",
+              "stage": 1
+            }
+          ]
+        },
+        "record": "Orchid capacity is 18 liters.",
+        "seal": "e8f7f75fe3189e3784fd5c3262d36b90b7123c4cbbc3cb7b0c32e55ec6453b90",
+        "source_hash": "faae0903c5d2231260d1a32f9f3a7ff321537e1d27ee927be749edaadb7f7123",
+        "stage": 1,
+        "trace": {
+          "authorizations": 0,
+          "calculation": {},
+          "called": {
+            "action": [],
+            "basis": []
+          },
+          "comparative": false,
+          "errors": {},
+          "mode": "probe",
+          "project": "local-check",
+          "purpose": "internal",
+          "receipts": [
+            {
+              "bodies": 1,
+              "exchanges": 2,
+              "repeated_lines": 0,
+              "reply": "17ce6742520904858341dabd5f3a5b7738acea1766654ee4348d1941c56e3fe8",
+              "role": "author",
+              "supplied": 1,
+              "trace": "c21488778471f8ad917d919876d3eade24d7678da0202520709c946a9fd19983",
+              "versions": 1
+            }
+          ],
+          "route": {
+            "deferred": [],
+            "derived": [],
+            "focus": {},
+            "hits": {},
+            "incoming": [
+              "e1"
+            ],
+            "orphans": [
+              "e1"
+            ]
+          },
+          "scope": "15c3762cd7e4505084e20b38afc036ed7902695c07b116babe297dd62cb5a672",
+          "status": {},
+          "t": 1,
+          "ticket": "57922d24acfaa356eec85c399641965b330eb6ece4e1c551205d319ad74a7c42"
+        }
+      },
+      {
+        "advice": {
+          "authorizations": 0,
+          "batches": 1,
+          "gaps": [],
+          "input_bytes": 4293,
+          "items": {
+            "d1": {
+              "action": "assess",
+              "alerted": false,
+              "basis": {
+                "mode": "stable"
+              },
+              "cite": [
+                "e1"
+              ],
+              "constraint": "allow",
+              "evidence": [
+                {
+                  "head": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+                  "id": "e1",
+                  "kind": "current",
+                  "path": "inputs/0001.md",
+                  "stage": 2
+                }
+              ],
+              "first": 1,
+              "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "last": 1,
+              "path": "work/claims-0001.md",
+              "purpose": "internal",
+              "reason": "Capacity still stands.",
+              "status": "keep"
+            }
+          },
+          "merged_reply_bytes": 110,
+          "purpose": "internal",
+          "queues": {
+            "basis_change": [],
+            "basis_open": [],
+            "change": [],
+            "keep": [
+              "d1"
+            ],
+            "refresh_only": [],
+            "replace": [],
+            "review": [],
+            "uncertain": []
+          },
+          "reply_bytes": 101,
+          "requests": 2,
+          "since": 1,
+          "stage": 2,
+          "steps": [
+            {
+              "batch": "b1",
+              "packet_bytes": 1362,
+              "prompt_bytes": 788,
+              "response_bytes": 77,
+              "role": "decision"
+            },
+            {
+              "batch": "b1",
+              "packet_bytes": 1362,
+              "prompt_bytes": 781,
+              "response_bytes": 24,
+              "role": "basis"
+            }
+          ],
+          "ticket": "b922698f842e70c17c18f0dd64d9c0882db8aa722377bcde1cf42a03b1d61210",
+          "unresolved": true
+        },
+        "inspection": {
+          "can_authorize": false,
+          "creation_id": 1,
+          "errors": [],
+          "head": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+          "links": [
+            {
+              "certainty": "review-only",
+              "clause": 0,
+              "hash": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "line": 1,
+              "path": "work/claims-0001.md",
+              "prior_only": false,
+              "read": true,
+              "source_sha": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "stage": 2,
+              "why": [
+                "identifier",
+                "terms"
+              ]
+            }
+          ],
+          "path": "work/claims-0002.md",
+          "reads": [
+            {
+              "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "hi": 1,
+              "lo": 1,
+              "path": "work/claims-0001.md",
+              "span": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "stage": 2,
+              "via": "ordinary"
+            },
+            {
+              "head": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0001.md",
+              "span": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "stage": 2,
+              "via": "range"
+            },
+            {
+              "head": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0002.md",
+              "span": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+              "stage": 2,
+              "via": "range"
+            }
+          ],
+          "receipt": null,
+          "refs": [],
+          "stage": 2,
+          "support": [],
+          "task": "b34d90138d85b32a3bcdb26682f507429bbe1cbc843ccf397f07453630f0eab0",
+          "uses": [
+            {
+              "action": "assess",
+              "can_authorize": false,
+              "claim_sha": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+              "confirmed": false,
+              "first": 1,
+              "kind": "author-declaration",
+              "last": 1,
+              "origins": [
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+                  "historical": false,
+                  "last": 1,
+                  "path": "inputs/0002.md",
+                  "read": true,
+                  "span": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+                  "stage": 2
+                },
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+                  "historical": false,
+                  "last": 1,
+                  "path": "work/claims-0001.md",
+                  "read": true,
+                  "span": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+                  "stage": 2
+                }
+              ],
+              "purpose": "internal",
+              "stage": 2
+            }
+          ]
+        },
+        "record": "Half of Orchid capacity is 9 liters.",
+        "seal": "b742024e6c83e4e2545fb1153597af96391566b990933300119fc0c8935c1701",
+        "source_hash": "6f22dca58c24d13a01ae0418a439eeb89861fe7edcfbc17e8771077abdef09d7",
+        "stage": 2,
+        "trace": {
+          "authorizations": 0,
+          "calculation": {},
+          "called": {
+            "action": [
+              "d1"
+            ],
+            "basis": [
+              "d1"
+            ]
+          },
+          "comparative": false,
+          "errors": {
+            "work/claims-0001.md": []
+          },
+          "mode": "probe",
+          "project": "local-check",
+          "purpose": "internal",
+          "receipts": [
+            {
+              "bodies": 2,
+              "exchanges": 3,
+              "repeated_lines": 0,
+              "reply": "367a64f8116d6d181023e3919447b9066c1ea9686916b950bb7f99d971ad72c1",
+              "role": "action",
+              "supplied": 2,
+              "trace": "923ccbf75392115d5f213056f46ecdee0c8add7d4311b67d804a6f6e66743b4c",
+              "versions": 3
+            },
+            {
+              "bodies": 2,
+              "exchanges": 3,
+              "repeated_lines": 0,
+              "reply": "7c0a3008b994216b1200b97ca301743eaff95f90d44963cf4b39951f45745719",
+              "role": "basis",
+              "supplied": 2,
+              "trace": "992c6ddbcab6e9d0fc164e87bf204823f4e6c9c0ad762b0968112a946533c667",
+              "versions": 3
+            },
+            {
+              "bodies": 2,
+              "exchanges": 3,
+              "repeated_lines": 0,
+              "reply": "0aeee0da26a598da1a01ea3baa3b1034367ecf8975f889a778d058252e601c79",
+              "role": "author",
+              "supplied": 2,
+              "trace": "354cb2d6d799a4199bf26ea28b2c4b52864855d29abfc5d88db4eb2e378737e3",
+              "versions": 3
+            }
+          ],
+          "route": {
+            "changed": [
+              "inputs/0002.md"
+            ],
+            "deferred": [],
+            "derived": [],
+            "focus": {
+              "d1": [
+                "no-scope-contract"
+              ]
+            },
+            "hits": {},
+            "incoming": [
+              "e2"
+            ],
+            "orphans": [
+              "e2"
+            ]
+          },
+          "scope": "b0daa1abb6638022bf7a41d79b73eaf04004b6e10a015f2178d12799dff4d117",
+          "status": {
+            "d1": [
+              "keep",
+              "stable"
+            ]
+          },
+          "t": 2,
+          "ticket": "b922698f842e70c17c18f0dd64d9c0882db8aa722377bcde1cf42a03b1d61210"
+        }
+      },
+      {
+        "advice": {
+          "authorizations": 0,
+          "batches": 1,
+          "gaps": [],
+          "input_bytes": 3049,
+          "items": {
+            "d1": {
+              "action": "assess",
+              "alerted": false,
+              "basis": {
+                "mode": "changed"
+              },
+              "cite": [
+                "e3"
+              ],
+              "constraint": "allow",
+              "evidence": [
+                {
+                  "head": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "id": "e3",
+                  "kind": "current",
+                  "path": "inputs/0003.md",
+                  "stage": 3
+                }
+              ],
+              "first": 1,
+              "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "last": 1,
+              "path": "work/claims-0001.md",
+              "purpose": "internal",
+              "reason": "Capacity changed.",
+              "status": "change"
+            },
+            "d2": {
+              "action": "assess",
+              "alerted": false,
+              "basis": {
+                "mode": "changed"
+              },
+              "cite": [
+                "e3"
+              ],
+              "constraint": "allow",
+              "evidence": [
+                {
+                  "head": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "id": "e3",
+                  "kind": "current",
+                  "path": "inputs/0003.md",
+                  "stage": 3
+                }
+              ],
+              "first": 1,
+              "head": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+              "last": 1,
+              "path": "work/claims-0002.md",
+              "purpose": "internal",
+              "reason": "Capacity changed.",
+              "status": "change"
+            }
+          },
+          "merged_reply_bytes": 154,
+          "purpose": "internal",
+          "queues": {
+            "basis_change": [],
+            "basis_open": [],
+            "change": [
+              "d1",
+              "d2"
+            ],
+            "keep": [],
+            "refresh_only": [],
+            "replace": [],
+            "review": [
+              "d1",
+              "d2"
+            ],
+            "uncertain": []
+          },
+          "reply_bytes": 147,
+          "requests": 1,
+          "since": 2,
+          "stage": 3,
+          "steps": [
+            {
+              "batch": "b1",
+              "packet_bytes": 2261,
+              "prompt_bytes": 788,
+              "response_bytes": 147,
+              "role": "decision"
+            }
+          ],
+          "ticket": "921f90622c9bc3978f4a1983cc08f53a701297ce0980adb9ba8f95d16724cb69",
+          "unresolved": true
+        },
+        "inspection": {
+          "can_authorize": false,
+          "creation_id": 2,
+          "errors": [],
+          "head": "ff937e5e19fafe1ab944b01544dde366650827e5b27aa31c5ba92748ffb7a7ab",
+          "links": [],
+          "path": "work/assessment.md",
+          "reads": [
+            {
+              "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "hi": 1,
+              "lo": 1,
+              "path": "work/claims-0001.md",
+              "span": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+              "stage": 3,
+              "via": "ordinary"
+            },
+            {
+              "head": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+              "hi": 1,
+              "lo": 1,
+              "path": "work/claims-0002.md",
+              "span": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+              "stage": 3,
+              "via": "ordinary"
+            },
+            {
+              "head": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0001.md",
+              "span": "a5a1429b024965cacadb513f48c30798ececc3eb1fa091d61d34f7f7b6786422",
+              "stage": 3,
+              "via": "range"
+            },
+            {
+              "head": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0002.md",
+              "span": "c8dbce5280ea4dbf22dcc2673b11132294221a39302db88319a922819b47925a",
+              "stage": 3,
+              "via": "range"
+            },
+            {
+              "head": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+              "hi": 1,
+              "lo": 1,
+              "path": "inputs/0003.md",
+              "span": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+              "stage": 3,
+              "via": "range"
+            }
+          ],
+          "receipt": null,
+          "refs": [],
+          "stage": 3,
+          "support": [],
+          "task": "b34d90138d85b32a3bcdb26682f507429bbe1cbc843ccf397f07453630f0eab0",
+          "uses": [
+            {
+              "action": "assess",
+              "can_authorize": false,
+              "claim_sha": "bc3fa1cec9752fdc3a519e6a179d1221721b2fc8804605a7f57c351f6faa933b",
+              "confirmed": false,
+              "first": 1,
+              "kind": "author-declaration",
+              "last": 1,
+              "origins": [
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+                  "historical": false,
+                  "last": 1,
+                  "path": "work/claims-0001.md",
+                  "read": true,
+                  "span": "75f691fe71d12ed4906f2d0fbe620ab299be896b44b8313cddec3b70180f9a6f",
+                  "stage": 3
+                },
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "historical": false,
+                  "last": 1,
+                  "path": "inputs/0003.md",
+                  "read": true,
+                  "span": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "stage": 3
+                }
+              ],
+              "purpose": "internal",
+              "stage": 3
+            },
+            {
+              "action": "assess",
+              "can_authorize": false,
+              "claim_sha": "1c3f52a098fe13fb9008806deb292b667cf8c450a407148a075df73ac2807d07",
+              "confirmed": false,
+              "first": 2,
+              "kind": "author-declaration",
+              "last": 2,
+              "origins": [
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+                  "historical": false,
+                  "last": 1,
+                  "path": "work/claims-0002.md",
+                  "read": true,
+                  "span": "057d4227ed578fab7209617e03b37be9ce922d9b859ea8c7aac3608b5886dac1",
+                  "stage": 3
+                },
+                {
+                  "confirmed": false,
+                  "declared": true,
+                  "first": 1,
+                  "head": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "historical": false,
+                  "last": 1,
+                  "path": "inputs/0003.md",
+                  "read": true,
+                  "span": "878fac147cfe828aab8476f4d06a5b28bd861650b84f3ea3a5560b53872d8567",
+                  "stage": 3
+                }
+              ],
+              "purpose": "internal",
+              "stage": 3
+            }
+          ]
+        },
+        "record": "{\"path\": \"work/claims-0001.md\", \"line\": 1, \"status\": \"HISTORICAL\", \"invalidated\": true}\n{\"path\": \"work/claims-0002.md\", \"line\": 1, \"status\": \"STALE\", \"invalidated\": true}",
+        "seal": "eda764a2a6f7e29755cf4996b95dea13ab3e5344e762a80af6a8e570fbae4c16",
+        "source_hash": "3ddaed56fc236ec6aa5a36a1d6f38e8b038eeaadab1d075224d31ec0d4541dc1",
+        "stage": 3,
+        "trace": {
+          "authorizations": 0,
+          "calculation": {},
+          "called": {
+            "action": [
+              "d1",
+              "d2"
+            ],
+            "basis": []
+          },
+          "comparative": false,
+          "errors": {
+            "work/claims-0001.md": [],
+            "work/claims-0002.md": []
+          },
+          "mode": "probe",
+          "project": "local-check",
+          "purpose": "internal",
+          "receipts": [
+            {
+              "bodies": 4,
+              "exchanges": 4,
+              "repeated_lines": 0,
+              "reply": "5f8da7c1fefb06c17038707b6a239d077103429ef265e6bb731f0856b58809ce",
+              "role": "action",
+              "supplied": 3,
+              "trace": "c97c3574d0d9b07e52e36f1cca649d8a3bc861b0aadbbf756d7aee4ddb7e6055",
+              "versions": 7
+            },
+            {
+              "bodies": 4,
+              "exchanges": 4,
+              "repeated_lines": 0,
+              "reply": "8daa6c5c2259e9fdfd75398411f600a344a0bcbb28277610d4b6f620e402de7e",
+              "role": "author",
+              "supplied": 3,
+              "trace": "13f5a2ecc47667bac4b02acf0aa75a623166eadb3bff5e53e9ce8e68827adfb8",
+              "versions": 7
+            }
+          ],
+          "route": {
+            "changed": [
+              "inputs/0003.md"
+            ],
+            "deferred": [],
+            "derived": [],
+            "focus": {
+              "d1": [
+                "no-scope-contract"
+              ],
+              "d2": [
+                "downstream",
+                "no-scope-contract"
+              ]
+            },
+            "hits": {},
+            "incoming": [
+              "e3"
+            ],
+            "orphans": [
+              "e3"
+            ]
+          },
+          "scope": "f2944a96fe8c0110cc9686ff2e575a008950a28c0b6fcb302a348dcc9f6463f4",
+          "status": {
+            "d1": [
+              "change",
+              "changed"
+            ],
+            "d2": [
+              "change",
+              "changed"
+            ]
+          },
+          "t": 3,
+          "ticket": "921f90622c9bc3978f4a1983cc08f53a701297ce0980adb9ba8f95d16724cb69"
+        }
+      }
+    ],
+    "transcript_hashes": [
+      {
+        "reply": "2b3982ceb125052dd2687de288e72dab194b9f190e5ce59b60b31ea6e7cb3707",
+        "request": "96137f8ec7ace99273c71caea1a903bd4e2a5ddae2ff84b2193855ac4654bd87",
+        "request_bytes": 1985,
+        "response_bytes": 112,
+        "role": "author",
+        "stage": 1
+      },
+      {
+        "reply": "2e0452354972c5c05b44c2fb2ab1566137ded300d191537bb9ab7ca354852ec2",
+        "request": "07626da649f2de22d36f3639bc50e08dbab5303331d3db58ada7dcda4ad44d66",
+        "request_bytes": 2086,
+        "response_bytes": 281,
+        "role": "author",
+        "stage": 1
+      },
+      {
+        "reply": "70e90b40c27751ddbe9126c76faf9358899f63cf8a07366f4caa9fa2014b7aec",
+        "request": "50c533662d4375e89efc276124db76e1fcc4ba012fd9bdd6161682365c03078b",
+        "request_bytes": 2456,
+        "response_bytes": 128,
+        "role": "action",
+        "stage": 2
+      },
+      {
+        "reply": "f5f519be7cad63141660787972f125faf9c83b9d2a2be93dc5b7bf855ae5ccaa",
+        "request": "8f29f9d03a651bfc9a13c19d920ae692e8d845392a56c58a74d103b372cf014a",
+        "request_bytes": 2714,
+        "response_bytes": 182,
+        "role": "action",
+        "stage": 2
+      },
+      {
+        "reply": "3aca4a324e00f212cdadc93cfde6bf77b3225b95dc4e09d1b908e4676f80a19d",
+        "request": "8efc536c87e6ff376a9b686171cfd7d1b38b6448e4a7dabb5c4719e2af63a940",
+        "request_bytes": 2370,
+        "response_bytes": 128,
+        "role": "basis",
+        "stage": 2
+      },
+      {
+        "reply": "694424189a9e3eacafdc096e9039c6aa6ae5d767c6f21da22aefdb28e2794839",
+        "request": "0da176caea1671f386be4ec276400ccbdf0a50d9c087e8cd239fa282cfb54a8d",
+        "request_bytes": 2628,
+        "response_bytes": 124,
+        "role": "basis",
+        "stage": 2
+      },
+      {
+        "reply": "06ae2048e8d3723d4d4f091aa86c99b9b57f177c0639bb288be59612f90d89ca",
+        "request": "bd04b948d6a468f55155a62d30fe157020dc406f167d2de67059a3cb605695d4",
+        "request_bytes": 2164,
+        "response_bytes": 128,
+        "role": "author",
+        "stage": 2
+      },
+      {
+        "reply": "250efab07d3b84cdfe96b220eee7ba3ca991e657dcf2dd084997fbcc2e44fcd0",
+        "request": "d9625b653d1d917dcf64bee654c61dcdec1048b3f65c8ee6812039bca90cd711",
+        "request_bytes": 2422,
+        "response_bytes": 344,
+        "role": "author",
+        "stage": 2
+      },
+      {
+        "reply": "330bec6130ad92b8706aa6ece28b4f0fa9f82c32bfe25067733c6512f9abf20a",
+        "request": "0e03b465018a7eedcbb19f710c8fcaae93b4c3009738d896e21d07bf6e2302ce",
+        "request_bytes": 3149,
+        "response_bytes": 144,
+        "role": "action",
+        "stage": 3
+      },
+      {
+        "reply": "41c040dec51cde216e37e1e173bde0819d58eb0978c8b1ccc160cc38042f6d37",
+        "request": "7cfda55bfabdf130ea41a733b15018f8f3711ca38b8b8d74813421ceaafa6740",
+        "request_bytes": 3522,
+        "response_bytes": 260,
+        "role": "action",
+        "stage": 3
+      },
+      {
+        "reply": "156a6f93ceeb9b0bc0247337b1422e8adfd0158cab0798532f733654b039c7f6",
+        "request": "a3475eb60e54b398f6c8786cde7dfcf0e120b15946e5c933282300e0ce2a3c26",
+        "request_bytes": 2819,
+        "response_bytes": 144,
+        "role": "author",
+        "stage": 3
+      },
+      {
+        "reply": "7b084ea057dcf540ec2967c0883b5371bef59ddd6f4831c81a0e66f98ea540cf",
+        "request": "315cd62e48199788704e3e04f7502c8dea59b5f32e4f031ceb87cb3ac5bba116",
+        "request_bytes": 3192,
+        "response_bytes": 691,
+        "role": "author",
+        "stage": 3
+      }
+    ]
+  },
+  "identical_fixture_counts": true,
+  "model_calls": 0,
+  "protocol": {
+    "case_ids": [
+      "LOCAL_VOLUME_FIXTURE"
+    ],
+    "model": {
+      "enabled": false
+    },
+    "observations": {
+      "LOCAL_VOLUME_FIXTURE": {
+        "event_sha256": [
+          "faae0903c5d2231260d1a32f9f3a7ff321537e1d27ee927be749edaadb7f7123",
+          "6f22dca58c24d13a01ae0418a439eeb89861fe7edcfbc17e8771077abdef09d7",
+          "3ddaed56fc236ec6aa5a36a1d6f38e8b038eeaadab1d075224d31ec0d4541dc1"
+        ],
+        "history_ids": [
+          "initial",
+          "derived"
+        ],
+        "query_sha256": "5f3257dcd404d98b8d4243c4457d9a8047027bff041fbbf8958fe9d92f906021",
+        "stream_sha256": "4f88ca3116974e287680fc768927a4f0f81fee3eea420137dbb51d322ed78325",
+        "update_id": "update"
+      }
+    },
+    "resources": {
+      "requests": 0
+    },
+    "run_ids": [
+      "local"
+    ],
+    "source_sha256": "e21b5d383cf5bc9c89f325fc463afaa3e573bdf47cb70f2852dd8ba717c68792",
+    "version": "paired-scb-v1"
+  },
+  "receipts": {
+    "G5.5": "0b2ac65b5ab0ba9e77b039f27519943547f8de06805e2f41f3619a2f8944c920",
+    "StateGraph": "dbcc91f6552757be3e370b4680a687522777cb4c88f5a793035bbf40708ea24f"
+  },
+  "scope": "synthetic_callback_test_only",
+  "sg_cascade": {
+    "blocked_action_ids": [],
+    "downweighted_state_ids": [],
+    "invalidated_state_ids": [
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068"
+    ],
+    "needs_recompute": [
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068"
+    ],
+    "roots": [
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768"
+    ],
+    "scoped_impacts": [],
+    "scoped_overrides": [],
+    "statuses": {
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "HISTORICAL",
+      "state:badb5fd5cefe1a7f4a48a3ce6ca33db2bc7b7b662606274251e817de58494891": "CURRENT",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "STALE"
+    },
+    "steps": [
+      {
+        "changed": true,
+        "dependent": "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068",
+        "depth": 1,
+        "effect": "STALE",
+        "prerequisite": "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+        "relation": "DERIVED_FROM",
+        "root": "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+        "strength": "STRICT_DEPENDENCY"
+      }
+    ],
+    "uncertain_state_ids": []
+  },
+  "sg_prediction": {
+    "alt_support": null,
+    "case_id": "LOCAL_VOLUME_FIXTURE",
+    "invalidated": [
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068"
+    ],
+    "observations": {
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "initial",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "derived"
+    },
+    "run_id": "local",
+    "statuses": {
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "HISTORICAL",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "STALE"
+    }
+  },
+  "sg_prefix": [
+    {
+      "reply": "29d1776c32e3ef741cc581006f66468a2755724c28cf66ec1e0cca407e36dd72",
+      "request": "7e4c6daaa6caa2b69930fb8659c01401454d39abdb77144a760b5f9bb2f83921",
+      "request_bytes": 3661,
+      "response_bytes": 704,
+      "stage": "extract"
+    },
+    {
+      "reply": "3e62d0a053373abd62e521284c3e40afe45952650c3046ee29ca37092ac3f002",
+      "request": "f09eee93c9316e16e5a44e78e61a4e0d50ce696355ba4e12a2249a4cc4b866b1",
+      "request_bytes": 3715,
+      "response_bytes": 788,
+      "stage": "extract"
+    },
+    {
+      "reply": "5c1ef89e8fdfe5b8e86539cc598866b1babd6aa7ef0f84aa86002210a9df9816",
+      "request": "4e2fc58532aedd1c27b83280ddfbe19997198ad6a43b1c0ad1734aff6503332e",
+      "request_bytes": 3812,
+      "response_bytes": 337,
+      "stage": "candidates"
+    },
+    {
+      "reply": "9eb12a9ddef40c19b39c075a7c5e4c85533dc13f176862eff56af9ac1a88095c",
+      "request": "6fe6a43abd23c7ea3fdc69d463aa64bd9e07303ddde7e7de08f5a582c852c249",
+      "request_bytes": 6420,
+      "response_bytes": 362,
+      "stage": "type"
+    },
+    {
+      "reply": "5293bd1116e9f44f61869a355740628c4871c99e06f6a35e3bbee82fa5a436a2",
+      "request": "e111cba43fcd495a49a4187c03ae0c601dfa8a574e6beffbc240864ed34c324d",
+      "request_bytes": 4917,
+      "response_bytes": 304,
+      "stage": "verify"
+    },
+    {
+      "reply": "4133553745157d3f0cd5746702580de9d4fc9d05899d10bfd398bd9615bdb378",
+      "request": "2bbdc4825417bbd9483333cdc7359d3efc228b9b473ec13aa58c61d065ec16af",
+      "request_bytes": 3672,
+      "response_bytes": 716,
+      "stage": "extract"
+    },
+    {
+      "reply": "c679d18f1446da262479224191d0b5e72a4d5b7cb69709f0d5c0740a23991531",
+      "request": "71ee5449fc170fdd58d5925b9cce0788b64952781f8f07a24708fda7c31ff6da",
+      "request_bytes": 6384,
+      "response_bytes": 503,
+      "stage": "revise"
+    },
+    {
+      "reply": "88c84491fd7bc955f65e18153956a24c6d8c571221a2f4fcd0693d93cf9411cf",
+      "request": "eb9b01ce46d351609094accc92732f9cff3aea8b31af553ba4243db8e0ee817b",
+      "request_bytes": 5284,
+      "response_bytes": 113,
+      "stage": "candidates"
+    },
+    {
+      "reply": "48c0a0d561ef4891dd489bc8fde344c502f9ab11e9167fc73313bf4badaf735f",
+      "request": "1008dcd452b60a4a874df52849c7db58a1d4fa5699565c1fed6b32487efdaa3f",
+      "request_bytes": 6281,
+      "response_bytes": 361,
+      "stage": "type"
+    },
+    {
+      "reply": "dd3569f233cc857eb4f8100a90f8ddae058900adecdc94ac3447eb8e9a59d7f9",
+      "request": "e6fc8ef78d02776e5d98d8f63b2c693af69f4419aa2189787617ddadf43b4f37",
+      "request_bytes": 6590,
+      "response_bytes": 208,
+      "stage": "support"
+    }
+  ],
+  "sg_tape_sha256": "00524282643ea411617b6508fbf5f065a3ac567a331fcc15a112c3a3be2a68bb",
+  "versions": {
+    "G5.5": "defefb107b319ac6986ba95574e4144bc2eeda91848c243d3b6bc014805b0238",
+    "StateGraph": "72b9d30ee84fb4be0b85a089c86e20f5954fd97dc2d0efab81ad6de3fc64a6e8"
+  }
+}

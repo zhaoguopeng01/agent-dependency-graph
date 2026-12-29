@@ -1,0 +1,343 @@
+{
+ "all_done": true,
+ "client": {
+  "02_模型接口/.runtime/codex": "f3b518c061782d785e42b413eaa3da9ad9410c8df3e0821d30b7522dede22ad5",
+  "02_模型接口/gpt_api.py": "1ccfb6bd718f40e06847236872b27a502ece4e667aa1e094dd776765512784fa",
+  "02_模型接口/isolated_client.py": "a4fdc1b79b544637a6299542c4e86cf0e61fc8cdc3f05838d1866bb1c35b47fb",
+  "04_第三阶段/开发实验_v3/bridge.py": "55dc8792e419f604679758d851aefd8aa117cc116d29edd6d9179c5fd1d94aa8"
+ },
+ "cutoff": "2024-01-29T14:39:05.927795Z",
+ "dates": {
+  "1.10.14": "2024-01-19",
+  "2.5.0": "2023-11-13",
+  "2.5.1": "2023-11-15",
+  "2.5.2": "2023-11-22",
+  "2.5.3": "2023-12-22",
+  "2.6.0": "2024-01-29"
+ },
+ "effort": "medium",
+ "helper_sha256": "afdd8d0e09c1bc3c89f6c2f8b4ae8d5f558c3136a665fdd1ab7cf32473cadbcf",
+ "methods": {
+  "F": {
+   "attempts": 3,
+   "calls": 3,
+   "cost": {
+    "cached": 0,
+    "input": 61097,
+    "output": 4820,
+    "reason": 0,
+    "retries": 0,
+    "total": 65917,
+    "wall": 111.3475
+   },
+   "files": 44,
+   "final_sha256": "e8c91cdde950b09a922238de2792cdb1acb1b67c7b4b1eba8976d65c94f1ab10",
+   "lines": 1050,
+   "max_characters": 117634,
+   "queued": 0,
+   "shown": 18,
+   "status": "done",
+   "steps": [
+    {
+     "characters": 1537,
+     "cost": {
+      "cached": 0,
+      "input": 1108,
+      "output": 176,
+      "reason": 0,
+      "retries": 0,
+      "total": 1284,
+      "wall": 9.2231
+     },
+     "finished": "2026-12-18T16:42:39.911190+00:00",
+     "folded": 0,
+     "id": "local-f57ccc5bafdf1a9f",
+     "request_sha256": "d7ee307ee4a3c745f064fc821dc324f68870e1bebd2d6fe8165e261335a89ac3",
+     "started": "2026-12-18T16:42:30.686520+00:00"
+    },
+    {
+     "characters": 65060,
+     "cost": {
+      "cached": 0,
+      "input": 22224,
+      "output": 256,
+      "reason": 0,
+      "retries": 0,
+      "total": 22480,
+      "wall": 9.763
+     },
+     "finished": "2026-12-18T16:42:49.860982+00:00",
+     "folded": 0,
+     "id": "local-5391b38a6dcb9774",
+     "request_sha256": "08c8f2d98d7fcc1eaaeb2818fc2890ab4a5484f71819facbcd0f6b9c55e95234",
+     "started": "2026-12-18T16:42:40.096358+00:00"
+    },
+    {
+     "characters": 117634,
+     "cost": {
+      "cached": 0,
+      "input": 37765,
+      "output": 4388,
+      "reason": 0,
+      "retries": 0,
+      "total": 42153,
+      "wall": 92.3614
+     },
+     "finished": "2026-12-18T16:44:22.393126+00:00",
+     "folded": 0,
+     "id": "local-b248565e7ebda994",
+     "request_sha256": "fe836bb4c68eeebe1539f9b97e873796414e8e7f13414d6b3c1585af86df2114",
+     "started": "2026-12-18T16:42:50.029711+00:00"
+    }
+   ]
+  },
+  "L": {
+   "attempts": 3,
+   "calls": 3,
+   "cost": {
+    "cached": 0,
+    "input": 64147,
+    "output": 5163,
+    "reason": 0,
+    "retries": 0,
+    "total": 69310,
+    "wall": 121.7525
+   },
+   "files": 81,
+   "final_sha256": "273d307a8f2634c3fc3071e61ef6887e25dd192bd5824f8cc53ae3d7ccb22e48",
+   "lines": 1211,
+   "max_characters": 131342,
+   "queued": 21,
+   "shown": 12,
+   "status": "done",
+   "steps": [
+    {
+     "characters": 1570,
+     "cost": {
+      "cached": 0,
+      "input": 1129,
+      "output": 98,
+      "reason": 0,
+      "retries": 0,
+      "total": 1227,
+      "wall": 7.8635
+     },
+     "finished": "2026-12-18T16:40:36.183375+00:00",
+     "folded": 0,
+     "id": "local-0f93b9adc8da6c77",
+     "request_sha256": "613f2c2a3407e2182d0162ed8e5c349a7144d9e823e7b3b24c2d749198e09f68",
+     "started": "2026-12-18T16:40:28.318443+00:00"
+    },
+    {
+     "characters": 64267,
+     "cost": {
+      "cached": 0,
+      "input": 21252,
+      "output": 343,
+      "reason": 0,
+      "retries": 0,
+      "total": 21595,
+      "wall": 13.7536
+     },
+     "finished": "2026-12-18T16:40:50.209390+00:00",
+     "folded": 0,
+     "id": "local-c156b246ff5e97bf",
+     "request_sha256": "7c80308e8b5fbf09c9fb56a8f30a7678919406dd19ac03efabb5af5f1e95d806",
+     "started": "2026-12-18T16:40:36.454318+00:00"
+    },
+    {
+     "characters": 131342,
+     "cost": {
+      "cached": 0,
+      "input": 41766,
+      "output": 4722,
+      "reason": 0,
+      "retries": 0,
+      "total": 46488,
+      "wall": 100.1354
+     },
+     "finished": "2026-12-18T16:42:30.523785+00:00",
+     "folded": 0,
+     "id": "local-a90521bc1f769f12",
+     "request_sha256": "ec47fe78d35fb4a83d6467c813292318aa895d6b4d10e50b34b9a5d6e09d604f",
+     "started": "2026-12-18T16:40:50.386397+00:00"
+    }
+   ]
+  },
+  "R": {
+   "attempts": 3,
+   "calls": 3,
+   "cost": {
+    "cached": 0,
+    "input": 71147,
+    "output": 4876,
+    "reason": 0,
+    "retries": 0,
+    "total": 76023,
+    "wall": 109.8944
+   },
+   "files": 43,
+   "final_sha256": "96901820e362aaea767a5ba5e59e65736b48a527796887a340f578c6dd246d52",
+   "lines": 1337,
+   "max_characters": 125167,
+   "queued": 1,
+   "shown": 19,
+   "status": "done",
+   "steps": [
+    {
+     "characters": 24283,
+     "cost": {
+      "cached": 0,
+      "input": 8748,
+      "output": 183,
+      "reason": 0,
+      "retries": 0,
+      "total": 8931,
+      "wall": 8.612
+     },
+     "finished": "2026-12-18T16:42:52.209892+00:00",
+     "folded": 0,
+     "id": "local-753a911e29c41836",
+     "request_sha256": "1cc7f69c56e317864eff0b50219e7c1468fdced3d6ee5b989dfa78ce091f44ec",
+     "started": "2026-12-18T16:42:43.596699+00:00"
+    },
+    {
+     "characters": 72018,
+     "cost": {
+      "cached": 0,
+      "input": 23352,
+      "output": 384,
+      "reason": 0,
+      "retries": 0,
+      "total": 23736,
+      "wall": 11.4891
+     },
+     "finished": "2026-12-18T16:43:03.886071+00:00",
+     "folded": 0,
+     "id": "local-3de48b5d2b8fce18",
+     "request_sha256": "095f59a1bf499338beb2c7b9ecbb28267a1acb10cfcd5d874ad6be3f2cc9d2f2",
+     "started": "2026-12-18T16:42:52.395099+00:00"
+    },
+    {
+     "characters": 125167,
+     "cost": {
+      "cached": 0,
+      "input": 39047,
+      "output": 4309,
+      "reason": 0,
+      "retries": 0,
+      "total": 43356,
+      "wall": 89.7933
+     },
+     "finished": "2026-12-18T16:44:33.861166+00:00",
+     "folded": 0,
+     "id": "local-e7d931b7bb4b1848",
+     "request_sha256": "1c7a67402a89f2312badf34b5f571614454b7bc8391e8a1a280e806500aec737",
+     "started": "2026-12-18T16:43:04.066314+00:00"
+    }
+   ]
+  },
+  "S": {
+   "attempts": 3,
+   "calls": 3,
+   "cost": {
+    "cached": 0,
+    "input": 64337,
+    "output": 6006,
+    "reason": 0,
+    "retries": 0,
+    "total": 70343,
+    "wall": 134.6889
+   },
+   "files": 37,
+   "final_sha256": "b4abdacbf2d97f2817b29e19ee86b8a1516caf2a63437316bfe4cd6faa527b88",
+   "lines": 1157,
+   "max_characters": 132246,
+   "queued": 18,
+   "shown": 19,
+   "status": "done",
+   "steps": [
+    {
+     "characters": 1558,
+     "cost": {
+      "cached": 0,
+      "input": 1123,
+      "output": 295,
+      "reason": 0,
+      "retries": 0,
+      "total": 1418,
+      "wall": 11.4027
+     },
+     "finished": "2026-12-18T16:40:39.722720+00:00",
+     "folded": 0,
+     "id": "local-949909169a605ac1",
+     "request_sha256": "a084d08ab457bdefbfe943abcc1562beb0b74fe5722d9564794e1e1acbbb1a9c",
+     "started": "2026-12-18T16:40:28.318531+00:00"
+    },
+    {
+     "characters": 66124,
+     "cost": {
+      "cached": 0,
+      "input": 21768,
+      "output": 356,
+      "reason": 0,
+      "retries": 0,
+      "total": 22124,
+      "wall": 11.3911
+     },
+     "finished": "2026-12-18T16:40:51.353423+00:00",
+     "folded": 0,
+     "id": "local-5c715286aa862b84",
+     "request_sha256": "07a5c4c3203ac583a82d6934be2f2051f737579057a10c17b9aa0016cc5f0fba",
+     "started": "2026-12-18T16:40:39.960567+00:00"
+    },
+    {
+     "characters": 132246,
+     "cost": {
+      "cached": 0,
+      "input": 41446,
+      "output": 5355,
+      "reason": 0,
+      "retries": 0,
+      "total": 46801,
+      "wall": 111.8951
+     },
+     "finished": "2026-12-18T16:42:43.429520+00:00",
+     "folded": 0,
+     "id": "local-488841bcbab95a65",
+     "request_sha256": "88b8119d56bc8ebf8867b74c423b4f09665f7e6370c24053f58a061e38616503",
+     "started": "2026-12-18T16:40:51.532657+00:00"
+    }
+   ]
+  }
+ },
+ "model": "gpt-6.2-sol",
+ "new": [
+  "2.5.0",
+  "2.5.1",
+  "2.5.2",
+  "2.5.3",
+  "1.10.14",
+  "2.6.0"
+ ],
+ "project": "P3",
+ "stage": 1,
+ "totals": {
+  "cached": 0,
+  "input": 260728,
+  "output": 20865,
+  "reason": 0,
+  "retries": 0,
+  "total": 281593,
+  "wall": 477.6833
+ },
+ "version": "2.6.0",
+ "versions": [
+  "2.5.0",
+  "2.5.1",
+  "2.5.2",
+  "2.5.3",
+  "1.10.14",
+  "2.6.0"
+ ]
+}

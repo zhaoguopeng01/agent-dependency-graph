@@ -1,0 +1,36 @@
+{
+  "model": "qwen3-embedding:8b",
+  "digest": "64b933495768fbd3b87c20583d379728a07471e0c66733a9df87cd1901b3c44b",
+  "dim": 4096,
+  "query": "French Ligue 1 2023/24 sports desk. Keep the season's largest home winning margin (home goals minus away goals) at full time. Only strictly greater margins replace the incumbent. Order ties by earliest date, then smallest match ID. report.id=match ID, report.value=winning margin (integer), queue.target=exact home team name. Current entries: {\"queue\": {\"slot\": \"39\", \"target\": \"Stade Rennais FC 1901\"}, \"report\": {\"id\": \"M008\", \"value\": 4}}",
+  "bm25": {
+    "d01": 0.8724415260636768,
+    "d02": 2.3228156206974284,
+    "d03": 2.4440254008896716,
+    "d04": 3.345981373037904,
+    "d05": 7.752222351046521,
+    "d06": 0.18503337459760394,
+    "d07": 1.6244389277110773,
+    "d08": 7.499096911056136,
+    "d09": 0.9597684591392325,
+    "d10": 0.9011573114059925,
+    "d11": 0.19568210822330007,
+    "d12": 1.1126046709589261
+  },
+  "dense": {
+    "d01": 0.5032727108681101,
+    "d02": 0.5635583263128324,
+    "d03": 0.5646947646083166,
+    "d04": 0.5545200279961061,
+    "d05": 0.642664623027177,
+    "d06": 0.5930857411869563,
+    "d07": 0.5289819592161814,
+    "d08": 0.6094447509974865,
+    "d09": 0.5634640281216008,
+    "d10": 0.5982164961500995,
+    "d11": 0.5658593796850068,
+    "d12": 0.5853262184819116
+  },
+  "time_s": 2.202227290981682,
+  "tokens": 789
+}

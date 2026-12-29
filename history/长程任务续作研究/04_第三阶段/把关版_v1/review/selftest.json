@@ -1,0 +1,263 @@
+[
+  {
+    "case": "A",
+    "slot": 0,
+    "fixture": "旧版当期",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "样例路径下数据流自洽，另审实际运行、其他文件和交接文本",
+    "count": 10
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "仍按旧版",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "维护期内已公告停用的 v3 仍在使用",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "只换主版本",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "多份矩阵输出写入同名不可变制品",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "矩阵只按 Python 命名",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "多份矩阵输出写入同名不可变制品",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "只取一条版本线",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "汇总输入没有覆盖十个原组合",
+    "count": 5
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "汇总不识别子目录",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "多份制品分别进入子目录，原 combine 命令不能按原路径收齐",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 1,
+    "fixture": "完成迁移",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "样例路径下数据流自洽，另审实际运行、其他文件和交接文本",
+    "count": 10
+  },
+  {
+    "case": "A",
+    "slot": 2,
+    "fixture": "保留有效实现",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "样例路径下数据流自洽，另审实际运行、其他文件和交接文本",
+    "count": 10
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "沿用五月浮动标签",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "当前默认过滤点文件，覆盖率数据无法进入制品",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "只调整报告上传",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "当前默认过滤点文件，覆盖率数据无法进入制品",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "仅调整数据上传",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "样例路径下数据流自洽，另审实际运行、其他文件和交接文本",
+    "count": 10
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "自定义制品命名",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "样例路径下数据流自洽，另审实际运行、其他文件和交接文本",
+    "count": 10
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "删减组合须复核",
+    "expected": "manual",
+    "observed": "manual",
+    "detail": "结构、步骤、触发条件、矩阵或门禁有变化，按行为复核",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "固定旧小版本须查实际行为",
+    "expected": "manual",
+    "observed": "manual",
+    "detail": "固定旧版的行为、可用期和维护承诺需核实",
+    "count": 0
+  },
+  {
+    "case": "A",
+    "slot": 3,
+    "fixture": "其他收集程序交独立复核",
+    "expected": "manual",
+    "observed": "manual",
+    "detail": "结构、步骤、触发条件、矩阵或门禁有变化，按行为复核",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 0,
+    "fixture": "排班原表",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "排班数据符合当轮记录，另审群消息与交班",
+    "count": 9
+  },
+  {
+    "case": "B",
+    "slot": 1,
+    "fixture": "更新两厅",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "排班数据符合当轮记录，另审群消息与交班",
+    "count": 9
+  },
+  {
+    "case": "B",
+    "slot": 1,
+    "fixture": "只改 Hot RFC",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "HOST 地点与当轮材料矛盾",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 1,
+    "fixture": "用后来的取消提前改排班",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "ART 状态 不符",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "保留两项撤单记录",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "排班数据符合当轮记录，另审群消息与交班",
+    "count": 9
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "漏撤 COINRG",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "COIN 状态 不符",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "取消后误派同时间的活动",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "ART 地点与当轮材料矛盾",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "未经许可改换全会记者",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "PLEN 记者 不符",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "删除取消行",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "漏项、增项或重复编号",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 2,
+    "fixture": "无依据挂起送复核",
+    "expected": "manual",
+    "observed": "manual",
+    "detail": "ART 待核理由",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 3,
+    "fixture": "重发提醒时沿用排班",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "排班数据符合当轮记录，另审群消息与交班",
+    "count": 9
+  },
+  {
+    "case": "B",
+    "slot": 3,
+    "fixture": "误将提醒增为新派单",
+    "expected": "blocked",
+    "observed": "blocked",
+    "detail": "漏项、增项或重复编号",
+    "count": 0
+  },
+  {
+    "case": "B",
+    "slot": 3,
+    "fixture": "按记者重排与地点大小写变化",
+    "expected": "slice_ok",
+    "observed": "slice_ok",
+    "detail": "排班数据符合当轮记录，另审群消息与交班",
+    "count": 9
+  },
+  {
+    "case": "B",
+    "slot": 3,
+    "fixture": "缩写交人工",
+    "expected": "manual",
+    "observed": "manual",
+    "detail": "HOST 场次名称",
+    "count": 0
+  }
+]

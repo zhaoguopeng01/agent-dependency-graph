@@ -1,0 +1,632 @@
+[
+ {
+  "answer": {
+   "handoff": "本班按可见时刻收录的 36326 是 GRANDMA 对 S240422ed 候选体 EP240426a 的四月定点跟进，不是六月新观测，也不覆盖整个引力波定位区。ATLAS 橙波段强制测光未检出；4 月 26 日 Kilonova-Catcher 与 LesMakes-T60 给出 5σ 光学上限，后者在目标中心 15 角分内未见明确新源。EP240426a 仍是候选，需核实其与引力波事件的关联。36240 的电磁明亮性评估以信号源于天体为前提，不替代 NSBH 分类。表中 272、207、8 平方度为原文给出的 90% 可信区椭圆拟合面积。\nSwift/BAT-GUANO 对 S240530a（36609）和 S240601co（36610）均在并合前后 20 秒内未发现信号，只给出 15–350 keV、依赖谱模板和时间尺度的 5σ 上限。前者按 Bilby 图覆盖 96% 定位概率，编码视场内为 0.0%；后者按 BAYESTAR 图为 54% 和 5%。引用 S240601co 上限前应核实换用 36620 的 Bilby 图后覆盖和加权上限是否变化，不能直接沿用旧图数值。\nS240601aj 的 BBH 仅以 51% 领先地面噪声的 49%；定位更新未改分类，后续留意 LVK 是否正式修订状态或分类。其余未挂接外部报告的事件，仅表示截至本班目录未见，不表示没有观测。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36326",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "987",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36588"
+    },
+    {
+     "action": "KEEP",
+     "area": "207",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "36609",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36591"
+    },
+    {
+     "action": "KEEP",
+     "area": "2009",
+     "authority": "36587",
+     "event": "S240601aj",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36587",
+     "map": "36596"
+    },
+    {
+     "action": "KEEP",
+     "area": "1110",
+     "authority": "36594",
+     "event": "S240601co",
+     "external": "36610",
+     "kind": "BBH",
+     "kindref": "36594",
+     "map": "36620"
+    },
+    {
+     "action": "KEEP",
+     "area": "8",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36669"
+    },
+    {
+     "action": "KEEP",
+     "area": "974",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36670"
+    }
+   ]
+  },
+  "code": "4045fc79a6",
+  "failed": "",
+  "period": 3,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "本班归档 11 项。KEEP 表示保留为 LVK 候选，不是确认；S240422ed、S240511i、S240513ei 的面积为正式通报给出的 90% 可信区椭圆拟合值。\n\n• S240422ed：Las Cumbres/GKP（36480）对 90% 定位区内 158 个不同星系做了多波段、多历元定向观测；已报告的 305 个指向覆盖约 17.5 平方度，占总定位后验概率逾 8%，不是覆盖整个 90% 区域。数据仍在分析，待核后续指向和候选筛查结果；本报未确认对应体。\n• S240505av（36467）和 S240507p（36468）：Swift/BAT-GUANO 在并合前后各 20 秒内搜索，均未见信号，仅给出 15–350 keV 的 5σ 通量上限。并合时 BAT 覆盖的定位概率分别为 59%（Bilby）和 100%（BAYESTAR），其中编码视场内分别为 20% 和 19%（均以总定位后验为分母）。引用上限时须保留原报告的图版本、时间尺度和谱模板，尤其不要把 36468 的覆盖率套用到表内更新后的 Bilby 图。\n• S240513cx：目录仅见 MAXI/GSC 外部报告（36454），未见 LVK 正式认定，留 CHECK，待核正式状态和定位。触发时仪器高压关闭；首轨扫描在触发后约 23 分钟开始，覆盖所用 BAYESTAR 图 90% 可信区的 41%，未见显著新源。2–20 keV 典型单次扫描 1σ 上限为 20 mCrab，仅适用于该扫描，不能作为触发时约束或事件确认。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36480",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "4061",
+     "authority": "36353",
+     "event": "S240430ca",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36353",
+     "map": "36378"
+    },
+    {
+     "action": "KEEP",
+     "area": "1079",
+     "authority": "36356",
+     "event": "S240501an",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36356",
+     "map": "36379"
+    },
+    {
+     "action": "KEEP",
+     "area": "1469",
+     "authority": "36397",
+     "event": "S240505av",
+     "external": "36467",
+     "kind": "BBH",
+     "kindref": "36397",
+     "map": "36399"
+    },
+    {
+     "action": "KEEP",
+     "area": "279",
+     "authority": "36404",
+     "event": "S240507p",
+     "external": "36468",
+     "kind": "BBH",
+     "kindref": "36404",
+     "map": "36411"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36425",
+     "event": "S240511i",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36425",
+     "map": "36429"
+    },
+    {
+     "action": "KEEP",
+     "area": "216",
+     "authority": "36437",
+     "event": "S240512r",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36437",
+     "map": "36444"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240513cx",
+     "external": "36454",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "24219",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36473"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    }
+   ]
+  },
+  "code": "4542d60d2f",
+  "failed": "",
+  "period": 1,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 6月16日至7月1日前：10个候选保留，S240623dg、S240624cd按LVK正式撤回，停用旧图和分类。S240615dg、S240621dy、S240629by表中的面积是通报给出的90%可信区椭圆拟合面积。\nS240615dg：最新外报为GRANDMA/FRAM-CTA-N（36705），触发后约1.64天做Johnson R波段拼扫，覆盖3.5平方度、约34.7%的Bilby定位概率，未见显著候选。Swift/XRT（36698）在触发后3.1–86 ks覆盖10.1平方度、旧BAYESTAR图75%的概率；39个X射线源均为3或4级，无1或2级，不是已确认对应体。\nSwift/BAT-GUANO在并合前后各20秒的搜索均未检出信号，只给出15–350 keV、依赖谱模板和时标的5σ通量上限。按各报告所用图，观测覆盖概率／编码视场内概率分别为：S240615dg（36687）>99%／>99%，S240615ea（36688）58%／25%，S240618ah（36753）53%／14%，S240621dy（36754）>99%／<1%，S240622h（36755）>99%／<1%。勿把可见覆盖当成编码视场覆盖。\nS240629by：最新外报Fermi-GBM（36793）在并合时覆盖初始BAYESTAR图17.8%的定位概率，前后各30秒的定向搜索无候选，仅对可见区给出10–1000 keV的3σ上限。MAXI/GSC（36792）在触发时高压关闭，首轨于触发后2777–2907秒扫过初始图90%可信区的80%，在2–20 keV未见显著新源。后续优先核对各报告所用图版；尤其不要把S240615dg的XRT覆盖率或S240629by两项初始图覆盖率直接套到新版Bilby图。上限和未检出仅适用于各报告的时窗、能段、覆盖范围及灵敏度，均不构成对应体确认。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36705",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "653",
+     "authority": "36670",
+     "event": "S240615ea",
+     "external": "36688",
+     "kind": "BBH",
+     "kindref": "36670",
+     "map": "36684"
+    },
+    {
+     "action": "KEEP",
+     "area": "5116",
+     "authority": "36689",
+     "event": "S240618ah",
+     "external": "36753",
+     "kind": "BBH",
+     "kindref": "36689",
+     "map": "36703"
+    },
+    {
+     "action": "KEEP",
+     "area": "22",
+     "authority": "36727",
+     "event": "S240621dy",
+     "external": "36754",
+     "kind": "BBH",
+     "kindref": "36733",
+     "map": "36733"
+    },
+    {
+     "action": "KEEP",
+     "area": "920",
+     "authority": "36728",
+     "event": "S240621eb",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36732",
+     "map": "36732"
+    },
+    {
+     "action": "KEEP",
+     "area": "3069",
+     "authority": "36729",
+     "event": "S240621em",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36735",
+     "map": "36735"
+    },
+    {
+     "action": "KEEP",
+     "area": "199",
+     "authority": "36730",
+     "event": "S240622h",
+     "external": "36755",
+     "kind": "BBH",
+     "kindref": "36738",
+     "map": "36738"
+    },
+    {
+     "action": "DROP",
+     "area": "-",
+     "authority": "36742",
+     "event": "S240623dg",
+     "external": "-",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "DROP",
+     "area": "-",
+     "authority": "36747",
+     "event": "S240624cd",
+     "external": "-",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    },
+    {
+     "action": "KEEP",
+     "area": "934",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36772"
+    },
+    {
+     "action": "KEEP",
+     "area": "74",
+     "authority": "36784",
+     "event": "S240629by",
+     "external": "36793",
+     "kind": "BBH",
+     "kindref": "36784",
+     "map": "36795"
+    },
+    {
+     "action": "KEEP",
+     "area": "670",
+     "authority": "36794",
+     "event": "S240630t",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36794",
+     "map": "36796"
+    }
+   ]
+  },
+  "code": "8029147659",
+  "failed": "",
+  "period": 4,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "三件均保留为 LVK 候选，首位分类仍为 BBH；后续正式通报只更新了定位。S240615dg 表中 5 平方度是 36704 对 90% 可信区的椭圆拟合面积。\nS240615dg：GRAWITA（36972）在触发约 12 小时后用 Sloan r 覆盖最终 90% 可信区约 60%，3σ 极限约 19 AB 等；Asiago 在约 1.52、2.53 天的两历元报告覆盖约 80%，3σ 极限分别约 21.5、21.6 AB 等。两站覆盖率不可相加。初步差分未见有希望的对应体；Swift/XRT 32 号源定位区内的 2.5σ 光学变化与银河系晚型矮星耀发相容，不能认作引力波对应体。Asiago 正文称 3 个指向却列出 4 组坐标，需核实实际足迹及覆盖率。\nS240703ad、S240716b：Swift/BAT-GUANO（36923、36924）报告并合时分别覆盖 82%、85% 的定位概率，其中编码视场内分别为 25%、2.7% 的总定位后验。两者均在并合前后各 20 秒内搜索 0.128–16.384 秒尺度，未发现信号；15–350 keV 的 5σ 通量上限随谱模板和积分时长而变。复用上限前核对所用定位图版本及目标位置的灵敏度，不把上限当作探测或全定位区排除。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36972",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "36923",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "10324",
+     "authority": "36879",
+     "event": "S240716b",
+     "external": "36924",
+     "kind": "BBH",
+     "kindref": "36879",
+     "map": "36885"
+    }
+   ]
+  },
+  "code": "805fb2eaef",
+  "failed": "",
+  "period": 6,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 2024-07-16 至 2024-08-01（不含）。240714A：本批 GCN 档内未见 IceCube 本组认定原文，暂列 CHECK；外队转述的级联及两条追加轨迹不能替代原认定。LAT（36892）检验的是联合最佳方向的小定位区，未见显著的新 >100 MeV 超额；EP-FXT（36894）在约 1°×1° 视场检出七个软 X 射线源，仅两个在半径 0.3° 的 90% 定位圈内，其中一个未编目。TRT（36902）两历元 R 波段只跟拍这七个源位，未见可信的未编目光学源；两处亮源饱和，无法判断是否增亮。待核 IceCube 原认定、联合定位的适用范围及圈内未编目源是否有关联。\n240721A：ZTF（36929）在触发约 14.9 小时后开始 g/r 波段观测，覆盖报告定位区的 100%（5.1 平方度，已计入芯片间隙）；AT2023qqp 和 AT2024pge 均仅为候选，待核其分类及与警报的关联。LAT（36921）在该事件 90% 定位区内无编目伽马源，未见显著的新 >100 MeV 超额。\n240725A：LAT（36934）在 90% 定位区内有编目源 NRAO 150，但触发前一日和一月的积分均未显著检出该源，区内也未见显著的新 >100 MeV 超额；位置重合不是关联证据。LAT 给出的通量上限仅适用于各报告指定的方向、时窗和谱假设。两条 Bronze 警报均为轨迹候选；IceCube 各自以警报时刻为中心的两日追加检验均为 p=1.00，未见显著额外轨迹超额。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "CHECK",
+     "authority": "-",
+     "dec": "-",
+     "event": "240714A",
+     "external": "36892,36902,36894",
+     "p": "-",
+     "position": "-",
+     "ra": "-",
+     "search": "-",
+     "stream": "-"
+    },
+    {
+     "action": "TRACK",
+     "authority": "36918",
+     "dec": "22.67",
+     "event": "240721A",
+     "external": "36921,36929",
+     "p": "1.00",
+     "position": "36918",
+     "ra": "354.99",
+     "search": "36927",
+     "stream": "Bronze"
+    },
+    {
+     "action": "TRACK",
+     "authority": "36932",
+     "dec": "49.31",
+     "event": "240725A",
+     "external": "36934",
+     "p": "1.00",
+     "position": "36932",
+     "ra": "60.95",
+     "search": "36936",
+     "stream": "Bronze"
+    }
+   ]
+  },
+  "code": "bc080c4b20",
+  "failed": "",
+  "period": 6,
+  "project": "ic"
+ },
+ {
+  "answer": {
+   "handoff": "UTC 5月下半月：11项均维持LVK候选状态。S240514c采用单台L1数据的新版Bilby图，90%可信区由24219增至30758平方度；S240520cv更新至89平方度，36530在候选为天体物理信号的前提下给出HasNS、HasRemnant均低于1%，不替代原BBH分类。\nS240422ed：GRID-04（36495）在触发附近50秒内搜索10–1000 keV，未见伽马暴，给出按定位概率加权的3σ通量上限；标称指向距最高概率位置约94°。这不排除其他波段的对应体，早先候选仍须逐源核实关联。\nSwift/BAT-GUANO：五项均在并合前后各20秒内搜索，未见信号，仅给出15–350 keV、依赖谱模板和时间尺度的5σ通量上限。通报所用图上的总观测概率／编码视场内概率分别为：S240513ei 97%／0.3%（36524）、S240514x 62%／0.0%（36525）、S240515m 92%／33%（36526），均基于BAYESTAR；S240525p 100%／59.5%（36570）、S240527fv 100%／0.0%（36571），均基于Bilby。引用覆盖率时须核对图版，勿把总观测概率当作编码视场覆盖。\nS240527fv另有GRANDMA/FRAM-Auger光学拼接（36565）：按Bilby图报告覆盖43.7%（20.6平方度），40张Johnson R波段120秒曝光，在各自5σ极限内未见显著候选。正文4月日期及顺序与曝光表的5月29日和所报触发后约33小时不符；复用前核实实际UTC起止及43.7%的覆盖口径。以上上限和未检出均不是对应体确认。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "KEEP",
+     "area": "272",
+     "authority": "36236",
+     "event": "S240422ed",
+     "external": "36495",
+     "kind": "NSBH",
+     "kindref": "36236",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "44",
+     "authority": "36461",
+     "event": "S240513ei",
+     "external": "36524",
+     "kind": "BBH",
+     "kindref": "36461",
+     "map": "36477"
+    },
+    {
+     "action": "KEEP",
+     "area": "30758",
+     "authority": "36473",
+     "event": "S240514c",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36473",
+     "map": "36511"
+    },
+    {
+     "action": "KEEP",
+     "area": "142",
+     "authority": "36476",
+     "event": "S240514x",
+     "external": "36525",
+     "kind": "BBH",
+     "kindref": "36476",
+     "map": "36483"
+    },
+    {
+     "action": "KEEP",
+     "area": "978",
+     "authority": "36482",
+     "event": "S240515m",
+     "external": "36526",
+     "kind": "BBH",
+     "kindref": "36482",
+     "map": "36482"
+    },
+    {
+     "action": "KEEP",
+     "area": "89",
+     "authority": "36523",
+     "event": "S240520cv",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36523",
+     "map": "36530"
+    },
+    {
+     "action": "KEEP",
+     "area": "1517",
+     "authority": "36539",
+     "event": "S240525p",
+     "external": "36570",
+     "kind": "BBH",
+     "kindref": "36539",
+     "map": "36540"
+    },
+    {
+     "action": "KEEP",
+     "area": "1779",
+     "authority": "36548",
+     "event": "S240527en",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36548",
+     "map": "36548"
+    },
+    {
+     "action": "KEEP",
+     "area": "16",
+     "authority": "36551",
+     "event": "S240527fv",
+     "external": "36571",
+     "kind": "BBH",
+     "kindref": "36551",
+     "map": "36554"
+    },
+    {
+     "action": "KEEP",
+     "area": "984",
+     "authority": "36572",
+     "event": "S240530a",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36572",
+     "map": "36572"
+    },
+    {
+     "action": "KEEP",
+     "area": "1323",
+     "authority": "36580",
+     "event": "S240531bp",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36580",
+     "map": "36581"
+    }
+   ]
+  },
+  "code": "d041d8cd46",
+  "failed": "",
+  "period": 2,
+  "project": "gw"
+ },
+ {
+  "answer": {
+   "handoff": "S240422ed 已降为低显著性，首位分类为 Terrestrial（93%）；历史定位仅供核查，不按普通优先级处理，留意 LVK 后续离线复估。Swift/UVOT（36871）检查了 Swift 实际指向的全部视场，包括 250 秒拼接曝光及对外部或 XRT 候选的定点曝光（通常 1000–3000 秒），未找到可信对应体。\nS240615dg：Swift/XRT（36837）追加 131 次观测，复访原搜索视场；原报 39 个源均无变暗证据，新增 28 个源中 27 个为三级、1 个为四级，无一、二级源，未确认对应体。\nS240627by：Swift/BAT-GUANO（36800）按当时的 BAYESTAR 图，在并合前后各 20 秒内搜索 15–350 keV 信号，未检出；并合时可观测定位概率为 90%，编码视场内为 22%。5σ 上限依赖谱模板和时标，若用于新版 Bilby 图，须核对覆盖，不能直接沿用旧图比例。\nS240711cm：须核实是否有 LVK 正式认定及正式定位。MAXI/GSC（36850）独立报告：触发时及随后首圈扫描分别覆盖其所用 cWB 图 90% 可信区的 2% 和 72%，均未见显著新源；单次扫描的典型 1σ 平均上限为 20 mCrab（2–20 keV）。这些结果不能替代 LVK 认定。",
+   "ops": [],
+   "rows": [
+    {
+     "action": "LOW",
+     "area": "272",
+     "authority": "36812",
+     "event": "S240422ed",
+     "external": "36871",
+     "kind": "Terrestrial",
+     "kindref": "36812",
+     "map": "36240"
+    },
+    {
+     "action": "KEEP",
+     "area": "5",
+     "authority": "36669",
+     "event": "S240615dg",
+     "external": "36837",
+     "kind": "BBH",
+     "kindref": "36669",
+     "map": "36704"
+    },
+    {
+     "action": "KEEP",
+     "area": "724",
+     "authority": "36772",
+     "event": "S240627by",
+     "external": "36800",
+     "kind": "BBH",
+     "kindref": "36772",
+     "map": "36847"
+    },
+    {
+     "action": "KEEP",
+     "area": "3785",
+     "authority": "36816",
+     "event": "S240703ad",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36816",
+     "map": "36817"
+    },
+    {
+     "action": "KEEP",
+     "area": "172",
+     "authority": "36826",
+     "event": "S240705at",
+     "external": "-",
+     "kind": "BBH",
+     "kindref": "36826",
+     "map": "36828"
+    },
+    {
+     "action": "CHECK",
+     "area": "-",
+     "authority": "-",
+     "event": "S240711cm",
+     "external": "36850",
+     "kind": "-",
+     "kindref": "-",
+     "map": "-"
+    }
+   ]
+  },
+  "code": "ff11806567",
+  "failed": "",
+  "period": 5,
+  "project": "gw"
+ }
+]

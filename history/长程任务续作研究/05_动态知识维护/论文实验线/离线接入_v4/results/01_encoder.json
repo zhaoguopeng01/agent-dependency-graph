@@ -1,0 +1,41 @@
+{
+  "external_generation_requests": 0,
+  "model": {
+    "batch": 24,
+    "cpu_threads": 4,
+    "dtype": "torch.float32",
+    "inference": "attention-mask mean, L2",
+    "load_ms": 239.196,
+    "loading_info": {
+      "error_msgs": [],
+      "mismatched_keys": [],
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "model": "facebook/contriever-msmarco",
+    "parameters": 109482240,
+    "rev": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+    "training": false
+  },
+  "platform": "arm64",
+  "qa": {
+    "distinct_source_ids_recorded_by_caller": true,
+    "duplicate_text": true,
+    "exact_repeat": true,
+    "far_dot": 0.18808907465528135,
+    "full_line_coverage": true,
+    "identical_embedding_digest": "86ee6b3e4830d47f46f2038478cd4aea965305792184746183ab56df149b11d7",
+    "largest_single_vs_batch_difference": 1.341104507446289e-07,
+    "long_mixed_text_windows": 10,
+    "near_dot": 0.8975258704257433,
+    "oversize_rejected": true,
+    "unit_norm": true
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "tiktoken": "0.12.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0",
+    "transformers": "4.56.2"
+  }
+}

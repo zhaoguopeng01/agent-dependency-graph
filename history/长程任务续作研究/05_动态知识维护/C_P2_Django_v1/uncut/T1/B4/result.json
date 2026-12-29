@@ -1,0 +1,125 @@
+{
+ "kind": "supplement",
+ "arm": "B4",
+ "parent": "f1a587594a4d03b7fedcc27ba93352d8da9dde245cd75c915de4fd80d000103d",
+ "packet_sha": "d32ade13fc028611ed194ef8c3d5858032dde775efb587d793d191cb8aadcc33",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1D02a",
+   "1D04a",
+   "1D05c",
+   "1D05d",
+   "1D05e",
+   "1D05f",
+   "1D06a",
+   "1D08a",
+   "1D10a",
+   "1D10b",
+   "1D11a",
+   "1D12a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 新增 STORAGES，旧的两项设置和取类函数在 4.2 弃用，时间表列为 5.1 移除；4.2 仍记载从静态别名获取旧配置指定的后端实例。",
+    "refs": [
+     "1D11a",
+     "1D04a",
+     "1D10b"
+    ],
+    "location": "1D11a L94–110、L602–608；1D04a L10–14（5.1 标题）、L48–52；1D10b L3639–3659（STATICFILES_STORAGE）。"
+   },
+   {
+    "claim": "旧配置分别迁往 default 和 staticfiles；映射可含具名别名，OPTIONS 作为构造参数，按别名获取的是实例。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1D08a"
+    ],
+    "location": "1D10a L1373–1388、L2641–2692（STORAGES、默认映射及 “OPTIONS are passed to the BACKEND on initialization in **kwargs”）；1D10b L3639–3659；1D08a “Getting the default storage class”。"
+   },
+   {
+    "claim": "default_storage 提供惰性访问；取类与取实例不同；保存应使用返回的名称，非本地存储可能不提供本地路径。",
+    "refs": [
+     "1D08a",
+     "1D12a"
+    ],
+    "location": "1D08a “Getting the default storage class” 及 “The Storage class” 下的 open、path、save；1D12a “Storage objects”。"
+   },
+   {
+    "claim": "收集后处理和模板 URL 解析各自走静态别名；生产清单要求完整收集及 DEBUG=False，生成 staticfiles.json，默认对缺失条目报错。",
+    "refs": [
+     "1D05c",
+     "1D05d",
+     "1D05f"
+    ],
+    "location": "1D05c L33–251，“collectstatic” 与 “--no-post-process”；1D05d L252–428，“ManifestStaticFilesStorage”、启用条件及 manifest_strict；1D05f L440–567，“Other Helpers” 中 static、get_static_prefix 和静态存储实例入口。"
+   },
+   {
+    "claim": "静态产物如何投放取决于部署方式和后端；上传与静态目录及 URL 须分开，非空 URL 以斜杠结尾；runserver --insecure 不适用于生产清单。",
+    "refs": [
+     "1D02a",
+     "1D10a",
+     "1D10b",
+     "1D05c"
+    ],
+    "location": "1D02a L1–118，“Serving static files in production” 及同机、独立服务器、云/CDN 各小节；1D10a L2103–2161、L3532–3560；1D10b L3561–3588；1D05c L33–251，“runserver” 的 “--insecure”。"
+   },
+   {
+    "claim": "常规测试不自动收集静态文件，可用普通静态后端；浏览器测试可由查找器供资源；InMemoryStorage 是非持久化后端。",
+    "refs": [
+     "1D05d",
+     "1D05f",
+     "1D08a"
+    ],
+    "location": "1D05d L252–428，“Due to the requirement of running collectstatic” 段；1D05f L440–567，“Specialized test case to support 'live testing'”；1D08a “The InMemoryStorage class”。"
+   },
+   {
+    "claim": "字段的 storage 可调用对象在模型类加载时求值；4.2 标注的是 storages 支持。覆盖方案是验证建议，不是替换或缓存失效保证。",
+    "refs": [
+     "1D12a",
+     "1D10a",
+     "1D08a"
+    ],
+    "location": "1D12a “Using a callable”，原文 “Your callable will be evaluated when your models classes are loaded” 及节末 4.2 标注；1D10a L2641–2692 与 1D08a “Getting the default storage class” 只说明配置与访问入口，未规定 override_settings 的上述行为。"
+   },
+   {
+    "claim": "File.open 的 4.2 文档签名及重开语义，与 Storage.open 的区别；现有段落不足以认定与 4.1 有签名变化。",
+    "refs": [
+     "1D06a",
+     "1D08a"
+    ],
+    "location": "1D06a L1–159，“The File class” 的 file 属性警示、open(mode=None) 及 close()；1D08a “The Storage class” 的 open(name, mode='rb')。"
+   },
+   {
+    "claim": "清单可选功能及收集诊断：实验性 JS 改写、manifest_hash、CSS 源映射版本、注释坏引用和收敛上限；重名取首项，按需查搜索位置或清理旧文件。",
+    "refs": [
+     "1D11a",
+     "1D05d",
+     "1D05c",
+     "1D05e"
+    ],
+    "location": "1D11a L201–213；1D05d L252–428，“References in comments”、4.1/4.2 版本标注和 max_post_process_passes；1D05c L33–251，“collectstatic”“--clear”“findstatic --first”；1D05e L429–439，“Finders Module”。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 18081,
+   "output": 3249,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 51.5655,
+   "retries": 0,
+   "request_sha256": "842e8a5828548a553e09a07f012a0cbecceecb2b2fc7432243368070e6d18ee2",
+   "chars": 68696,
+   "window": 475000,
+   "thread": "facf14d3b4b36f1cb0e9a50a9569938c6a16acc1a5469e15e98416a71dd1f6da",
+   "events": 1
+  }
+ ],
+ "total": 21330,
+ "size": 3104
+}

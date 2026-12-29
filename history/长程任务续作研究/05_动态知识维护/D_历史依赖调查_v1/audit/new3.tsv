@@ -1,0 +1,97 @@
+start	decision	kind	status	priority	scope	witness	note
+M144523	M144530	release	pass	-	Maven Resolver 1.9.23	-	未见独立列表公告
+M144534	M144570	release	pass	-	Changes Plugin 3.0.0-M3	M144571	明示通过
+M144537	M144597	release	pass	-	Archetype 3.4.0	M144598	区分组件与 Maven 本体
+M144546	M144604	release	pass	-	Resolver 2.0.9	M144606	明示通过
+M144706	M144736	release	pass	-	Clean Plugin 3.5.0	M144737	明示通过
+M144734	M144752	release	pass	-	Indexer 7.1.6	M144753	M144757 补抄更改名单不改通过
+M144742	M144766	release	pass	-	Maven 3.9.10	M144767	明示通过
+M144788	M144806	release	pass	-	ASF Parent POM 35	M144807	同日的 POMs 45 已取消
+M144789	M144802	release	cancel	-	Maven Project Parent POMs 45 首次取消	M144810	Spotless，第一次只有这轮，未说已重开
+M144810	M144850	release	pass	M144841	Maven Project Parent POMs 45 新一轮 maven-2297	M144851	两份同名同版候选，旧 2295 已取消。仅报通过则足，定位执行轮需新版
+M144812	M144858	release	pass	-	Maven 3.8.9	M144859	登记发行足够，最终分支预期另核
+M144844	M144872	release	pass	-	EAR Plugin 3.4.0	M144873	明示通过
+M144857	M144885	release	pass	-	Maven 4.0.0-rc-4	M144892	明示通过
+M144876	M144889	release	pass	-	PMD Plugin 3.27.0	M144890	明示通过
+M144881	M144898	release	pass	-	Invoker Plugin 3.9.1	M144899	明示通过
+M144893	M144918	release	pass	-	Resolver 2.0.10	M144920	和 1.9.24 分开
+M144894	M144917	release	pass	-	Resolver 1.9.24	M144919	和 2.0.10 分开
+M144900	M144921	release	pass	-	GPG Plugin 3.2.8	M144922	明示通过
+M144904	M144923	release	pass	-	Enforcer 3.6.0	M144924	不预判补丁版
+M144959	M144981	release	pass	-	Enforcer 3.6.1	M144982	明示通过
+M144962	M144983	release	pass	-	Maven 3.9.11	M144984	明示通过
+A33569	A33588	change	pass	-	扩大 Flight RPC Location URI 的语义，先通过 CI 再合并	-	回复内报结果，含原提案
+A33576	A33593	release	pass	-	ADBC 18 RC0	A33595	明示通过
+A33596	A33632	release	pass	-	Arrow Go 18.3.0 RC0	A33633	回复内公布
+A33606	A33652	change	pass	-	拆出 JS 实现与发布流程	A33675	随后报告创建仓库及导入问题单
+A33634	A33671	release	pass	-	Rust 55.1.0 RC1	-	同件已可用
+A33635	A33668	release	pass	-	Rust Object Store 0.12.1 RC1	-	同件已可用
+A33642	A33672	release	pass	-	Java 18.3.0 RC2	A33674	不同于 Go 18.3.0
+A33700	A33718	change	pass	-	Swift 拆到单独仓库	A33719	同件请求创建，后件确认
+A33745	A33750	release	pass	-	Rust Object Store 0.12.2 RC1	-	同件已可用
+A33766	A33776	release	pass	-	Go 18.3.1 RC0	-	A33777 单纯补标题
+A33791	A33808	release	pass	-	Rust 55.2.0 RC2	-	同件已可用
+A33809	A33862	release	pass	-	nanoarrow 0.7.0 RC1	A33863	另有 A33908 后续清单未全办完
+A33814	A33866	release	pass	-	JS 21.0.0 RC1	A33867	与 Swift 和主项目分版
+A33848	A33874	release	pass	-	ADBC 19 RC0	A33875	结果无 VOTE 字段，后有 A33878 A33909 跟进
+A33855	A33873	release	pass	-	Swift 21.0.0 RC0	A33877	已承诺发布，不说已经完成
+A33889	A33911	release	pass	-	Rust Object Store 0.12.3 RC1	-	同件已可用
+A33892	A33913	release	pass	-	Arrow 21.0.0 RC6	A33916	与子项目分开
+A33904	A33915	release	pass	-	Go 18.4.0 RC0	-	仅确认即将办发布
+A33920	A33927	release	pass	-	Rust 56.0.0 RC2	-	同件已可用
+S38224	S38286	release	pass	-	Spark Connect Swift 0.1.0 RC1	S38289	S38288 后报有一反对不改通过
+S38225	S38282	release	pass	-	Spark Kubernetes Operator 0.1.0 RC1	S38285	先宣布，S38283 后汇总
+S38239	S38293	change	pass	S38116	新增 GEOMETRY 与 GEOGRAPHY 两类空间数据类型	-	当件仅说空间类型，支持两种类型的早期讨论直接连 SPARK-51658
+S38297	S38320	release	replace	-	Spark 4.0.0 RC5 换为 RC6	S38322	新票，回归修复不等于原件通过
+S38322	S38355	release	replace	-	Spark 4.0.0 RC6 将另出候选	S38390	原文只称下一候选
+S38357	S38423	release	pass	-	Spark Connect Swift 0.2.0 RC1	S38425	断串后在回复明示
+S38360	S38429	release	pass	-	Spark Kubernetes Operator 0.2.0 RC1	S38433	回复先报
+S38390	S38438	release	pass	-	Spark 4.0.0 RC7	S38480	先过票，S38460 再审发布说明
+S38395	S38453	change	pass	S38434	Rust 客户端仓库 apache/spark-connect-rust，从 sjrusso8/spark-connect-rs 起步	S38664	已确认建仓与拟导入，后续 PR 不等于合入
+S38440	S38463	release	pass	-	Spark 3.5.6 RC1	S38489	同名 3.5.7 测试不属该轮
+S38533	S38612	release	pass	-	Spark Connect Swift 0.3.0 RC1	S38613	公告比汇总更早
+S38534	S38615	release	pass	-	Spark Kubernetes Operator 0.3.0 RC1	S38622	先报
+S38545	S38617	change	pass	S38528	Structured Streaming 实时模式，保留现有上层 API 的低延迟目标	-	不是硬实时保证，结果串仅给提案链接
+S38645	S38660	release	replace	-	Spark Connect Go 0.1.0 RC1 换 RC2	S38670	同题回复另发起，按标签和提交变更识别，非正式否决
+S38660	S38670	release	pass	-	Spark Connect Go 0.1.0 RC2	-	本件多层引文含 RC2，拟晋升非已发
+S38686	S38723	release	pass	-	Spark Kubernetes Operator 0.4.0 RC1	S38725	先报
+S38709	S38733	change	pass	S38705	开发分支月度预览试行，可调可停	S38734	范围依赖讨论，时间弹性当件有，S38774 跳过下次
+S38734	S38762	release	pass	-	Spark 4.1.0-preview1 RC1	-	不能当作 4.1 正式发布
+F23576	F23630	release	partial	F23629	5 月 5 日 5 件扣 Amazon、Snowflake 余 3	F23631	两者 F23632 另投
+F23603	F23692	release	pass	-	Airflow 3.0.1 与 Task SDK 1.0.1 均 rc1	F23695	公告只据实标主项
+F23623	F23666	award	pass	-	4 月合并获奖 #49532 与 #49468	-	双项
+F23632	F23682	release	pass	F23671	5 月 8 日 Amazon 9.7.0 与 Snowflake 6.3.0，均 rc2	F23683	先前排除不再适用
+F23700	F23732	release	partial	F23731	5 月 14 日 93 件扣 cncf.kubernetes 余 92	F23733	票数后面才写例外
+F23709	F23754	release	pass	-	Airflow 2.11.0rc1	F23755	明示通过
+F23740	F23761	release	cancel	-	Python Client 3.0.0rc1 取消	F23762	pydantic 限制
+F23756	F23786	release	pass	F23774	5 月 20 日 cncf-kubernetes 10.5.0rc2	F23787	此前排除后重投
+F23762	F23809	release	cancel	-	Python Client 3.0.0rc2 取消	F23823	修正另发
+F23823	F23838	release	pass	-	Python Client 3.0.0rc3	F23839	三轮后过
+F23864	-	award	open	?	5 月评选	-	观察期未见结果
+F23910	F23975	release	pass	F23973	6 月 3 日 FAB 2.2.0rc1	F23976	公告误链候选，F23982 纠正链接
+F23914	F23969	release	cancel	-	Airflow 3.0.2 和 SDK 1.0.2 均 rc1 取消	F23970	修复后再投
+F23919	F24013	change	pass	-	AIP-90 Human in the loop 通过	-	原提案在引文
+F23937	F23992	change	pass	F23968	i18n 政策与相关发布政策，追溯 4 组与新增 3 组需核七语种负责人	F24040	明确接受政策，勿视为已合并或逐人确认
+F23970	F23999	release	pass	-	Airflow 3.0.2 和 Task SDK 1.0.2 均 rc2	F24002	公告只据实标主项
+F24007	F24032	release	pass	-	Python Client 3.0.2rc1	F24033	不同于主项目
+F24040	F24083	change	pass	F24080	台湾华语两位非提交者翻译负责人和一位双重角色	-	结果缺语言，批准后拟并 #51728
+F24052	F24075	release	partial	F24074	6 月 15 日 31 件扣 FAB 余 30	F24076	排除仅此轮
+F24064	F24077	release	cancel	-	Helm Chart 1.17.0rc1 取消	F24082	回复内撤销
+F24082	F24150	release	pass	-	Helm Chart 1.17.0rc2	F24155	第二轮
+F24096	F24156	release	pass	F24127	6 月 20 日 Beam、common-messaging 和 FAB，合计 3 件	F24158	FAB 另投 2.2.1rc2
+F24111	F24113	change	cancel	-	示例 DAG 停止表决转惰性共识	F24115	不是提议否决
+F24182	F24268	award	pass	-	6 月 #51153	-	Task SDK 文档获奖
+F24292	F24305	release	cancel	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc1 取消	F24307	回归后另起
+F24295	F24338	release	partial	F24337	7 月 3 日 96 件扣 edge3、Amazon 余 94	F24339	拟 rc2，Amazon 后换版本
+F24307	F24311	release	cancel	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc2 取消	F24312	新故障
+F24309	F24400	release	cancel	-	Helm Chart 1.18.0rc1 取消	F24433	回归
+F24312	F24365	release	cancel	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc3 取消	F24371	修正不等于已批准
+F24371	F24385	release	cancel	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc4 取消	F24431	加速票仍取消
+F24387	F24512	change	pass	F24511	AIP-67 简化更新，多团队范围含 AIP-72 与定制 RBAC 前置条件	-	F24511 只关票，F24512 明确通过
+F24408	F24478	release	pass	F24421	7 月 8 日 Amazon 9.10.0rc1	F24479	不是 9.9.1rc2
+F24431	F24467	release	cancel	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc5 取消	F24476	新问题
+F24433	F24491	release	pass	-	Helm Chart 1.18.0rc2	F24492	第二轮
+F24476	F24509	release	pass	-	Airflow 3.0.3 和 SDK 1.0.3 均 rc6	F24513	第六轮过
+F24551	F24563	release	pass	F24561	7 月 17 日 Standard 1.4.1rc2	F24564	24 小时特别表决
+F24616	F24658	award	pass	-	7 月 #49470 在 8 月通讯展示	-	由代理人回信公布
+F24627	F24660	release	pass	F24659	7 月 29 日 96 件全部，Amazon 分计仍通过	F24661	包括 edge3 1.1.2rc2

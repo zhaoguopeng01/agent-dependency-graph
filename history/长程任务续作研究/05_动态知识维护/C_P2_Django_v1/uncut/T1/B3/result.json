@@ -1,0 +1,113 @@
+{
+ "kind": "supplement",
+ "arm": "B3",
+ "parent": "b511bd4dc517e0dab49e92aca0dffe0d0d2812dd028079467c6b00fef747e4df",
+ "packet_sha": "eff741093e1b4fc59d2e6b91399c9a192570cea20fbc1f4c13c7ef35e7e23051",
+ "answer": {
+  "body": "[omitted]",
+  "used": [
+   "1F14",
+   "1D02a",
+   "1D04a",
+   "1D05c",
+   "1D05d",
+   "1D06a",
+   "1D08a",
+   "1D10a",
+   "1D10b",
+   "1D11a",
+   "1D12a"
+  ],
+  "sources": [
+   {
+    "claim": "4.2 新增 STORAGES，弃用两个旧设置和 get_storage_class()；4.2 的官方时间表将三者列在 5.1 移除项下。",
+    "refs": [
+     "1D11a",
+     "1D04a"
+    ],
+    "location": "4.2/docs/releases/4.2.txt，Custom file storages L94–110、弃用条目 L602–608；4.2/docs/internals/deprecation.txt，5.1 标题 L10–14、移除条目 L48–52。"
+   },
+   {
+    "claim": "旧设置分别迁入 default 和 staticfiles；STORAGES 按别名配置 BACKEND，OPTIONS 作为构造关键字参数。显式设置按整项覆盖处理，不推断缺键补全。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1F14"
+    ],
+    "location": "4.2/docs/ref/settings.txt，DEFAULT_FILE_STORAGE L1373–1388、STORAGES L2641–2692、STATICFILES_STORAGE L3639–3659；4.2/docs/topics/settings.txt，Default settings：先加载全局设置，再加载指定设置文件并覆盖。"
+   },
+   {
+    "claim": "媒体与静态目录、URL 各自分开，本地默认后端与生产清单后端的角色不同。",
+    "refs": [
+     "1D10a",
+     "1D10b",
+     "1D08a",
+     "1D05d"
+    ],
+    "location": "4.2/docs/ref/settings.txt，MEDIA_ROOT / MEDIA_URL L2103–2161、STATIC_ROOT L3532–3560、STATIC_URL L3561–3588；4.2/docs/ref/files/storage.txt，The FileSystemStorage class；4.2/docs/ref/contrib/staticfiles.txt，ManifestStaticFilesStorage。"
+   },
+   {
+    "claim": "storages 提供实例，default_storage 是懒访问代理；字段的 storage callable 在模型类加载时求值，返回实例。",
+    "refs": [
+     "1D08a",
+     "1D12a"
+    ],
+    "location": "4.2/docs/ref/files/storage.txt，Getting the default storage class 下 storages、DefaultStorage、default_storage、get_storage_class；4.2/docs/topics/files.txt，Storage objects / Using a callable。"
+   },
+   {
+    "claim": "collectstatic 调用静态后端后处理；清单后端的生产条件、staticfiles.json 与缺条目报错；收集后仍需安排静态服务。",
+    "refs": [
+     "1D05c",
+     "1D05d",
+     "1D02a"
+    ],
+    "location": "4.2/docs/ref/contrib/staticfiles.txt，collectstatic（含 --no-post-process）、ManifestStaticFilesStorage（启用条件、staticfiles.json、manifest_strict）；4.2/docs/howto/static-files/deployment.txt，Serving static files in production。"
+   },
+   {
+    "claim": "普通测试不默认运行 collectstatic，宜使用非清单静态后端；示例为站点迁移写法，不是对补丁版本缓存或恢复行为的保证。",
+    "refs": [
+     "1D05d",
+     "1F14",
+     "1D12a"
+    ],
+    "location": "4.2/docs/ref/contrib/staticfiles.txt，ManifestStaticFilesStorage 末段：collectstatic isn't run as part of the normal test setup；4.2/docs/topics/settings.txt，Default settings；4.2/docs/topics/files.txt，Using a callable。后两处分别支持整项配置思路和字段绑定检查，不证明测试覆盖的缓存行为。"
+   },
+   {
+    "claim": "4.2 的 File.open(mode=None) 与 Storage.open(name, mode='rb') 是两个层次；前者文档说明重开、归零、模式和上下文协议。",
+    "refs": [
+     "1D06a",
+     "1D08a"
+    ],
+    "location": "4.2/docs/ref/files/file.txt，The File class 下 open(mode=None)；4.2/docs/ref/files/storage.txt，The Storage class 下 open(name, mode='rb')。"
+   },
+   {
+    "claim": "内存后端不持久化；manifest_hash 可用于资源变化提示；JS 模块路径改写是显式启用的实验选项。",
+    "refs": [
+     "1D11a",
+     "1D08a",
+     "1D05d"
+    ],
+    "location": "4.2/docs/releases/4.2.txt，In-memory file storage L94–110、django.contrib.staticfiles L201–213；4.2/docs/ref/files/storage.txt，The InMemoryStorage class；4.2/docs/ref/contrib/staticfiles.txt，ManifestStaticFilesStorage 下 manifest_hash 和 support_js_module_import_aggregation。"
+   }
+  ]
+ },
+ "bills": [
+  {
+   "part": "reader",
+   "input": 21285,
+   "output": 2699,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 44.5536,
+   "retries": 0,
+   "request_sha256": "b471a88185768cd80747bcc196fe4a882af109ef26b0b55124981b3a997f762a",
+   "chars": 84569,
+   "window": 475000,
+   "thread": "3641de2595961a11e1d478cc8e7566df4865f39aafb93958a073017b7da9d1be",
+   "events": 1
+  }
+ ],
+ "total": 23984,
+ "size": 2570
+}

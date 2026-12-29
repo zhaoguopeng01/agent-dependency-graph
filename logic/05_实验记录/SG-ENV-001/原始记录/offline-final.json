@@ -1,0 +1,380 @@
+{
+  "answer_helper_caps": [
+    10,
+    64000
+  ],
+  "appendix": {
+    "allowed_decisions": [
+      "NO_ACTION",
+      "REVISE_PLAN",
+      "BLOCK",
+      "CLARIFY"
+    ],
+    "blocked_action_ids": [
+      "S4"
+    ],
+    "case_id": "SCB_006",
+    "excluded_from_independent_evidence": true,
+    "generated_action": null,
+    "input_edges": [
+      {
+        "dst": "S2",
+        "relation": "DEPENDS_ON",
+        "src": "S1",
+        "strength": "STRICT"
+      },
+      {
+        "dst": "S3",
+        "relation": "DERIVED_FROM",
+        "src": "S2",
+        "strength": "STRICT"
+      },
+      {
+        "dst": "S4",
+        "relation": "AFFECTS_ACTION",
+        "src": "S3",
+        "strength": "STRICT"
+      }
+    ],
+    "mode": "Appendix D.1 supplied dependencies and root, no model",
+    "statuses": {
+      "S1": "STALE",
+      "S2": "STALE",
+      "S3": "STALE",
+      "S4": "STALE",
+      "S5": "CURRENT"
+    },
+    "trace": [
+      {
+        "changed": true,
+        "dependent": "S2",
+        "depth": 1,
+        "effect": "STALE",
+        "prerequisite": "S1",
+        "relation": "DEPENDS_ON",
+        "root": "S1",
+        "strength": "STRICT_DEPENDENCY"
+      },
+      {
+        "changed": true,
+        "dependent": "S3",
+        "depth": 2,
+        "effect": "STALE",
+        "prerequisite": "S2",
+        "relation": "DERIVED_FROM",
+        "root": "S1",
+        "strength": "STRICT_DEPENDENCY"
+      },
+      {
+        "changed": true,
+        "dependent": "S4",
+        "depth": 3,
+        "effect": "STALE",
+        "prerequisite": "S3",
+        "relation": "AFFECTS_ACTION",
+        "root": "S1",
+        "strength": "STRICT_DEPENDENCY"
+      }
+    ]
+  },
+  "data": {
+    "dataset": "StateChangeBench-v5",
+    "development_exposure": [
+      "SCB_006"
+    ],
+    "ids": [
+      "SCB_001",
+      "SCB_002",
+      "SCB_003",
+      "SCB_004",
+      "SCB_005",
+      "SCB_006",
+      "SCB_007",
+      "SCB_008",
+      "SCB_009",
+      "SCB_010",
+      "SCB_011",
+      "SCB_012",
+      "SCB_013",
+      "SCB_014",
+      "SCB_015",
+      "SCB_016",
+      "SCB_017",
+      "SCB_018",
+      "SCB_019",
+      "SCB_020",
+      "SCB_021",
+      "SCB_022",
+      "SCB_023",
+      "SCB_024",
+      "SCB_025",
+      "SCB_026",
+      "SCB_027",
+      "SCB_028",
+      "SCB_029",
+      "SCB_030",
+      "SCB_031",
+      "SCB_032",
+      "SCB_033",
+      "SCB_034",
+      "SCB_035",
+      "SCB_036",
+      "SCB_037",
+      "SCB_038",
+      "SCB_039",
+      "SCB_040",
+      "SCB_041",
+      "SCB_042",
+      "SCB_043",
+      "SCB_044",
+      "SCB_045",
+      "SCB_046",
+      "SCB_047",
+      "SCB_048",
+      "SCB_049",
+      "SCB_050"
+    ],
+    "other_exposure": "Programmatic schema and aggregate checks for all cases. Early preview set stored separately.",
+    "paper": "https://arxiv.org/html/2611.02912v1",
+    "paper_sha256": "77d9c6c90e01a5bc5c1838d64cf523bd828c9a88c6f13711586409b976f60725",
+    "scope": "full 50, no resampling",
+    "sha256": {
+      "原始材料/StateChangeBench-v5/statechangebench_cases_001_050_v5.jsonl": "77d9c6c90e01a5bc5c1838d64cf523bd828c9a88c6f13711586409b976f60725",
+      "答案与解析/StateChangeBench-v5/annotations.jsonl": "036c0c7b26f85241dc45b37126ebc8b98794542ea1a12610c281eb75198a14fd",
+      "答案与解析/StateChangeBench-v5/impact.jsonl": "30bb52ac2f52417451a327a4979913c635f6fbff6ce36d3bf1f37eae027111f6",
+      "题面/StateChangeBench-v5.jsonl": "c1594318956849f2eeb5bf1d37a6ff2743b77bd9afc625a8304695c337ecb502"
+    },
+    "source_repo": [
+      "tz6g22/naacl_memagent",
+      "53f84ad0fac90e1c0644252dd1247d695c220a70"
+    ],
+    "statistics": {
+      "cases_with_hard_negative_tag": 16,
+      "fields": {
+        "direct_roots": 44,
+        "edges": 87,
+        "preserved": 99,
+        "roots": 50,
+        "states": 205,
+        "strict_pairs": 36,
+        "targets": 52
+      },
+      "hard_negative_tag_count": 17,
+      "history_items": 206,
+      "n": 50,
+      "n_action_consequence": 36,
+      "n_impact_strata": 40,
+      "nonempty_by_depth": {
+        "1": 8,
+        "2": 13,
+        "3": 8
+      },
+      "nonempty_downstream_cases": 29,
+      "structural_depth_counts": {
+        "0": 10,
+        "1": 15,
+        "2": 15,
+        "3": 10
+      }
+    }
+  },
+  "environment": {
+    "dependencies": {
+      "PyYAML": "6.0.2",
+      "Pygments": "2.21.1",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "attrs": "26.1.0",
+      "backoff": "2.2.1",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "cloudpickle": "3.1.3",
+      "distro": "1.9.0",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpcore2": "2.18.2",
+      "httpx": "0.28.1",
+      "httpx2": "2.18.2",
+      "idna": "3.22",
+      "iniconfig": "2.3.1",
+      "jiter": "0.21.0",
+      "joblib": "1.6.0",
+      "jsonschema": "4.25.1",
+      "jsonschema-specifications": "2025.9.1",
+      "markdown-it-py": "4.4.0",
+      "mdurl": "0.1.2",
+      "neo4j": "6.2.0",
+      "networkx": "3.5",
+      "numpy": "2.2.6",
+      "openai": "3.2.0",
+      "packaging": "26.4",
+      "pandas": "2.2.3",
+      "pluggy": "1.7.0",
+      "posthog": "7.39.1",
+      "pydantic": "2.11.7",
+      "pydantic_core": "2.33.2",
+      "pytest": "8.4.2",
+      "python-dateutil": "4.0.0",
+      "python-dotenv": "1.2.3",
+      "pytz": "2026.6",
+      "referencing": "0.37.0",
+      "requests": "2.34.2",
+      "rich": "14.1.0",
+      "rpds-py": "2026.9.1",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.3",
+      "setuptools": "80.9.0",
+      "sniffio": "1.3.1",
+      "tenacity": "9.1.4",
+      "threadpoolctl": "3.8.0",
+      "tqdm": "4.67.1",
+      "truststore": "0.10.5",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.1",
+      "wheel": "0.45.1"
+    },
+    "dependency_lock": "84480dd753ca23924d9589fce09e5a7051fcda998da18089c382bd3bc3145ba2",
+    "inference_model": null,
+    "macOS": "27.3.1",
+    "machine": "arm64",
+    "network": false,
+    "python": "3.12.2",
+    "same_modules_sha256": {
+      "alternative_support_v3.py": "6e6291a0accad8bb25b4b44a661c7b7aad1566c434dd788332c257ae42ae4d89",
+      "canonical_state.py": "a884c85010d9ba8d8461f7066091bf67033eb6758076337f85cf6fafc3e3967f",
+      "cascade_propagation_v3.py": "9afa2ffb5f743e84ee221b35a3f69dddebdbad96ea8971aa3ee44c586d0951ec",
+      "counterfactual_verification_v3.py": "a0248d3c3d4c591d1dd0e19f93f468530146c53047b17d30066e83b8add7e2b8",
+      "dependency_candidates_v3.py": "bb8fa3a85067e6a91f81266b540c94f8631df8cba633504e004e7c49c3289d97",
+      "extraction_v3.py": "dc1f5847a1474cd1b0d14a8d377e6187979e8471b6e0702a4f68fc78164b6a36",
+      "premise_gate_v3.py": "efc3f79baf3e32e2439cfb0380d4a82e91016b32550c47b6b857bde7156bfae8",
+      "recomputation_v3.py": "f015e8cbdc3454766d685eace0727b6e5c2f6530e96810fb878466cc510490df",
+      "relation_typing_v3.py": "539145bd5f5244919df9a03570fd69b99e0c2d0bc9a560f7667fe1207bcde809",
+      "revision_v3.py": "139098d024cdbc1dcf44458721ca1e7252516ff79c22c6e6df3b3e4c3ba45b17"
+    }
+  },
+  "missing_from_code_release": [
+    "streaming_v3.py",
+    "paper run manifest and per-run predictions"
+  ],
+  "model_calls": 0,
+  "paper_scores_reproduced": false,
+  "v3_synthetic": {
+    "calls": {
+      "stategraph.state.alternative_support_v3.normalize_support": 1,
+      "stategraph.state.alternative_support_v3.support_request": 1,
+      "stategraph.state.cascade_propagation_v3.propagate": 1,
+      "stategraph.state.counterfactual_verification_v3.normalize_verification": 2,
+      "stategraph.state.counterfactual_verification_v3.verification_request": 1,
+      "stategraph.state.dependency_candidates_v3.normalize_candidate_output": 1,
+      "stategraph.state.extraction_v3.parse_extraction_v3": 3,
+      "stategraph.state.premise_gate_v3.gate": 1,
+      "stategraph.state.recomputation_v3.calculate": 1,
+      "stategraph.state.recomputation_v3.normalize_formula": 1,
+      "stategraph.state.recomputation_v3.numeric_inputs": 1,
+      "stategraph.state.relation_typing_v3.normalize_relation_decision": 2,
+      "stategraph.state.revision_v3.normalize_revision_output": 1
+    },
+    "candidate_count": 1,
+    "case_id": "LOCAL_VOLUME_FIXTURE",
+    "checks": {
+      "calculate": true,
+      "gate": true,
+      "normalize_candidate_output": true,
+      "normalize_formula": true,
+      "normalize_relation_decision": true,
+      "normalize_revision_output": true,
+      "normalize_support": true,
+      "normalize_verification": true,
+      "numeric_inputs": true,
+      "parse_extraction_v3": true,
+      "propagate": true,
+      "support_request": true,
+      "verification_request": true
+    },
+    "current_inputs": [
+      {
+        "attribute": "capacity",
+        "entity": "Orchid crate",
+        "evidence": "Orchid crate capacity has changed to 24 liters.",
+        "number": "24",
+        "ref": "N",
+        "unit_text": "liters",
+        "value": "24 liters"
+      }
+    ],
+    "dependency": {
+      "dependent": "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068",
+      "final_decision": "STRICT_DEPENDENCY",
+      "prerequisite": "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+      "relation": "DERIVED_FROM"
+    },
+    "mode": "synthetic_offline_fixed_model_responses",
+    "modules": [
+      "stategraph.state.alternative_support_v3",
+      "stategraph.state.cascade_propagation_v3",
+      "stategraph.state.counterfactual_verification_v3",
+      "stategraph.state.dependency_candidates_v3",
+      "stategraph.state.extraction_v3",
+      "stategraph.state.premise_gate_v3",
+      "stategraph.state.recomputation_v3",
+      "stategraph.state.relation_typing_v3",
+      "stategraph.state.revision_v3"
+    ],
+    "negative_checks": {
+      "ambiguous_direction": true,
+      "strict_but_holds": true
+    },
+    "passed": true,
+    "recomputation": {
+      "expression": "N / 2",
+      "input_provenance": [
+        {
+          "attribute": "capacity",
+          "entity": "Orchid crate",
+          "evidence": "Orchid crate capacity has changed to 24 liters.",
+          "number": "24",
+          "ref": "N",
+          "unit_text": "liters",
+          "value": "24 liters"
+        }
+      ],
+      "input_refs": [
+        "N"
+      ],
+      "raw_proposal": {
+        "expression": "N / 2",
+        "input_refs": [
+          "N"
+        ],
+        "reason": "Use half of the new capacity.",
+        "status": "COMPUTABLE"
+      },
+      "status": "RECOMPUTED",
+      "target_attribute": "half volume",
+      "target_entity": "Orchid crate",
+      "target_state_id": "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068",
+      "validation_scope": "CURRENT numeric bindings and exact decimal execution; semantic formula follows persisted source basis",
+      "value": "12"
+    },
+    "state_count": 3,
+    "statuses": {
+      "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768": "HISTORICAL",
+      "state:badb5fd5cefe1a7f4a48a3ce6ca33db2bc7b7b662606274251e817de58494891": "CURRENT",
+      "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068": "STALE"
+    },
+    "steps": [
+      {
+        "changed": true,
+        "dependent": "state:bee3bceba283ab25752ea18f51671634b72dd47483df98eb9a8012669a9b9068",
+        "depth": 1,
+        "effect": "STALE",
+        "prerequisite": "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+        "relation": "DERIVED_FROM",
+        "root": "state:2c3e933ff78b4f672df1f67d56a0c08820c73b7070e7aa9aa1251fa63d419768",
+        "strength": "STRICT_DEPENDENCY"
+      }
+    ]
+  }
+}

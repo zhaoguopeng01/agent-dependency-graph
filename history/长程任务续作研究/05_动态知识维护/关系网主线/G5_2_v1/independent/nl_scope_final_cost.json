@@ -1,0 +1,461 @@
+{
+  "before": {
+    "manifest": "005ec7b8e5aff8e121948a92135ce6e2f05b7e2508b5598fb6317f1464774293",
+    "gate_path": "proof/01/blind.sha256",
+    "gate": "e23c29c932d7592b80d10fff5d947fc6ed643e95363a5ddfed8f57a8936143f4",
+    "implementation": {
+      "g52.py": "0579679715bbafe7d0c272b8840f2264009f1fc9aaf72112c59dcf360523bfbb",
+      "reach52.py": "51331ac307e06c7f01e9b3854be78d4bacf9cf9199573193285fce4133e4076f",
+      "vault52.py": "7f331cb5c0e4e3d7f0339d05baed950226a68efc98b8fa7c876d1ccf20c586d0"
+    },
+    "adapter": "5e2331338efe320086ddbc91cbc9d985a1e75e00b1038f2d0b11d87c65875809"
+  },
+  "after": {
+    "manifest": "005ec7b8e5aff8e121948a92135ce6e2f05b7e2508b5598fb6317f1464774293",
+    "gate_path": "independent/nl_scope_final_core.sha256",
+    "gate": "266184857677695bb9ed6e36dc577f080f0f5dc4097426b8c6a453f9e4e19244",
+    "implementation": {
+      "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+      "reach52.py": "790130db9cc8dd03e4fac6321bd40ff699a0e8cebe5418fcea6c3197e27c4fcd",
+      "vault52.py": "10bdf0d7640ece8c921c06011c360c08459c786d6adfcbf6302ea769740b9cab"
+    },
+    "adapter": "5e2331338efe320086ddbc91cbc9d985a1e75e00b1038f2d0b11d87c65875809"
+  },
+  "costs": {
+    "main": {
+      "first": {
+        "available": 754,
+        "zero_limit_visible": 13,
+        "reads": 28,
+        "characters": 597,
+        "whole": 28,
+        "full": 2,
+        "extra_lines": 21,
+        "extra_chars": 181,
+        "needed_returned": 36,
+        "necessary_chars": 416,
+        "insufficient_chars": 0,
+        "empty_chars": 0
+      },
+      "later": {
+        "available": 754,
+        "zero_limit_visible": 13,
+        "reads": 32,
+        "characters": 636,
+        "whole": 32,
+        "full": 6,
+        "extra_lines": 25,
+        "extra_chars": 220,
+        "needed_returned": 36,
+        "necessary_chars": 416,
+        "insufficient_chars": 39,
+        "empty_chars": 39
+      }
+    },
+    "stress": {
+      "first": {
+        "available": 290,
+        "zero_limit_visible": 0,
+        "reads": 7,
+        "characters": 276,
+        "whole": 7,
+        "full": 1,
+        "needed_returned": 6,
+        "necessary_chars": 163,
+        "extra_lines": 11,
+        "extra_chars": 113,
+        "insufficient_chars": 0,
+        "empty_chars": 0
+      },
+      "later": {
+        "available": 290,
+        "zero_limit_visible": 0,
+        "reads": 8,
+        "characters": 290,
+        "whole": 8,
+        "full": 2,
+        "needed_returned": 7,
+        "necessary_chars": 177,
+        "extra_lines": 11,
+        "extra_chars": 113,
+        "insufficient_chars": 25,
+        "empty_chars": 0
+      }
+    }
+  },
+  "changes": [
+    {
+      "first": {
+        "case": "N01",
+        "phase": 3,
+        "kind": "candidate",
+        "suite": "main",
+        "state": "conflict-review",
+        "signals": [
+          "change",
+          "potential-conflict",
+          "verify-conditions"
+        ],
+        "counts": {
+          "available": 49,
+          "zero_limit_visible": 0,
+          "reads": 3,
+          "characters": 49,
+          "whole": 3,
+          "full": 0,
+          "extra_lines": 4,
+          "extra_chars": 39,
+          "needed_returned": 1,
+          "necessary_chars": 10,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N01",
+        "phase": 3,
+        "kind": "candidate",
+        "suite": "main",
+        "state": "review",
+        "signals": [
+          "change",
+          "verify-conditions"
+        ],
+        "counts": {
+          "available": 49,
+          "zero_limit_visible": 0,
+          "reads": 3,
+          "characters": 49,
+          "whole": 3,
+          "full": 0,
+          "extra_lines": 4,
+          "extra_chars": 39,
+          "needed_returned": 1,
+          "necessary_chars": 10,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N05",
+        "phase": 2,
+        "kind": "conflict",
+        "suite": "main",
+        "state": "review",
+        "signals": [
+          "conditional",
+          "verify-conditions"
+        ],
+        "counts": {
+          "available": 22,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 22,
+          "whole": 2,
+          "full": 0,
+          "needed_returned": 2,
+          "necessary_chars": 22,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N05",
+        "phase": 2,
+        "kind": "conflict",
+        "suite": "main",
+        "state": "conflict-review",
+        "signals": [
+          "conditional",
+          "potential-conflict",
+          "verify-conditions"
+        ],
+        "counts": {
+          "available": 22,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 22,
+          "whole": 2,
+          "full": 0,
+          "needed_returned": 2,
+          "necessary_chars": 22,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N06",
+        "phase": 1,
+        "kind": "conflict",
+        "suite": "main",
+        "state": "review",
+        "signals": [
+          "conditional"
+        ],
+        "counts": {
+          "available": 45,
+          "zero_limit_visible": 0,
+          "reads": 1,
+          "characters": 45,
+          "whole": 1,
+          "full": 0,
+          "extra_lines": 2,
+          "extra_chars": 18,
+          "needed_returned": 2,
+          "necessary_chars": 27,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N06",
+        "phase": 1,
+        "kind": "conflict",
+        "suite": "main",
+        "state": "conflict-review",
+        "signals": [
+          "conditional",
+          "potential-conflict"
+        ],
+        "counts": {
+          "available": 45,
+          "zero_limit_visible": 0,
+          "reads": 1,
+          "characters": 45,
+          "whole": 1,
+          "full": 0,
+          "extra_lines": 2,
+          "extra_chars": 18,
+          "needed_returned": 2,
+          "necessary_chars": 27,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N10",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 11,
+          "zero_limit_visible": 0,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N10",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "lexical-gap",
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 11,
+          "zero_limit_visible": 0,
+          "reads": 1,
+          "characters": 11,
+          "whole": 1,
+          "full": 1,
+          "extra_lines": 1,
+          "extra_chars": 11,
+          "insufficient_chars": 11,
+          "empty_chars": 11
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N15",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 21,
+          "zero_limit_visible": 0,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N15",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "lexical-gap",
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 21,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 21,
+          "whole": 2,
+          "full": 2,
+          "extra_lines": 2,
+          "extra_chars": 21,
+          "insufficient_chars": 21,
+          "empty_chars": 21
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N16",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 7,
+          "zero_limit_visible": 0,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N16",
+        "phase": 2,
+        "kind": "empty",
+        "suite": "main",
+        "state": "insufficient",
+        "signals": [
+          "lexical-gap",
+          "no-grounding"
+        ],
+        "counts": {
+          "available": 7,
+          "zero_limit_visible": 0,
+          "reads": 1,
+          "characters": 7,
+          "whole": 1,
+          "full": 1,
+          "extra_lines": 1,
+          "extra_chars": 7,
+          "insufficient_chars": 7,
+          "empty_chars": 7
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N21",
+        "phase": 2,
+        "kind": "candidate",
+        "suite": "stress",
+        "state": "conflict-review",
+        "signals": [
+          "change",
+          "potential-conflict"
+        ],
+        "counts": {
+          "available": 29,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 29,
+          "whole": 2,
+          "full": 0,
+          "needed_returned": 1,
+          "necessary_chars": 15,
+          "extra_lines": 1,
+          "extra_chars": 14,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N21",
+        "phase": 2,
+        "kind": "candidate",
+        "suite": "stress",
+        "state": "review",
+        "signals": [
+          "change"
+        ],
+        "counts": {
+          "available": 29,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 29,
+          "whole": 2,
+          "full": 0,
+          "needed_returned": 1,
+          "necessary_chars": 15,
+          "extra_lines": 1,
+          "extra_chars": 14,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      }
+    },
+    {
+      "first": {
+        "case": "N22",
+        "phase": 2,
+        "kind": "candidate",
+        "suite": "stress",
+        "state": "review",
+        "signals": [],
+        "counts": {
+          "available": 25,
+          "zero_limit_visible": 0,
+          "reads": 1,
+          "characters": 11,
+          "whole": 1,
+          "full": 0,
+          "extra_lines": 1,
+          "extra_chars": 11,
+          "insufficient_chars": 0,
+          "empty_chars": 0
+        }
+      },
+      "later": {
+        "case": "N22",
+        "phase": 2,
+        "kind": "candidate",
+        "suite": "stress",
+        "state": "insufficient",
+        "signals": [
+          "lexical-gap"
+        ],
+        "counts": {
+          "available": 25,
+          "zero_limit_visible": 0,
+          "reads": 2,
+          "characters": 25,
+          "whole": 2,
+          "full": 1,
+          "extra_lines": 1,
+          "extra_chars": 11,
+          "needed_returned": 1,
+          "necessary_chars": 14,
+          "insufficient_chars": 25,
+          "empty_chars": 0
+        }
+      }
+    }
+  ]
+}

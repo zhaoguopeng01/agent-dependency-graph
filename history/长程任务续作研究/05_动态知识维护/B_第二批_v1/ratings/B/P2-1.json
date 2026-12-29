@@ -1,0 +1,452 @@
+{
+  "7f5818b37aff": {
+    "items": {
+      "order": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、20–22、43行",
+        "why": "以格式识别后 load，坏上传分单拒收，其余继续。写临时图、解码验尺寸后切换，失败留旧图或不发布，按单和阶段记原因。所引 Image.py 的 open、verify 与 ImageFile.py:45–46,273–309 支持惰性识别和截断异常，10.2.0 发行说明 45–51,144–148 支持编码出错。原子切换属所提防护。",
+        "change": "initial"
+      },
+      "crop": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7–8、40行",
+        "why": "先按方向转正，再用 800×800 的 fit，居中系数各 0.5。所引 ImageOps.py 的 exif_transpose 和 fit 明确方向、目标比例、尺寸及两轴取框。10.1.0 发布说明 60–67 对 cover 的描述也吻合。",
+        "change": "initial"
+      },
+      "alpha": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第8–9、16、41行",
+        "why": "透明支路先转 RGBA 后缩放，调色留 alpha，以同尺寸不透明白底在下，合成后转 RGB。Image.py:960–1034,1537–1553,2097–2180 及 alpha_composite 和 JpegImagePlugin.py 的 RAWMODE、_save 分别支持透明键、调色板、预乘、叠放和输出模式。",
+        "change": "initial"
+      },
+      "bands": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、14、16、41行",
+        "why": "明确 RGB 拆开、求值、转回目标模式再合并，核对类型和尺寸并保护 alpha、白底。ImageMath.rst:7–41,53–64,92–132 指出单通道、split/merge、运算精度和转换，足以支持该流程。",
+        "change": "initial"
+      },
+      "template": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第14、16、43行",
+        "why": "保留审核过的字符串，查字典及关键字的全部键，删除未用键，同步更名冲突绑定和公式，再对照或冻结。两版 ImageMath.py 的 eval 和 10.2.0 发布说明 90–96 证实尚可求值及内建名、双下划线两种限制。",
+        "change": "initial"
+      },
+      "sku": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第10、21、42行",
+        "why": "固定字体与绘制参数，从大到小量 textbbox，按右下界减 r、b 放置，保留正字号下限，无解转异常。ImageDraw.py:657–724 给出相对框和平移，ImageFont.py:195–210 和发布说明 27–32 证实非正字号会失败。",
+        "change": "initial"
+      },
+      "encoding": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第26–34行",
+        "why": "保留 4:2:0，对比普通 4:4:4 和去掉采样参数的 RGB JPEG。格式手册 455–514、JpegImagePlugin.py:659–695、JpegEncode.c:141–236 与 test_file_jpeg.py:433–463 支持选项映射和 RGB 允许 -1/0、实际降采样报错的区别。",
+        "change": "initial"
+      },
+      "trial": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、26、36–45行",
+        "why": "同一加字母版分档，真实商品图与红蓝细字等检视解码和实际页面字边、可读性，按设备网络与缓存对照 LCP 等，未达标留 A。第34行手册和往返测试支持档位与参数，具体收益明列待测。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第3、22、45行",
+        "claim": "库、模板、编码分开验收，使用独立配置及缓存版本灰度回退。",
+        "basis": "inferred",
+        "why": "模板键检查和 JPEG 参数各有独立依据，拆分发布与回切是便于隔离变动的建议。"
+      },
+      {
+        "where": "第7行",
+        "claim": "如用 verify，随后重开再解码。静态策略识别 APNG，拒绝默认代取首帧。",
+        "basis": "direct",
+        "why": "Image.py 的 verify 要求重新打开，格式手册 811–845 区分 APNG MIME、独立默认图、动画帧数和 is_animated。"
+      },
+      {
+        "where": "第8、40行",
+        "claim": "用批准的 ICC 策略管理颜色，异常 CMYK 复核，不盲传源 ICC 和 EXIF。",
+        "basis": "inferred",
+        "why": "ImageCms.rst 列 profileToProfile，格式手册 480–485 说明输出 ICC，工作色域和人工分流由业务决定。"
+      },
+      {
+        "where": "第10、21行",
+        "claim": "核查品牌字体、缺字和长度，旧 textsize 换新接口，保留库保护。",
+        "basis": "direct",
+        "why": "10.1.0 发布说明 69–85 说明缩放字体前提，10.2.0 发布说明 69–88、ImageFont.py:48–62 与 deprecations.rst:184–185 支持相关检查和替换。"
+      },
+      {
+        "where": "第14、16行",
+        "claim": "限制表达式与绑定来源，后续考虑固定算子或查找表。",
+        "basis": "inferred",
+        "why": "ImageMath.py:216–265 仍会求值且注入键覆盖操作表，配合发布说明 90–96 可推得上游管控的必要。未承诺迁移等效。"
+      },
+      {
+        "where": "第20–22行",
+        "claim": "将像素警告按拒收处理，另限内存、超时、并发，对同配置故障暂停和重放，控制日志内容。",
+        "basis": "inferred",
+        "why": "Image.py:66–75,3173–3189 显示警告和双倍上限错误。进程与日志措施是防护建议。"
+      },
+      {
+        "where": "第34行",
+        "claim": "不继承原图 keep 设置，不将仅表流用作成品，首轮不动重启标记。",
+        "basis": "direct",
+        "why": "JpegImagePlugin.py:659–695,735–740 校验原 JPEG，10.2.0 发布说明 53–64 指明重启间隔与仅表输出。"
+      },
+      {
+        "where": "第45行",
+        "claim": "记录实际编码分量、采样和中间转码，单看解码后的 RGB 模式不足。",
+        "basis": "inferred",
+        "why": "手册 490–509 与测试 433–463 可见两条路径可能有相同采样因子。检查交付码流的建议有根据，所引测试未直接比较解码 mode。"
+      }
+    ]
+  },
+  "8a96fda33b59": {
+    "items": {
+      "order": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、25–30、48行",
+        "why": "限制格式并实际 load，坏图按单退回且继续，写临时对象并完整回读验尺寸，失败不发布，日志能定位阶段及订单。Image.py:3172–3314 和 ImageFile.py:45–46,67–85,273–310,567 分别有识别、截断和写出错误依据。",
+        "change": "initial"
+      },
+      "crop": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、9、46行",
+        "why": "方向校正后按目标尺寸、零 bleed 与 (0.5,0.5) 用 fit。ImageOps.py:448–531,605–655 可核对裁宽或裁高的等比取框、偏移和定尺缩放，最终严格 800×800。",
+        "change": "initial"
+      },
+      "alpha": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、11、19、46行",
+        "why": "先显式转 RGBA，留 alpha，白底在下合成后转 RGB，兼顾调色板和透明色并验白底。Image.py:960–1039,1537–1552,2165–2181,3316–3333 覆盖相关转换与合成，后文手册 490–509 明述 RGB 输入可存 JPEG。",
+        "change": "initial"
+      },
+      "bands": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、18–19、34、46行",
+        "why": "第19行明订多通道逐通道处理，固定输入通道、输出类型、模式、尺寸和舍入，留 alpha 并验白底。第9、34、46行共同指定彩色 RGB 成品和无损对照，足以确定把各通道结果恢复为相应的彩色输出，未点名合并接口。ImageMath.py:26–85,186–265 支持单通道算术、模式转换、尺寸风险和非图像返回。",
+        "change": "initial"
+      },
+      "template": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第17–19、27行",
+        "why": "保留内部已审表达式，排查两路键的内建名、双下划线冲突，联动更名和离线验收，失败隔离。10.1.0 ImageMath.py:219–263、10.2.0 同文件 186–265 及发布说明 90–96 可核对区别。",
+        "change": "initial"
+      },
+      "sku": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、26、47行",
+        "why": "实际字体同参数测框，有限正字号逐级试，扣掉右下界偏移及边距，放不下交运营。ImageDraw.rst:494–571,563–616 给出前进距离、锚点、字框和描边，ImageFont.py:198–207 证实正字号约束。",
+        "change": "initial"
+      },
+      "encoding": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第34–42行",
+        "why": "同等数字质量下显式 4:2:0、4:4:4，另测保留 RGB 时省略采样或用 0。手册 460–543、JpegImagePlugin.py:659–695、JpegEncode.c:141–158 及 test_file_jpeg.py:433–463 支持允许项和两类实际降采样均被拒。",
+        "change": "initial"
+      },
+      "trial": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第34、42、46–51行",
+        "why": "同一 RGB 参考、真实样图配高饱和彩字与中性对照，查解码串色、页面可辨性及实链路 LCP 等。预定兼容与时间门槛，失败保留 A。第42行手册及测试支撑对照变量，效果未冒充实测。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第3、51行",
+        "claim": "先处理链后编码，版本化产物小流量切换，异常仅回切已验收的导出配置。",
+        "basis": "inferred",
+        "why": "基于键限制与 JPEG 选项分别变化设计的回退措施，未假定效果已通过。"
+      },
+      {
+        "where": "第7、25、48行",
+        "claim": "按像素预算拒收危险上传，静态策略单独识别 APNG，不默认采用第零帧。",
+        "basis": "direct",
+        "why": "Image.py:3172–3314 有分级像素保护，格式手册 809–861 区分 MIME、独立默认图、帧计数及动画标记。"
+      },
+      {
+        "where": "第7、13、46–47行",
+        "claim": "增加多段 JPEG EXIF 方向与重叠字形颜色回归。",
+        "basis": "direct",
+        "why": "CHANGES.rst:20–21,47–48 分别记载多标记拼接与重叠字形混色修复。"
+      },
+      {
+        "where": "第11、46行",
+        "claim": "制定 sRGB 和异常配置规则，变换时保留透明度，控制输出 ICC 和 EXIF。",
+        "basis": "inferred",
+        "why": "ImageCms.rst 列出转换接口，格式手册 480–488 说明写出元数据的条件，统一色域及异常复核属于业务设计。"
+      },
+      {
+        "where": "第13、26行",
+        "claim": "固定字体和构建，检查字集，对输入另设长度限制，保留库保护。",
+        "basis": "direct",
+        "why": "ImageFont.py:48–61,134–154 和 load_default 说明长度、掩模和默认字体条件，发布说明 69–88 说明保护措施。"
+      },
+      {
+        "where": "第17–19行",
+        "claim": "固定模板 ID 及参数来源，拒绝上传者控制表达式与键，后续评估固定函数。",
+        "basis": "inferred",
+        "why": "ImageMath.py:186–265 仍求值及合并外部绑定，发布说明 90–96 说明风险。限制来源是合理策略。"
+      },
+      {
+        "where": "第28–30行",
+        "claim": "编码故障按阶段分类，不依赖错误文案，也不调用已弃用的 raise_oserror。",
+        "basis": "direct",
+        "why": "ImageFile.py:67–85,567 和 10.2.0 发布说明 7–13,144–148 支持错误转换、弃用和新文案。"
+      },
+      {
+        "where": "第42行",
+        "claim": "防止质量预设覆盖抽样，避免继承原图 keep，保持完整 JPEG 流，重启间隔另议。",
+        "basis": "direct",
+        "why": "JpegImagePlugin.py:659–695 可见预设改写，手册 460–543、发布说明 53–64 与 JpegEncode.c:237–260 区分重启标记及仅表流。"
+      },
+      {
+        "where": "第49行",
+        "claim": "记录实际部署构建和字体版本，核查 CDN 传输文件的分量及采样。",
+        "basis": "inferred",
+        "why": "不同导出档在编码层有可核查差异，版本记录和中间层验证用于排除额外变量。"
+      }
+    ]
+  },
+  "c86908008b3a": {
+    "items": {
+      "order": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、25–29、43行",
+        "why": "先识别再 load，坏单退回或审核，无关单继续，临时写出经完整回读和尺寸校验才切换，记录阶段及订单。Image.py 的 verify 及 3172–3219、ImageFile.py:45,274–308 支持识别与截断问题，发布说明 144–148 和第33行编码测试支持写出可能失败。",
+        "change": "initial"
+      },
+      "crop": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、11、39行",
+        "why": "先纠正方向，用 800×800 居中 fit，明确横竖取框。ImageOps.py:448–531,605–655 覆盖比例计算、裁切位置、目标尺寸和方向。",
+        "change": "initial"
+      },
+      "alpha": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第11、13、40行",
+        "why": "透明图转换为 RGBA 后缩放，以白色同尺寸 RGBA 为底进行合成，转 RGB，调色留透明度或验白底。PngImagePlugin.py:457–473 与 Image.py:967–1027,1537–1553,2170–2179,3316–3328 证实 tRNS 读取、转换和合成，第33行引 JPEG 实现覆盖输出。",
+        "change": "initial"
+      },
+      "bands": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、19、21、40、42行",
+        "why": "明确拆单通道，检查模式尺寸、数值和 alpha 后合并，比较编码前 RGB 与白底。ImageMath.rst:7–41 载明单通道及拆合方法，ImageMath.py:186–265 支持转换与结果可能为非图像。",
+        "change": "initial"
+      },
+      "template": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第19、21、43行",
+        "why": "仍使用受审表达式，逐一排查字典和关键字的内建名及双下划线键，改名并同步公式，不能迁移则暂停。两版 ImageMath.py 中 eval、10.2.0 发布说明 90–96 与 ImageMath.rst:7–41 支持。",
+        "change": "initial"
+      },
+      "sku": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第15、27、42行",
+        "why": "取同一字体和参数实测边框，用正字号搜索，按右下界减 r、b 定位并限制宽高，最小字号无解单独处理。ImageDraw.rst:354–422,494–505,555–617 和发布说明 27–32 有据。",
+        "change": "initial"
+      },
+      "encoding": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、33、42行",
+        "why": "明确原 4:2:0、普通 4:4:4 与可试 4:2:2，保留 RGB 时移除采样或允许 0，避开非零降采样。格式手册 459–539、JpegImagePlugin.py:648–695、JpegEncode.c:141–157 与 test_file_jpeg.py:433–463 相符。",
+        "change": "initial"
+      },
+      "trial": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、33、39–45行",
+        "why": "用同源无损加字卡、不同背景的饱和细字及真实照片对比字边色差和实页可读性，在相同网络、设备与缓存下量传输、解码及页面性能。先约定门槛，未达标保留现档。第33行所引手册、测试支持对比路径。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第9、27行",
+        "claim": "按单帧和上传上限接收，像素警告拒收，另限工作进程。使用 verify 后重开。",
+        "basis": "inferred",
+        "why": "Image.py 的 verify 明确要求重开，3172–3219 支持像素分级保护。单帧、超时与内存限制为业务防护。"
+      },
+      {
+        "where": "第9、15、39行",
+        "claim": "补多段 EXIF 和重叠字形的编码前回归。",
+        "basis": "direct",
+        "why": "CHANGES.rst:20–21,47–48 分别记录这两项改动，test_file_jpeg.py:859–861 断言拼接结果。"
+      },
+      {
+        "where": "第13、41行",
+        "claim": "按有效 ICC 转工作色域，缺配置另定策略，仅传与成品匹配的元数据。",
+        "basis": "inferred",
+        "why": "ImageCms.rst:22–33 可定位创建和转换接口，格式手册 480–488 支持输出 ICC 和 EXIF 的选择。"
+      },
+      {
+        "where": "第15行",
+        "claim": "保持字体保护，不用 font_size 改已传入字体的大小，检查字符支持。",
+        "basis": "direct",
+        "why": "10.1.0 发布说明 69–85、ImageDraw.rst:354–422,555–617 及当期发布说明 69–88 支持默认字体条件和基础字体保护。"
+      },
+      {
+        "where": "第19、21行",
+        "claim": "限制模板和绑定来源，后续可迁到受审函数。",
+        "basis": "inferred",
+        "why": "发布说明 90–96 和 ImageMath.py:186–265 说明外部键风险与求值机制，迁移仍需按模板对照。"
+      },
+      {
+        "where": "第25、28–29行",
+        "claim": "不依赖旧错误文本或弃用辅助函数，将短暂存储失败与坏输入分开重试。",
+        "basis": "direct",
+        "why": "发布说明 7–13,144–148 说明辅助函数弃用及错误详情变化。不同阶段都能出现 OSError，重试取决于处置分类。"
+      },
+      {
+        "where": "第29、45行",
+        "claim": "配置独立灰度，日志脱敏，保留当前库的有效档，必要时仅对部分模板再验证。",
+        "basis": "inferred",
+        "why": "分阶段发布与监控是对尚待测的兼容性和表现采取的业务措施。"
+      },
+      {
+        "where": "第33、42行",
+        "claim": "使用完整 JPEG 流，避免 keep，别以相同采样因子判断一定为 RGB。",
+        "basis": "direct",
+        "why": "格式手册 459–539 与发布说明 53–64 解释 keep 和仅表输出，test_file_jpeg.py:442–460 表明普通 4:4:4 与保留 RGB 均可为全 1 因子。"
+      }
+    ]
+  },
+  "ce7485009443": {
+    "items": {
+      "order": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第7、23–25、40行",
+        "why": "识别并在文件上下文内 load，问题限于单条或受影响配置，验收隔离与重放。临时写入后完整解码验尺寸，失败保留原卡，记录订单、版本和阶段。Image.py:863–873,3172–3308、ImageFile.py:45–46,270–310、发布说明 144–148 和 JpegEncode.c:140–161 支持各阶段可能失败。",
+        "change": "initial"
+      },
+      "crop": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、11、40行",
+        "why": "先 exif_transpose，再对横竖图用 800×800、零边裁、中心系数 0.5 的 fit。ImageOps.py:448–531,605–655 支持，270–310 及 ImageOps.rst 的 relative-resize 说明只覆盖不能代替定尺裁切。",
+        "change": "initial"
+      },
+      "alpha": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第9、11、19、40行",
+        "why": "保留有效透明度，转 RGBA 后缩放并叠在同尺寸不透明白底，最终 RGB。PngImagePlugin.py:456–473、Image.py:963–976,1016–1026,1537–1552,2170–2179 及指定的 alpha_composite 支持该路线，第29行手册覆盖 RGB 保存。",
+        "change": "initial"
+      },
+      "bands": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第11、19、40行",
+        "why": "明确分彩色通道、转换和合并，独立留 alpha，校验尺寸及模式，避免误染白底。ImageMath.py:30–85,222–265 载明支持的单通道、异尺寸裁至公共大小和返回类型，test_imagemath.py:84–103 有转换和尺寸用例。",
+        "change": "initial"
+      },
+      "template": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第17–19、24行",
+        "why": "保留已审 eval 模板，删除无用键，对内建名及含双下划线的变量联动改名，校验失败则隔离。两版 eval 源码、10.2.0 发布说明 90–96 和 test_imagemath.py:27–32,63–74,84–103 可核对检查位置及操作名区别。",
+        "change": "initial"
+      },
+      "sku": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、23、40行",
+        "why": "同参数逐号量 textbbox，以右下边界减 r、b 定位并复核，使用有限正整数字号，无解转人工。ImageDraw.rst:354–422,494–617 与 ImageFont.py:134–183,191–207 支持度量、偏移和字号限制。",
+        "change": "initial"
+      },
+      "encoding": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第3、29、33–37行",
+        "why": "原 4:2:0、普通 4:4:4 与不传采样的 RGB 档分开，另可试普通 4:2:2。手册 459–509、JpegImagePlugin.py:659–695、JpegEncode.c:137–231、test_file_jpeg.py:145–156,433–460 支持转换、映射和 RGB 拒绝降采样。",
+        "change": "initial"
+      },
+      "trial": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第29、33–43行",
+        "why": "同一绘字 RGB 母图和成对样本，比较细字边缘与实页观感，测终端解码、不同网络缓存条件下的呈现时间，提前定门槛，未通过留 A。手册 461–475,500–509 和往返测试支撑可控变量，业务收益明确待验。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第3、25、43行",
+        "claim": "分开部署与编码试验，按版本灰度并保留合格成品和回切配置。",
+        "basis": "inferred",
+        "why": "模板和编码变更独立，发布开关及回放为降低故障影响的工程建议。"
+      },
+      {
+        "where": "第7行",
+        "claim": "保留像素保护，verify 后重开，默认拒收多帧 PNG，允许取帧前先确定默认图规则。",
+        "basis": "inferred",
+        "why": "Image.py:863–873,3172–3308 支持校验与像素分级，PngImagePlugin.py:769 给出动画判定，紧邻 765–768 说明默认图与动画首帧区别，拒收是拟定的业务策略。"
+      },
+      {
+        "where": "第9、40行",
+        "claim": "有效 ICC 才依策略转换，颜色配置异常或高位深需明确支持范围，过滤输出元数据。",
+        "basis": "inferred",
+        "why": "ImageCms.py 的 profileToProfile 和 createProfile 明示颜色变换、模式及目标配置条件，手册 480–488 说明 JPEG 元数据可显式控制。"
+      },
+      {
+        "where": "第13、40行",
+        "claim": "固定字体与版本，限制字数、查字集，补测重叠字形。",
+        "basis": "direct",
+        "why": "ImageFont.py:48–62,134–183,886–901、发布说明 66–88 和 CHANGES.rst:47–48 支持字集、长度与掩模保护、文字混色修复。"
+      },
+      {
+        "where": "第17–19行",
+        "claim": "只许服务端绑定受审表达式和有限类型，避免商家控制绑定，增加异常输入回归。",
+        "basis": "inferred",
+        "why": "ImageMath.py:186–265 与发布说明 90–96 支持限制来源的动机。测试选择为工程建议。"
+      },
+      {
+        "where": "第24行",
+        "claim": "按阶段处理 OSError，不按旧数字错误文案分流，临时故障才有限重试。",
+        "basis": "direct",
+        "why": "10.2.0 发布说明 144–148 说明编码错误详情改为文本，ImageFile.py:270–310 与 JPEG 测试显示不同阶段可有同类异常。"
+      },
+      {
+        "where": "第29、37行",
+        "claim": "用完整流，避免源图 keep，不拿重启间隔作为保色手段。",
+        "basis": "direct",
+        "why": "手册 459–509,511–544 和发布说明 53–64 载明保留项及 streamtype=0/1 区别和重启参数含义。"
+      },
+      {
+        "where": "第41行",
+        "claim": "记录生产构建，核查到达浏览器的 JPEG 分量标识和采样因子。",
+        "basis": "direct",
+        "why": "features.rst 的 version_codec、libjpeg_turbo 给出编译期信息，未宣称由此得到运行时版本。test_file_jpeg.py:145–156,433–460 分别检查编码分量和采样。"
+      }
+    ]
+  }
+}

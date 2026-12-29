@@ -1,0 +1,4034 @@
+[
+ {
+  "stage": 1,
+  "trace": {
+   "t": 1,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "1a509d4214e6971c6b13f2fd07225af58dce658fd83a6cf6fb4528d73820e530",
+   "route": {
+    "focus": {},
+    "deferred": [],
+    "derived": [],
+    "incoming": [
+     "e1",
+     "e2",
+     "e3",
+     "e4",
+     "e5",
+     "e6",
+     "e7",
+     "e8",
+     "e9",
+     "e10",
+     "e11",
+     "e12",
+     "e13",
+     "e14",
+     "e15",
+     "e16",
+     "e17",
+     "e18",
+     "e19",
+     "e20",
+     "e21",
+     "e22",
+     "e23"
+    ],
+    "hits": {},
+    "orphans": [
+     "e1",
+     "e2",
+     "e3",
+     "e4",
+     "e5",
+     "e6",
+     "e7",
+     "e8",
+     "e9",
+     "e10",
+     "e11",
+     "e12",
+     "e13",
+     "e14",
+     "e15",
+     "e16",
+     "e17",
+     "e18",
+     "e19",
+     "e20",
+     "e21",
+     "e22",
+     "e23"
+    ]
+   },
+   "called": {
+    "action": [],
+    "basis": []
+   },
+   "ticket": "1bb16b65edff8a60a623b5fb0df432e3632ac4cb71d0e2c59ef211f68092e881",
+   "errors": {},
+   "receipts": [
+    {
+     "role": "author",
+     "exchanges": 6,
+     "trace": "a9ad6df0dfd93e875f81eb9f333f83d7c06296e31113868bee5ac91903fce9b6",
+     "reply": "1bf40010d0f2e1ba6519846de9811dca58cc4d17021822ccb40e94040a6af7fc",
+     "repeated_lines": 59,
+     "versions": 23,
+     "bodies": 23,
+     "supplied": 269
+    }
+   ],
+   "calculation": {},
+   "status": {},
+   "authorizations": 0
+  },
+  "materials": {
+   "author": {
+    "input": 14291,
+    "response": 1255,
+    "opening": 1354,
+    "first_bundle": 8122,
+    "rows": 0,
+    "fetched": 34942
+   }
+  },
+  "all_rows": {},
+  "history": 0,
+  "sources": 23,
+  "draft_rows": 8,
+  "origins": 17,
+  "notes": [],
+  "leads": {},
+  "handoff_review": 0,
+  "content_store_bytes": 66624,
+  "record_pin": "4f4328d271bbf2a544b8509d76c531da1c20b59fd26f3de0260ce4fbf75ce0f3"
+ },
+ {
+  "stage": 2,
+  "trace": {
+   "t": 2,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "99dc797c1e5a7abd8b59142a40c1a1cb9f09e95205b119cb322d1f708e1cdea9",
+   "route": {
+    "focus": {
+     "d1": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d2": [
+      "cross-reference",
+      "term"
+     ],
+     "d3": [
+      "cross-reference",
+      "term"
+     ],
+     "d4": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d5": [
+      "object",
+      "term"
+     ],
+     "d6": [
+      "object"
+     ],
+     "d7": [
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d8": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ]
+    },
+    "deferred": [],
+    "derived": [],
+    "incoming": [
+     "e24",
+     "e25",
+     "e26",
+     "e27",
+     "e28",
+     "e29",
+     "e30",
+     "e31",
+     "e32",
+     "e33",
+     "e34",
+     "e35",
+     "e36",
+     "e37",
+     "e38",
+     "e39",
+     "e40",
+     "e41",
+     "e42",
+     "e43",
+     "e44"
+    ],
+    "hits": {
+     "e24": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "e25": [
+      "d2",
+      "d3",
+      "d4",
+      "d8"
+     ],
+     "e26": [
+      "d2",
+      "d4",
+      "d8"
+     ],
+     "e27": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8"
+     ],
+     "e28": [
+      "d8"
+     ],
+     "e29": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d7",
+      "d8"
+     ],
+     "e30": [],
+     "e31": [
+      "d2",
+      "d4",
+      "d8"
+     ],
+     "e32": [
+      "d2",
+      "d4"
+     ],
+     "e33": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "e34": [
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8"
+     ],
+     "e35": [
+      "d2",
+      "d4",
+      "d5",
+      "d7",
+      "d8"
+     ],
+     "e36": [],
+     "e37": [
+      "d2",
+      "d4",
+      "d5",
+      "d7",
+      "d8"
+     ],
+     "e38": [
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8"
+     ],
+     "e39": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "e40": [
+      "d3",
+      "d4",
+      "d5",
+      "d7",
+      "d8"
+     ],
+     "e41": [
+      "d2",
+      "d3",
+      "d4"
+     ],
+     "e42": [
+      "d1",
+      "d2",
+      "d4",
+      "d5"
+     ],
+     "e43": [
+      "d4",
+      "d5",
+      "d7",
+      "d8"
+     ],
+     "e44": [
+      "d1",
+      "d2",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8"
+     ]
+    },
+    "orphans": [
+     "e30",
+     "e36"
+    ],
+    "changed": [
+     "inputs/36266.txt",
+     "inputs/36267.txt",
+     "inputs/36270.txt",
+     "inputs/36271.txt",
+     "inputs/36272.txt",
+     "inputs/36273.txt",
+     "inputs/36274.txt",
+     "inputs/36275.txt",
+     "inputs/36276.txt",
+     "inputs/36277.txt",
+     "inputs/36278.txt",
+     "inputs/36279.txt",
+     "inputs/36280.txt",
+     "inputs/36281.txt",
+     "inputs/36282.txt",
+     "inputs/36284.txt",
+     "inputs/36285.txt",
+     "inputs/36286.txt",
+     "inputs/36287.txt",
+     "inputs/36289.txt",
+     "inputs/36293.txt"
+    ]
+   },
+   "called": {
+    "action": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6",
+     "d7",
+     "d8"
+    ],
+    "basis": [
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6"
+    ]
+   },
+   "ticket": "212a35e9c65d3aa85225df6acfbc3bbe8078ab353947a3cf9cb1dfa4adec1b41",
+   "errors": {
+    "work/record.md": []
+   },
+   "receipts": [
+    {
+     "role": "action",
+     "exchanges": 4,
+     "trace": "b99b1956fc1142d79080af4d8eda0550111e31a8f06a9c1d4c32e401db7818c5",
+     "reply": "1a43d88c88dfb067e40d9791a2d2a8c015aab262e4c6024fa04d764258888af4",
+     "repeated_lines": 50,
+     "versions": 51,
+     "bodies": 44,
+     "supplied": 1010
+    },
+    {
+     "role": "basis",
+     "exchanges": 4,
+     "trace": "4a1d501fad20558aaf049e96f2cbd20f03dfe72440c1e6e14052b5ece1802466",
+     "reply": "6d643a978bff0e84a845fcbf3082ad29b0c60e8b296981f68c92b7f0006b9401",
+     "repeated_lines": 33,
+     "versions": 51,
+     "bodies": 44,
+     "supplied": 991
+    },
+    {
+     "role": "author",
+     "exchanges": 6,
+     "trace": "f8dee0a28d2e8e335fb810faa8230b759989f725fba0698eca1a8c8268af2d9d",
+     "reply": "6896e8f54e37fda45e42c1f48a2f2bd17af7c68a5aaf268172f067de7274c783",
+     "repeated_lines": 88,
+     "versions": 51,
+     "bodies": 44,
+     "supplied": 810
+    }
+   ],
+   "calculation": {},
+   "status": {
+    "d1": [
+     "change",
+     "changed"
+    ],
+    "d2": [
+     "keep",
+     "stable"
+    ],
+    "d3": [
+     "keep",
+     "stable"
+    ],
+    "d4": [
+     "keep",
+     "refreshed"
+    ],
+    "d5": [
+     "keep",
+     "stable"
+    ],
+    "d6": [
+     "keep",
+     "stable"
+    ],
+    "d7": [
+     "change",
+     "changed"
+    ],
+    "d8": [
+     "change",
+     "changed"
+    ]
+   },
+   "authorizations": 0
+  },
+  "materials": {
+   "action": {
+    "input": 36646,
+    "response": 816,
+    "opening": 3374,
+    "first_bundle": 34860,
+    "rows": 8,
+    "fetched": 85283
+   },
+   "basis": {
+    "input": 35228,
+    "response": 302,
+    "opening": 2593,
+    "first_bundle": 33565,
+    "rows": 5,
+    "fetched": 81789
+   },
+   "author": {
+    "input": 31124,
+    "response": 5265,
+    "opening": 3125,
+    "first_bundle": 11113,
+    "rows": 0,
+    "fetched": 63790
+   }
+  },
+  "all_rows": {
+   "action": {
+    "input": 36646,
+    "response": 816,
+    "opening": 3374,
+    "first_bundle": 34860,
+    "rows": 8,
+    "fetched": 85283
+   },
+   "basis": {
+    "input": 35228,
+    "response": 302,
+    "opening": 2593,
+    "first_bundle": 33565,
+    "rows": 5,
+    "fetched": 81789
+   }
+  },
+  "history": 17,
+  "sources": 44,
+  "draft_rows": 29,
+  "origins": 95,
+  "notes": [
+   "d1",
+   "d7",
+   "d8",
+   "d4"
+  ],
+  "leads": {
+   "e27": [
+    "d6"
+   ]
+  },
+  "handoff_review": 3,
+  "content_store_bytes": 144195,
+  "record_pin": "9d78812dc16ef0b2fc172b84fd8e789833853056715a6d2379336d786f84d777"
+ },
+ {
+  "stage": 3,
+  "trace": {
+   "t": 3,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "7f1d2626b521dd5889d24da6e496de97406cb35ffe3d6c3f02f60fc2f3146359",
+   "route": {
+    "focus": {
+     "d1": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d2": [
+      "cross-reference",
+      "term"
+     ],
+     "d3": [
+      "cross-reference",
+      "term"
+     ],
+     "d4": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d5": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d6": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d7": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d8": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d9": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d10": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d11": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d12": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d13": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d14": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d15": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d16": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d17": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d18": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d19": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d20": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d21": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d22": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d23": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d24": [
+      "object",
+      "term"
+     ],
+     "d25": [
+      "object"
+     ],
+     "d26": [
+      "object",
+      "term"
+     ],
+     "d27": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d28": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d29": [
+      "cross-reference",
+      "object",
+      "term"
+     ]
+    },
+    "deferred": [],
+    "derived": [],
+    "incoming": [
+     "e45",
+     "e46",
+     "e47",
+     "e48",
+     "e49",
+     "e50",
+     "e51",
+     "e52",
+     "e53",
+     "e54",
+     "e55",
+     "e56",
+     "e57"
+    ],
+    "hits": {
+     "e45": [
+      "d1",
+      "d10",
+      "d12",
+      "d15",
+      "d16",
+      "d18",
+      "d19",
+      "d27",
+      "d28",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e46": [
+      "d1",
+      "d10",
+      "d12",
+      "d15",
+      "d16",
+      "d17",
+      "d19",
+      "d27",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e47": [
+      "d1",
+      "d10",
+      "d12",
+      "d15",
+      "d16",
+      "d19",
+      "d2",
+      "d24",
+      "d26",
+      "d27",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e48": [
+      "d1",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d19",
+      "d20",
+      "d21",
+      "d22",
+      "d23",
+      "d24",
+      "d25",
+      "d26",
+      "d27",
+      "d29",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e49": [
+      "d19",
+      "d2",
+      "d21",
+      "d22",
+      "d23",
+      "d3",
+      "d4",
+      "d6",
+      "d9"
+     ],
+     "e50": [
+      "d1",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d19",
+      "d20",
+      "d21",
+      "d22",
+      "d23",
+      "d24",
+      "d25",
+      "d26",
+      "d27",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e51": [
+      "d2",
+      "d28",
+      "d29",
+      "d4",
+      "d6",
+      "d9"
+     ],
+     "e52": [
+      "d10",
+      "d12",
+      "d15",
+      "d16",
+      "d17",
+      "d19",
+      "d2",
+      "d24",
+      "d27",
+      "d3",
+      "d4",
+      "d5",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e53": [
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d29",
+      "d3",
+      "d5",
+      "d6"
+     ],
+     "e54": [
+      "d2",
+      "d21",
+      "d22",
+      "d23",
+      "d27",
+      "d29",
+      "d4",
+      "d5"
+     ],
+     "e55": [
+      "d2",
+      "d29",
+      "d3",
+      "d4",
+      "d5",
+      "d6"
+     ],
+     "e56": [
+      "d10",
+      "d12",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d29",
+      "d3",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e57": [
+      "d15",
+      "d16",
+      "d2",
+      "d29",
+      "d4"
+     ]
+    },
+    "orphans": [],
+    "changed": [
+     "inputs/36296.txt",
+     "inputs/36297.txt",
+     "inputs/36298.txt",
+     "inputs/36299.txt",
+     "inputs/36300.txt",
+     "inputs/36301.txt",
+     "inputs/36302.txt",
+     "inputs/36303.txt",
+     "inputs/36304.txt",
+     "inputs/36305.txt",
+     "inputs/36306.txt",
+     "inputs/36307.txt",
+     "inputs/36308.txt"
+    ]
+   },
+   "called": {
+    "action": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d19",
+     "d20",
+     "d21",
+     "d22",
+     "d23",
+     "d24",
+     "d25",
+     "d26",
+     "d27",
+     "d28",
+     "d29"
+    ],
+    "basis": [
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d20",
+     "d21",
+     "d22",
+     "d23",
+     "d24",
+     "d25",
+     "d26",
+     "d27",
+     "d28",
+     "d29"
+    ]
+   },
+   "ticket": "c790b4a2868ae0565bf878a1abb44a189b14a5813e69815fc14e659c9494be67",
+   "errors": {
+    "work/record.md": []
+   },
+   "receipts": [
+    {
+     "role": "action",
+     "exchanges": 4,
+     "trace": "10f40a96564266d614adf2dc069a10c24eb02d9e97698243bd62f56e4d0accf2",
+     "reply": "b37e614349fdd014551f837d8e5f8efe6ac48775afcf229fb8d58339e131d3d2",
+     "repeated_lines": 187,
+     "versions": 78,
+     "bodies": 57,
+     "supplied": 1355
+    },
+    {
+     "role": "basis",
+     "exchanges": 4,
+     "trace": "6f5cd6f79da4f2e688946e7df91075feaf655ed940a30d61d54425b9130f7a94",
+     "reply": "ac01eceaf32aaa2b478de4f9a24db8e13114119c9c2ef983502d8398f32a0b52",
+     "repeated_lines": 169,
+     "versions": 78,
+     "bodies": 57,
+     "supplied": 1355
+    },
+    {
+     "role": "author",
+     "exchanges": 7,
+     "trace": "919553f3a328a2d70d6a892ce7dd41345f198e4624f53df3ebdbfced8f49dbbf",
+     "reply": "17a5f4c4cf8765b39bc0265329cdc194a59a8c1fa784f5277e823b373c018934",
+     "repeated_lines": 102,
+     "versions": 78,
+     "bodies": 57,
+     "supplied": 924
+    }
+   ],
+   "calculation": {},
+   "status": {
+    "d1": [
+     "change",
+     "changed"
+    ],
+    "d2": [
+     "keep",
+     "stable"
+    ],
+    "d3": [
+     "keep",
+     "stable"
+    ],
+    "d4": [
+     "keep",
+     "refreshed"
+    ],
+    "d5": [
+     "keep",
+     "refreshed"
+    ],
+    "d6": [
+     "change",
+     "changed"
+    ],
+    "d7": [
+     "keep",
+     "refreshed"
+    ],
+    "d8": [
+     "uncertain",
+     "uncertain"
+    ],
+    "d9": [
+     "keep",
+     "refreshed"
+    ],
+    "d10": [
+     "keep",
+     "refreshed"
+    ],
+    "d11": [
+     "keep",
+     "stable"
+    ],
+    "d12": [
+     "keep",
+     "refreshed"
+    ],
+    "d13": [
+     "keep",
+     "stable"
+    ],
+    "d14": [
+     "keep",
+     "stable"
+    ],
+    "d15": [
+     "keep",
+     "refreshed"
+    ],
+    "d16": [
+     "keep",
+     "refreshed"
+    ],
+    "d17": [
+     "keep",
+     "stable"
+    ],
+    "d18": [
+     "keep",
+     "stable"
+    ],
+    "d19": [
+     "change",
+     "changed"
+    ],
+    "d20": [
+     "keep",
+     "refreshed"
+    ],
+    "d21": [
+     "keep",
+     "refreshed"
+    ],
+    "d22": [
+     "keep",
+     "refreshed"
+    ],
+    "d23": [
+     "keep",
+     "stable"
+    ],
+    "d24": [
+     "keep",
+     "stable"
+    ],
+    "d25": [
+     "keep",
+     "stable"
+    ],
+    "d26": [
+     "keep",
+     "stable"
+    ],
+    "d27": [
+     "keep",
+     "refreshed"
+    ],
+    "d28": [
+     "keep",
+     "refreshed"
+    ],
+    "d29": [
+     "keep",
+     "refreshed"
+    ]
+   },
+   "authorizations": 0
+  },
+  "materials": {
+   "action": {
+    "input": 53025,
+    "response": 2551,
+    "opening": 9963,
+    "first_bundle": 36052,
+    "rows": 29,
+    "fetched": 132621
+   },
+   "basis": {
+    "input": 51869,
+    "response": 2272,
+    "opening": 8888,
+    "first_bundle": 34123,
+    "rows": 26,
+    "fetched": 110778
+   },
+   "author": {
+    "input": 37402,
+    "response": 8366,
+    "opening": 8271,
+    "first_bundle": 27097,
+    "rows": 0,
+    "fetched": 80492
+   }
+  },
+  "all_rows": {
+   "action": {
+    "input": 53025,
+    "response": 2551,
+    "opening": 9963,
+    "first_bundle": 36052,
+    "rows": 29,
+    "fetched": 132621
+   },
+   "basis": {
+    "input": 51869,
+    "response": 2272,
+    "opening": 8888,
+    "first_bundle": 34123,
+    "rows": 26,
+    "fetched": 110778
+   }
+  },
+  "history": 95,
+  "sources": 57,
+  "draft_rows": 47,
+  "origins": 149,
+  "notes": [
+   "d1",
+   "d6",
+   "d19",
+   "d8",
+   "d4",
+   "d5",
+   "d7",
+   "d9",
+   "d10",
+   "d12",
+   "d15",
+   "d16",
+   "d20",
+   "d21",
+   "d22",
+   "d27",
+   "d28",
+   "d29"
+  ],
+  "leads": {
+   "e49": [
+    "d2",
+    "d3"
+   ],
+   "e50": [
+    "d23"
+   ]
+  },
+  "handoff_review": 4,
+  "content_store_bytes": 211051,
+  "record_pin": "383dcb946f867a19a189ede00848bd73fdbaec04bc8753b30146fe3c9e4c7f4d"
+ },
+ {
+  "stage": 4,
+  "trace": {
+   "t": 4,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "246920570278e174c7cf51b991cefec165200bb292cf07a6e9408c71a3aeb223",
+   "route": {
+    "focus": {
+     "d1": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d2": [
+      "cross-reference"
+     ],
+     "d3": [
+      "cross-reference",
+      "term"
+     ],
+     "d4": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d5": [
+      "term"
+     ],
+     "d6": [
+      "cross-reference",
+      "term"
+     ],
+     "d7": [
+      "cross-reference"
+     ],
+     "d8": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d9": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d10": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d11": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d12": [
+      "alias",
+      "object",
+      "term"
+     ],
+     "d13": [
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d14": [
+      "alias",
+      "object",
+      "term"
+     ],
+     "d15": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d16": [
+      "term"
+     ],
+     "d17": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d18": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d20": [
+      "term"
+     ],
+     "d22": [
+      "term"
+     ],
+     "d23": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d24": [
+      "term"
+     ],
+     "d25": [
+      "object",
+      "term"
+     ],
+     "d26": [
+      "object",
+      "term"
+     ],
+     "d27": [
+      "object",
+      "term"
+     ],
+     "d28": [
+      "term"
+     ],
+     "d29": [
+      "term"
+     ],
+     "d30": [
+      "object",
+      "term"
+     ],
+     "d32": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d33": [
+      "time-sensitive-or-open"
+     ],
+     "d34": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d35": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d36": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d37": [
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d38": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d39": [
+      "cross-reference",
+      "object"
+     ],
+     "d40": [
+      "cross-reference",
+      "object"
+     ],
+     "d41": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d42": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d43": [
+      "term"
+     ],
+     "d44": [
+      "cross-reference",
+      "term"
+     ],
+     "d45": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d46": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d47": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ]
+    },
+    "deferred": [
+     "d19",
+     "d21",
+     "d31"
+    ],
+    "derived": [],
+    "incoming": [
+     "e58",
+     "e59",
+     "e60",
+     "e61",
+     "e62",
+     "e63",
+     "e64",
+     "e65",
+     "e66",
+     "e67",
+     "e68",
+     "e69",
+     "e70",
+     "e71",
+     "e72"
+    ],
+    "hits": {
+     "e58": [
+      "d1",
+      "d11",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d2",
+      "d20",
+      "d23",
+      "d24",
+      "d25",
+      "d26",
+      "d27",
+      "d3",
+      "d30",
+      "d32",
+      "d38",
+      "d4",
+      "d41",
+      "d42",
+      "d44",
+      "d45",
+      "d46",
+      "d47",
+      "d5",
+      "d6",
+      "d9"
+     ],
+     "e59": [
+      "d12",
+      "d32",
+      "d34",
+      "d35",
+      "d36",
+      "d37",
+      "d38",
+      "d39",
+      "d4",
+      "d40",
+      "d41",
+      "d42",
+      "d43",
+      "d44"
+     ],
+     "e60": [
+      "d10",
+      "d13",
+      "d17",
+      "d2",
+      "d27",
+      "d28",
+      "d29",
+      "d3",
+      "d30",
+      "d34",
+      "d35",
+      "d36",
+      "d37",
+      "d4",
+      "d5",
+      "d6"
+     ],
+     "e61": [
+      "d32",
+      "d34",
+      "d35",
+      "d36",
+      "d37",
+      "d38",
+      "d39",
+      "d40",
+      "d41",
+      "d42",
+      "d5",
+      "d6"
+     ],
+     "e62": [
+      "d29",
+      "d30",
+      "d37"
+     ],
+     "e63": [
+      "d1",
+      "d11",
+      "d12",
+      "d13",
+      "d15",
+      "d2",
+      "d26",
+      "d27",
+      "d30",
+      "d32",
+      "d4",
+      "d43",
+      "d44",
+      "d47"
+     ],
+     "e64": [
+      "d10",
+      "d11",
+      "d14",
+      "d15",
+      "d2",
+      "d24",
+      "d3",
+      "d32",
+      "d38",
+      "d4",
+      "d41",
+      "d42",
+      "d44",
+      "d45",
+      "d5",
+      "d6",
+      "d9"
+     ],
+     "e65": [
+      "d1",
+      "d10",
+      "d11",
+      "d14",
+      "d15",
+      "d27",
+      "d28",
+      "d29",
+      "d30",
+      "d32",
+      "d34",
+      "d35",
+      "d36",
+      "d37",
+      "d38",
+      "d4",
+      "d41",
+      "d42",
+      "d45",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e66": [
+      "d2",
+      "d29",
+      "d30",
+      "d37",
+      "d4"
+     ],
+     "e67": [
+      "d2",
+      "d4"
+     ],
+     "e68": [
+      "d32",
+      "d44"
+     ],
+     "e69": [
+      "d2",
+      "d24",
+      "d4",
+      "d5",
+      "d6"
+     ],
+     "e70": [
+      "d2",
+      "d29",
+      "d30",
+      "d32",
+      "d37",
+      "d4",
+      "d44",
+      "d5",
+      "d6"
+     ],
+     "e71": [
+      "d1",
+      "d10",
+      "d11",
+      "d14",
+      "d15",
+      "d2",
+      "d3",
+      "d32",
+      "d38",
+      "d4",
+      "d41",
+      "d42",
+      "d45",
+      "d46",
+      "d47",
+      "d6",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e72": [
+      "d10",
+      "d2",
+      "d22",
+      "d24",
+      "d3",
+      "d4"
+     ]
+    },
+    "orphans": [],
+    "changed": [
+     "inputs/36310.txt",
+     "inputs/36311.txt",
+     "inputs/36313.txt",
+     "inputs/36314.txt",
+     "inputs/36315.txt",
+     "inputs/36316.txt",
+     "inputs/36317.txt",
+     "inputs/36319.txt",
+     "inputs/36320.txt",
+     "inputs/36322.txt",
+     "inputs/36323.txt",
+     "inputs/36325.txt",
+     "inputs/36327.txt",
+     "inputs/36328.txt",
+     "inputs/36329.txt"
+    ]
+   },
+   "called": {
+    "action": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d20",
+     "d22",
+     "d23",
+     "d24",
+     "d25",
+     "d26",
+     "d27",
+     "d28",
+     "d29",
+     "d30",
+     "d32",
+     "d33",
+     "d34",
+     "d35",
+     "d36",
+     "d37",
+     "d38",
+     "d39",
+     "d40",
+     "d41",
+     "d42",
+     "d43",
+     "d44",
+     "d45",
+     "d46",
+     "d47"
+    ],
+    "basis": [
+     "d2",
+     "d3",
+     "d5",
+     "d6",
+     "d7",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d20",
+     "d22",
+     "d23",
+     "d24",
+     "d25",
+     "d26",
+     "d27",
+     "d28",
+     "d29",
+     "d30",
+     "d32",
+     "d33",
+     "d35",
+     "d36",
+     "d37",
+     "d38",
+     "d39",
+     "d40",
+     "d41",
+     "d43",
+     "d44",
+     "d46",
+     "d47"
+    ]
+   },
+   "ticket": "ed32d7824fe9122d7a9af4a112806041acb7c5322e2e55a6c62af7372d8fdafd",
+   "errors": {
+    "work/record.md": []
+   },
+   "receipts": [
+    {
+     "role": "action",
+     "exchanges": 4,
+     "trace": "725c9ed5eb67a1fc0baffec2d1485f85144b780d1b568583d4f2539c5726f342",
+     "reply": "8016786f32e155cf28b25be322985e0f47a68f55e4b06f3d06cb73a6a20c5f82",
+     "repeated_lines": 263,
+     "versions": 103,
+     "bodies": 72,
+     "supplied": 1606
+    },
+    {
+     "role": "basis",
+     "exchanges": 4,
+     "trace": "2f8bb39cb27862a9e3cecc119b46c51108e30b87e9813bcee32c8507bcd2f51d",
+     "reply": "e274945c8c65963e6ff19de3544e8a52319cdb793afe31d304eec79465835904",
+     "repeated_lines": 228,
+     "versions": 103,
+     "bodies": 72,
+     "supplied": 1596
+    },
+    {
+     "role": "author",
+     "exchanges": 6,
+     "trace": "a7f3cf822f4c320b133268032c6870df178bb73e2bbc1bcbfc8028d129c60e0c",
+     "reply": "b1ead2575d7561966ec3046bfacf377cadab040519597ecc9fd8bc59aa3ed4c9",
+     "repeated_lines": 43,
+     "versions": 103,
+     "bodies": 72,
+     "supplied": 745
+    }
+   ],
+   "calculation": {},
+   "status": {
+    "d1": [
+     "change",
+     "changed"
+    ],
+    "d2": [
+     "keep",
+     "stable"
+    ],
+    "d3": [
+     "keep",
+     "stable"
+    ],
+    "d4": [
+     "change",
+     "changed"
+    ],
+    "d5": [
+     "keep",
+     "stable"
+    ],
+    "d6": [
+     "keep",
+     "stable"
+    ],
+    "d7": [
+     "keep",
+     "refreshed"
+    ],
+    "d8": [
+     "change",
+     "changed"
+    ],
+    "d9": [
+     "change",
+     "changed"
+    ],
+    "d10": [
+     "change",
+     "changed"
+    ],
+    "d11": [
+     "change",
+     "changed"
+    ],
+    "d12": [
+     "keep",
+     "stable"
+    ],
+    "d13": [
+     "keep",
+     "stable"
+    ],
+    "d14": [
+     "uncertain",
+     "uncertain"
+    ],
+    "d15": [
+     "keep",
+     "refreshed"
+    ],
+    "d16": [
+     "keep",
+     "stable"
+    ],
+    "d17": [
+     "keep",
+     "stable"
+    ],
+    "d18": [
+     "keep",
+     "stable"
+    ],
+    "d20": [
+     "keep",
+     "stable"
+    ],
+    "d22": [
+     "keep",
+     "stable"
+    ],
+    "d23": [
+     "keep",
+     "stable"
+    ],
+    "d24": [
+     "keep",
+     "stable"
+    ],
+    "d25": [
+     "keep",
+     "refreshed"
+    ],
+    "d26": [
+     "keep",
+     "stable"
+    ],
+    "d27": [
+     "keep",
+     "stable"
+    ],
+    "d28": [
+     "keep",
+     "stable"
+    ],
+    "d29": [
+     "keep",
+     "stable"
+    ],
+    "d30": [
+     "keep",
+     "stable"
+    ],
+    "d32": [
+     "keep",
+     "stable"
+    ],
+    "d33": [
+     "keep",
+     "stable"
+    ],
+    "d34": [
+     "change",
+     "changed"
+    ],
+    "d35": [
+     "keep",
+     "refreshed"
+    ],
+    "d36": [
+     "keep",
+     "stable"
+    ],
+    "d37": [
+     "keep",
+     "stable"
+    ],
+    "d38": [
+     "keep",
+     "stable"
+    ],
+    "d39": [
+     "keep",
+     "stable"
+    ],
+    "d40": [
+     "keep",
+     "stable"
+    ],
+    "d41": [
+     "keep",
+     "stable"
+    ],
+    "d42": [
+     "change",
+     "changed"
+    ],
+    "d43": [
+     "keep",
+     "stable"
+    ],
+    "d44": [
+     "keep",
+     "stable"
+    ],
+    "d45": [
+     "change",
+     "changed"
+    ],
+    "d46": [
+     "keep",
+     "stable"
+    ],
+    "d47": [
+     "uncertain",
+     "uncertain"
+    ]
+   },
+   "authorizations": 0
+  },
+  "materials": {
+   "action": {
+    "input": 69595,
+    "response": 4115,
+    "opening": 14312,
+    "first_bundle": 38415,
+    "rows": 44,
+    "fetched": 172593
+   },
+   "basis": {
+    "input": 66402,
+    "response": 2242,
+    "opening": 11507,
+    "first_bundle": 34826,
+    "rows": 35,
+    "fetched": 141021
+   },
+   "author": {
+    "input": 38133,
+    "response": 12237,
+    "opening": 9750,
+    "first_bundle": 23568,
+    "rows": 0,
+    "fetched": 78277
+   }
+  },
+  "all_rows": {
+   "action": {
+    "input": 70440,
+    "response": 4313,
+    "opening": 15100,
+    "first_bundle": 39441,
+    "rows": 47,
+    "fetched": 173180
+   },
+   "basis": {
+    "input": 67247,
+    "response": 2405,
+    "opening": 12295,
+    "first_bundle": 35852,
+    "rows": 38,
+    "fetched": 141021
+   }
+  },
+  "history": 149,
+  "sources": 72,
+  "draft_rows": 72,
+  "origins": 204,
+  "notes": [
+   "d1",
+   "d4",
+   "d8",
+   "d9",
+   "d10",
+   "d11",
+   "d34",
+   "d42",
+   "d45",
+   "d14",
+   "d47",
+   "d7",
+   "d15",
+   "d25",
+   "d35"
+  ],
+  "leads": {
+   "e63": [
+    "d12",
+    "d43",
+    "d44"
+   ],
+   "e65": [
+    "d29"
+   ],
+   "e60": [
+    "d29"
+   ]
+  },
+  "handoff_review": 11,
+  "content_store_bytes": 266205,
+  "record_pin": "6951a2a851df55a8ade8538ec7c1afaf895a3c3edbab3edf07a57aa9b5b26e2e"
+ },
+ {
+  "stage": 5,
+  "trace": {
+   "t": 5,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "636ea3c52c352178ac0495782f3f969dce40602defbdb1cc494b22320e187e6a",
+   "route": {
+    "focus": {
+     "d1": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d2": [
+      "cross-reference",
+      "term"
+     ],
+     "d3": [
+      "cross-reference",
+      "term"
+     ],
+     "d4": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d5": [
+      "cross-reference",
+      "term"
+     ],
+     "d6": [
+      "cross-reference",
+      "term"
+     ],
+     "d7": [
+      "cross-reference"
+     ],
+     "d8": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d9": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d10": [
+      "object",
+      "term"
+     ],
+     "d11": [
+      "object",
+      "term"
+     ],
+     "d12": [
+      "object",
+      "term"
+     ],
+     "d13": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d14": [
+      "cross-reference",
+      "term"
+     ],
+     "d15": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d16": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d17": [
+      "cross-reference",
+      "term"
+     ],
+     "d18": [
+      "cross-reference",
+      "object"
+     ],
+     "d19": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d20": [
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d21": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d22": [
+      "cross-reference",
+      "term"
+     ],
+     "d23": [
+      "cross-reference",
+      "object",
+      "time-sensitive-or-open"
+     ],
+     "d24": [
+      "cross-reference",
+      "object",
+      "reference-warning",
+      "time-sensitive-or-open"
+     ],
+     "d26": [
+      "cross-reference",
+      "object"
+     ],
+     "d27": [
+      "cross-reference",
+      "term"
+     ],
+     "d28": [
+      "term"
+     ],
+     "d29": [
+      "cross-reference",
+      "term"
+     ],
+     "d30": [
+      "cross-reference",
+      "term"
+     ],
+     "d31": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d32": [
+      "cross-reference"
+     ],
+     "d33": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d34": [
+      "term"
+     ],
+     "d35": [
+      "cross-reference",
+      "term"
+     ],
+     "d36": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d37": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d39": [
+      "cross-reference",
+      "term"
+     ],
+     "d42": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d43": [
+      "cross-reference",
+      "term"
+     ],
+     "d44": [
+      "term"
+     ],
+     "d46": [
+      "term"
+     ],
+     "d47": [
+      "term"
+     ],
+     "d48": [
+      "term"
+     ],
+     "d49": [
+      "term"
+     ],
+     "d50": [
+      "term"
+     ],
+     "d51": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d52": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d53": [
+      "term"
+     ],
+     "d54": [
+      "term"
+     ],
+     "d55": [
+      "term"
+     ],
+     "d56": [
+      "term"
+     ],
+     "d57": [
+      "term"
+     ],
+     "d58": [
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d59": [
+      "term"
+     ],
+     "d62": [
+      "term"
+     ],
+     "d64": [
+      "cross-reference",
+      "term"
+     ],
+     "d66": [
+      "term"
+     ],
+     "d67": [
+      "term"
+     ],
+     "d68": [
+      "term"
+     ],
+     "d70": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d71": [
+      "term"
+     ],
+     "d72": [
+      "time-sensitive-or-open"
+     ]
+    },
+    "deferred": [
+     "d25",
+     "d38",
+     "d40",
+     "d41",
+     "d45",
+     "d60",
+     "d61",
+     "d63",
+     "d65",
+     "d69"
+    ],
+    "derived": [],
+    "incoming": [
+     "e73",
+     "e74",
+     "e75",
+     "e76",
+     "e77",
+     "e78",
+     "e79",
+     "e80",
+     "e81",
+     "e82",
+     "e83",
+     "e84",
+     "e85",
+     "e86"
+    ],
+    "hits": {
+     "e73": [
+      "d11",
+      "d2",
+      "d20",
+      "d21",
+      "d4",
+      "d46",
+      "d47",
+      "d48",
+      "d50",
+      "d54",
+      "d56",
+      "d57",
+      "d58"
+     ],
+     "e74": [
+      "d12",
+      "d14",
+      "d16",
+      "d17",
+      "d18",
+      "d19",
+      "d2",
+      "d20",
+      "d21",
+      "d22",
+      "d23",
+      "d24",
+      "d26",
+      "d27",
+      "d30",
+      "d31",
+      "d34",
+      "d4",
+      "d43",
+      "d5",
+      "d51",
+      "d59",
+      "d6",
+      "d62",
+      "d64",
+      "d66",
+      "d68"
+     ],
+     "e75": [
+      "d10",
+      "d11",
+      "d16",
+      "d18",
+      "d19",
+      "d20",
+      "d21",
+      "d23",
+      "d24",
+      "d26",
+      "d46",
+      "d47",
+      "d48",
+      "d49",
+      "d50",
+      "d54",
+      "d55",
+      "d56",
+      "d57",
+      "d58"
+     ],
+     "e76": [
+      "d19",
+      "d2",
+      "d3",
+      "d31",
+      "d33",
+      "d36",
+      "d4",
+      "d51",
+      "d52",
+      "d54",
+      "d66"
+     ],
+     "e77": [
+      "d16",
+      "d18",
+      "d19",
+      "d2",
+      "d20",
+      "d21",
+      "d23",
+      "d24",
+      "d26",
+      "d4",
+      "d51",
+      "d66"
+     ],
+     "e78": [
+      "d19",
+      "d2",
+      "d3",
+      "d4",
+      "d9"
+     ],
+     "e79": [
+      "d19",
+      "d2",
+      "d4",
+      "d5",
+      "d51",
+      "d6",
+      "d66"
+     ],
+     "e80": [
+      "d19",
+      "d2",
+      "d3",
+      "d31",
+      "d33",
+      "d36",
+      "d4",
+      "d5",
+      "d6"
+     ],
+     "e81": [
+      "d2",
+      "d33",
+      "d36",
+      "d4",
+      "d52",
+      "d53"
+     ],
+     "e82": [
+      "d10",
+      "d11",
+      "d16",
+      "d18",
+      "d19",
+      "d2",
+      "d20",
+      "d21",
+      "d23",
+      "d24",
+      "d26",
+      "d4",
+      "d46",
+      "d47",
+      "d48",
+      "d49",
+      "d54",
+      "d56",
+      "d57",
+      "d58"
+     ],
+     "e83": [
+      "d1",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d19",
+      "d2",
+      "d21",
+      "d26",
+      "d27",
+      "d29",
+      "d3",
+      "d30",
+      "d31",
+      "d32",
+      "d35",
+      "d36",
+      "d37",
+      "d39",
+      "d4",
+      "d42",
+      "d43",
+      "d5",
+      "d51",
+      "d59",
+      "d6",
+      "d62",
+      "d64",
+      "d68",
+      "d7",
+      "d8",
+      "d9"
+     ],
+     "e84": [
+      "d19",
+      "d2",
+      "d4",
+      "d5",
+      "d53",
+      "d6",
+      "d62"
+     ],
+     "e85": [
+      "d1",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d19",
+      "d27",
+      "d28",
+      "d29",
+      "d3",
+      "d30",
+      "d31",
+      "d4",
+      "d42",
+      "d43",
+      "d5",
+      "d51",
+      "d53",
+      "d6",
+      "d64",
+      "d68",
+      "d7",
+      "d70",
+      "d71",
+      "d8",
+      "d9"
+     ],
+     "e86": [
+      "d14",
+      "d16",
+      "d2",
+      "d27",
+      "d28",
+      "d29",
+      "d35",
+      "d36",
+      "d37",
+      "d39",
+      "d4",
+      "d43",
+      "d44",
+      "d5",
+      "d51",
+      "d6",
+      "d66",
+      "d67",
+      "d68",
+      "d71"
+     ]
+    },
+    "orphans": [],
+    "changed": [
+     "inputs/36330.txt",
+     "inputs/36331.txt",
+     "inputs/36332.txt",
+     "inputs/36333.txt",
+     "inputs/36334.txt",
+     "inputs/36336.txt",
+     "inputs/36337.txt",
+     "inputs/36341.txt",
+     "inputs/36343.txt",
+     "inputs/36347.txt",
+     "inputs/36351.txt",
+     "inputs/36352.txt",
+     "inputs/36367.txt",
+     "inputs/36371.txt"
+    ]
+   },
+   "called": {
+    "action": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d19",
+     "d20",
+     "d21",
+     "d22",
+     "d23",
+     "d24",
+     "d26",
+     "d27",
+     "d28",
+     "d29",
+     "d30",
+     "d31",
+     "d32",
+     "d33",
+     "d34",
+     "d35",
+     "d36",
+     "d37",
+     "d39",
+     "d42",
+     "d43",
+     "d44",
+     "d46",
+     "d47",
+     "d48",
+     "d49",
+     "d50",
+     "d51",
+     "d52",
+     "d53",
+     "d54",
+     "d55",
+     "d56",
+     "d57",
+     "d58",
+     "d59",
+     "d62",
+     "d64",
+     "d66",
+     "d67",
+     "d68",
+     "d70",
+     "d71",
+     "d72"
+    ],
+    "basis": [
+     "d2",
+     "d3",
+     "d5",
+     "d6",
+     "d7",
+     "d8",
+     "d10",
+     "d11",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d17",
+     "d18",
+     "d19",
+     "d21",
+     "d22",
+     "d23",
+     "d24",
+     "d26",
+     "d28",
+     "d29",
+     "d30",
+     "d31",
+     "d32",
+     "d33",
+     "d34",
+     "d35",
+     "d36",
+     "d37",
+     "d39",
+     "d42",
+     "d43",
+     "d44",
+     "d46",
+     "d47",
+     "d48",
+     "d49",
+     "d50",
+     "d51",
+     "d52",
+     "d53",
+     "d54",
+     "d55",
+     "d56",
+     "d57",
+     "d58",
+     "d59",
+     "d62",
+     "d64",
+     "d66",
+     "d67",
+     "d68",
+     "d70",
+     "d71",
+     "d72"
+    ]
+   },
+   "ticket": "03b3dbba5e0d77b41fdfde42424ca001b6818ec8f57d7a5c6ea901449823b8d7",
+   "errors": {
+    "work/record.md": [
+     "unknown or ambiguous: 2.4米自12"
+    ]
+   },
+   "receipts": [
+    {
+     "role": "action",
+     "exchanges": 4,
+     "trace": "b381d89b9793ddd431b1b3462696652e4bff9cb7699a0848cb3936c81e4ff109",
+     "reply": "c2dee26e2336d1c4f63242151619db4d3afe4c8ef8b2225f2f22da8a6c7db404",
+     "repeated_lines": 328,
+     "versions": 132,
+     "bodies": 86,
+     "supplied": 1769
+    },
+    {
+     "role": "basis",
+     "exchanges": 4,
+     "trace": "4a7982c1b58ae71bf624c3d8b770d7b72742e50354effe843980a29f5c7e0a26",
+     "reply": "0bdda417cad5d80a66999df15f0ada891f7b1b732e41bfa83ac23b9ca8384254",
+     "repeated_lines": 300,
+     "versions": 132,
+     "bodies": 86,
+     "supplied": 1730
+    },
+    {
+     "role": "author",
+     "exchanges": 9,
+     "trace": "9f3c8323d68f25a895f7ff7492cbbf0cf6a08cf762f1ea45050be428602f5cb5",
+     "reply": "8c67de0871ace90f9677cacd94994dd547039c34f5323444f0203ad4d555071a",
+     "repeated_lines": 91,
+     "versions": 132,
+     "bodies": 86,
+     "supplied": 753
+    }
+   ],
+   "calculation": {},
+   "status": {
+    "d1": [
+     "change",
+     "changed"
+    ],
+    "d2": [
+     "keep",
+     "stable"
+    ],
+    "d3": [
+     "keep",
+     "stable"
+    ],
+    "d4": [
+     "change",
+     "changed"
+    ],
+    "d5": [
+     "keep",
+     "stable"
+    ],
+    "d6": [
+     "keep",
+     "stable"
+    ],
+    "d7": [
+     "keep",
+     "stable"
+    ],
+    "d8": [
+     "keep",
+     "stable"
+    ],
+    "d9": [
+     "change",
+     "changed"
+    ],
+    "d10": [
+     "keep",
+     "stable"
+    ],
+    "d11": [
+     "keep",
+     "stable"
+    ],
+    "d12": [
+     "change",
+     "changed"
+    ],
+    "d13": [
+     "keep",
+     "stable"
+    ],
+    "d14": [
+     "keep",
+     "stable"
+    ],
+    "d15": [
+     "keep",
+     "stable"
+    ],
+    "d16": [
+     "keep",
+     "refreshed"
+    ],
+    "d17": [
+     "keep",
+     "refreshed"
+    ],
+    "d18": [
+     "keep",
+     "stable"
+    ],
+    "d19": [
+     "keep",
+     "refreshed"
+    ],
+    "d20": [
+     "change",
+     "changed"
+    ],
+    "d21": [
+     "keep",
+     "refreshed"
+    ],
+    "d22": [
+     "keep",
+     "stable"
+    ],
+    "d23": [
+     "keep",
+     "refreshed"
+    ],
+    "d24": [
+     "keep",
+     "stable"
+    ],
+    "d26": [
+     "keep",
+     "stable"
+    ],
+    "d27": [
+     "change",
+     "changed"
+    ],
+    "d28": [
+     "keep",
+     "stable"
+    ],
+    "d29": [
+     "keep",
+     "stable"
+    ],
+    "d30": [
+     "keep",
+     "stable"
+    ],
+    "d31": [
+     "keep",
+     "stable"
+    ],
+    "d32": [
+     "keep",
+     "stable"
+    ],
+    "d33": [
+     "keep",
+     "stable"
+    ],
+    "d34": [
+     "keep",
+     "stable"
+    ],
+    "d35": [
+     "keep",
+     "stable"
+    ],
+    "d36": [
+     "keep",
+     "stable"
+    ],
+    "d37": [
+     "keep",
+     "stable"
+    ],
+    "d39": [
+     "keep",
+     "stable"
+    ],
+    "d42": [
+     "keep",
+     "stable"
+    ],
+    "d43": [
+     "keep",
+     "stable"
+    ],
+    "d44": [
+     "keep",
+     "stable"
+    ],
+    "d46": [
+     "keep",
+     "stable"
+    ],
+    "d47": [
+     "keep",
+     "stable"
+    ],
+    "d48": [
+     "keep",
+     "stable"
+    ],
+    "d49": [
+     "keep",
+     "stable"
+    ],
+    "d50": [
+     "keep",
+     "stable"
+    ],
+    "d51": [
+     "keep",
+     "stable"
+    ],
+    "d52": [
+     "keep",
+     "refreshed"
+    ],
+    "d53": [
+     "keep",
+     "stable"
+    ],
+    "d54": [
+     "keep",
+     "stable"
+    ],
+    "d55": [
+     "keep",
+     "stable"
+    ],
+    "d56": [
+     "keep",
+     "stable"
+    ],
+    "d57": [
+     "keep",
+     "stable"
+    ],
+    "d58": [
+     "keep",
+     "stable"
+    ],
+    "d59": [
+     "keep",
+     "stable"
+    ],
+    "d62": [
+     "keep",
+     "stable"
+    ],
+    "d64": [
+     "keep",
+     "refreshed"
+    ],
+    "d66": [
+     "keep",
+     "stable"
+    ],
+    "d67": [
+     "keep",
+     "stable"
+    ],
+    "d68": [
+     "keep",
+     "stable"
+    ],
+    "d70": [
+     "keep",
+     "stable"
+    ],
+    "d71": [
+     "keep",
+     "stable"
+    ],
+    "d72": [
+     "keep",
+     "stable"
+    ]
+   },
+   "authorizations": 0
+  },
+  "materials": {
+   "action": {
+    "input": 82201,
+    "response": 5274,
+    "opening": 19081,
+    "first_bundle": 42751,
+    "rows": 62,
+    "fetched": 207434
+   },
+   "basis": {
+    "input": 79092,
+    "response": 3062,
+    "opening": 17166,
+    "first_bundle": 40409,
+    "rows": 56,
+    "fetched": 160941
+   },
+   "author": {
+    "input": 44265,
+    "response": 16471,
+    "opening": 12870,
+    "first_bundle": 20363,
+    "rows": 0,
+    "fetched": 87863
+   }
+  },
+  "all_rows": {
+   "action": {
+    "input": 86021,
+    "response": 5866,
+    "opening": 21155,
+    "first_bundle": 46493,
+    "rows": 72,
+    "fetched": 217296
+   },
+   "basis": {
+    "input": 83805,
+    "response": 3497,
+    "opening": 19240,
+    "first_bundle": 44151,
+    "rows": 66,
+    "fetched": 168202
+   }
+  },
+  "history": 204,
+  "sources": 86,
+  "draft_rows": 95,
+  "origins": 276,
+  "notes": [
+   "d1",
+   "d4",
+   "d9",
+   "d12",
+   "d20",
+   "d27",
+   "d16",
+   "d17",
+   "d19",
+   "d21",
+   "d23",
+   "d52",
+   "d64"
+  ],
+  "leads": {
+   "e80": [
+    "d3"
+   ],
+   "e83": [
+    "d6",
+    "d7",
+    "d51"
+   ],
+   "e85": [
+    "d10",
+    "d70"
+   ],
+   "e82": [
+    "d11",
+    "d56"
+   ],
+   "e74": [
+    "d18"
+   ],
+   "e77": [
+    "d26"
+   ],
+   "e81": [
+    "d53"
+   ],
+   "e84": [
+    "d53"
+   ],
+   "e86": [
+    "d53",
+    "d66"
+   ],
+   "e75": [
+    "d54"
+   ],
+   "e76": [
+    "d66"
+   ]
+  },
+  "handoff_review": 6,
+  "content_store_bytes": 319393,
+  "record_pin": "f44d59de22add6a12a971b87a12610e3e5d317287ffbf28a49c9cf43a57d261b"
+ },
+ {
+  "stage": 6,
+  "trace": {
+   "t": 6,
+   "mode": "regression",
+   "project": "S240422ed",
+   "comparative": false,
+   "purpose": "internal",
+   "scope": "0fff91f39bc396c4a8d5e772aea260462e9f5d5ccd3b4ef9d0d21c2fe1651093",
+   "route": {
+    "focus": {
+     "d1": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d2": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d3": [
+      "cross-reference"
+     ],
+     "d4": [
+      "cross-reference",
+      "term"
+     ],
+     "d5": [
+      "cross-reference",
+      "term"
+     ],
+     "d6": [
+      "cross-reference",
+      "term"
+     ],
+     "d7": [
+      "cross-reference",
+      "term"
+     ],
+     "d8": [
+      "cross-reference",
+      "term"
+     ],
+     "d9": [
+      "cross-reference",
+      "term"
+     ],
+     "d10": [
+      "cross-reference"
+     ],
+     "d11": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d12": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d13": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d14": [
+      "alias",
+      "cross-reference",
+      "object",
+      "term"
+     ],
+     "d15": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d16": [
+      "cross-reference",
+      "object",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d18": [
+      "cross-reference",
+      "term"
+     ],
+     "d19": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d20": [
+      "cross-reference",
+      "term"
+     ],
+     "d21": [
+      "cross-reference",
+      "term"
+     ],
+     "d24": [
+      "cross-reference",
+      "term"
+     ],
+     "d25": [
+      "cross-reference",
+      "term"
+     ],
+     "d26": [
+      "term"
+     ],
+     "d27": [
+      "cross-reference",
+      "term"
+     ],
+     "d28": [
+      "cross-reference",
+      "term"
+     ],
+     "d29": [
+      "cross-reference"
+     ],
+     "d30": [
+      "cross-reference",
+      "term"
+     ],
+     "d31": [
+      "cross-reference"
+     ],
+     "d32": [
+      "cross-reference",
+      "term"
+     ],
+     "d34": [
+      "cross-reference"
+     ],
+     "d39": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d40": [
+      "term"
+     ],
+     "d41": [
+      "time-sensitive-or-open"
+     ],
+     "d43": [
+      "reference-warning",
+      "time-sensitive-or-open"
+     ],
+     "d45": [
+      "cross-reference"
+     ],
+     "d46": [
+      "time-sensitive-or-open"
+     ],
+     "d47": [
+      "cross-reference",
+      "term"
+     ],
+     "d48": [
+      "cross-reference",
+      "term"
+     ],
+     "d49": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d50": [
+      "cross-reference"
+     ],
+     "d51": [
+      "time-sensitive-or-open"
+     ],
+     "d53": [
+      "cross-reference"
+     ],
+     "d54": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d55": [
+      "cross-reference",
+      "time-sensitive-or-open"
+     ],
+     "d57": [
+      "cross-reference"
+     ],
+     "d60": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d61": [
+      "cross-reference",
+      "term"
+     ],
+     "d69": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d70": [
+      "time-sensitive-or-open"
+     ],
+     "d72": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d74": [
+      "term"
+     ],
+     "d75": [
+      "term"
+     ],
+     "d81": [
+      "time-sensitive-or-open"
+     ],
+     "d82": [
+      "term"
+     ],
+     "d83": [
+      "term"
+     ],
+     "d85": [
+      "term"
+     ],
+     "d86": [
+      "term"
+     ],
+     "d87": [
+      "cross-reference",
+      "term"
+     ],
+     "d89": [
+      "term"
+     ],
+     "d91": [
+      "term"
+     ],
+     "d93": [
+      "term",
+      "time-sensitive-or-open"
+     ],
+     "d94": [
+      "term"
+     ],
+     "d95": [
+      "cross-reference",
+      "term",
+      "time-sensitive-or-open"
+     ]
+    },
+    "deferred": [
+     "d17",
+     "d22",
+     "d23",
+     "d33",
+     "d35",
+     "d36",
+     "d37",
+     "d38",
+     "d42",
+     "d44",
+     "d52",
+     "d56",
+     "d58",
+     "d59",
+     "d62",
+     "d63",
+     "d64",
+     "d65",
+     "d66",
+     "d67",
+     "d68",
+     "d71",
+     "d73",
+     "d76",
+     "d77",
+     "d78",
+     "d79",
+     "d80",
+     "d84",
+     "d88",
+     "d90",
+     "d92"
+    ],
+    "derived": [],
+    "incoming": [
+     "e87",
+     "e88",
+     "e89",
+     "e90"
+    ],
+    "hits": {
+     "e87": [
+      "d1",
+      "d10",
+      "d11",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d18",
+      "d2",
+      "d20",
+      "d21",
+      "d24",
+      "d25",
+      "d27",
+      "d28",
+      "d3",
+      "d30",
+      "d32",
+      "d4",
+      "d48",
+      "d49",
+      "d5",
+      "d69",
+      "d72",
+      "d8",
+      "d82",
+      "d85",
+      "d87",
+      "d91",
+      "d95"
+     ],
+     "e88": [
+      "d11",
+      "d20",
+      "d24",
+      "d25",
+      "d26",
+      "d3",
+      "d30",
+      "d32",
+      "d39",
+      "d4",
+      "d40",
+      "d47",
+      "d49",
+      "d5",
+      "d6",
+      "d60",
+      "d61",
+      "d69",
+      "d7",
+      "d74",
+      "d75",
+      "d8",
+      "d83",
+      "d89",
+      "d9",
+      "d91",
+      "d93",
+      "d94"
+     ],
+     "e89": [],
+     "e90": [
+      "d1",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d18",
+      "d19",
+      "d2",
+      "d20",
+      "d21",
+      "d24",
+      "d25",
+      "d27",
+      "d28",
+      "d29",
+      "d3",
+      "d30",
+      "d31",
+      "d32",
+      "d34",
+      "d39",
+      "d4",
+      "d45",
+      "d47",
+      "d48",
+      "d49",
+      "d5",
+      "d50",
+      "d53",
+      "d54",
+      "d55",
+      "d57",
+      "d6",
+      "d60",
+      "d61",
+      "d69",
+      "d7",
+      "d72",
+      "d8",
+      "d82",
+      "d85",
+      "d86",
+      "d87",
+      "d89",
+      "d9",
+      "d91"
+     ]
+    },
+    "orphans": [
+     "e89"
+    ],
+    "changed": [
+     "inputs/36402.txt",
+     "inputs/36403.txt",
+     "inputs/36410.txt",
+     "inputs/36421.txt"
+    ]
+   },
+   "called": {
+    "action": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "d5",
+     "d6",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d16",
+     "d18",
+     "d19",
+     "d20",
+     "d21",
+     "d24",
+     "d25",
+     "d26",
+     "d27",
+     "d28",
+     "d29",
+     "d30",
+     "d31",
+     "d32",
+     "d34",
+     "d39",
+     "d40",
+     "d41",
+     "d43",
+     "d45",
+     "d46",
+     "d47",
+     "d48",
+     "d49",
+     "d50",
+     "d51",
+     "d53",
+     "d54",
+     "d55",
+     "d57",
+     "d60",
+     "d61",
+     "d69",
+     "d70",
+     "d72",
+     "d74",
+     "d75",
+     "d81",
+     "d82",
+     "d83",
+     "d85",
+     "d86",
+     "d87",
+     "d89",
+     "d91",
+     "d93",
+     "d94",
+     "d95"
+    ],
+    "basis": [
+     "d3",
+     "d4",
+     "d7",
+     "d8",
+     "d9",
+     "d10",
+     "d11",
+     "d12",
+     "d13",
+     "d14",
+     "d15",
+     "d18",
+     "d19",
+     "d20",
+     "d21",
+     "d24",
+     "d26",
+     "d27",
+     "d28",
+     "d29",
+     "d30",
+     "d31",
+     "d32",
+     "d34",
+     "d39",
+     "d40",
+     "d41",
+     "d43",
+     "d45",
+     "d46",
+     "d47",
+     "d48",
+     "d49",
+     "d50",
+     "d51",
+     "d53",
+     "d54",
+     "d55",
+     "d57",
+     "d60",
+     "d61",
+     "d69",
+     "d70",
+     "d72",
+     "d74",
+     "d75",
+     "d81",
+     "d82",
+     "d83",
+     "d85",
+     "d86",
+     "d87",
+     "d89",
+     "d91",
+     "d93",
+     "d94",
+     "d95"
+    ]
+   },
+   "ticket": "831c68564d76c39d7b7cd19e32560e1d4a59e789ef789912a3c3d3062f5eb88a",
+   "errors": {
+    "work/record.md": [
+     "unknown or ambiguous: 2.4米自12"
+    ]
+   },
+   "receipts": [
+    {
+     "role": "action",
+     "exchanges": 4,
+     "trace": "6ced545bd4d8cbb9a1d20f8fa030347a635844214ef90597fc059a1cd904f176",
+     "reply": "25d3f6b82a0d6c8351e8be0d1120768c4e9c8d4f88bb2edc83989bc12dbd1fbd",
+     "repeated_lines": 333,
+     "versions": 150,
+     "bodies": 90,
+     "supplied": 1541
+    },
+    {
+     "role": "basis",
+     "exchanges": 4,
+     "trace": "c92cfdf2003c314a7d8bac165cc72d0cab6b6faa63a0ba776fa247b5e7158d16",
+     "reply": "4e587b8cfab8b5067d4939187d7b1d4024e917a9755117bac2921230405e955c",
+     "repeated_lines": 321,
+     "versions": 150,
+     "bodies": 90,
+     "supplied": 1538
+    },
+    {
+     "role": "author",
+     "exchanges": 14,
+     "trace": "14d09c509c53c095e1d0c90ecc2ae06925313a54235d0aaa93293b522165a532",
+     "reply": "7ccd3a7ecca05bdbc3861147b2c4caac7643cd0e8e6a3beb5975926dfa628255",
+     "repeated_lines": 92,
+     "versions": 150,
+     "bodies": 90,
+     "supplied": 758
+    }
+   ],
+   "calculation": {},
+   "status": {
+    "d1": [
+     "change",
+     "changed"
+    ],
+    "d2": [
+     "change",
+     "changed"
+    ],
+    "d3": [
+     "keep",
+     "stable"
+    ],
+    "d4": [
+     "keep",
+     "stable"
+    ],
+    "d5": [
+     "change",
+     "changed"
+    ],
+    "d6": [
+     "change",
+     "changed"
+    ],
+    "d7": [
+     "keep",
+     "stable"
+    ],
+    "d8": [
+     "keep",
+     "stable"
+    ],
+    "d9": [
+     "keep",
+     "stable"
+    ],
+    "d10": [
+     "keep",
+     "stable"
+    ],
+    "d11": [
+     "keep",
+     "stable"
+    ],
+    "d12": [
+     "keep",
+     "stable"
+    ],
+    "d13": [
+     "keep",
+     "refreshed"
+    ],
+    "d14": [
+     "keep",
+     "refreshed"
+    ],
+    "d15": [
+     "keep",
+     "refreshed"
+    ],
+    "d16": [
+     "change",
+     "changed"
+    ],
+    "d18": [
+     "keep",
+     "stable"
+    ],
+    "d19": [
+     "keep",
+     "stable"
+    ],
+    "d20": [
+     "keep",
+     "stable"
+    ],
+    "d21": [
+     "keep",
+     "stable"
+    ],
+    "d24": [
+     "keep",
+     "stable"
+    ],
+    "d25": [
+     "change",
+     "changed"
+    ],
+    "d26": [
+     "keep",
+     "stable"
+    ],
+    "d27": [
+     "keep",
+     "stable"
+    ],
+    "d28": [
+     "keep",
+     "stable"
+    ],
+    "d29": [
+     "keep",
+     "stable"
+    ],
+    "d30": [
+     "keep",
+     "stable"
+    ],
+    "d31": [
+     "keep",
+     "stable"
+    ],
+    "d32": [
+     "keep",
+     "stable"
+    ],
+    "d34": [
+     "keep",
+     "stable"
+    ],
+    "d39": [
+     "keep",
+     "stable"
+    ],
+    "d40": [
+     "keep",
+     "stable"
+    ],
+    "d41": [
+     "keep",
+     "stable"
+    ],
+    "d43": [
+     "keep",
+     "stable"
+    ],
+    "d45": [
+     "keep",
+     "stable"
+    ],
+    "d46": [
+     "keep",
+     "stable"
+    ],
+    "d47": [
+     "keep",
+     "stable"
+    ],
+    "d48": [
+     "keep",
+     "stable"
+    ],
+    "d49": [
+     "keep",
+     "stable"
+    ],
+    "d50": [
+     "keep",
+     "stable"
+    ],
+    "d51": [
+     "keep",
+     "stable"
+    ],
+    "d53": [
+     "keep",
+     "stable"
+    ],
+    "d54": [
+     "keep",
+     "stable"
+    ],
+    "d55": [
+     "keep",
+     "stable"
+    ],
+    "d57": [
+     "keep",
+     "stable"
+    ],
+    "d60": [
+     "keep",
+     "stable"
+    ],
+    "d61": [
+     "keep",
+     "stable"
+    ],
+    "d69": [
+     "keep",
+     "stable"
+    ],
+    "d70": [
+     "keep",
+     "stable"
+    ],
+    "d72": [
+     "keep",
+     "stable"
+    ],
+    "d74": [
+     "keep",
+     "stable"
+    ],
+    "d75": [
+     "keep",
+     "stable"
+    ],
+    "d81": [
+     "keep",
+     "stable"
+    ],
+    "d82": [
+     "keep",
+     "stable"
+    ],
+    "d83": [
+     "keep",
+     "stable"
+    ],
+    "d85": [
+     "keep",
+     "stable"
+    ],
+    "d86": [
+     "keep",
+     "stable"
+    ],
+    "d87": [
+     "keep",
+     "refreshed"
+    ],
+    "d89": [
+     "keep",
+     "stable"
+    ],
+    "d91": [
+     "keep",
+     "stable"
+    ],
+    "d93": [
+     "keep",
+     "stable"
+    ],
+    "d94": [
+     "keep",
+     "stable"
+    ],
+    "d95": [
+     "keep",
+     "stable"
+    ]
+   },
+   "authorizations": 0
+  },
+  "materials": {
+   "action": {
+    "input": 74111,
+    "response": 4835,
+    "opening": 19982,
+    "first_bundle": 37761,
+    "rows": 63,
+    "fetched": 188042
+   },
+   "basis": {
+    "input": 71834,
+    "response": 3290,
+    "opening": 17795,
+    "first_bundle": 35422,
+    "rows": 57,
+    "fetched": 186509
+   },
+   "author": {
+    "input": 71624,
+    "response": 18954,
+    "opening": 14970,
+    "first_bundle": 23825,
+    "rows": 0,
+    "fetched": 87064
+   }
+  },
+  "all_rows": {
+   "action": {
+    "input": 95413,
+    "response": 6727,
+    "opening": 27663,
+    "first_bundle": 52333,
+    "rows": 95,
+    "fetched": 242487
+   },
+   "basis": {
+    "input": 93280,
+    "response": 4843,
+    "opening": 25476,
+    "first_bundle": 49994,
+    "rows": 89,
+    "fetched": 241850
+   }
+  },
+  "history": 276,
+  "sources": 90,
+  "draft_rows": 109,
+  "origins": 321,
+  "notes": [
+   "d1",
+   "d2",
+   "d5",
+   "d6",
+   "d16",
+   "d25",
+   "d13",
+   "d14",
+   "d15",
+   "d87"
+  ],
+  "leads": {
+   "e89": [
+    "d3"
+   ],
+   "e90": [
+    "d9",
+    "d10",
+    "d69"
+   ],
+   "e87": [
+    "d21",
+    "d95"
+   ],
+   "e88": [
+    "d74",
+    "d83"
+   ]
+  },
+  "handoff_review": 6,
+  "content_store_bytes": 357117,
+  "record_pin": "d3560d2a27182f42844875c921abbf0f2c17f69f6a2f8a5d2a92c554d7bc8d17"
+ }
+]

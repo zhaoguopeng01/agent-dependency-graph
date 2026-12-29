@@ -1,0 +1,1787 @@
+{
+ "cost": {
+  "plugin": {
+   "flat": {
+    "originals": 9,
+    "reads": 4,
+    "reply": 800,
+    "text": 504
+   },
+   "profiles": {
+    "current_once": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 9837,
+      "exchange": 2069,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 21,
+      "reads": 4,
+      "replayed": 16308,
+      "reply": 1311,
+      "text": 623,
+      "visible_components": 31915
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 15,
+       "bytes_read": 698,
+       "bytes_written": 101123,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 119
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 101187,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "current_once",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 688,
+       "t": 1
+      },
+      {
+       "body": 43,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 208,
+       "t": 2
+      },
+      {
+       "body": 42,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 207,
+       "t": 3
+      },
+      {
+       "body": 43,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 208,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "new_cold": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 9837,
+      "exchange": 3620,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 24,
+      "reads": 4,
+      "replayed": 22750,
+      "reply": 2824,
+      "text": 1976,
+      "visible_components": 38357
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 17,
+       "bytes_read": 711,
+       "bytes_written": 101849,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 119
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 101913,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "new_cold",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 675,
+       "t": 1
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 804,
+       "t": 2
+      },
+      {
+       "body": 493,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 672,
+       "t": 3
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 673,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "new_next": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 9837,
+      "exchange": 1821,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 9,
+      "reads": 4,
+      "replayed": 15550,
+      "reply": 1088,
+      "text": 504,
+      "visible_components": 31157
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 17,
+       "bytes_read": 711,
+       "bytes_written": 98522,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 119
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 98586,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "new_next",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 675,
+       "t": 1
+      },
+      {
+       "body": 4,
+       "paths": [
+        "note.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 224,
+       "t": 2
+      },
+      {
+       "body": 2,
+       "paths": [
+        "enabled.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 94,
+       "t": 3
+      },
+      {
+       "body": 3,
+       "paths": [
+        "enabled.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 95,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "old_full": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 10341,
+      "exchange": 3536,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 24,
+      "reads": 4,
+      "replayed": 22176,
+      "reply": 2748,
+      "text": 1976,
+      "visible_components": 38287
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 14,
+       "bytes_read": 244,
+       "bytes_written": 99450,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 118
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 99514,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "old_full",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 688,
+       "t": 1
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 687,
+       "t": 2
+      },
+      {
+       "body": 493,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 686,
+       "t": 3
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 687,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "old_list_basis_full": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 10341,
+      "exchange": 15840,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 24,
+      "reads": 12,
+      "replayed": 83188,
+      "reply": 12274,
+      "text": 1976,
+      "visible_components": 99299
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 14,
+       "bytes_read": 244,
+       "bytes_written": 99450,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 118
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 99514,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 23
+     },
+     "mode": "old_list_basis_full",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 2946,
+       "t": 1
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 3111,
+       "t": 2
+      },
+      {
+       "body": 493,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 3108,
+       "t": 3
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 3109,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "old_once": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 10341,
+      "exchange": 2069,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 21,
+      "reads": 4,
+      "replayed": 16308,
+      "reply": 1311,
+      "text": 623,
+      "visible_components": 32419
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 14,
+       "bytes_read": 244,
+       "bytes_written": 98724,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 118
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 98788,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "old_once",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 688,
+       "t": 1
+      },
+      {
+       "body": 43,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 208,
+       "t": 2
+      },
+      {
+       "body": 42,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 207,
+       "t": 3
+      },
+      {
+       "body": 43,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 208,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "strict_cold": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 9837,
+      "exchange": 3620,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 24,
+      "reads": 4,
+      "replayed": 22750,
+      "reply": 2824,
+      "text": 1976,
+      "visible_components": 38357
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 17,
+       "bytes_read": 711,
+       "bytes_written": 101849,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 119
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 101913,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "strict_cold",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 675,
+       "t": 1
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 804,
+       "t": 2
+      },
+      {
+       "body": 493,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 672,
+       "t": 3
+      },
+      {
+       "body": 494,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 673,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    },
+    "strict_next": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 9837,
+      "exchange": 1821,
+      "foreground": 9,
+      "index": 5770,
+      "originals": 9,
+      "reads": 4,
+      "replayed": 15550,
+      "reply": 1088,
+      "text": 504,
+      "visible_components": 31157
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 17,
+       "bytes_read": 711,
+       "bytes_written": 98522,
+       "fragment_bytes": 2260,
+       "ranges": 5,
+       "writes": 119
+      },
+      "commits": 19,
+      "database": 151552,
+      "graph_logical": 98586,
+      "original_bytes": 504,
+      "original_loads": 9,
+      "publishes": 5,
+      "scans": 15
+     },
+     "mode": "strict_next",
+     "periods": [
+      {
+       "body": 495,
+       "paths": [
+        "001.txt",
+        "002.txt",
+        "003-02.txt",
+        "archive/operations.md",
+        "enabled.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "866ff66b573d8517b12fd18da77900f0f273cad310b128cb31e0ff54b4ed401e",
+       "reply": 675,
+       "t": 1
+      },
+      {
+       "body": 4,
+       "paths": [
+        "note.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 224,
+       "t": 2
+      },
+      {
+       "body": 2,
+       "paths": [
+        "enabled.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "abdc9b517486461c2dee505a3dd92386d79b81085c7876eb6b49c434af5aa9c3",
+       "reply": 94,
+       "t": 3
+      },
+      {
+       "body": 3,
+       "paths": [
+        "enabled.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "e07efe1bffb7685565731f4154db0091bfca634f48c9e9b04c09efb98ca33591",
+       "reply": 95,
+       "t": 4
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "plugin"
+    }
+   }
+  },
+  "tag": {
+   "flat": {
+    "originals": 11,
+    "reads": 5,
+    "reply": 1114,
+    "text": 719
+   },
+   "profiles": {
+    "current_once": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 12023,
+      "exchange": 2913,
+      "foreground": 11,
+      "index": 8434,
+      "originals": 35,
+      "reads": 5,
+      "replayed": 28520,
+      "reply": 1924,
+      "text": 902,
+      "visible_components": 48977
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 22,
+       "bytes_read": 1067,
+       "bytes_written": 140711,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 152
+      },
+      "commits": 23,
+      "database": 200704,
+      "graph_logical": 140775,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "current_once",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 929,
+       "t": 1
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 255,
+       "t": 2
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 255,
+       "t": 3
+      },
+      {
+       "body": 44,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 230,
+       "t": 4
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 255,
+       "t": 5
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "tag"
+    },
+    "new_cold": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 12023,
+      "exchange": 5824,
+      "foreground": 11,
+      "index": 8434,
+      "originals": 39,
+      "reads": 5,
+      "replayed": 43568,
+      "reply": 4748,
+      "text": 3470,
+      "visible_components": 64025
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 24,
+       "bytes_read": 1079,
+       "bytes_written": 141921,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 152
+      },
+      "commits": 23,
+      "database": 204800,
+      "graph_logical": 141985,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "new_cold",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 916,
+       "t": 1
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 1089,
+       "t": 2
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 915,
+       "t": 3
+      },
+      {
+       "body": 686,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 913,
+       "t": 4
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 915,
+       "t": 5
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "tag"
+    },
+    "new_next": {
+     "admissions": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "counts": {
+      "descriptor": 12023,
+      "exchange": 2439,
+      "foreground": 11,
+      "index": 8434,
+      "originals": 11,
+      "reads": 5,
+      "replayed": 26596,
+      "reply": 1507,
+      "text": 719,
+      "visible_components": 47053
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 24,
+       "bytes_read": 1079,
+       "bytes_written": 130007,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 149
+      },
+      "commits": 22,
+      "database": 184320,
+      "graph_logical": 130071,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "new_next",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 916,
+       "t": 1
+      },
+      {
+       "body": 3,
+       "paths": [
+        "filter.txt"
+       ],
+       "prior": "verified",
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 268,
+       "t": 2
+      },
+      {
+       "body": 10,
+       "paths": [
+        "actor.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 100,
+       "t": 3
+      },
+      {
+       "body": 0,
+       "paths": [],
+       "prior": "review",
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 123,
+       "t": 4
+      },
+      {
+       "body": 10,
+       "paths": [
+        "actor.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 100,
+       "t": 5
+      }
+     ],
+     "prior": [
+      2
+     ],
+     "track": "tag"
+    },
+    "old_full": {
+     "admissions": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "counts": {
+      "descriptor": 12639,
+      "exchange": 5681,
+      "foreground": 11,
+      "index": 8430,
+      "originals": 39,
+      "reads": 5,
+      "replayed": 42360,
+      "reply": 4620,
+      "text": 3470,
+      "visible_components": 63429
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 21,
+       "bytes_read": 418,
+       "bytes_written": 137288,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 148
+      },
+      "commits": 23,
+      "database": 196608,
+      "graph_logical": 137352,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "old_full",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 929,
+       "t": 1
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 929,
+       "t": 2
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 929,
+       "t": 3
+      },
+      {
+       "body": 686,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 904,
+       "t": 4
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 929,
+       "t": 5
+      }
+     ],
+     "prior": [],
+     "track": "tag"
+    },
+    "old_list_basis_full": {
+     "admissions": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "counts": {
+      "descriptor": 12639,
+      "exchange": 24146,
+      "foreground": 11,
+      "index": 8430,
+      "originals": 39,
+      "reads": 15,
+      "replayed": 153450,
+      "reply": 19186,
+      "text": 3470,
+      "visible_components": 174519
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 21,
+       "bytes_read": 418,
+       "bytes_written": 137288,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 148
+      },
+      "commits": 23,
+      "database": 196608,
+      "graph_logical": 137352,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 28
+     },
+     "mode": "old_list_basis_full",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 3841,
+       "t": 1
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 3891,
+       "t": 2
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 3892,
+       "t": 3
+      },
+      {
+       "body": 686,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 3670,
+       "t": 4
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 3892,
+       "t": 5
+      }
+     ],
+     "prior": [],
+     "track": "tag"
+    },
+    "old_once": {
+     "admissions": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "counts": {
+      "descriptor": 12639,
+      "exchange": 2913,
+      "foreground": 11,
+      "index": 8430,
+      "originals": 35,
+      "reads": 5,
+      "replayed": 28520,
+      "reply": 1924,
+      "text": 902,
+      "visible_components": 49589
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 21,
+       "bytes_read": 418,
+       "bytes_written": 136078,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 148
+      },
+      "commits": 23,
+      "database": 192512,
+      "graph_logical": 136142,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "old_once",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 929,
+       "t": 1
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 255,
+       "t": 2
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 255,
+       "t": 3
+      },
+      {
+       "body": 44,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 230,
+       "t": 4
+      },
+      {
+       "body": 54,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": null,
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 255,
+       "t": 5
+      }
+     ],
+     "prior": [],
+     "track": "tag"
+    },
+    "strict_cold": {
+     "admissions": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "counts": {
+      "descriptor": 12023,
+      "exchange": 5624,
+      "foreground": 11,
+      "index": 8430,
+      "originals": 39,
+      "reads": 5,
+      "replayed": 41968,
+      "reply": 4574,
+      "text": 3470,
+      "visible_components": 62421
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 24,
+       "bytes_read": 1079,
+       "bytes_written": 140767,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 149
+      },
+      "commits": 23,
+      "database": 204800,
+      "graph_logical": 140831,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "strict_cold",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 916,
+       "t": 1
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 915,
+       "t": 2
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 915,
+       "t": 3
+      },
+      {
+       "body": 686,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 913,
+       "t": 4
+      },
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 915,
+       "t": 5
+      }
+     ],
+     "prior": [],
+     "track": "tag"
+    },
+    "strict_next": {
+     "admissions": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "counts": {
+      "descriptor": 12023,
+      "exchange": 2239,
+      "foreground": 11,
+      "index": 8430,
+      "originals": 11,
+      "reads": 5,
+      "replayed": 24996,
+      "reply": 1333,
+      "text": 719,
+      "visible_components": 45449
+     },
+     "maintenance": {
+      "archive": {
+       "blob_reads": 24,
+       "bytes_read": 1079,
+       "bytes_written": 128853,
+       "fragment_bytes": 3949,
+       "ranges": 15,
+       "writes": 146
+      },
+      "commits": 22,
+      "database": 184320,
+      "graph_logical": 128917,
+      "original_bytes": 719,
+      "original_loads": 11,
+      "publishes": 6,
+      "scans": 18
+     },
+     "mode": "strict_next",
+     "periods": [
+      {
+       "body": 696,
+       "paths": [
+        "003-01.txt",
+        "003-02.txt",
+        "003-03.txt",
+        "actor.txt",
+        "archive/operations.md",
+        "counts.txt",
+        "filter.txt",
+        "note.txt"
+       ],
+       "prior": "initial",
+       "reconstructed": "b13944a2a55a655b81bf2f6778d20588eece1b23cc6a5fa7aa5f9d5f47e6a6f0",
+       "reply": 916,
+       "t": 1
+      },
+      {
+       "body": 3,
+       "paths": [
+        "filter.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "9ca29994121a06aacee3c7af3919d8c51399b6cefdc6337c5e14e874cc8b42ab",
+       "reply": 94,
+       "t": 2
+      },
+      {
+       "body": 10,
+       "paths": [
+        "actor.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 100,
+       "t": 3
+      },
+      {
+       "body": 0,
+       "paths": [],
+       "prior": "review",
+       "reconstructed": "074cac256d003ef7846d6d1e30c32941546f0111513921d7a906d431e2ae15b8",
+       "reply": 123,
+       "t": 4
+      },
+      {
+       "body": 10,
+       "paths": [
+        "actor.txt"
+       ],
+       "prior": "review",
+       "reconstructed": "866cd304649be162449f72be7ab51d49b529cdd1e80c55ba9a4c007f7189c5d7",
+       "reply": 100,
+       "t": 5
+      }
+     ],
+     "prior": [],
+     "track": "tag"
+    }
+   }
+  }
+ },
+ "modes": [
+  "old_full",
+  "old_once",
+  "old_list_basis_full",
+  "current_once",
+  "strict_next",
+  "strict_cold",
+  "new_cold",
+  "new_next"
+ ],
+ "version": "G5.3 / v4.r3"
+}

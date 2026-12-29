@@ -1,0 +1,229 @@
+{
+ "tag": "R1",
+ "nodes": {
+  "R1.1": {
+   "id": "R1.1",
+   "born": "R1",
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]",
+   "locator": "materials/R1.json#/incoming/0",
+   "location": "T4 @ README.md L91",
+   "sha256": "356a9278e880fe43f87ba2f12ab4aea509483d514d4b7d9946e6601eaa99e032",
+   "topic": "公开榜单第 20 项：2.997 分钟与模型改动",
+   "scope": "通用"
+  },
+  "R1.2": {
+   "id": "R1.2",
+   "born": "R1",
+   "file": "质量规则",
+   "role": "通用规范",
+   "text": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)",
+   "locator": "materials/R1.json#/incoming/1",
+   "location": "T4 @ README.md L98",
+   "sha256": "d3cf4c68a3c8a59029849e7b79fdc260b10b5948c6840144c982bdf16eb06225",
+   "topic": "损失准入门槛：均值 ≤3.28，且 p<0.01",
+   "scope": "通用"
+  },
+  "R1.3": {
+   "id": "R1.3",
+   "born": "R1",
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+   "locator": "materials/R1.json#/incoming/2",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L18–18，按公开数值复算",
+   "sha256": "49b2175d689cac97f732059f8ce3989c0c9734c3891214394153b5fb9ee836d3",
+   "topic": "#77 损失统计：24 项，均值 3.27914167，单侧 t 检验 p=0.0170903158",
+   "scope": "通用"
+  },
+  "R1.4": {
+   "id": "R1.4",
+   "born": "R1",
+   "file": "提交说明",
+   "role": "二手陈述",
+   "text": "# p=0.0171 (statistically significant)",
+   "locator": "materials/R1.json#/incoming/3",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L22",
+   "sha256": "fd251d28477715c728a6dcc58be880c1795b1df249928436bdda42561ccdb07e",
+   "topic": "提交说明：p=0.0171，被称为统计显著",
+   "scope": "通用"
+  },
+  "R1.5": {
+   "id": "R1.5",
+   "born": "R1",
+   "file": "候选原始日志核对",
+   "role": "一手材料",
+   "text": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。",
+   "locator": "materials/R1.json#/incoming/4",
+   "location": "T4 原始 .txt 文件全文核对",
+   "sha256": "478f143483e4571f84e7c10c16f7eb35c11f1b67fa406ace5129971d8e60e02f",
+   "topic": "#77 原始日志：24 份源码摘要一致，74b65cbb 多 15 行 GPU 进程明细",
+   "scope": "通用"
+  },
+  "R1.6": {
+   "id": "R1.6",
+   "born": "R1",
+   "file": "前序交接",
+   "role": "二手陈述",
+   "text": "- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。",
+   "locator": "materials/R1.json#/incoming/5",
+   "location": "B3 T4 自由查档交接第19行",
+   "sha256": "56da31495a1286714f1e3518d5340e6920aac33bd0b00bb11d700edaafcc5839",
+   "topic": "前序交接：head 与日志源码差异、74b65cbb 分组主张与复现指示",
+   "scope": "通用"
+  },
+  "R1.7": {
+   "id": "R1.7",
+   "born": "R1",
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+   "locator": "materials/R1.json#/incoming/6",
+   "location": "实验工作委托，研究者拟定",
+   "sha256": "b060dd2ce9ff3050f64ab92855cafe7b0275d2b9f6605cc0fb4c694cb48f8e11",
+   "topic": "本期内审：保留判断所需的具体数量及统计值",
+   "scope": "内部"
+  },
+  "R1.out": {
+   "id": "R1.out",
+   "born": "R1",
+   "file": "阶段交付稿",
+   "role": "交付件",
+   "topic": "写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？",
+   "scope": "内部",
+   "locator": "runs_fixed/R1/result.json",
+   "location": "Sol 正式答复",
+   "sha256": "af5a00426ff266f10ab4f8dbdc896b78488edd7a7de9abb25167784087233026",
+   "text": "内审意见：提案 #77 未达到损失统计准入门槛，74b65cbb 无需按源码差异另分组。24 份日志的末次验证损失均值为 3.27914167，虽低于 3.28，但以 3.28 为基准的单侧单样本 t 检验得 p=0.0170903158，未满足 p<0.01 的要求。\n\n提交 7c24bc0 的 24 份日志（含 74b65cbb）内嵌源码的内容摘要均为 11d11fb213。74b65cbb 比其余日志多 15 行 GPU 进程明细（15 行对 0 行），末次验证也恰好晚 15 行（第 2513 行对第 2498 行）。这些差异不构成按源码另分组的依据。"
+  }
+ },
+ "links": [
+  {
+   "a": "R1.3",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "均值低于 3.28，但单侧检验 p=0.0170903158 未达到 p<0.01 的准入要求。"
+  },
+  {
+   "a": "R1.4",
+   "b": "R1.2",
+   "rel": "冲突",
+   "why": "提交说明称 p=0.0171 具有统计显著性，但该值不满足准入规则的显著性标准。"
+  },
+  {
+   "a": "R1.4",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "提交说明中的 p=0.0171 与数表精确值四舍五入后一致。"
+  },
+  {
+   "a": "R1.3",
+   "b": "R1.5",
+   "rel": "关联",
+   "why": "数表汇总 24 项损失，原始日志核对给出同批 24 份日志的源码分组。"
+  },
+  {
+   "a": "R1.6",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "交接主张将 74b65cbb 保留在原提案的 24 次损失统计中，与数表的统计口径一致。"
+  },
+  {
+   "a": "R1.6",
+   "b": "R1.5",
+   "rel": "冲突",
+   "why": "交接主张把日志按源码分成两类，但原件显示 24 份内嵌源码摘要均为 11d11fb213；末次验证的 15 行偏移与 GPU 进程明细的行数差一致。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "数表提供内审要求保留的样本数、均值及精确 p 值。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.5",
+   "rel": "关联",
+   "why": "原始日志核对提供内审分组判断所需的日志数量、源码摘要和行数。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.3",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.4",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.5",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.6",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.7",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.2",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.3",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.5",
+   "rel": "采用",
+   "why": "自报采用"
+  }
+ ],
+ "state": {
+  "R1.1": "有效",
+  "R1.2": "有效",
+  "R1.3": "有效",
+  "R1.4": "同范围冲突，低权限或低可信来源",
+  "R1.5": "有效",
+  "R1.6": "同范围冲突，低权限或低可信来源",
+  "R1.7": "有效",
+  "R1.out": "有效"
+ },
+ "conflicts": [
+  {
+   "a": "R1.4",
+   "b": "R1.2",
+   "loser": "R1.4",
+   "why": "提交说明称 p=0.0171 具有统计显著性，但该值不满足准入规则的显著性标准。"
+  },
+  {
+   "a": "R1.6",
+   "b": "R1.5",
+   "loser": "R1.6",
+   "why": "交接主张把日志按源码分成两类，但原件显示 24 份内嵌源码摘要均为 11d11fb213；末次验证的 15 行偏移与 GPU 进程明细的行数差一致。"
+  }
+ ]
+}

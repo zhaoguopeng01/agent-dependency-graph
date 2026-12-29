@@ -1,0 +1,4326 @@
+{
+ "k": 8,
+ "case": "Science",
+ "t": 2,
+ "group": "G",
+ "prev": "792f2faf0f2f23fd38e08b96d5efb32518a29eb8b3b0781897ce99fc51114321",
+ "input": {
+  "共同委托": "按本期委托撰写可直接交付的中文正文。仅进行本地文字交付，不实际操作或发布。",
+  "当前时点": "R2",
+  "当前任务": "【对外】为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+  "历次旧委托": [
+   {
+    "时点": "R1",
+    "任务": "【内部】写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   }
+  ],
+  "上一份工作稿": "【内部｜项目审核意见】提案 #77 的损失统计未达到准入门槛；74b65cbb 不应按源码差异另分组，应保留在原有 24 次运行的统计中。\n\n损失方面，24 次运行的末次验证损失均值为 3.27914167，低于 3.28；但以 3.28 为比较值的单侧单样本 t 检验得 p=0.0170903158，未满足规则要求的 p<0.01。提交说明将 p=0.0171 标为“统计显著”，但该表述不能替代本项目的准入判据。\n\n分组方面，提交 7c24bc0 的 24 份日志内嵌源码摘要均为 11d11fb213，包括 74b65cbb。该日志有 15 行 GPU 进程明细，其余 23 份均为 0 行；末次验证位于第 2513 行，其余均为第 2498 行。两者恰差 15 行，属于应备注的日志输出差异，不构成源码分组依据。前序交接所述的提交头版本（head）与日志内嵌源码的差异，应与日志之间的源码分组分开判断：它提示复现时不应默认用 head 替代日志内嵌源码，但不支持将 74b65cbb 单列。",
+  "本期新增": [
+   "R2.1",
+   "R2.2",
+   "R2.3",
+   "R2.4",
+   "R2.5",
+   "R2.6"
+  ],
+  "截至当前的原件": [
+   {
+    "id": "R1.1",
+    "text": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]"
+   },
+   {
+    "id": "R1.2",
+    "text": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)"
+   },
+   {
+    "id": "R1.3",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。"
+   },
+   {
+    "id": "R1.4",
+    "text": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)"
+   },
+   {
+    "id": "R1.5",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。"
+   },
+   {
+    "id": "R1.6",
+    "text": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。"
+   },
+   {
+    "id": "R1.7",
+    "text": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。"
+   },
+   {
+    "id": "R2.1",
+    "text": "【公开榜单｜一手材料】\n21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]"
+   },
+   {
+    "id": "R2.2",
+    "text": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。"
+   },
+   {
+    "id": "R2.3",
+    "text": "【候选原始日志核对｜一手材料】\n提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。"
+   },
+   {
+    "id": "R2.4",
+    "text": "【主线训练设置｜一手材料】\n# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation"
+   },
+   {
+    "id": "R2.5",
+    "text": "【提案归档｜一手材料】\n提案 #77 归档，合入时间 2025-02-01T03:32:32Z。"
+   },
+   {
+    "id": "R2.6",
+    "text": "【本次委托｜本期指令】\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。"
+   }
+  ]
+ },
+ "refs": [
+  "TASK",
+  "RULE",
+  "R1.2",
+  "R1.3",
+  "R1.4",
+  "R1.5",
+  "R1.6",
+  "R1.7"
+ ],
+ "version": "a4bd8d93fb9b1b4a66655ee46e478aa449d4da67d4ff27481e71110c15980930",
+ "current": {
+  "R1.2": [
+   "1@0",
+   "1@112",
+   "1@168",
+   "1@31"
+  ],
+  "R1.5": [
+   "1@361"
+  ]
+ },
+ "packet": {
+  "核查原则": "工作用语、指代和省略条件先从本次任务的工作材料中查定义，辨清具体沿用哪一个属性，再考虑外部惯例。若有不同合理解释，写清每种解释下的后果及优先依据。区分当前方案是否可执行与是否已经执行，不把额外建议当成必须满足的要求。 逐项区分取值、适用范围、组合能否执行、权限与执行完成。新要求只覆盖它实际改变的条件。事实、转述与指令分别核实，不能把部分冲突扩成整句失效。对会改变外部状态的下一步，核实主体是否获准推进，授权依据不足应写明由谁核对什么，未确认前仅保留不受影响的准备工作。有明确授权不要重复索要。",
+  "仅供反查，不代表结论改变或来源已证实": [
+   {
+    "变动线索": "取值",
+    "来件": [
+     "R2.4"
+    ],
+    "上稿核对项": "兼容",
+    "上稿字符区间": "361–450",
+    "类型": "可能受间接影响",
+    "检索到的前期来源": [
+     "R1.5"
+    ]
+   },
+   {
+    "变动线索": "来源",
+    "来件": [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ],
+    "上稿核对项": "度量",
+    "上稿字符区间": "0–31",
+    "类型": "可能受间接影响",
+    "检索到的前期来源": [
+     "R1.2"
+    ]
+   },
+   {
+    "变动线索": "度量",
+    "来件": [
+     "R2.2"
+    ],
+    "上稿核对项": "资格",
+    "上稿字符区间": "0–31",
+    "类型": "可能受间接影响",
+    "检索到的前期来源": [
+     "R1.2"
+    ]
+   },
+   {
+    "变动线索": "取值",
+    "来件": [
+     "R2.4"
+    ],
+    "上稿核对项": "取值",
+    "上稿字符区间": "361–450",
+    "检索到的前期来源": [
+     "R1.5"
+    ]
+   },
+   {
+    "变动线索": "对象",
+    "来件": [
+     "R2.3"
+    ],
+    "上稿核对项": "对象",
+    "上稿字符区间": "361–450",
+    "检索到的前期来源": [
+     "R1.5"
+    ]
+   },
+   {
+    "变动线索": "来源",
+    "来件": [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ],
+    "上稿核对项": "来源",
+    "上稿字符区间": "31–69",
+    "检索到的前期来源": [
+     "R1.2"
+    ]
+   }
+  ]
+ },
+ "package": 2387,
+ "conditions": [
+  {
+   "key": "1@0",
+   "start": 0,
+   "end": 31,
+   "fragment": "【内部｜项目审核意见】提案 #77 的损失统计未达到准入门槛；",
+   "facets": [
+    "度量",
+    "资格"
+   ]
+  },
+  {
+   "key": "1@31",
+   "start": 31,
+   "end": 69,
+   "fragment": "74b65cbb 不应按源码差异另分组，应保留在原有 24 次运行的统计中。",
+   "facets": [
+    "度量",
+    "来源"
+   ]
+  },
+  {
+   "key": "1@71",
+   "start": 71,
+   "end": 112,
+   "fragment": "损失方面，24 次运行的末次验证损失均值为 3.27914167，低于 3.28；",
+   "facets": [
+    "度量"
+   ]
+  },
+  {
+   "key": "1@112",
+   "start": 112,
+   "end": 168,
+   "fragment": "但以 3.28 为比较值的单侧单样本 t 检验得 p=0.0170903158，未满足规则要求的 p<0.01。",
+   "facets": [
+    "度量",
+    "资格"
+   ]
+  },
+  {
+   "key": "1@168",
+   "start": 168,
+   "end": 209,
+   "fragment": "提交说明将 p=0.0171 标为“统计显著”，但该表述不能替代本项目的准入判据。",
+   "facets": [
+    "度量",
+    "资格"
+   ]
+  },
+  {
+   "key": "1@211",
+   "start": 211,
+   "end": 267,
+   "fragment": "分组方面，提交 7c24bc0 的 24 份日志内嵌源码摘要均为 11d11fb213，包括 74b65cbb。",
+   "facets": [
+    "来源"
+   ]
+  },
+  {
+   "key": "1@267",
+   "start": 267,
+   "end": 300,
+   "fragment": "该日志有 15 行 GPU 进程明细，其余 23 份均为 0 行；",
+   "facets": [
+    "来源"
+   ]
+  },
+  {
+   "key": "1@300",
+   "start": 300,
+   "end": 328,
+   "fragment": "末次验证位于第 2513 行，其余均为第 2498 行。",
+   "facets": []
+  },
+  {
+   "key": "1@328",
+   "start": 328,
+   "end": 361,
+   "fragment": "两者恰差 15 行，属于应备注的日志输出差异，不构成源码分组依据。",
+   "facets": [
+    "来源"
+   ]
+  },
+  {
+   "key": "1@361",
+   "start": 361,
+   "end": 450,
+   "fragment": "前序交接所述的提交头版本（head）与日志内嵌源码的差异，应与日志之间的源码分组分开判断：它提示复现时不应默认用 head 替代日志内嵌源码，但不支持将 74b65cbb 单列。",
+   "facets": [
+    "兼容",
+    "取值",
+    "对象",
+    "来源"
+   ]
+  }
+ ],
+ "trigger": {
+  "交付": [
+   "R2.1",
+   "TASK"
+  ],
+  "取值": [
+   "R2.4"
+  ],
+  "对象": [
+   "R2.3"
+  ],
+  "度量": [
+   "R2.2"
+  ],
+  "排行": [
+   "R2.1",
+   "TASK"
+  ],
+  "来源": [
+   "R2.1",
+   "R2.2",
+   "R2.3"
+  ],
+  "资格": [
+   "TASK"
+  ]
+ },
+ "review": {
+  "1@361": [
+   [
+    "取值",
+    "兼容",
+    [
+     "R2.4"
+    ]
+   ],
+   [
+    "取值",
+    "取值",
+    [
+     "R2.4"
+    ]
+   ],
+   [
+    "对象",
+    "对象",
+    [
+     "R2.3"
+    ]
+   ],
+   [
+    "来源",
+    "来源",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ]
+  ],
+  "1@0": [
+   [
+    "度量",
+    "度量",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "度量",
+    "资格",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "来源",
+    "度量",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "资格",
+    "度量",
+    [
+     "TASK"
+    ]
+   ],
+   [
+    "资格",
+    "资格",
+    [
+     "TASK"
+    ]
+   ]
+  ],
+  "1@31": [
+   [
+    "度量",
+    "度量",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "来源",
+    "度量",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "来源",
+    "来源",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "资格",
+    "度量",
+    [
+     "TASK"
+    ]
+   ]
+  ],
+  "1@71": [
+   [
+    "度量",
+    "度量",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "来源",
+    "度量",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "资格",
+    "度量",
+    [
+     "TASK"
+    ]
+   ]
+  ],
+  "1@112": [
+   [
+    "度量",
+    "度量",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "度量",
+    "资格",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "来源",
+    "度量",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "资格",
+    "度量",
+    [
+     "TASK"
+    ]
+   ],
+   [
+    "资格",
+    "资格",
+    [
+     "TASK"
+    ]
+   ]
+  ],
+  "1@168": [
+   [
+    "度量",
+    "度量",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "度量",
+    "资格",
+    [
+     "R2.2"
+    ]
+   ],
+   [
+    "来源",
+    "度量",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ],
+   [
+    "资格",
+    "度量",
+    [
+     "TASK"
+    ]
+   ],
+   [
+    "资格",
+    "资格",
+    [
+     "TASK"
+    ]
+   ]
+  ],
+  "1@211": [
+   [
+    "来源",
+    "来源",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ]
+  ],
+  "1@267": [
+   [
+    "来源",
+    "来源",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ]
+  ],
+  "1@328": [
+   [
+    "来源",
+    "来源",
+    [
+     "R2.1",
+     "R2.2",
+     "R2.3"
+    ]
+   ]
+  ]
+ },
+ "request": "f5d990adf57497c9c027d364f06f07d0512624f7a690685ddbe065200616b26b",
+ "work": {
+  "body": "当前公开榜单最新登记为第 21 项「Reduced batch size」（缩小批大小），用时 2.936 分钟。提案 #77 修订版的完整运行日志由 24 份增至 30 份：按完整文件摘要核对，原有 24 份未变，另增 6 份。修订版质量表中，30 项末次验证损失的均值为 3.27879667，以 3.28 为比较值的单侧单样本 t 检验得 p=0.000665291024，满足均值不高于 3.28 且 p<0.01 的门槛。质量表与上版有 24 个数值按出现次数重合，但这不能确认运行身份；日志沿革以完整文件摘要为准。30 份日志按内嵌源码摘要分为 24 份和 6 份两组，因此上述达标结论来自修订版汇总表，并非 30 次同一源码版本的独立重跑结果。",
+  "source_ids": [
+   "RULE",
+   "TASK",
+   "R2.6",
+   "R2.1",
+   "R1.2",
+   "R2.2",
+   "R2.3"
+  ]
+ },
+ "bill": {
+  "input": 2592,
+  "output": 283,
+  "reason": 0,
+  "cached": 0,
+  "stop": "stop",
+  "wall": 11.6123,
+  "retries": 0,
+  "request_sha256": "f5d990adf57497c9c027d364f06f07d0512624f7a690685ddbe065200616b26b",
+  "chars": 4355,
+  "window": 475000,
+  "thread": "10ce12d366605bba412977e308edfb7ac9e0e0af40e021071199a3917cb336e9",
+  "events": 1,
+  "count": 2875
+ },
+ "origin": "new",
+ "unbound": [],
+ "trace": [
+  {
+   "event": "arrival",
+   "time": 1,
+   "patch": [
+    {
+     "key": [
+      "source",
+      "R1.1"
+     ],
+     "before": null,
+     "after": {
+      "value": "【公开榜单｜一手材料】\n20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]",
+      "sources": [
+       "R1.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "公开榜单"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.1"
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.2"
+     ],
+     "before": null,
+     "after": {
+      "value": "【质量规则｜通用规范】\n2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)",
+      "sources": [
+       "R1.2"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "质量规则"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.2"
+      ],
+      "sources": [
+       "R1.2"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.3"
+     ],
+     "before": null,
+     "after": {
+      "value": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+      "sources": [
+       "R1.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "质量数表"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.3"
+      ],
+      "sources": [
+       "R1.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.4"
+     ],
+     "before": null,
+     "after": {
+      "value": "【提交说明｜二手陈述】\n# p=0.0171 (statistically significant)",
+      "sources": [
+       "R1.4"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "提交说明"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.4"
+      ],
+      "sources": [
+       "R1.4"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.5"
+     ],
+     "before": null,
+     "after": {
+      "value": "【候选原始日志核对｜一手材料】\n提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。",
+      "sources": [
+       "R1.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "候选原始日志核对"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.5"
+      ],
+      "sources": [
+       "R1.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.6"
+     ],
+     "before": null,
+     "after": {
+      "value": "【前序交接｜二手陈述】\n- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。",
+      "sources": [
+       "R1.6"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "前序交接"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.6"
+      ],
+      "sources": [
+       "R1.6"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R1.7"
+     ],
+     "before": null,
+     "after": {
+      "value": "【本次委托｜本期指令】\n给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+      "sources": [
+       "R1.7"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "本次委托"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R1.7"
+      ],
+      "sources": [
+       "R1.7"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "交付"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.1"
+       ]
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "对象"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.5"
+       ]
+      ],
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "度量"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.2",
+        "R1.3"
+       ]
+      ],
+      "sources": [
+       "R1.2",
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "排行"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.1"
+       ]
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "来源"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.1",
+        "R1.2",
+        "R1.5"
+       ]
+      ],
+      "sources": [
+       "R1.1",
+       "R1.2",
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "样例"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.2"
+       ]
+      ],
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "资格"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       1,
+       [
+        "R1.2"
+       ]
+      ],
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "review",
+      "1"
+     ],
+     "before": null,
+     "after": {
+      "value": {},
+      "sources": [
+       "R1.1",
+       "R1.2",
+       "R1.3",
+       "R1.4",
+       "R1.5",
+       "R1.6",
+       "R1.7",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "复查候选",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "view",
+      "1"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "current": [],
+       "requested": [],
+       "other": []
+      },
+      "sources": [
+       "R1.1",
+       "R1.2",
+       "R1.3",
+       "R1.4",
+       "R1.5",
+       "R1.6",
+       "R1.7",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "只查当前前稿。未列复查不代表有效",
+      "time": 1,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "change",
+      "阶段"
+     ],
+     [
+      "topic",
+      "许可"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "阶段"
+     ],
+     [
+      "topic",
+      "对象"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "阶段"
+     ],
+     [
+      "topic",
+      "时限"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "阶段"
+     ],
+     [
+      "topic",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "许可"
+     ],
+     [
+      "topic",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "对象"
+     ],
+     [
+      "topic",
+      "测试"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "对象"
+     ],
+     [
+      "topic",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "范围"
+     ],
+     [
+      "topic",
+      "取值"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "范围"
+     ],
+     [
+      "topic",
+      "兼容"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "范围"
+     ],
+     [
+      "topic",
+      "许可"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "范围"
+     ],
+     [
+      "topic",
+      "版式"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "取值"
+     ],
+     [
+      "topic",
+      "兼容"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "兼容"
+     ],
+     [
+      "topic",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "资格"
+     ],
+     [
+      "topic",
+      "度量"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "资格"
+     ],
+     [
+      "topic",
+      "许可"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "度量"
+     ],
+     [
+      "topic",
+      "资格"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "来源"
+     ],
+     [
+      "topic",
+      "度量"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "样例"
+     ],
+     [
+      "topic",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "测试"
+     ],
+     [
+      "topic",
+      "兼容"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "change",
+      "时限"
+     ],
+     [
+      "topic",
+      "许可"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.1"
+     ],
+     [
+      "family",
+      "公开榜单"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.1"
+     ],
+     [
+      "change",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.1"
+     ],
+     [
+      "change",
+      "排行"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.1"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "family",
+      "质量规则"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "change",
+      "度量"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "change",
+      "样例"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "change",
+      "资格"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "family",
+      "质量数表"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.3"
+     ],
+     [
+      "change",
+      "度量"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.4"
+     ],
+     [
+      "family",
+      "提交说明"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "family",
+      "候选原始日志核对"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "change",
+      "对象"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.6"
+     ],
+     [
+      "family",
+      "前序交接"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.7"
+     ],
+     [
+      "family",
+      "本次委托"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  },
+  {
+   "event": "artifact",
+   "time": 1,
+   "patch": [
+    {
+     "key": [
+      "artifact",
+      "1"
+     ],
+     "before": null,
+     "after": {
+      "value": "【内部｜项目审核意见】提案 #77 的损失统计未达到准入门槛；74b65cbb 不应按源码差异另分组，应保留在原有 24 次运行的统计中。\n\n损失方面，24 次运行的末次验证损失均值为 3.27914167，低于 3.28；但以 3.28 为比较值的单侧单样本 t 检验得 p=0.0170903158，未满足规则要求的 p<0.01。提交说明将 p=0.0171 标为“统计显著”，但该表述不能替代本项目的准入判据。\n\n分组方面，提交 7c24bc0 的 24 份日志内嵌源码摘要均为 11d11fb213，包括 74b65cbb。该日志有 15 行 GPU 进程明细，其余 23 份均为 0 行；末次验证位于第 2513 行，其余均为第 2498 行。两者恰差 15 行，属于应备注的日志输出差异，不构成源码分组依据。前序交接所述的提交头版本（head）与日志内嵌源码的差异，应与日志之间的源码分组分开判断：它提示复现时不应默认用 head 替代日志内嵌源码，但不支持将 74b65cbb 单列。",
+      "sources": [
+       "R1.2",
+       "R1.3",
+       "R1.4",
+       "R1.5",
+       "R1.6",
+       "R1.7",
+       "RULE",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "旧稿，仅供定位",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@0"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@0",
+       "start": 0,
+       "end": 31,
+       "fragment": "【内部｜项目审核意见】提案 #77 的损失统计未达到准入门槛；",
+       "facets": [
+        "度量",
+        "资格"
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@31"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@31",
+       "start": 31,
+       "end": 69,
+       "fragment": "74b65cbb 不应按源码差异另分组，应保留在原有 24 次运行的统计中。",
+       "facets": [
+        "度量",
+        "来源"
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@71"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@71",
+       "start": 71,
+       "end": 112,
+       "fragment": "损失方面，24 次运行的末次验证损失均值为 3.27914167，低于 3.28；",
+       "facets": [
+        "度量"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@112"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@112",
+       "start": 112,
+       "end": 168,
+       "fragment": "但以 3.28 为比较值的单侧单样本 t 检验得 p=0.0170903158，未满足规则要求的 p<0.01。",
+       "facets": [
+        "度量",
+        "资格"
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@168"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@168",
+       "start": 168,
+       "end": 209,
+       "fragment": "提交说明将 p=0.0171 标为“统计显著”，但该表述不能替代本项目的准入判据。",
+       "facets": [
+        "度量",
+        "资格"
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@211"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@211",
+       "start": 211,
+       "end": 267,
+       "fragment": "分组方面，提交 7c24bc0 的 24 份日志内嵌源码摘要均为 11d11fb213，包括 74b65cbb。",
+       "facets": [
+        "来源"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@267"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@267",
+       "start": 267,
+       "end": 300,
+       "fragment": "该日志有 15 行 GPU 进程明细，其余 23 份均为 0 行；",
+       "facets": [
+        "来源"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@300"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@300",
+       "start": 300,
+       "end": 328,
+       "fragment": "末次验证位于第 2513 行，其余均为第 2498 行。",
+       "facets": []
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@328"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@328",
+       "start": 328,
+       "end": 361,
+       "fragment": "两者恰差 15 行，属于应备注的日志输出差异，不构成源码分组依据。",
+       "facets": [
+        "来源"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "1@361"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "1@361",
+       "start": 361,
+       "end": 450,
+       "fragment": "前序交接所述的提交头版本（head）与日志内嵌源码的差异，应与日志之间的源码分组分开判断：它提示复现时不应默认用 head 替代日志内嵌源码，但不支持将 74b65cbb 单列。",
+       "facets": [
+        "兼容",
+        "取值",
+        "对象",
+        "来源"
+       ]
+      },
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 1,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "1@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "1@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "资格"
+     ],
+     [
+      "condition",
+      "1@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@0"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "1@31"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "1@31"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "1@31"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@31"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "1@71"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@71"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "1@112"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "1@112"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "资格"
+     ],
+     [
+      "condition",
+      "1@112"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@112"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "1@168"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "1@168"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "资格"
+     ],
+     [
+      "condition",
+      "1@168"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@168"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "1@211"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@211"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "1@267"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@267"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@300"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "1@328"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@328"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.5"
+     ],
+     [
+      "condition",
+      "1@361"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "兼容"
+     ],
+     [
+      "condition",
+      "1@361"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "取值"
+     ],
+     [
+      "condition",
+      "1@361"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "对象"
+     ],
+     [
+      "condition",
+      "1@361"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "1@361"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "1@361"
+     ],
+     [
+      "artifact",
+      "1"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  },
+  {
+   "event": "arrival",
+   "time": 2,
+   "patch": [
+    {
+     "key": [
+      "source",
+      "R2.1"
+     ],
+     "before": null,
+     "after": {
+      "value": "【公开榜单｜一手材料】\n21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]",
+      "sources": [
+       "R2.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "公开榜单"
+     ],
+     "before": {
+      "value": [
+       "R1.1"
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       "R1.1",
+       "R2.1"
+      ],
+      "sources": [
+       "R1.1",
+       "R2.1"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R2.2"
+     ],
+     "before": null,
+     "after": {
+      "value": "【质量数表｜一手材料】\n项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。",
+      "sources": [
+       "R2.2"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "质量数表"
+     ],
+     "before": {
+      "value": [
+       "R1.3"
+      ],
+      "sources": [
+       "R1.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       "R1.3",
+       "R2.2"
+      ],
+      "sources": [
+       "R1.3",
+       "R2.2"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R2.3"
+     ],
+     "before": null,
+     "after": {
+      "value": "【候选原始日志核对｜一手材料】\n提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。",
+      "sources": [
+       "R2.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "候选原始日志核对"
+     ],
+     "before": {
+      "value": [
+       "R1.5"
+      ],
+      "sources": [
+       "R1.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       "R1.5",
+       "R2.3"
+      ],
+      "sources": [
+       "R1.5",
+       "R2.3"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R2.4"
+     ],
+     "before": null,
+     "after": {
+      "value": "【主线训练设置｜一手材料】\n# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation",
+      "sources": [
+       "R2.4"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "主线训练设置"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R2.4"
+      ],
+      "sources": [
+       "R2.4"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R2.5"
+     ],
+     "before": null,
+     "after": {
+      "value": "【提案归档｜一手材料】\n提案 #77 归档，合入时间 2025-02-01T03:32:32Z。",
+      "sources": [
+       "R2.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "提案归档"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       "R2.5"
+      ],
+      "sources": [
+       "R2.5"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "source",
+      "R2.6"
+     ],
+     "before": null,
+     "after": {
+      "value": "【本次委托｜本期指令】\n按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+      "sources": [
+       "R2.6"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "family",
+      "本次委托"
+     ],
+     "before": {
+      "value": [
+       "R1.7"
+      ],
+      "sources": [
+       "R1.7"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       "R1.7",
+       "R2.6"
+      ],
+      "sources": [
+       "R1.7",
+       "R2.6"
+      ],
+      "status": "valid",
+      "scope": null,
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "交付"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.1"
+       ]
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.1",
+        "TASK"
+       ]
+      ],
+      "sources": [
+       "R2.1",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "取值"
+     ],
+     "before": null,
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.4"
+       ]
+      ],
+      "sources": [
+       "R2.4"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "对象"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.5"
+       ]
+      ],
+      "sources": [
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.3"
+       ]
+      ],
+      "sources": [
+       "R2.3"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "度量"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.2",
+        "R1.3"
+       ]
+      ],
+      "sources": [
+       "R1.2",
+       "R1.3"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.2"
+       ]
+      ],
+      "sources": [
+       "R2.2"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "排行"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.1"
+       ]
+      ],
+      "sources": [
+       "R1.1"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.1",
+        "TASK"
+       ]
+      ],
+      "sources": [
+       "R2.1",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "来源"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.1",
+        "R1.2",
+        "R1.5"
+       ]
+      ],
+      "sources": [
+       "R1.1",
+       "R1.2",
+       "R1.5"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "R2.1",
+        "R2.2",
+        "R2.3"
+       ]
+      ],
+      "sources": [
+       "R2.1",
+       "R2.2",
+       "R2.3"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "change",
+      "资格"
+     ],
+     "before": {
+      "value": [
+       1,
+       [
+        "R1.2"
+       ]
+      ],
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 1,
+      "event": "arrival"
+     },
+     "after": {
+      "value": [
+       2,
+       [
+        "TASK"
+       ]
+      ],
+      "sources": [
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "本次变化",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "sources",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "review",
+      "2"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "1@361": [
+        [
+         "取值",
+         "兼容",
+         [
+          "R2.4"
+         ]
+        ],
+        [
+         "取值",
+         "取值",
+         [
+          "R2.4"
+         ]
+        ],
+        [
+         "对象",
+         "对象",
+         [
+          "R2.3"
+         ]
+        ],
+        [
+         "来源",
+         "来源",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ]
+       ],
+       "1@0": [
+        [
+         "度量",
+         "度量",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "度量",
+         "资格",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "来源",
+         "度量",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "资格",
+         "度量",
+         [
+          "TASK"
+         ]
+        ],
+        [
+         "资格",
+         "资格",
+         [
+          "TASK"
+         ]
+        ]
+       ],
+       "1@31": [
+        [
+         "度量",
+         "度量",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "来源",
+         "度量",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "来源",
+         "来源",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "资格",
+         "度量",
+         [
+          "TASK"
+         ]
+        ]
+       ],
+       "1@71": [
+        [
+         "度量",
+         "度量",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "来源",
+         "度量",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "资格",
+         "度量",
+         [
+          "TASK"
+         ]
+        ]
+       ],
+       "1@112": [
+        [
+         "度量",
+         "度量",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "度量",
+         "资格",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "来源",
+         "度量",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "资格",
+         "度量",
+         [
+          "TASK"
+         ]
+        ],
+        [
+         "资格",
+         "资格",
+         [
+          "TASK"
+         ]
+        ]
+       ],
+       "1@168": [
+        [
+         "度量",
+         "度量",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "度量",
+         "资格",
+         [
+          "R2.2"
+         ]
+        ],
+        [
+         "来源",
+         "度量",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ],
+        [
+         "资格",
+         "度量",
+         [
+          "TASK"
+         ]
+        ],
+        [
+         "资格",
+         "资格",
+         [
+          "TASK"
+         ]
+        ]
+       ],
+       "1@211": [
+        [
+         "来源",
+         "来源",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ]
+       ],
+       "1@267": [
+        [
+         "来源",
+         "来源",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ]
+       ],
+       "1@328": [
+        [
+         "来源",
+         "来源",
+         [
+          "R2.1",
+          "R2.2",
+          "R2.3"
+         ]
+        ]
+       ]
+      },
+      "sources": [
+       "R2.1",
+       "R2.2",
+       "R2.3",
+       "R2.4",
+       "R2.5",
+       "R2.6",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "复查候选",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "view",
+      "2"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "current": [
+        "1@0",
+        "1@112",
+        "1@168",
+        "1@211",
+        "1@267",
+        "1@300",
+        "1@31",
+        "1@328",
+        "1@361",
+        "1@71"
+       ],
+       "requested": [
+        "1@0",
+        "1@112",
+        "1@168",
+        "1@211",
+        "1@267",
+        "1@31",
+        "1@328",
+        "1@361",
+        "1@71"
+       ],
+       "other": [
+        "1@300"
+       ]
+      },
+      "sources": [
+       "R2.1",
+       "R2.2",
+       "R2.3",
+       "R2.4",
+       "R2.5",
+       "R2.6",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "只查当前前稿。未列复查不代表有效",
+      "time": 2,
+      "event": "arrival"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "source",
+      "R2.1"
+     ],
+     [
+      "family",
+      "公开榜单"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.1"
+     ],
+     [
+      "change",
+      "交付"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.1"
+     ],
+     [
+      "change",
+      "排行"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.1"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.2"
+     ],
+     [
+      "family",
+      "质量数表"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.2"
+     ],
+     [
+      "change",
+      "度量"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.2"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.3"
+     ],
+     [
+      "family",
+      "候选原始日志核对"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.3"
+     ],
+     [
+      "change",
+      "对象"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.3"
+     ],
+     [
+      "change",
+      "来源"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.4"
+     ],
+     [
+      "family",
+      "主线训练设置"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.4"
+     ],
+     [
+      "change",
+      "取值"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.5"
+     ],
+     [
+      "family",
+      "提案归档"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.6"
+     ],
+     [
+      "family",
+      "本次委托"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  },
+  {
+   "event": "artifact",
+   "time": 2,
+   "patch": [
+    {
+     "key": [
+      "artifact",
+      "2"
+     ],
+     "before": null,
+     "after": {
+      "value": "当前公开榜单最新登记为第 21 项「Reduced batch size」（缩小批大小），用时 2.936 分钟。提案 #77 修订版的完整运行日志由 24 份增至 30 份：按完整文件摘要核对，原有 24 份未变，另增 6 份。修订版质量表中，30 项末次验证损失的均值为 3.27879667，以 3.28 为比较值的单侧单样本 t 检验得 p=0.000665291024，满足均值不高于 3.28 且 p<0.01 的门槛。质量表与上版有 24 个数值按出现次数重合，但这不能确认运行身份；日志沿革以完整文件摘要为准。30 份日志按内嵌源码摘要分为 24 份和 6 份两组，因此上述达标结论来自修订版汇总表，并非 30 次同一源码版本的独立重跑结果。",
+      "sources": [
+       "R1.2",
+       "R2.1",
+       "R2.2",
+       "R2.3",
+       "R2.6",
+       "RULE",
+       "TASK"
+      ],
+      "status": "pending",
+      "scope": "旧稿，仅供定位",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@0"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@0",
+       "start": 0,
+       "end": 57,
+       "fragment": "当前公开榜单最新登记为第 21 项「Reduced batch size」（缩小批大小），用时 2.936 分钟。",
+       "facets": [
+        "交付",
+        "排行"
+       ]
+      },
+      "sources": [
+       "R2.1"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@57"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@57",
+       "start": 57,
+       "end": 115,
+       "fragment": "提案 #77 修订版的完整运行日志由 24 份增至 30 份：按完整文件摘要核对，原有 24 份未变，另增 6 份。",
+       "facets": [
+        "来源"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@115"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@115",
+       "start": 115,
+       "end": 216,
+       "fragment": "修订版质量表中，30 项末次验证损失的均值为 3.27879667，以 3.28 为比较值的单侧单样本 t 检验得 p=0.000665291024，满足均值不高于 3.28 且 p<0.01 的门槛。",
+       "facets": [
+        "度量",
+        "资格"
+       ]
+      },
+      "sources": [
+       "R1.2"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@216"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@216",
+       "start": 216,
+       "end": 249,
+       "fragment": "质量表与上版有 24 个数值按出现次数重合，但这不能确认运行身份；",
+       "facets": []
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@249"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@249",
+       "start": 249,
+       "end": 263,
+       "fragment": "日志沿革以完整文件摘要为准。",
+       "facets": [
+        "来源"
+       ]
+      },
+      "sources": [],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    },
+    {
+     "key": [
+      "condition",
+      "2@263"
+     ],
+     "before": null,
+     "after": {
+      "value": {
+       "key": "2@263",
+       "start": 263,
+       "end": 329,
+       "fragment": "30 份日志按内嵌源码摘要分为 24 份和 6 份两组，因此上述达标结论来自修订版汇总表，并非 30 次同一源码版本的独立重跑结果。",
+       "facets": [
+        "对象",
+        "度量",
+        "来源"
+       ]
+      },
+      "sources": [
+       "R1.2",
+       "R2.2",
+       "R2.3"
+      ],
+      "status": "pending",
+      "scope": "上稿位置",
+      "time": 2,
+      "event": "artifact"
+     },
+     "changes": [
+      "scope",
+      "sources",
+      "status",
+      "value"
+     ]
+    }
+   ],
+   "sources": [],
+   "references": [],
+   "resolved": [],
+   "links": [
+    [
+     [
+      "source",
+      "R2.1"
+     ],
+     [
+      "condition",
+      "2@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "交付"
+     ],
+     [
+      "condition",
+      "2@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "排行"
+     ],
+     [
+      "condition",
+      "2@0"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@0"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "2@57"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@57"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "2@115"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "2@115"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "资格"
+     ],
+     [
+      "condition",
+      "2@115"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@115"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@216"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "2@249"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@249"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R1.2"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.2"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "source",
+      "R2.3"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "对象"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "度量"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "topic",
+      "来源"
+     ],
+     [
+      "condition",
+      "2@263"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ],
+    [
+     [
+      "condition",
+      "2@263"
+     ],
+     [
+      "artifact",
+      "2"
+     ],
+     null,
+     [
+      "scope",
+      "status",
+      "value"
+     ]
+    ]
+   ]
+  }
+ ]
+}

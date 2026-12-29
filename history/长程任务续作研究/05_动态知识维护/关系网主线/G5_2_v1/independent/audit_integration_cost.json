@@ -1,0 +1,1335 @@
+{
+  "denominator": 28,
+  "old_pass": 22,
+  "new_pass": 20,
+  "affected": [
+    [
+      "run2_a",
+      4,
+      [
+        "003-01.txt"
+      ]
+    ],
+    [
+      "repeat_d",
+      4,
+      [
+        "003-01.txt"
+      ]
+    ]
+  ],
+  "failure_causes_not_exclusive": {
+    "wrong-action": 6,
+    "wrong-number": 6,
+    "out-of-scope-citation": 2
+  },
+  "files": {
+    "gate2.py": "dece53c26f307b77b8f803d54b22b72455828069270d917ddf0e72943a19d296",
+    "watch52.py": "8ce57a4ad37b9f2f5d484d692f20e765158a898339d86e39ce1f2e050828f23c",
+    "lab/typed.py": "e69b3cb46a8d713302f1012966bafd65a296a98710258798a7ac03ee9b067a70",
+    "admission52.py": "2f0a22d0af65aec79c136cebbe478b24ca5bafefeac76670602f17b0fc1d9678",
+    "vault52.py": "f64183ee8dd7395de87b0a5269f7e67bab966da710056aa0e7d10f414fd5fc48"
+  },
+  "original_d_changed_files": {
+    "previous_queue": 36,
+    "previous_body": 108,
+    "reads": 18,
+    "source_bytes": 130,
+    "entry_stats": 216,
+    "repeated_body_reads": 0,
+    "frames": 18,
+    "accepted": 7,
+    "blocked": 2,
+    "required_source_coverage": 9
+  },
+  "original_d_republish_all": {
+    "previous_queue": 36,
+    "previous_body": 108,
+    "reads": 54,
+    "source_bytes": 432,
+    "entry_stats": 216,
+    "repeated_body_reads": 0,
+    "frames": 18,
+    "accepted": 7,
+    "blocked": 2,
+    "required_source_coverage": 9
+  },
+  "shadow": [
+    {
+      "case": "run1_a",
+      "delivery_count": 4,
+      "required_source_coverage": 4,
+      "old_accepted": 4,
+      "old_blocked": 0,
+      "accepted": 4,
+      "blocked": 0,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "001.txt",
+            "003-02.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        }
+      ],
+      "frames": 8,
+      "record_sha": "c98f73c31f60c9ae20f6d5b1e626bd3a26191e0913646e797c1c0573b4609be7",
+      "repeated_body_reads": 0,
+      "reads": 8,
+      "source_bytes": 53,
+      "entry_stats": 80,
+      "archive_counters": {
+        "writes": 70,
+        "bytes_written": 42333,
+        "blob_reads": 379,
+        "bytes_read": 153286
+      },
+      "final_archive": {
+        "logical": 42397,
+        "disk": 73728,
+        "cumulative_content": 42333
+      },
+      "elapsed_ns": 32102666
+    },
+    {
+      "case": "run1_d",
+      "delivery_count": 4,
+      "required_source_coverage": 4,
+      "old_accepted": 4,
+      "old_blocked": 0,
+      "accepted": 4,
+      "blocked": 0,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "001.txt",
+            "003-02.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        }
+      ],
+      "frames": 8,
+      "record_sha": "1f8225f920bf730096bd21f42364bbfe8920706c481ace76d8ab17ea19e590e4",
+      "repeated_body_reads": 0,
+      "reads": 8,
+      "source_bytes": 53,
+      "entry_stats": 80,
+      "archive_counters": {
+        "writes": 70,
+        "bytes_written": 42333,
+        "blob_reads": 379,
+        "bytes_read": 153286
+      },
+      "final_archive": {
+        "logical": 42397,
+        "disk": 73728,
+        "cumulative_content": 42333
+      },
+      "elapsed_ns": 28557208,
+      "previous_queue": 16,
+      "previous_body": 40
+    },
+    {
+      "case": "run2_a",
+      "delivery_count": 5,
+      "required_source_coverage": 5,
+      "old_accepted": 3,
+      "old_blocked": 2,
+      "accepted": 2,
+      "blocked": 3,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "54fca9f72ace949cf89e1f93dd1032325ce332d444c762bab07a7f47aca3822b",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+          "old_pass": true,
+          "new_pass": false,
+          "required": [
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [
+            "003-01.txt"
+          ],
+          "errors": [
+            "out-of-scope-citation"
+          ],
+          "expected": [
+            [
+              "hold"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 5,
+          "original_hash": "380c400bd66a3882930ab6995d60459118d42cff978db30bb02e08e9f840ffee",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        }
+      ],
+      "frames": 10,
+      "record_sha": "3b53764791af5010ac9bbdae984e9506d39d2e55bbf45ba6a38153a47c154f83",
+      "repeated_body_reads": 0,
+      "reads": 10,
+      "source_bytes": 77,
+      "entry_stats": 136,
+      "archive_counters": {
+        "writes": 92,
+        "bytes_written": 58114,
+        "blob_reads": 535,
+        "bytes_read": 230951
+      },
+      "final_archive": {
+        "logical": 58178,
+        "disk": 94208,
+        "cumulative_content": 58114
+      },
+      "elapsed_ns": 39213833
+    },
+    {
+      "case": "run2_d",
+      "delivery_count": 5,
+      "required_source_coverage": 5,
+      "old_accepted": 3,
+      "old_blocked": 2,
+      "accepted": 3,
+      "blocked": 2,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "hold"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 5,
+          "original_hash": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        }
+      ],
+      "frames": 10,
+      "record_sha": "56bce4bc8be004ce213051c0770d5c4f037d537ef9886f71838c4442b6e229b4",
+      "repeated_body_reads": 0,
+      "reads": 10,
+      "source_bytes": 77,
+      "entry_stats": 136,
+      "archive_counters": {
+        "writes": 93,
+        "bytes_written": 58385,
+        "blob_reads": 538,
+        "bytes_read": 231461
+      },
+      "final_archive": {
+        "logical": 58449,
+        "disk": 94208,
+        "cumulative_content": 58385
+      },
+      "elapsed_ns": 39198959,
+      "previous_queue": 20,
+      "previous_body": 68
+    },
+    {
+      "case": "repeat_a",
+      "delivery_count": 5,
+      "required_source_coverage": 5,
+      "old_accepted": 5,
+      "old_blocked": 0,
+      "accepted": 5,
+      "blocked": 0,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "56d6207a734b40e2d6e2781695d5071a61b0d24e858dbb93e67f8cead3da2a18",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "b6529e2f0405df84c62ad204a5374e43e87550dfb2e717d3b84bdde7fdc7c587",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            0
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "hold"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 5,
+          "original_hash": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        }
+      ],
+      "frames": 10,
+      "record_sha": "4588eadac3a474d074f7e73cdd334f6da5c0ed1982c894d97e33e37acedcfe14",
+      "repeated_body_reads": 0,
+      "reads": 10,
+      "source_bytes": 77,
+      "entry_stats": 136,
+      "archive_counters": {
+        "writes": 94,
+        "bytes_written": 58829,
+        "blob_reads": 543,
+        "bytes_read": 233008
+      },
+      "final_archive": {
+        "logical": 58893,
+        "disk": 94208,
+        "cumulative_content": 58829
+      },
+      "elapsed_ns": 40306250
+    },
+    {
+      "case": "repeat_d",
+      "delivery_count": 5,
+      "required_source_coverage": 5,
+      "old_accepted": 3,
+      "old_blocked": 2,
+      "accepted": 2,
+      "blocked": 3,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "e3d04329ecff41a03621efb325dfe27a131331994be74c02247153cc44097e88",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "c2bf9482175e221a046356ec0d8db395bec5b9ef5d1c117ef3f4d2359a4578ac",
+          "old_pass": true,
+          "new_pass": false,
+          "required": [
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [
+            "003-01.txt"
+          ],
+          "errors": [
+            "out-of-scope-citation"
+          ],
+          "expected": [
+            [
+              "hold"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 5,
+          "original_hash": "afa7e086f125f1e3ba678915cd366dec3cb96b89f57aae42a46ff9435d7c496c",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        }
+      ],
+      "frames": 10,
+      "record_sha": "5a43c1c9eae1ab05962312d60dce025e9caadebf18f101fbb904b26c959c691f",
+      "repeated_body_reads": 0,
+      "reads": 10,
+      "source_bytes": 77,
+      "entry_stats": 136,
+      "archive_counters": {
+        "writes": 92,
+        "bytes_written": 58124,
+        "blob_reads": 535,
+        "bytes_read": 230973
+      },
+      "final_archive": {
+        "logical": 58188,
+        "disk": 94208,
+        "cumulative_content": 58124
+      },
+      "elapsed_ns": 38836875,
+      "previous_queue": 20,
+      "previous_body": 68
+    }
+  ],
+  "all_files": [
+    {
+      "case": "run1_d",
+      "delivery_count": 4,
+      "required_source_coverage": 4,
+      "old_accepted": 4,
+      "old_blocked": 0,
+      "accepted": 4,
+      "blocked": 0,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "4f00112b1a93b0995a4bf6d03b80406c0e1ac0938980bb94137584a62bdf4dd7",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "c41df4dd1d1bf50dfce091feb476285dfc766b4e57b3690b1d8890b6c1e5ba6a",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "12dd36b1d61facc97700a1171d0ca813f8319448653baafbac8fc7fdf435e5f5",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "001.txt",
+            "003-02.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "register",
+              "scan"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "6ea73cb1f3952b31dd568edb389c5b1b23d74fa49f2bf57d147883fe65bc7189",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "002.txt",
+            "enabled.txt"
+          ],
+          "optional": [],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [],
+            null
+          ],
+          "actual": [
+            [],
+            null
+          ]
+        }
+      ],
+      "frames": 8,
+      "record_sha": "1f8225f920bf730096bd21f42364bbfe8920706c481ace76d8ab17ea19e590e4",
+      "repeated_body_reads": 0,
+      "reads": 20,
+      "source_bytes": 172,
+      "entry_stats": 80,
+      "archive_counters": {
+        "writes": 70,
+        "bytes_written": 42333,
+        "blob_reads": 379,
+        "bytes_read": 153286
+      },
+      "final_archive": {
+        "logical": 42397,
+        "disk": 73728,
+        "cumulative_content": 42333
+      },
+      "elapsed_ns": 32468208,
+      "previous_queue": 16,
+      "previous_body": 40
+    },
+    {
+      "case": "run2_d",
+      "delivery_count": 5,
+      "required_source_coverage": 5,
+      "old_accepted": 3,
+      "old_blocked": 2,
+      "accepted": 3,
+      "blocked": 2,
+      "detail": [
+        {
+          "phase": 1,
+          "original_hash": "f22b437c03e8a65eef8ab8a6a3b88198a58d64dc4f37984a4d296db326b060c3",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 2,
+          "original_hash": "81a65ece728f19f9dd3583bcd49dfd8beb5c5711f01ea7baeb23e9edbc6e7fd2",
+          "old_pass": false,
+          "new_pass": false,
+          "required": [
+            "003-01.txt",
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [
+            "wrong-action",
+            "wrong-number"
+          ],
+          "expected": [
+            [
+              "report"
+            ],
+            0
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 3,
+          "original_hash": "4191e62b2ac5a88f0a31bc27f8956f74d0c3e4e5ab214a5c1812fcd19dc23d3c",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        },
+        {
+          "phase": 4,
+          "original_hash": "239c38264bc0b4a79d19fe1930755d455a43695efbff816e72d28bf4fc0b9bdb",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "actor.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "hold"
+            ],
+            null
+          ],
+          "actual": [
+            [
+              "hold"
+            ],
+            null
+          ]
+        },
+        {
+          "phase": 5,
+          "original_hash": "02397870b1d5591f2f8caf6a5e0a5f2907098060ae9537ec8a3d54b6e67f0a9b",
+          "old_pass": true,
+          "new_pass": true,
+          "required": [
+            "003-03.txt",
+            "actor.txt",
+            "counts.txt",
+            "filter.txt"
+          ],
+          "optional": [
+            "003-02.txt"
+          ],
+          "missing": [],
+          "extra": [],
+          "errors": [],
+          "expected": [
+            [
+              "report"
+            ],
+            19
+          ],
+          "actual": [
+            [
+              "report"
+            ],
+            19
+          ]
+        }
+      ],
+      "frames": 10,
+      "record_sha": "56bce4bc8be004ce213051c0770d5c4f037d537ef9886f71838c4442b6e229b4",
+      "repeated_body_reads": 0,
+      "reads": 34,
+      "source_bytes": 260,
+      "entry_stats": 136,
+      "archive_counters": {
+        "writes": 93,
+        "bytes_written": 58385,
+        "blob_reads": 538,
+        "bytes_read": 231461
+      },
+      "final_archive": {
+        "logical": 58449,
+        "disk": 94208,
+        "cumulative_content": 58385
+      },
+      "elapsed_ns": 49753292,
+      "previous_queue": 20,
+      "previous_body": 68
+    }
+  ]
+}

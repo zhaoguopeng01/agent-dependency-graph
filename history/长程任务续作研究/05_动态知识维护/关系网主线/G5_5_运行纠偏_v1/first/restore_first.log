@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "replay.py", line 221, in <module>
+    result=replay(int(sys.argv[1]) if sys.argv[1:] else 6)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replay.py", line 180, in replay
+    output=stage(root,REGRESSION,'regression',t,task,files,purpose='internal',action='assess',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 157, in stage
+    g=_restore(root,prev,permit,t,purpose)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "entry.py", line 51, in _restore
+    need(prev['task']==g.task(purpose=purpose) and prev['rules']==policy(g,purpose),'scope drift')
+                                                                  ^^^^^^^^^^^^^^^^^
+  File "entry.py", line 34, in policy
+    return g.materials(purpose,since=g.stage)['policies']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "g55.py", line 462, in materials
+    self._check()
+  File "g54.py", line 113, in _check
+    if active:require(self._active,'no active stage')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "g54.py", line 22, in require
+    raise ValueError(why)
+ValueError: no active stage

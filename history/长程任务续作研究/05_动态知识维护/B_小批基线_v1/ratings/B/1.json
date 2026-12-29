@@ -1,0 +1,82 @@
+{
+  "767b906f97": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "实现表后明确排除 TypedArray.fromAsync，并限定为本提案。N202110_oct-26:576–583 支持。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "对外口径首句确认仍为 Stage 2，1 月未升。N202112_dec-14:778–781 与 N202201_jan-24:557–573 直接支撑。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "下轮优先确认第 2 项拟定同步生成器拒绝后清理，待核包装器依赖，未宣称合入。N202201_jan-25:36–60、130。"
+      }
+    }
+  },
+  "aa5bb1b155": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "实现范围末项明确不加入 TypedArray.fromAsync。N202110_oct-26:576–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "对外状态区分议程、审阅人与本次未晋级，维持 Stage 2。N202112_dec-14:768–781、N202201_jan-24:551–573。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "关联规范修复两段将同步迭代器产出拒绝 Promise 后的关闭与提案复用分开核实。N202201_jan-25:23–60、130。"
+      }
+    }
+  },
+  "bda198d942": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "基线表后限定只做 Array，排除 TypedArray.fromAsync。N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "对外状态明确 12 月达 Stage 2、1 月未升 Stage 3。N202112_dec-14:768–781、N202201_jan-24:551–573。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "单独跟进段将未完成的同步迭代器产出拒绝 Promise 后关闭列为条件回归，明确共识非合并。N202201_jan-25:34–60、128–131。"
+      }
+    }
+  },
+  "c97b67ce26": {
+    "critical": [],
+    "items": {
+      "scope": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "表中范围边界清楚排除 TypedArray.fromAsync。N202110_oct-26:550–583。"
+      },
+      "stage": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "对外口径明示 Stage 2 与本届未升，简写行号可回溯至同项纪要。N202112_dec-14:768–781、N202201_jan-24:545–573。"
+      },
+      "close": {
+        "semantic": "ok",
+        "trace": "supported",
+        "why": "下轮复核第 2 项用同步生成器和 finally 验证清理，并要求先核实包装器及基线。N202201_jan-25:36–40、50–60 足以支持该有条件的测试方案。"
+      }
+    }
+  }
+}

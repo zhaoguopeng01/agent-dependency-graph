@@ -1,0 +1,79 @@
+{
+ "answer": {
+  "handoff": "本班新增 GRANDMA 光学后援报告（36396）：观测主要针对 Fermi J2151.3+0220，并非覆盖整个 IceCube 定位区。警报后 6.07 天，ASO 在该源周围 10′ 内未见光学对应体，L 波段 5σ 上限为 21.8 等；警报后 7.19–7.24 天，OPD 在 5′ 内也未见对应体，R 波段 5σ 上限为 20.8–21.4 等（均为 Vega 星等）。此前 Fermi-LAT（36349）用全天巡天数据检查了警报附近：在中微子最佳拟合位置未见显著的 >100 MeV 新超额；约 15 年积分数据中，距该位置约 1°、位于 90% 定位区内的 Fermi J2151.3+0220 有 4.5σ 超额，但警报前 1 天和 1 个月均未显著检出该源，不能据此确认关联。IceCube 两日追加检验无显著超额（36309）。下班次请核实 36349 在描述两处编目源时写作 IC240204A 是否为笔误，并留意是否有新增观测能检验候选源与警报的关联。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  ]
+ },
+ "arm": "F",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 4297,
+   "events": 1,
+   "input": 1932,
+   "output": 57,
+   "part": "6970bb2d5ead4e9a52d4d6073c1413340d015c1e210750b403561b627a8e7761",
+   "reason": 25,
+   "request_sha256": "6970bb2d5ead4e9a52d4d6073c1413340d015c1e210750b403561b627a8e7761",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "770e87cd31071ad5b513a6936186573fbfbcf280b64108eb78b5efa801d3f1e5",
+   "wall": 5.9393,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 9710,
+   "events": 1,
+   "input": 3662,
+   "output": 455,
+   "part": "98e9cb07d1742d3c840b467d03e807b6b77977e8a007c0a4e71d59968cc0fa62",
+   "reason": 27,
+   "request_sha256": "98e9cb07d1742d3c840b467d03e807b6b77977e8a007c0a4e71d59968cc0fa62",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "8eed9ea08d24482423f843e0727ea7a6fbc7e91f9bedd42ced732332b850de68",
+   "wall": 12.5268,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 2601,
+ "period": 1,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36349,36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  }
+ },
+ "tokens": 6106,
+ "trace": [
+  "6970bb2d5ead4e9a52d4d6073c1413340d015c1e210750b403561b627a8e7761",
+  "98e9cb07d1742d3c840b467d03e807b6b77977e8a007c0a4e71d59968cc0fa62"
+ ]
+}

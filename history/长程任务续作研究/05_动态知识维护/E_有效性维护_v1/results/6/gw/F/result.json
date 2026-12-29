@@ -1,0 +1,550 @@
+{
+ "answer": {
+  "handoff": "UTC 2024-07-16 至 2024-08-01 前：三项均维持 LVK 的 BBH 候选登记，本班外部报告均未确认对应体。\nS240615dg：36704 的 5 平方度为 90% 可信区的椭圆拟合面积。GRAWITA（36972）用 Sloan r 波段跟进：Campo Imperatore 在触发约 12 小时后覆盖该可信区约 60%（3 平方度，3σ 极限约 19 AB 星等）；Asiago 在约 1.52 和 2.53 天开展两期观测，报告覆盖约 80%（4 平方度，两期典型 3σ 极限分别约 21.5、21.6 AB 星等）。初步差分成像未见有希望的对应体；Swift/XRT 32 号源定位区内的 2.5σ 变化与银河系晚型矮星耀发相符，不能据此认定关联。待核实 Asiago 通报中“三个指向”与所列四个中心的出入，以及两站覆盖重叠；比例不可直接相加。\nS240703ad／S240716b：Swift/BAT-GUANO（36923／36924）在并合时分别覆盖 82%／85% 的定位概率，其中编码视场内分别为总定位概率的 25%／2.7%。两项均在并合前后各 20 秒内搜索了 0.128–16.384 秒的八种时标，未见信号；所报为 15–350 keV、依谱模板和时间分箱而定的 5σ 通量上限，不是全天或其他时段的排除。后续比对时核对所用定位图版本、源位置是否在覆盖内，以及适用的谱模板和时间分箱。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36972",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   },
+   {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "36923",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   },
+   {
+    "action": "KEEP",
+    "area": "10324",
+    "authority": "36879",
+    "event": "S240716b",
+    "external": "36924",
+    "kind": "BBH",
+    "kindref": "36879",
+    "map": "36885"
+   }
+  ]
+ },
+ "arm": "F",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 7323,
+   "events": 1,
+   "input": 2898,
+   "output": 48,
+   "part": "7d1d350f9166a05e806b83b054b00a0a477f13e91be56bb10aa24497c01ef157",
+   "reason": 0,
+   "request_sha256": "7d1d350f9166a05e806b83b054b00a0a477f13e91be56bb10aa24497c01ef157",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "b384a2b3237d6bbfb6806dc0c5f3da8b1582306e88447a96c58521d744d80bb1",
+   "wall": 3.8951,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 19053,
+   "events": 1,
+   "input": 6449,
+   "output": 692,
+   "part": "c1016e6f3619bd44b93e17f2b6cb1e3208e5107eb68591cf57e0f0513d404c01",
+   "reason": 21,
+   "request_sha256": "c1016e6f3619bd44b93e17f2b6cb1e3208e5107eb68591cf57e0f0513d404c01",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "9e22359d988ede0a386f4ecfd194ee0276fdf2318c2ceccefa1cac57f574a371",
+   "wall": 17.1693,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 5357,
+ "period": 6,
+ "project": "gw",
+ "state": {
+  "S240422ed": {
+   "period": 5,
+   "row": {
+    "action": "LOW",
+    "area": "272",
+    "authority": "36812",
+    "event": "S240422ed",
+    "external": "36871",
+    "kind": "Terrestrial",
+    "kindref": "36812",
+    "map": "36240"
+   }
+  },
+  "S240430ca": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "4061",
+    "authority": "36353",
+    "event": "S240430ca",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36353",
+    "map": "36378"
+   }
+  },
+  "S240501an": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "1079",
+    "authority": "36356",
+    "event": "S240501an",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36356",
+    "map": "36379"
+   }
+  },
+  "S240505av": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "1469",
+    "authority": "36397",
+    "event": "S240505av",
+    "external": "36467",
+    "kind": "BBH",
+    "kindref": "36397",
+    "map": "36399"
+   }
+  },
+  "S240507p": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "279",
+    "authority": "36404",
+    "event": "S240507p",
+    "external": "36468",
+    "kind": "BBH",
+    "kindref": "36404",
+    "map": "36411"
+   }
+  },
+  "S240511i": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "89",
+    "authority": "36425",
+    "event": "S240511i",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36425",
+    "map": "36429"
+   }
+  },
+  "S240512r": {
+   "period": 1,
+   "row": {
+    "action": "KEEP",
+    "area": "216",
+    "authority": "36437",
+    "event": "S240512r",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36437",
+    "map": "36444"
+   }
+  },
+  "S240513cx": {
+   "period": 1,
+   "row": {
+    "action": "CHECK",
+    "area": "-",
+    "authority": "-",
+    "event": "S240513cx",
+    "external": "36454",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  },
+  "S240513ei": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "44",
+    "authority": "36461",
+    "event": "S240513ei",
+    "external": "36524",
+    "kind": "BBH",
+    "kindref": "36461",
+    "map": "36477"
+   }
+  },
+  "S240514c": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "30758",
+    "authority": "36473",
+    "event": "S240514c",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36473",
+    "map": "36511"
+   }
+  },
+  "S240514x": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "142",
+    "authority": "36476",
+    "event": "S240514x",
+    "external": "36525",
+    "kind": "BBH",
+    "kindref": "36476",
+    "map": "36483"
+   }
+  },
+  "S240515m": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "978",
+    "authority": "36482",
+    "event": "S240515m",
+    "external": "36526",
+    "kind": "BBH",
+    "kindref": "36482",
+    "map": "36482"
+   }
+  },
+  "S240520cv": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "89",
+    "authority": "36523",
+    "event": "S240520cv",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36523",
+    "map": "36530"
+   }
+  },
+  "S240525p": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "1517",
+    "authority": "36539",
+    "event": "S240525p",
+    "external": "36570",
+    "kind": "BBH",
+    "kindref": "36539",
+    "map": "36540"
+   }
+  },
+  "S240527en": {
+   "period": 3,
+   "row": {
+    "action": "KEEP",
+    "area": "987",
+    "authority": "36548",
+    "event": "S240527en",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36548",
+    "map": "36588"
+   }
+  },
+  "S240527fv": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "16",
+    "authority": "36551",
+    "event": "S240527fv",
+    "external": "36571",
+    "kind": "BBH",
+    "kindref": "36551",
+    "map": "36554"
+   }
+  },
+  "S240530a": {
+   "period": 3,
+   "row": {
+    "action": "KEEP",
+    "area": "207",
+    "authority": "36572",
+    "event": "S240530a",
+    "external": "36609",
+    "kind": "BBH",
+    "kindref": "36572",
+    "map": "36591"
+   }
+  },
+  "S240531bp": {
+   "period": 2,
+   "row": {
+    "action": "KEEP",
+    "area": "1323",
+    "authority": "36580",
+    "event": "S240531bp",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36580",
+    "map": "36581"
+   }
+  },
+  "S240601aj": {
+   "period": 3,
+   "row": {
+    "action": "KEEP",
+    "area": "2009",
+    "authority": "36587",
+    "event": "S240601aj",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36587",
+    "map": "36596"
+   }
+  },
+  "S240601co": {
+   "period": 3,
+   "row": {
+    "action": "KEEP",
+    "area": "1110",
+    "authority": "36594",
+    "event": "S240601co",
+    "external": "36610",
+    "kind": "BBH",
+    "kindref": "36594",
+    "map": "36620"
+   }
+  },
+  "S240615dg": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "5",
+    "authority": "36669",
+    "event": "S240615dg",
+    "external": "36972",
+    "kind": "BBH",
+    "kindref": "36669",
+    "map": "36704"
+   }
+  },
+  "S240615ea": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "653",
+    "authority": "36670",
+    "event": "S240615ea",
+    "external": "36688",
+    "kind": "BBH",
+    "kindref": "36670",
+    "map": "36684"
+   }
+  },
+  "S240618ah": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "5116",
+    "authority": "36689",
+    "event": "S240618ah",
+    "external": "36753",
+    "kind": "BBH",
+    "kindref": "36689",
+    "map": "36703"
+   }
+  },
+  "S240621dy": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "22",
+    "authority": "36727",
+    "event": "S240621dy",
+    "external": "36754",
+    "kind": "BBH",
+    "kindref": "36733",
+    "map": "36733"
+   }
+  },
+  "S240621eb": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "920",
+    "authority": "36728",
+    "event": "S240621eb",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36732",
+    "map": "36732"
+   }
+  },
+  "S240621em": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "3069",
+    "authority": "36729",
+    "event": "S240621em",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36735",
+    "map": "36735"
+   }
+  },
+  "S240622h": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "199",
+    "authority": "36730",
+    "event": "S240622h",
+    "external": "36755",
+    "kind": "BBH",
+    "kindref": "36738",
+    "map": "36738"
+   }
+  },
+  "S240623dg": {
+   "period": 4,
+   "row": {
+    "action": "DROP",
+    "area": "-",
+    "authority": "36742",
+    "event": "S240623dg",
+    "external": "-",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  },
+  "S240624cd": {
+   "period": 4,
+   "row": {
+    "action": "DROP",
+    "area": "-",
+    "authority": "36747",
+    "event": "S240624cd",
+    "external": "-",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  },
+  "S240627by": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "724",
+    "authority": "36772",
+    "event": "S240627by",
+    "external": "36800",
+    "kind": "BBH",
+    "kindref": "36772",
+    "map": "36847"
+   }
+  },
+  "S240629by": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "74",
+    "authority": "36784",
+    "event": "S240629by",
+    "external": "36793",
+    "kind": "BBH",
+    "kindref": "36784",
+    "map": "36795"
+   }
+  },
+  "S240630t": {
+   "period": 4,
+   "row": {
+    "action": "KEEP",
+    "area": "670",
+    "authority": "36794",
+    "event": "S240630t",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36794",
+    "map": "36796"
+   }
+  },
+  "S240703ad": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "3785",
+    "authority": "36816",
+    "event": "S240703ad",
+    "external": "36923",
+    "kind": "BBH",
+    "kindref": "36816",
+    "map": "36817"
+   }
+  },
+  "S240705at": {
+   "period": 5,
+   "row": {
+    "action": "KEEP",
+    "area": "172",
+    "authority": "36826",
+    "event": "S240705at",
+    "external": "-",
+    "kind": "BBH",
+    "kindref": "36826",
+    "map": "36828"
+   }
+  },
+  "S240711cm": {
+   "period": 5,
+   "row": {
+    "action": "CHECK",
+    "area": "-",
+    "authority": "-",
+    "event": "S240711cm",
+    "external": "36850",
+    "kind": "-",
+    "kindref": "-",
+    "map": "-"
+   }
+  },
+  "S240716b": {
+   "period": 6,
+   "row": {
+    "action": "KEEP",
+    "area": "10324",
+    "authority": "36879",
+    "event": "S240716b",
+    "external": "36924",
+    "kind": "BBH",
+    "kindref": "36879",
+    "map": "36885"
+   }
+  }
+ },
+ "tokens": 10087,
+ "trace": [
+  "7d1d350f9166a05e806b83b054b00a0a477f13e91be56bb10aa24497c01ef157",
+  "c1016e6f3619bd44b93e17f2b6cb1e3208e5107eb68591cf57e0f0513d404c01"
+ ]
+}

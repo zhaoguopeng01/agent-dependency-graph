@@ -1,0 +1,121 @@
+{
+ "t": 2,
+ "usage": [
+  {
+   "role": "extract",
+   "structured": 1604,
+   "input": 19339,
+   "output": 1923,
+   "reason": 76,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 44.3026,
+   "retries": 0,
+   "request_sha256": "9d14d7394011767f9c9a4050017fbf444bf27fd2e488793d1a1d84e59d11bcff",
+   "chars": 55507,
+   "window": 475000,
+   "thread": "89e3c4b6ab63e5758f039beff96b149ea0e849bf4619584dc1d71f140595cee1",
+   "events": 1
+  },
+  {
+   "role": "extract",
+   "structured": 1393,
+   "input": 19415,
+   "output": 1666,
+   "reason": 57,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 36.9117,
+   "retries": 0,
+   "request_sha256": "0486e4c578dabe49157177f9826237a48e06544f916a0239649a255efec6f322",
+   "chars": 55624,
+   "window": 475000,
+   "thread": "86d3a9f70102894253d0e2ef5a7957e9c2143e1ee01a7f60b27a3731f8eadcee",
+   "events": 1
+  },
+  {
+   "role": "extract",
+   "structured": 1408,
+   "input": 19493,
+   "output": 1736,
+   "reason": 67,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 40.0052,
+   "retries": 0,
+   "request_sha256": "d57d36d95992ee5ac6581556d52111bfc119ee2ef99ab372f636abf3a28fe452",
+   "chars": 55754,
+   "window": 475000,
+   "thread": "3317110ffbc2de11fc8a6efebf4f554c6671251473d49259fca8b769f535f9d1",
+   "events": 1
+  },
+  {
+   "role": "write",
+   "structured": 57,
+   "input": 16944,
+   "output": 67,
+   "reason": 0,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 5.2187,
+   "retries": 0,
+   "request_sha256": "39f6e264ac4878c881aef82dbea174783af8b20dc160d65f0fdbedf5786a3448",
+   "chars": 39787,
+   "window": 475000,
+   "thread": "8f2e19613a741406dd19456627168203a01bde9c50515125e53916cbaf66e1e3",
+   "events": 1
+  },
+  {
+   "role": "write",
+   "structured": 3592,
+   "input": 41609,
+   "output": 3674,
+   "reason": 32,
+   "cached": 0,
+   "stop": "stop",
+   "wall": 77.5544,
+   "retries": 0,
+   "request_sha256": "e6a264632ad8ca6997e83711093f1f6dacca8e8c26b9274c7814f4d2add8ee58",
+   "chars": 94589,
+   "window": 475000,
+   "thread": "af9024f421dfbc64488b4c231b827863907e21c3d490a237e5cc014e9a7163a4",
+   "events": 1
+  }
+ ],
+ "spent": 125866,
+ "receipt": [
+  {
+   "branch": "G",
+   "at": "2024-04-24T23:59:59.999Z",
+   "input": "68aabdeb696ec66b9d5206d5352f14f249ca02a9c690f43531aff54e7653835f",
+   "files": {
+    "record.md": "d69c9f8f9b0b2461762892e17992ebe8c4ac7ee6e31dc3f33b97668ce6354df4",
+    "data.md": "6ec572112b1a58a15f4317e79eea94e84bde83788476529cc598e1a6dd00cef8"
+   },
+   "changes": [
+    "data.md",
+    "record.md"
+   ],
+   "accepted": true,
+   "missing": []
+  }
+ ],
+ "status": "submitted",
+ "files": {
+  "record.md": "[omitted]",
+  "data.md": "# T2 随稿数据｜S240422ed\n\n均为原报数据；日期时间 UTC，非归档时刻。星等限值不是检出星等。\n\n## DECam 候选的外部限值\n\nBlackGEM/MeerLICHT 光学瞬变限值为 AB（36289:10–19 未注明 σ）；WXT 为 0.5–4 keV、90% 置信通量上限，单位 10⁻¹² erg cm⁻² s⁻¹，累计窗口 04-23 00:37:26–23:48:09，逐源曝光不同（36282:5–16，调试期初步结果）。\n\n| 源 | 光学：历元、带、暗于 | WXT：曝光 s / 上限 |\n|---|---|---|\n| hdk | 04-08 00:12:33 i 19.6（触发前） | 20735 / 6.4 |\n| hdn | 04-23 21:25:02 q 19.6 | 27013 / 5.6 |\n| hdm | 04-23 21:20:59 q 19.9 | 26785 / 5.6 |\n| hdl | 04-17 23:46:19 i 20.0（触发前） | 39700 / 4.6 |\n| hdo | 04-23 23:26:45 q 20.3 | 50042 / 4.1 |\n| hdp | 04-23 19:39:27 q 19.9 | 42801 / 4.4 |\n| hdr | 非上限，见档案检出 | 39477 / 4.6 |\n| hdq | 非上限，见档案日期待核 | 非上限；同位已知 Seyfert I LEDA 86073，WXT 通量约 2×10⁻¹²，与 eRASS1 相符 |\n\n- 36289:3–8,19：60 s q 带（440–720 nm），hdr 在 2023-12-06 至 2024-04-23 的档案夜次为 19.0–19.5 AB；hdq 报 18.6–19.2 AB，但原文夜次范围 `2022/12/31–2024/12/03` 末日超出发报日，暂不把该范围作已验证的时间序列，需核影像头或更正。\n- hdn：04-24 05:35–07:40 ATCA 在 5.5、9 GHz 分别 <240、<60 μJy（3σ，初步；36280:3–14）。不是光谱分类证据。\n\n## Swift X61：独立波段与历元\n\n| 仪器/带 | UTC | 相对 T0（约） | 限值及口径 |\n|---|---|---|---|\n| DECam r | 04-22 23:59:29 | +2:24:16 | 22.46 AB（5σ） |\n| DECam z | 04-23 02:55:26 | +5:20:13 | 21.33 AB（5σ） |\n| WINTER J | 04-23 03:13:34 起 480 s | +5:38:21 | 16.6 AB（5σ），PS1 y 对照，非同带差分 |\n| NOT J | 04-23 20:41:38.400 起 | +23.11 h | 叠图约 18 mag，2MASS 校准；未明确 AB 或 σ，勿直接并表同口径比较 |\n\nDECam 对档案图做 SFFT，约束相对模板的变化；DECam、WINTER 均查中心 20″ 内；WINTER 未校正银河消光（E(B−V)=0.7，A_J=0.5），DECam 未说明消光口径。NOT 虽拍 J/H/K，通报只给 J 限值。不能拼成同时颜色（36259:4–10；36262:5–17；36271:3–5）。X61 的 EP-WXT 上限另见 36270，36282:20 并未重列。\n\n36293:5–24：X61 在 2019-12 至 2021-12 四轮 eRASS 档案未检出，合计 881 s（未校正渐晕）。Γ=1.7、NH=3×10²⁰ cm⁻² 时，0.3–10 / 0.2–2.3 keV 上限分别为 7.9×10⁻¹⁴ / 3.4×10⁻¹⁴；采用视线 HI4PI NH=5×10²¹ cm⁻² 时，3σ 吸收后通量上限为 1.8×10⁻¹³ / 4.1×10⁻¹⁴（同能段次序，erg cm⁻² s⁻¹）。比较 Swift 峰值时保留谱模型口径。\n"
+ },
+ "log": [
+  {
+   "ops": [
+    "READ 36273 36278 36284 36286",
+    "READ 36271 36280 36282 36289 36293",
+    "READ 36267 36274 36275 36276"
+   ],
+   "edits": [],
+   "error": "",
+   "page": "[omitted]",
+   "queued": 0
+  }
+ ]
+}

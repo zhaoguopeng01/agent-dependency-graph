@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "all": {
+      "items": 1151,
+      "personas": 5,
+      "source_ids": 100
+    },
+    "order_by": {
+      "items": 17,
+      "personas": 3,
+      "source_ids": 12
+    },
+    "order_by_or_extreme": {
+      "items": 23,
+      "personas": 3,
+      "source_ids": 16
+    },
+    "rag_with_table": {
+      "items": 74,
+      "personas": 4,
+      "source_ids": 7
+    },
+    "table": {
+      "items": 453,
+      "personas": 5,
+      "source_ids": 39
+    }
+  },
+  "duckdb": "1.4.3",
+  "duplicated_files_in_local_sample": {
+    "269841df1108076d39eb384e915ed97ae6f0279ce01ed70f6f3c144b0f7da992": [
+      "t288__top10_product_status_table__sheet1",
+      "t289__top10_product_status_table__sheet1"
+    ],
+    "e06e93062f01b96a38afcf975b97406506472a5d9184753f807bd9b946e6be68": [
+      "t288__problem_product_tracking__problem_product_type_statistics",
+      "t289__problem_product_tracking__problem_product_type_statistics"
+    ]
+  },
+  "parquet_files_checked": 18,
+  "revision": "3b3aef45f1e8f69416d6112c46e6e873cf522315",
+  "targeted_spot_checks": {
+    "ws_lite_288_aq001": {
+      "field": "average_order_value_cny",
+      "max_numeric": "168",
+      "numeric_winners": [
+        "Utility Jacket"
+      ],
+      "published": "Pleated Skirt",
+      "published_best_numeric": "95",
+      "published_in_numeric_winners": false,
+      "published_in_text_winners": true,
+      "question": "Which product has the highest average order value in CNY?",
+      "text_winners": [
+        "Pleated Skirt"
+      ]
+    },
+    "ws_lite_44_aq003": {
+      "field": "estimated_duration_days",
+      "max_numeric": "33",
+      "numeric_winners": [
+        "Feature 7"
+      ],
+      "published": "Feature 15",
+      "published_best_numeric": "32",
+      "published_in_numeric_winners": false,
+      "published_in_text_winners": true,
+      "question": "Which feature has the maximum estimated duration among all tasks?",
+      "text_winners": [
+        "Feature 1",
+        "Feature 15"
+      ]
+    }
+  }
+}

@@ -1,0 +1,616 @@
+{
+ "actual_cost_nanoUSD": 0,
+ "actual_model_calls": 0,
+ "audit": {
+  "network": 0,
+  "outside_write": 0,
+  "private_path": 0,
+  "process": 0
+ },
+ "historical_accounting": {
+  "books": 4,
+  "charged": 43,
+  "nanoUSD": 161980350,
+  "original_d13": {
+   "bytes": 190174,
+   "hypothetical_budget_fence_only": true,
+   "hypothetical_reserve_nanoUSD": 181030500,
+   "old_limit": 190000,
+   "reservation": false,
+   "sent": false,
+   "submission": false,
+   "wire_sha": "ae63466f7d5227d25d86c9defcb0226cb464595dd98fe76f23abf9290ae97281"
+  },
+  "pair03_counts": {
+   "A": 13,
+   "D": 12
+  },
+  "pair03_spent_nanoUSD": {
+   "A": 28912050,
+   "D": 65445750
+  },
+  "peak_nanoUSD": 331883400,
+  "unresolved": 0
+ },
+ "observations": {
+  "attempt_cap": {
+   "each_arm": 21,
+   "rejected_index": 21,
+   "total_simulated": 42
+  },
+  "budget": {
+   "A": {
+    "exact_allowed_bytes": 1858650,
+    "exact_allowed_nanoUSD": 1432387500,
+    "first_refused_bytes": 1858651,
+    "prior_simulated_charge_nanoUSD": 6685950,
+    "refusal": "budget_gate"
+   },
+   "D": {
+    "exact_allowed_bytes": 1858650,
+    "exact_allowed_nanoUSD": 1432387500,
+    "first_refused_bytes": 1858651,
+    "prior_simulated_charge_nanoUSD": 6685950,
+    "refusal": "budget_gate"
+   }
+  },
+  "context": [
+   {
+    "arm": "A",
+    "output_limit": 3072,
+    "reservations": 0,
+    "synthetic_input": 10000,
+    "synthetic_window": 13071,
+    "wire_bytes": 190174
+   },
+   {
+    "arm": "A",
+    "output_limit": 3072,
+    "reservations": 1,
+    "synthetic_input": 10000,
+    "synthetic_window": 13072,
+    "wire_bytes": 190174
+   },
+   {
+    "arm": "A",
+    "output_limit": 3072,
+    "reservations": 1,
+    "synthetic_input": 10000,
+    "synthetic_window": 13073,
+    "wire_bytes": 190174
+   },
+   {
+    "arm": "D",
+    "output_limit": 3072,
+    "reservations": 0,
+    "synthetic_input": 10000,
+    "synthetic_window": 13071,
+    "wire_bytes": 190174
+   },
+   {
+    "arm": "D",
+    "output_limit": 3072,
+    "reservations": 1,
+    "synthetic_input": 10000,
+    "synthetic_window": 13072,
+    "wire_bytes": 190174
+   },
+   {
+    "arm": "D",
+    "output_limit": 3072,
+    "reservations": 1,
+    "synthetic_input": 10000,
+    "synthetic_window": 13073,
+    "wire_bytes": 190174
+   }
+  ],
+  "meter_faults": [
+   {
+    "class_name": "response_profile",
+    "held_or_charged_nanoUSD": 6690000,
+    "pending": 0,
+    "stopped": true
+   },
+   {
+    "class_name": "response_profile",
+    "held_or_charged_nanoUSD": 6690000,
+    "pending": 0,
+    "stopped": true
+   },
+   {
+    "class_name": "response_profile",
+    "held_or_charged_nanoUSD": 6690000,
+    "pending": 0,
+    "stopped": true
+   },
+   {
+    "class_name": "response_profile",
+    "held_or_charged_nanoUSD": 6690000,
+    "pending": 0,
+    "stopped": true
+   },
+   {
+    "class_name": "meter_invalid",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   },
+   {
+    "class_name": "meter_invalid",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   },
+   {
+    "class_name": "meter_invalid",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   },
+   {
+    "class_name": "meter_invalid",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   },
+   {
+    "class_name": "meter_invalid",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   },
+   {
+    "class_name": "reservation_exceeded",
+    "held_or_charged_nanoUSD": 181030500,
+    "pending": 1,
+    "stopped": true
+   }
+  ],
+  "paired_size": [
+   {
+    "bytes": 25001,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 57150750,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 180005,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 173403750,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 189999,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 180899250,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 190000,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 180900000,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 190001,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 180900750,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 190174,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 181030500,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 250000,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 225900000,
+    "synthetic_charge_nanoUSD": 6690000
+   },
+   {
+    "bytes": 515000,
+    "identical_arm_controls": true,
+    "reserve_nanoUSD": 424650000,
+    "synthetic_charge_nanoUSD": 6690000
+   }
+  ],
+  "race": {
+   "contenders": 6,
+   "rejected": 5,
+   "reservations": 1
+  }
+ },
+ "origin": {
+  "archives": {
+   "G5_2_v1": {
+    "files": {
+     "lab/fee.py": "01d1657c7b2ef383abfd25585e766e6852e226ea8529d06e650f493a2f8c1578",
+     "lab/funded.py": "e8cff3a49f4de820e86491a61116a11e99f63c4ba3ac65916b6603e752858e27",
+     "lab/host.py": "31f5d6ac7ceec1d892fe7df9ff57bd97569ad834432432d2321e4b431e4f02c5",
+     "lab/verify_lab.py": "f6f4fa8ff0d4351bea9aa3a16189f2eaba57219805a9b99fe259e62967b3abef"
+    },
+    "manifest": "5d29536c20864bdc4a800c41e678b740da446c73423e2af1a57d1ad3f78a527a"
+   },
+   "G5_2_真实采纳补验_v1": {
+    "files": {
+     "02_接入与计费约定.md": "a1cf842c38fa84b1edb2e8d5bbad66af7088018c2a961079bd92fcfe523257e4",
+     "05_逐期证据与成本.md": "3d29e81bec6ab9989bba3d4bed6bda251cdc6b912a6444844c4ffaddf44df590",
+     "lab/fee.py": "01d1657c7b2ef383abfd25585e766e6852e226ea8529d06e650f493a2f8c1578",
+     "lab/funded.py": "e8cff3a49f4de820e86491a61116a11e99f63c4ba3ac65916b6603e752858e27",
+     "lab/host.py": "31f5d6ac7ceec1d892fe7df9ff57bd97569ad834432432d2321e4b431e4f02c5",
+     "lab/isolated.py": "5331d1537e235ec9dacb8f4e1128564e1a2055c37102eabedf231202fdf18a6c",
+     "lab/verify_lab.py": "f6f4fa8ff0d4351bea9aa3a16189f2eaba57219805a9b99fe259e62967b3abef",
+     "proof/04/budget.jsonl": "688064e6595e753c9b72c29784f86e66ad03be7049bc5fe051cfbfa014a03f73",
+     "proof/04/pair01/A.json": "b2100ba99cdf3d7de0444442b20a22c710777994b2a4882882a2515b14227176",
+     "proof/04/pair02/A.json": "93f09308f8f4bf0a8e7649b91434783230136fa2be5e7428fb188004316cabb6",
+     "proof/04/pair02/D.json": "e52acb121e0a1e98965448bc32ec6848dbe582b1848980c75de6583b1f4275dc",
+     "recovery/client.py": "32a09f8171e430312d1014b6dce647b7022593fc54b19ca554b84086c1b013b6",
+     "recovery/diagnostic.json": "3df17690698226a358f4cb9e8356e1951e0f15ec6babdfe5e9c801fda34df0cf",
+     "recovery/drive.py": "1cd47d976d489458ecefa9c1e83843bab1e33e5ec79fc1604001eb54d7c4c672",
+     "recovery/live/runA1/A.json": "185b19cc4b17e718c4650c57fb898a2bfe5596a68125f0f95c85eea0cfba9687",
+     "recovery/live/runA1/budget.jsonl": "69570c6647456abaf54ff8ad249824b4b0e1737a570875e1a93353b3c59e2e4e",
+     "recovery/live/runD1/D.json": "30be6254a2355f712a770f3bd278c770bf18f14bd56faa6f8297587d4d7930d7",
+     "recovery/live/runD1/budget.jsonl": "ad97759856ddb3e4a4ae2f7baa477a7cd62700170f9bc44f3141f720fd94ba96",
+     "suppl/offline/probe3.json": "35769d9114a8258718d72e979748f96188b76f9ce64375dafc1463523d3649e3",
+     "suppl/pair03/A.json": "5fa75c72a598bc2542455b4dc96c55788aef7c39bca9af7ca95904a4870b866c",
+     "suppl/pair03/budget.jsonl": "88072bc74539d260655fe14af70bbb38be5a98b80db464c821f834a9407820ec",
+     "suppl/profile_probe.py": "6a56af692546db7a2e6ce138610adc5dece14d215da1990494801ac94bfab4b5",
+     "suppl/run_profile.py": "61cda272075c5ec5267e63509653dc1f05fbe17858107b791462f1ae45e96cf2"
+    },
+    "manifest": "3c725b500138e9584f57afc449841aca96f79b4a93848b32cdc6984895184941"
+   }
+  },
+  "definitions": [
+   "check",
+   "js",
+   "hashb",
+   "digest",
+   "outs",
+   "MODEL",
+   "CAP",
+   "ARM",
+   "MAX_OUT",
+   "require",
+   "charge",
+   "tally",
+   "amount",
+   "payload",
+   "prepare",
+   "read_command",
+   "operations",
+   "forward",
+   "tools",
+   "EXPECTED",
+   "BALANCE",
+   "fence",
+   "native",
+   "local_abs",
+   "safe_operations"
+  ]
+ },
+ "simulation": {
+  "equal_public_schema": true,
+  "geometry": {
+   "A": [
+    {
+     "items": 4,
+     "new_receipts": 0,
+     "opaque_bytes": 0,
+     "ordinal": 1,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 63399000,
+     "synthetic_sha": "90232a8ee4f12e87659f53cbf2c52549fb06aaa6efe25905d780e612f61f60b5",
+     "wire_bytes": 33332
+    },
+    {
+     "items": 10,
+     "new_receipts": 2,
+     "opaque_bytes": 4653,
+     "ordinal": 2,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 68325000,
+     "synthetic_sha": "15f15839a6aca0855f03f071f2200420588fce721da5e22cc744e8d5a0f43a5d",
+     "wire_bytes": 39900
+    },
+    {
+     "items": 14,
+     "new_receipts": 1,
+     "opaque_bytes": 8390,
+     "ordinal": 3,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 72356250,
+     "synthetic_sha": "b6e76b9fda4d251599beabba477f82ee129bb26f41b965018e2b9cd0fce05e6a",
+     "wire_bytes": 45275
+    },
+    {
+     "items": 18,
+     "new_receipts": 1,
+     "opaque_bytes": 18847,
+     "ordinal": 4,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 80787000,
+     "synthetic_sha": "53de01f978cad8ccb6472effa869305f47f1b1b24de516927f9ebeaaf7e06217",
+     "wire_bytes": 56516
+    },
+    {
+     "items": 22,
+     "new_receipts": 1,
+     "opaque_bytes": 22796,
+     "ordinal": 5,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 84951000,
+     "synthetic_sha": "f59986f5bc6f2fa736c896715c856ea708a565ef246fcebae9ca75fb0b1f1d8e",
+     "wire_bytes": 62068
+    },
+    {
+     "items": 26,
+     "new_receipts": 1,
+     "opaque_bytes": 29669,
+     "ordinal": 6,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 90708750,
+     "synthetic_sha": "83a5db4ecd65e0db2e6ce2beeb954bdb5227bd644b004e144ba0d8425a7c4e7d",
+     "wire_bytes": 69745
+    },
+    {
+     "items": 30,
+     "new_receipts": 1,
+     "opaque_bytes": 33554,
+     "ordinal": 7,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 94826250,
+     "synthetic_sha": "9c3bb06fffe65ce32620c0e83bd675992e6e0bebf5d9e225cd30d1e2e01fd8ed",
+     "wire_bytes": 75235
+    },
+    {
+     "items": 34,
+     "new_receipts": 1,
+     "opaque_bytes": 39083,
+     "ordinal": 8,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 99597750,
+     "synthetic_sha": "e2318699e111f91f8cac7a0aaf5471a3488eace1301d349aefe6fde17f32ca84",
+     "wire_bytes": 81597
+    },
+    {
+     "items": 38,
+     "new_receipts": 1,
+     "opaque_bytes": 43140,
+     "ordinal": 9,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 103830000,
+     "synthetic_sha": "4df9b1e7e16063197ed6209dfa1c1765800bdd5069f9d0cb703750f454851889",
+     "wire_bytes": 87240
+    },
+    {
+     "items": 42,
+     "new_receipts": 1,
+     "opaque_bytes": 48861,
+     "ordinal": 10,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 108701250,
+     "synthetic_sha": "2e3100a01820c7642a3b94e8c33cb78f6089f218a7d0611c4eab562e370d50e7",
+     "wire_bytes": 93735
+    },
+    {
+     "items": 46,
+     "new_receipts": 1,
+     "opaque_bytes": 52982,
+     "ordinal": 11,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 112996500,
+     "synthetic_sha": "862c8d76513ac310e42b235660df38806cefbf11a283aac686b8dd210bc7895a",
+     "wire_bytes": 99462
+    },
+    {
+     "items": 50,
+     "new_receipts": 1,
+     "opaque_bytes": 57295,
+     "ordinal": 12,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 116852250,
+     "synthetic_sha": "6bf3cb1e7f625ee5851addb0c27a6e5c2bae8cee0441a67f5e86a74a77c8c988",
+     "wire_bytes": 104603
+    }
+   ],
+   "D": [
+    {
+     "items": 5,
+     "new_receipts": 0,
+     "opaque_bytes": 0,
+     "ordinal": 1,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 57671250,
+     "synthetic_sha": "184ebbf0ccd476b4f45f302ccc01e885968821f164f5950902b7d2663f0b4488",
+     "wire_bytes": 25695
+    },
+    {
+     "items": 11,
+     "new_receipts": 2,
+     "opaque_bytes": 4953,
+     "ordinal": 2,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 63420000,
+     "synthetic_sha": "48290fe28625fbdeab4f422a960a70e3e5e05b0860098b3bb4d53843f84e265c",
+     "wire_bytes": 33360
+    },
+    {
+     "items": 29,
+     "new_receipts": 8,
+     "opaque_bytes": 10310,
+     "ordinal": 3,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 71424000,
+     "synthetic_sha": "e8142bb8dcc168c0075696f19396f1dcc803fb1db193bc830ff864a201d8a522",
+     "wire_bytes": 44032
+    },
+    {
+     "items": 41,
+     "new_receipts": 5,
+     "opaque_bytes": 21895,
+     "ordinal": 4,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 86128500,
+     "synthetic_sha": "24d9001b2c74d025259f840fe85918dcaba9002d98a7881ed8e2ebd8b916d815",
+     "wire_bytes": 63638
+    },
+    {
+     "items": 47,
+     "new_receipts": 2,
+     "opaque_bytes": 44128,
+     "ordinal": 5,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 104414250,
+     "synthetic_sha": "3fdede49ab5428e70f7cbf9d67813f2dd636dd7289336f155ead36267a4c1863",
+     "wire_bytes": 88019
+    },
+    {
+     "items": 51,
+     "new_receipts": 1,
+     "opaque_bytes": 67725,
+     "ordinal": 6,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 122757750,
+     "synthetic_sha": "84bfa3077fef19ff8e5b9460c471e732035580fd188ca14d3fdf8581bf354f26",
+     "wire_bytes": 112477
+    },
+    {
+     "items": 59,
+     "new_receipts": 3,
+     "opaque_bytes": 73850,
+     "ordinal": 7,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 131690250,
+     "synthetic_sha": "45966369c64995f55127408eea7d435b63ae7558779259dcd4042e2501eb1f9b",
+     "wire_bytes": 124387
+    },
+    {
+     "items": 63,
+     "new_receipts": 1,
+     "opaque_bytes": 90427,
+     "ordinal": 8,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 144735000,
+     "synthetic_sha": "d2e00c1bf39a062baa614a46e84fa39fe7e3181865da439eae95c3144dad4d1b",
+     "wire_bytes": 141780
+    },
+    {
+     "items": 71,
+     "new_receipts": 3,
+     "opaque_bytes": 94548,
+     "ordinal": 9,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 152159250,
+     "synthetic_sha": "02bcd3f30d7a9c361c59cf85cf2e4e3ca06b3fe20c80fca037de3a78cc7b5767",
+     "wire_bytes": 151679
+    },
+    {
+     "items": 75,
+     "new_receipts": 1,
+     "opaque_bytes": 103573,
+     "ordinal": 10,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 159560250,
+     "synthetic_sha": "4ab55eb55cf1e99300fad5fd5eb5cbdce3fe856f620925923de87fb01107d28a",
+     "wire_bytes": 161547
+    },
+    {
+     "items": 83,
+     "new_receipts": 3,
+     "opaque_bytes": 108206,
+     "ordinal": 11,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 167177250,
+     "synthetic_sha": "ec0d04fc30c5ae107f7cfbc482935c833a490a96837eb19700196442d3ca5d73",
+     "wire_bytes": 171703
+    },
+    {
+     "items": 87,
+     "new_receipts": 1,
+     "opaque_bytes": 115739,
+     "ordinal": 12,
+     "original_sent": true,
+     "synthetic_reserve_nanoUSD": 173403750,
+     "synthetic_sha": "c30110634ab82f9fa895b954a84a3f2b87f48ec6b88750a0fd22fb415c87c868",
+     "wire_bytes": 180005
+    },
+    {
+     "items": 95,
+     "new_receipts": 3,
+     "opaque_bytes": 120136,
+     "ordinal": 13,
+     "original_sent": false,
+     "synthetic_reserve_nanoUSD": 181030500,
+     "synthetic_sha": "01744f53323fbf63fca0bc6118bb5a6f993920fe9c4fe0cff3649fcf0e44224f",
+     "wire_bytes": 190174
+    }
+   ]
+  },
+  "profile": "native tool names only",
+  "simulated": true,
+  "source_content_reconstructed": false,
+  "synthetic_book": {
+   "arms": {
+    "A": 80280000,
+    "D": 86970000
+   },
+   "attempts": 25,
+   "halted": false,
+   "simulated": true,
+   "total": 167250000,
+   "unit": "simulated_nanoUSD",
+   "unresolved": 0
+  }
+ },
+ "source": {
+  "files": {
+   "__init__.py": "18c4ceccae8c897c7c283c3b79752b62d1f1f8880325c392c76be2b444c7c5d2",
+   "_legacy.py": "13879ab954961e9035eb3c3e41dec2a7460a960b6feade231549e78677cb8f0a",
+   "_meter.py": "da050d64715feaefc45645b2ee11c12d0e1e06e19ec7f24096189fef4df45c55",
+   "controller53.py": "da6448e97c4c25a1de9794f97600c3c117ccfdf0349b73d15fe53327952eb3e4",
+   "replay53.py": "88e579617d6ddb33d681050c1043a432b1c2b416194f754d47dd3a7dec8cbbf4",
+   "test_controller53.py": "9f1e571ec176d2453a51619434116ea1048eead36a42975e19688b94dabb7645",
+   "verify53.py": "0e4732d1fa4626592cb0e91e195543eda7dea73d3ad940e72f604fe2655556ca"
+  },
+  "runtime_imports": [
+   "_legacy",
+   "_meter",
+   "contextlib",
+   "copy",
+   "dataclasses",
+   "fcntl",
+   "hashlib",
+   "json",
+   "os",
+   "pathlib",
+   "re",
+   "shlex",
+   "stat",
+   "sys",
+   "tempfile",
+   "threading",
+   "types"
+  ]
+ },
+ "synthetic_only": true,
+ "tests": [
+  "test_budget_shrinks_when_charged",
+  "test_concurrent_duplicate_and_changed_index",
+  "test_context_independent_of_bytes",
+  "test_count_and_index",
+  "test_full_wire_and_durable_reservation",
+  "test_interruption_after_reserve_without_finish",
+  "test_metering_faults_known_and_unknown",
+  "test_no_delivery_on_bridge_or_reservation_failure",
+  "test_old_cutoff_and_larger_requests_same_for_both",
+  "test_pending_full_reserve_no_retry",
+  "test_privacy_and_prepared_input_changed",
+  "test_reject_profile_mismatch_before_reserving",
+  "test_shared_ceiling_and_consistent_ledger",
+  "test_tool_outputs_not_executed",
+  "test_transport_bound_independent_of_charge"
+ ],
+ "version": "G5.3 offline transport v1"
+}

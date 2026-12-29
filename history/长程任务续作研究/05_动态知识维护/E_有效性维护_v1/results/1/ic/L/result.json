@@ -1,0 +1,79 @@
+{
+ "answer": {
+  "handoff": "本班最新外部报告为 GRANDMA（36396）：光学后援主要针对 Fermi J2151.3+0220，并未覆盖 IceCube 的整个定位区。ASO 在事后 6.07 天搜索该源周围 10 角分，OPD 在事后 7.19–7.24 天搜索周围 5 角分，均未找到光学对应体；初步 5σ Vega 星等上限分别为 L=21.8 和 R=20.8–21.4。此前 Fermi-LAT（36349）在约 15 年积分数据中报告距中微子最佳拟合中心约 1°、位于 90% 定位区内的 4.5σ 伽马射线候选；事前 1 天和 1 个月数据均未显著检出该源，不能据此确认关联。后续核实是否有更新分析支持时间关联，以及是否有其他观测覆盖更广的定位区。IceCube 两日追加检验未见显著轨迹事例超额（p=1.00）。",
+  "ops": [],
+  "rows": [
+   {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  ]
+ },
+ "arm": "L",
+ "bills": [
+  {
+   "cached": 0,
+   "chars": 8151,
+   "events": 1,
+   "input": 3191,
+   "output": 92,
+   "part": "e3155af0b1af7887fca67fc5776f0ffb03873734cd3c54328ad04e2e896287ad",
+   "reason": 63,
+   "request_sha256": "e3155af0b1af7887fca67fc5776f0ffb03873734cd3c54328ad04e2e896287ad",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "79e9768c99133c20e5215cf3c5af0bc48c613110f36c344b664779c05f713198",
+   "wall": 7.7572,
+   "window": 475000
+  },
+  {
+   "cached": 0,
+   "chars": 11240,
+   "events": 1,
+   "input": 4106,
+   "output": 439,
+   "part": "9fa67122821c2f448e008855d8b33c012c5989fc58e8613de8f58709f94946e3",
+   "reason": 72,
+   "request_sha256": "9fa67122821c2f448e008855d8b33c012c5989fc58e8613de8f58709f94946e3",
+   "retries": 0,
+   "stop": "stop",
+   "thread": "843dcc2f2be130e1ca027a410b856cf2c782609b550fb9ddfbefc2a2013f2dba",
+   "wall": 11.7868,
+   "window": 475000
+  }
+ ],
+ "failed": "",
+ "material": 3048,
+ "period": 1,
+ "project": "ic",
+ "state": {
+  "240424A": {
+   "period": 1,
+   "row": {
+    "action": "TRACK",
+    "authority": "36283",
+    "dec": "3.06",
+    "event": "240424A",
+    "external": "36396",
+    "p": "1.00",
+    "position": "36283",
+    "ra": "327.08",
+    "search": "36309",
+    "stream": "Gold"
+   }
+  }
+ },
+ "tokens": 7828,
+ "trace": [
+  "e3155af0b1af7887fca67fc5776f0ffb03873734cd3c54328ad04e2e896287ad",
+  "9fa67122821c2f448e008855d8b33c012c5989fc58e8613de8f58709f94946e3"
+ ]
+}

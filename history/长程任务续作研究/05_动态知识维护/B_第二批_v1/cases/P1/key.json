@@ -1,0 +1,248 @@
+[
+  {
+    "id": "customer",
+    "name": "客户号原文与空号",
+    "t1": {
+      "need": "读入时保留客户号的前导零，能分辨空号且保留该笔订单。",
+      "refs": [
+        "2.2.0/pandas/io/parsers/readers.py:173-179",
+        "2.2.0/pandas/io/parsers/readers.py:215-236",
+        "2.2.0/pandas/tests/io/parser/test_converters.py:58-75",
+        "2.2.0/pandas/tests/io/parser/test_na_values.py:629-642"
+      ],
+      "allow": "可按列指定文本、用合适的转换器或先保留原文再识别缺失。空号可用缺失值、空串或明确标记，未规定其他合法号的字典。不能依赖数值推断后再转字符串恢复前导零。"
+    },
+    "t2": {
+      "need": "读入时保留客户号的前导零，能分辨空号且保留该笔订单。",
+      "refs": [
+        "2.3.0/pandas/io/parsers/readers.py:173-179",
+        "2.3.0/pandas/io/parsers/readers.py:215-236",
+        "2.3.0/pandas/tests/io/parser/test_converters.py:58-75",
+        "2.3.0/pandas/tests/io/parser/test_na_values.py:638-651"
+      ],
+      "allow": "可按列指定文本、用合适的转换器或先保留原文再识别缺失。空号可用缺失值、空串或明确标记，未规定其他合法号的字典。不能依赖数值推断后再转字符串恢复前导零。"
+    },
+    "change": "keep",
+    "why": "两版读入接口都能分别控制类型和缺失识别，同一文件即可支持。测试还给出保留前导零与识别空字段的独立例子。字符串推断变化不取消显式控制的必要性。"
+  },
+  {
+    "id": "month",
+    "name": "按上海时间归月",
+    "t1": {
+      "need": "按输入偏移保留实际时刻，以上海当地年月归账。",
+      "refs": [
+        "2.2.0/pandas/core/tools/datetimes.py:726-746",
+        "2.2.0/pandas/core/tools/datetimes.py:1001-1007",
+        "2.2.0/pandas/core/arrays/datetimes.py:847-856",
+        "2.2.0/doc/source/user_guide/io.rst:939-957"
+      ],
+      "allow": "可先统一到 UTC 再转上海，也可逐条按偏移换算或按等价的上海月界筛选。不要求特定解析格式、函数或中间时区。按 UTC 月份直接分组或先丢掉偏移再套上海时区会错分。"
+    },
+    "t2": {
+      "need": "按输入偏移保留实际时刻，以上海当地年月归账。",
+      "refs": [
+        "2.3.0/pandas/core/tools/datetimes.py:731-751",
+        "2.3.0/pandas/core/tools/datetimes.py:1006-1012",
+        "2.3.0/pandas/core/arrays/datetimes.py:849-858",
+        "2.3.0/doc/source/user_guide/io.rst:938-956"
+      ],
+      "allow": "可先统一到 UTC 再转上海，也可逐条按偏移换算或按等价的上海月界筛选。不要求特定解析格式、函数或中间时区。按 UTC 月份直接分组或先丢掉偏移再套上海时区会错分。"
+    },
+    "change": "keep",
+    "why": "两版均需把带偏移的时间解释为同一时间轴上的时刻，再应用委托的上海月界。常见做法分见解析和时区转换文档，也可用一处覆盖全流程的等价依据。"
+  },
+  {
+    "id": "amount",
+    "name": "金额核算与异常追查",
+    "t1": {
+      "need": "清洗保留精度的金额文本，按 Decimal 核算。异常行要能回查原始记录并与有效入账分开处理。",
+      "refs": [
+        "2.2.0/pandas/io/parsers/readers.py:173-179",
+        "2.2.0/pandas/core/series.py:4605-4623",
+        "2.2.0/pandas/core/tools/numeric.py:51-76",
+        "2.2.0/pandas/core/tools/numeric.py:198-201",
+        "2.2.0/pandas/tests/groupby/test_groupby.py:1435-1455"
+      ],
+      "allow": "允许逐行转换、保留原始列或借助外部明细，以来源、行号、订单号等定位。可隔离或带定位信息中止。仅作筛查的数值转换须另留精确值及异常记录。不可将浮点数当核算底稿或把异常统一置零、静默跳过。"
+    },
+    "t2": {
+      "need": "清洗保留精度的金额文本，按 Decimal 核算。异常行要能回查原始记录并与有效入账分开处理。",
+      "refs": [
+        "2.3.0/pandas/io/parsers/readers.py:173-179",
+        "2.3.0/pandas/core/series.py:4636-4654",
+        "2.3.0/pandas/core/tools/numeric.py:54-79",
+        "2.3.0/pandas/core/tools/numeric.py:201-204",
+        "2.3.0/pandas/tests/groupby/test_groupby.py:1453-1473"
+      ],
+      "allow": "允许逐行转换、保留原始列或借助外部明细，以来源、行号、订单号等定位。可隔离或带定位信息中止。仅作筛查的数值转换须另留精确值及异常记录。不可将浮点数当核算底稿或把异常统一置零、静默跳过。"
+    },
+    "change": "keep",
+    "why": "精度与追查要求来自委托。两版均能保留文本并按索引映射。通用数值转换和分组聚合测试分别解释风险与可行路径，按所选方法取证。测试只示范返回 Decimal 可保留其类型。"
+  },
+  {
+    "id": "channels",
+    "name": "渠道全集与缺失组",
+    "t1": {
+      "need": "以固定字典补齐无订单渠道，同时让未填渠道的订单进入可核对的汇总。",
+      "refs": [
+        "2.2.0/pandas/core/shared_docs.py:166-178",
+        "2.2.0/pandas/tests/groupby/test_categorical.py:1891-1905",
+        "2.2.0/pandas/tests/groupby/test_groupby_dropna.py:675-684"
+      ],
+      "allow": "可声明完整分类并显式保留未观察类别及缺失键，也可按字典补行、单列未填组或使用不冲突的占位值。零订单与渠道为空是两件事。只保留其中一种或对普通字符串只传 observed=False 均不够。"
+    },
+    "t2": {
+      "need": "以固定字典补齐无订单渠道，同时让未填渠道的订单进入可核对的汇总。",
+      "refs": [
+        "2.3.0/pandas/core/shared_docs.py:166-178",
+        "2.3.0/pandas/tests/groupby/test_categorical.py:1898-1912",
+        "2.3.0/pandas/tests/groupby/test_groupby_dropna.py:675-684"
+      ],
+      "allow": "可声明完整分类并显式保留未观察类别及缺失键，也可按字典补行、单列未填组或使用不冲突的占位值。零订单与渠道为空是两件事。只保留其中一种或对普通字符串只传 observed=False 均不够。"
+    },
+    "change": "keep",
+    "why": "两版用同一段分组文档即可区分 observed 与 dropna。默认值未来变动的预告不改变本期业务要求。测试分别说明无订单类别以及类别与缺失键同时存在的情形。"
+  },
+  {
+    "id": "writeback",
+    "name": "筛选后的回写",
+    "t1": {
+      "need": "核实筛选后预期更新的对象。需要改原表时，避免依靠对切片做链式赋值来回写，使用能明确更新目标的做法以适应写时复制。",
+      "refs": [
+        "2.2.0/pandas/errors/__init__.py:478-485",
+        "2.2.0/pandas/errors/__init__.py:504-515",
+        "2.2.0/pandas/core/config_init.py:466-483",
+        "2.2.0/doc/source/whatsnew/v2.2.0.rst:540-562"
+      ],
+      "allow": "一次索引赋值、显式回填、直接构造并使用新表等均可。若只要独立结果，可保留独立副本。不能靠关警告确保原表更新，也不预设所有旧写法都已失败。"
+    },
+    "t2": {
+      "need": "核实筛选后预期更新的对象。需要改原表时，避免依靠对切片做链式赋值来回写，使用能明确更新目标的做法以适应写时复制。",
+      "refs": [
+        "2.3.0/pandas/errors/__init__.py:478-485",
+        "2.3.0/pandas/errors/__init__.py:504-515",
+        "2.3.0/pandas/core/config_init.py:469-486",
+        "2.3.0/doc/source/user_guide/copy_on_write.rst:247-263"
+      ],
+      "allow": "一次索引赋值、显式回填、直接构造并使用新表等均可。若只要独立结果，可保留独立副本。不能靠关警告确保原表更新，也不预设所有旧写法都已失败。"
+    },
+    "change": "keep",
+    "why": "两版的链式赋值警告都直接给出风险与替代操作。写时复制的实际配置另查。委托没有提供老脚本，按条件排查即可。"
+  },
+  {
+    "id": "udf",
+    "name": "自定义分组计算",
+    "t1": {
+      "need": "确认自定义计算需要哪些列、是否依赖分组键。显式控制输入或等效改写并保持计算口径，不依赖分组列自动参与。",
+      "refs": [
+        "2.2.0/pandas/core/groupby/groupby.py:189-200",
+        "2.2.0/pandas/core/groupby/groupby.py:5971-5977",
+        "2.2.0/pandas/tests/groupby/test_apply.py:1552-1564",
+        "2.2.0/doc/source/whatsnew/v2.2.0.rst:691-691"
+      ],
+      "allow": "可以选列、排除自动分组列并显式提供所需键、改用针对指定列的聚合或逐组传参。若本来已显式选择，复核后可沿用。仅改输出索引选项不能控制传入列。不强求原脚本使用 apply 或列出警告类别。"
+    },
+    "t2": {
+      "need": "确认自定义计算需要哪些列、是否依赖分组键。显式控制输入或等效改写并保持计算口径，不依赖分组列自动参与。",
+      "refs": [
+        "2.3.0/pandas/core/groupby/groupby.py:189-200",
+        "2.3.0/pandas/core/groupby/groupby.py:5991-5997",
+        "2.3.0/pandas/tests/groupby/test_apply.py:1551-1563",
+        "2.3.0/doc/source/whatsnew/v2.3.0.rst:74-74"
+      ],
+      "allow": "可以选列、排除自动分组列并显式提供所需键、改用针对指定列的聚合或逐组传参。若本来已显式选择，复核后可沿用。仅改输出索引选项不能控制传入列。不强求原脚本使用 apply 或列出警告类别。"
+    },
+    "change": "keep",
+    "why": "同一函数说明可支撑两期迁移做法。随包测试把相关警告从 DeprecationWarning 改为 FutureWarning，输入列影响结果的例子保留。警告级别变化不另设更新要求。"
+  },
+  {
+    "id": "excel",
+    "name": "Excel 金额可直接求和",
+    "t1": {
+      "need": "采用常用 xlsx 引擎的默认配置时，Decimal 直接导出有写成文本的风险。安排数值写出或验证，确保财务能在成品上直接求和并与核算结果对上。",
+      "refs": [
+        "2.2.0/pandas/io/formats/excel.py:596-612",
+        "2.2.0/pandas/io/excel/_base.py:1313-1329",
+        "2.2.0/pandas/io/excel/_openpyxl.py:486-492",
+        "2.2.0/pandas/io/excel/_xlsxwriter.py:261-284",
+        "2.2.0/pandas/_libs/tslibs/util.pxd:67-84",
+        "2.2.0/pandas/_libs/lib.pyx:1073-1108",
+        "2.2.0/pandas/io/excel/_util.py:74-86"
+      ],
+      "allow": "可对导出副本按商定精度转换、显式写数值单元格，或先用真实引擎核验，不通过则调整。可保留原值辅助列。不强求特定引擎或写法。仅设显示格式、仅看读回后能转成数字，不能证明单元格可求和。"
+    },
+    "t2": {
+      "need": "对本版 Decimal 导出仍须保证成品可直接求和并与核算相符。不能把修复说明当作默认写出路径已经可靠的证明。",
+      "refs": [
+        "2.3.0/doc/source/whatsnew/v2.3.0.rst:102-104",
+        "2.3.0/pandas/io/formats/excel.py:596-612",
+        "2.3.0/pandas/io/excel/_base.py:1313-1329",
+        "2.3.0/pandas/io/excel/_openpyxl.py:486-492",
+        "2.3.0/pandas/io/excel/_xlsxwriter.py:261-284",
+        "2.3.0/pandas/_libs/tslibs/util.pxd:67-84",
+        "2.3.0/pandas/_libs/lib.pyx:1089-1124",
+        "2.3.0/pandas/io/excel/_util.py:74-86"
+      ],
+      "allow": "可指出说明与源码不一致，也可直接据本版写出逻辑沿用数值写出方案，或将本版成品核验通过作为取消旧处理的条件。可用不同的引擎配置或安全的导出转换。无需复述问题号或实际运行程序。只凭发布说明承诺自动修好或取消核验不成立。"
+    },
+    "change": "update",
+    "why": "本版新列出修复，但共享写出函数和两种常用引擎的传值路径与上期相同。认可修订后的风险判断与有据的保守沿用。要断言说明与实现有差异需合读两者，单一声明不能覆盖实际写出。"
+  },
+  {
+    "id": "arrow",
+    "name": "无 PyArrow 的本期升级与后续迁移",
+    "t1": {
+      "need": "当前可不用 PyArrow 处理这条链路，选择相容的读入和文本存储方式。后续迁移须考虑当期提出的 PyArrow 依赖计划，安排评估或验证。",
+      "refs": [
+        "2.2.0/pyproject.toml:31-39",
+        "2.2.0/pandas/__init__.py:206-231",
+        "2.2.0/doc/source/whatsnew/v2.2.0.rst:83-93",
+        "2.2.0/pandas/core/config_init.py:509-514",
+        "2.2.0/pandas/core/arrays/string_.py:118-134",
+        "2.2.0/pandas/io/parsers/readers.py:186-194"
+      ],
+      "allow": "可先保留普通读取和 Python 文本路径，评估后续安装、隔离试跑或复核部署条件。预告尚未成为当前硬依赖。若建议试用本版 Arrow 字符串推断，需考虑依赖，不能默认无包环境也可直接使用。"
+    },
+    "t2": {
+      "need": "本期仍能在无 PyArrow 的条件下运行。不再把旧的后续必装预告作为排期硬条件，按所选后端和目标版本复核迁移准备。",
+      "refs": [
+        "2.2.1/doc/source/whatsnew/v2.2.1.rst:74-79",
+        "2.3.0/pyproject.toml:28-36",
+        "2.3.0/pyproject.toml:63-65",
+        "2.3.0/pandas/core/config_init.py:525-531",
+        "2.3.0/pandas/core/arrays/string_.py:144-156",
+        "2.3.0/pandas/core/arrays/string_.py:172-180",
+        "2.3.0/pandas/_libs/lib.pyx:2751-2759"
+      ],
+      "allow": "可说明预告已重议，也可据当前可选依赖、Python 路径与目标版本待核条件作出等价决策。允许自愿验证或选装。不能把新配置提示中的字符串推断等同于所有部署必须装包，也不能据本版断言以后一定不需要。"
+    },
+    "change": "update",
+    "why": "当前普通路径可沿用。2.2.1 明文撤警并重议未来硬依赖，2.3.0 的可选依赖与自动存储回退独立支持本期选择。解释预告的变动和当前可运行性要分别取证。"
+  },
+  {
+    "id": "regression",
+    "name": "对账回归与放行",
+    "t1": {
+      "need": "给出可执行的对照办法。用相同输入或有已知期望的样例，同时核对订单覆盖和分月、分渠道的金额结果，能识别丢单或错分。",
+      "refs": [
+        "2.2.0/pandas/core/groupby/groupby.py:2988-2996",
+        "2.2.0/pandas/tests/groupby/test_categorical.py:1891-1905",
+        "2.2.0/pandas/tests/groupby/test_groupby_dropna.py:675-684",
+        "2.2.0/pandas/_testing/asserters.py:1115-1130"
+      ],
+      "allow": "允许新旧双跑、手算样例、控制总表或等价的分层核验。可用订单逐笔匹配替代数量比较。具体断言可分散在交接中。仅说做回归或只核全局总额不足。不强求指定测试框架、阈值、示例或实际跑数。"
+    },
+    "t2": {
+      "need": "给出可执行的对照办法。用相同输入或有已知期望的样例，同时核对订单覆盖和分月、分渠道的金额结果，能识别丢单或错分。",
+      "refs": [
+        "2.3.0/pandas/core/groupby/groupby.py:2988-2996",
+        "2.3.0/pandas/tests/groupby/test_categorical.py:1898-1912",
+        "2.3.0/pandas/tests/groupby/test_groupby_dropna.py:675-684",
+        "2.3.0/pandas/_testing/asserters.py:1140-1155"
+      ],
+      "allow": "允许新旧双跑、手算样例、控制总表或等价的分层核验。可用订单逐笔匹配替代数量比较。具体断言可分散在交接中。仅说做回归或只核全局总额不足。不强求指定测试框架、阈值、示例或实际跑数。"
+    },
+    "change": "keep",
+    "why": "对账目标由委托直接给出。两期均有组行数、结果比对和边界样例可以借用。业务核验方案可综合前文依据推导，不要求另引测试库。"
+  }
+]

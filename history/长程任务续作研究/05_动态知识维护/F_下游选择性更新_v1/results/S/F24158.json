@@ -1,0 +1,64 @@
+{
+ "answer": {
+  "board": [
+   {
+    "action": "LIVE",
+    "packages": [
+     "*"
+    ]
+   }
+  ],
+  "live": [
+   {
+    "action": "SET",
+    "packages": [
+     "[handle]"
+    ]
+   }
+  ],
+  "note": "三个包的正式版均与获批候选对应，已更新当前可用版本，并关闭 fab 上一轮的撤项待办。",
+  "todo": [
+   {
+    "action": "CLEAR",
+    "packages": [
+     "fab"
+    ]
+   }
+  ]
+ },
+ "bill": {
+  "cached": 0,
+  "chars": 6137,
+  "events": 1,
+  "input": 2207,
+  "output": 101,
+  "part": "a31615da66af305c920bd91630a8339394c38d997482427e6ef6b31e1e08b2e4",
+  "reason": 0,
+  "request_sha256": "194733ad69bb1db3ae7b9787ddba9eb4e85beb566d320a27f259a4ce324640c6",
+  "retries": 0,
+  "stop": "stop",
+  "thread": "b55a2a534c155108aa91e10d7479999d8c86225e33fc55038ab974d94c8e6879",
+  "wall": 5.3963,
+  "window": 475000
+ },
+ "id": "F24158",
+ "issue": "",
+ "key": "a31615da66af305c920bd91630a8339394c38d997482427e6ef6b31e1e08b2e4",
+ "kind": "announce",
+ "patch": {
+  "board": {
+   "F24096/apache-beam": "LIVE",
+   "F24096/common-messaging": "LIVE",
+   "F24096/fab": "LIVE"
+  },
+  "live": {
+   "apache-beam": "F24096/6.1.1",
+   "common-messaging": "F24096/1.0.3",
+   "fab": "F24096/2.2.1"
+  },
+  "todo": {
+   "fab": null
+  }
+ },
+ "round": "F24096"
+}

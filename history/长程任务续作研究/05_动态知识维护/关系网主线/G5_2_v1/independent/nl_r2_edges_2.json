@@ -1,0 +1,308 @@
+{
+ "pins": {
+  "r2/lineage.py": "925100599861d073d77f17eeb9f97a7731627acd2ffbef5a500861ea02861f53",
+  "r2/runtime52.py": "c91da93e77db4cfb018ff55445121239fac25dbcf2e83d65935356ffa180e404",
+  "r2/test_lineage.py": "f0732851fbe4377202d41eefaae3e5c6ba6519a01f021c416dbbe8f3b2bb7416",
+  "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+  "journal52.py": "b71ea0de74baa6e51c0d83a9881f9fa88fbdeac99959492f6585da2bcbf1e02b"
+ },
+ "changes": {
+  "prefixed": {
+   "text": "文档标题\n接手。本周仅可观测四小时。",
+   "expected_locations": [
+    [
+     8,
+     18,
+     2
+    ]
+   ],
+   "links": [
+    {
+     "scope": "one",
+     "reader": "next",
+     "question": "7bda43b9f675d5a8f0b35ac71d3f6c2050b1dc2cee6d42e1b3d6b86ea863079b",
+     "node": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "head": "8f49c4636990105bd994dac7e6c17d2a391f7917f41fd53212fa5131b9e0b9ed",
+     "mode": "checked",
+     "review": "3735459c0ecb211935c9357e40a4eba506a73e70a921168c2db49413d33882ff",
+     "seal": "49fb68bcf182e37af3980333aaf9df359e68d1687f7b59b83a3b40b499d3ceb6",
+     "returned": "a0bda59011b1fd16ca96f505c595c0fe07aec352245de6b5fff4deed0ca621f5",
+     "length": 10,
+     "response": "4cef4cad794ead3045cc8a65009d0d6b21abb52f0edd87e794fcd566aaf81f04",
+     "call": "read-1",
+     "turn": "T",
+     "request": "m-1",
+     "read_id": "a7dc6f3334135539fbf233dc53fad09c0e71a57afb14f4b775b1a12f7680ba08",
+     "location": [
+      8,
+      18
+     ],
+     "binding": "review",
+     "occurrences": 1,
+     "locations": [
+      [
+       8,
+       18,
+       2
+      ]
+     ],
+     "truncated": false,
+     "line": 2
+    }
+   ],
+   "state": "review",
+   "children": [
+    "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650"
+   ],
+   "owner_without_parent": "rejected: missing explicit dependency or obsolete passage"
+  },
+  "sameoffset": {
+   "text": "接\n。本周仅可观测四小时。",
+   "expected_locations": [
+    [
+     3,
+     13,
+     2
+    ]
+   ],
+   "links": [
+    {
+     "scope": "one",
+     "reader": "next",
+     "question": "7bda43b9f675d5a8f0b35ac71d3f6c2050b1dc2cee6d42e1b3d6b86ea863079b",
+     "node": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "head": "8f49c4636990105bd994dac7e6c17d2a391f7917f41fd53212fa5131b9e0b9ed",
+     "mode": "checked",
+     "review": "3735459c0ecb211935c9357e40a4eba506a73e70a921168c2db49413d33882ff",
+     "seal": "2c551d537402510eb49d9163f54c3b26f26609dfdfb62abb7c50d30fba3a96f9",
+     "returned": "a0bda59011b1fd16ca96f505c595c0fe07aec352245de6b5fff4deed0ca621f5",
+     "length": 10,
+     "response": "4cef4cad794ead3045cc8a65009d0d6b21abb52f0edd87e794fcd566aaf81f04",
+     "call": "read-1",
+     "turn": "T",
+     "request": "m-1",
+     "read_id": "7587df86d4a16da72e1474f71dbebd0db9e9ec12432b4ccde3c2b743cc2eeaa5",
+     "location": [
+      3,
+      13
+     ],
+     "binding": "review",
+     "occurrences": 1,
+     "locations": [
+      [
+       3,
+       13,
+       2
+      ]
+     ],
+     "truncated": false,
+     "line": 2
+    }
+   ],
+   "state": "review",
+   "children": [
+    "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650"
+   ],
+   "owner_without_parent": "rejected: missing explicit dependency or obsolete passage"
+  },
+  "duplicate": {
+   "text": "接手。本周仅可观测四小时。摘引。本周仅可观测四小时。",
+   "expected_locations": [
+    [
+     3,
+     13,
+     1
+    ],
+    [
+     16,
+     26,
+     1
+    ]
+   ],
+   "links": [
+    {
+     "scope": "one",
+     "reader": "next",
+     "question": "7bda43b9f675d5a8f0b35ac71d3f6c2050b1dc2cee6d42e1b3d6b86ea863079b",
+     "node": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "head": "8f49c4636990105bd994dac7e6c17d2a391f7917f41fd53212fa5131b9e0b9ed",
+     "mode": "checked",
+     "review": "3735459c0ecb211935c9357e40a4eba506a73e70a921168c2db49413d33882ff",
+     "seal": "aa71dece3b423c586919d717bba99d01d11262ed73ec325226fca3e1ed46761a",
+     "returned": "a0bda59011b1fd16ca96f505c595c0fe07aec352245de6b5fff4deed0ca621f5",
+     "length": 10,
+     "response": "4cef4cad794ead3045cc8a65009d0d6b21abb52f0edd87e794fcd566aaf81f04",
+     "call": "read-1",
+     "turn": "T",
+     "request": "m-1",
+     "read_id": "90f6da229a505f0e6f8a03a12fa4759967bb52849ae0308acd90adf932571fd7",
+     "location": [
+      3,
+      13
+     ],
+     "binding": "review",
+     "occurrences": 2,
+     "locations": [
+      [
+       3,
+       13,
+       1
+      ],
+      [
+       16,
+       26,
+       1
+      ]
+     ],
+     "truncated": false,
+     "line": 1
+    }
+   ],
+   "state": "review",
+   "children": [
+    "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650"
+   ],
+   "owner_without_parent": "rejected: missing explicit dependency or obsolete passage"
+  },
+  "append": {
+   "text": "接手。本周仅可观测四小时。附注。",
+   "expected_locations": [
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "links": [
+    {
+     "scope": "one",
+     "reader": "next",
+     "question": "7bda43b9f675d5a8f0b35ac71d3f6c2050b1dc2cee6d42e1b3d6b86ea863079b",
+     "node": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "head": "8f49c4636990105bd994dac7e6c17d2a391f7917f41fd53212fa5131b9e0b9ed",
+     "mode": "checked",
+     "review": "3735459c0ecb211935c9357e40a4eba506a73e70a921168c2db49413d33882ff",
+     "seal": "8ac2ecbeae785ddaad5d83486db2f22c13a0a3f9eaf86d41153e11f861701d50",
+     "returned": "a0bda59011b1fd16ca96f505c595c0fe07aec352245de6b5fff4deed0ca621f5",
+     "length": 10,
+     "response": "4cef4cad794ead3045cc8a65009d0d6b21abb52f0edd87e794fcd566aaf81f04",
+     "call": "read-1",
+     "turn": "T",
+     "request": "m-1",
+     "read_id": "0a72243a433da8870b008973e8b365e01bb42947c8766ca6fea8031b81706a68",
+     "location": [
+      3,
+      13
+     ],
+     "binding": "review",
+     "occurrences": 1,
+     "locations": [
+      [
+       3,
+       13,
+       1
+      ]
+     ],
+     "truncated": false,
+     "line": 1
+    }
+   ],
+   "state": "review",
+   "children": [
+    "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650"
+   ],
+   "owner_without_parent": "rejected: missing explicit dependency or obsolete passage"
+  },
+  "removed": {
+   "text": "不再讨论时间。",
+   "expected_locations": [],
+   "links": [],
+   "state": "review",
+   "children": [],
+   "owner_without_parent": "verified"
+  },
+  "paraphrased": {
+   "text": "本周仅可观测4小时。",
+   "expected_locations": [],
+   "links": [],
+   "state": "review",
+   "children": [],
+   "owner_without_parent": "verified"
+  }
+ },
+ "parents": {
+  "changed": {
+   "updates": [
+    {
+     "target": "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650",
+     "head": "ea833409b77816eb95d7460c953825a6dd17ba57ecd5adcf2fc448e3efe8c818",
+     "prior": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "reads": [
+      "e6628a2eaea7513602adabcadea96637f30a34d77bc31dda6fb7129389396fc3"
+     ]
+    }
+   ],
+   "state": "changed"
+  },
+  "retired": {
+   "updates": [
+    {
+     "target": "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650",
+     "head": "ea833409b77816eb95d7460c953825a6dd17ba57ecd5adcf2fc448e3efe8c818",
+     "prior": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "reads": [
+      "a8465cdec0efbabf835b79d264c35b7f4843dbe4ee6ddc97ea1fdb0f82e46c72"
+     ]
+    }
+   ],
+   "state": "changed"
+  },
+  "revoke": {
+   "updates": [
+    {
+     "target": "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650",
+     "head": "ea833409b77816eb95d7460c953825a6dd17ba57ecd5adcf2fc448e3efe8c818",
+     "prior": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "reads": [
+      "75fa4af6dd3e0915df30c8cb7f49730419803a33d98d8de55304c367bc268fef"
+     ]
+    }
+   ],
+   "state": "changed"
+  },
+  "one-branch": {
+   "updates": [],
+   "state": "verified"
+  },
+  "both-branches": {
+   "updates": [
+    {
+     "target": "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650",
+     "head": "ea833409b77816eb95d7460c953825a6dd17ba57ecd5adcf2fc448e3efe8c818",
+     "prior": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "reads": [
+      "c6ce972101e97a6797729c47f7cd2bde9dc4796bca08e5f855bf603c00dd65b0"
+     ]
+    }
+   ],
+   "state": "changed"
+  },
+  "new-sign": {
+   "updates": [
+    {
+     "target": "out/82cdd1c211f89dd07c599d6a51381edcd152f77ec897dc94d7221910669e1650",
+     "head": "ea833409b77816eb95d7460c953825a6dd17ba57ecd5adcf2fc448e3efe8c818",
+     "prior": "out/20ac4ad8df881480d2f3c63b4a9b4052d5c1e3a2966629b52892145737766a0f",
+     "reads": [
+      "911c0ba9276bbf0961aa6d292076197970ab99773d459cd998982cd63e088658"
+     ]
+    }
+   ],
+   "state": "changed"
+  },
+  "other": {
+   "updates": [],
+   "state": "verified"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{"case_id":"SCB_040","event":"start","method":"edge_cascade","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":5,"row":2,"seq":1}
+{"call":1,"content_sha256":"b7afebef8f9a6b203b0ce40bd0541faabc2ba8bb13795d51404fb410761d5393","event":"request","reserve_nusd":129372250,"row":3,"seq":2,"stage":"write"}
+{"attempt":1,"call":1,"event":"dispatch","row":4,"seq":3}
+{"attempt":1,"call":1,"cost":{"cached_tokens":0,"input_tokens":1267,"list_nusd":3267250,"output_tokens":75,"reasoning_tokens":0},"event":"received","ms":1997,"row":5,"seq":4,"status":"completed"}
+{"call":1,"content_sha256":"f79ac93e667a998abf4d5583c5ba734edcdeabe24fc1b7e31f76a788e91f0c4d","event":"decoded","row":6,"seq":5,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"RULE"}]}}
+{"call":2,"content_sha256":"7bed27ee73a2718ba1bf7097c90006c78878c2db751582266daf42f62efe6850","event":"request","reserve_nusd":130194750,"row":7,"seq":6,"stage":"write"}
+{"attempt":1,"call":2,"event":"dispatch","row":8,"seq":7}
+{"attempt":1,"call":2,"cost":{"cached_tokens":0,"input_tokens":1364,"list_nusd":3759000,"output_tokens":98,"reasoning_tokens":0},"event":"received","ms":2553,"row":9,"seq":8,"status":"completed"}
+{"call":2,"content_sha256":"773beb48bb3ed2ede8cddf5d1801c703651ad3ce394eca93524d3ea5dece9cfe","event":"decoded","row":10,"seq":9,"source":"actual","structure":{"archive":[],"bindings":[],"claims":[{"id":"c2","initial":"HISTORICAL","kind":"RECORD"}]}}
+{"call":3,"content_sha256":"faba302266ede31810d67c48d89c3e39e06a5dc45b1813a8193118c4692b3440","event":"request","reserve_nusd":131047000,"row":11,"seq":10,"stage":"write"}
+{"attempt":1,"call":3,"event":"dispatch","row":12,"seq":11}
+{"attempt":1,"call":3,"cost":{"cached_tokens":0,"input_tokens":1475,"list_nusd":5129250,"output_tokens":182,"reasoning_tokens":0},"event":"received","ms":3081,"row":13,"seq":12,"status":"completed"}
+{"call":3,"content_sha256":"530aac4abe43b5187963b4dfcb0c2ff6893a92125bbd42b24532d05b4baa2afd","event":"decoded","row":14,"seq":13,"source":"actual","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"EXPLICIT","parent":"c1","relation":"DEPENDS_ON"}]],"target":"c3","weak":[]}],"claims":[{"id":"c3","initial":"CURRENT","kind":"RECORD"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":15,"seq":14,"stage":"write"}
+{"event":"finish","row":16,"seq":15}

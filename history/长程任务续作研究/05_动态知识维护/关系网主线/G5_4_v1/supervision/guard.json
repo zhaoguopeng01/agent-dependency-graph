@@ -1,0 +1,43 @@
+{
+  "cases": {
+    "read_back": {
+      "original": 1,
+      "readback": 2,
+      "recorded_span": true
+    },
+    "rebound": [
+      {
+        "action": "hold",
+        "computed": 2,
+        "source": "inputs/d0.csv",
+        "stage": 1
+      },
+      {
+        "action": "hold",
+        "computed": 1,
+        "source": "inputs/d1.csv",
+        "stage": 2
+      },
+      {
+        "action": "hold",
+        "computed": 0,
+        "source": "inputs/d1.csv",
+        "stage": 3
+      },
+      {
+        "action": "pass",
+        "computed": 2,
+        "source": "inputs/d1.csv",
+        "stage": 4
+      }
+    ],
+    "warnings": {
+      "after_edit_pending": 3,
+      "confirmed_with_alert": 4
+    }
+  },
+  "passed": 3,
+  "source_digest": "475bb398b61805044e2758b695c05f062375b12ccaa7e9434b8775ebb1d58547",
+  "test_digest": "24744724a5a07ba3baf08a2a1353905e677cf77a31d61e3d045cbee49bd7c46a",
+  "tested": 3
+}

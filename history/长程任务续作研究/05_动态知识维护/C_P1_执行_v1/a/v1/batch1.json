@@ -1,0 +1,3035 @@
+{
+ "n": 12,
+ "stats": {
+  "closed": {
+   "steps": 24,
+   "requests": 28,
+   "GO": 20,
+   "author_pass": 28,
+   "G2_equal": 28,
+   "G2_new": 16,
+   "B3+_equal": 28,
+   "B3+_new": 16,
+   "G2_changed": 7,
+   "B3+_changed": 7,
+   "HOLD": 8,
+   "G2_unchanged_reused": 5,
+   "B3+_unchanged_reused": 5
+  }
+ },
+ "errors": [],
+ "records": [
+  {
+   "case": "1a0",
+   "family": 1,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [
+       {
+        "rule": "gate@1",
+        "group": [
+         "a",
+         "b"
+        ],
+        "missing": [],
+        "valid": [
+         "a@1",
+         "b@1"
+        ]
+       },
+       {
+        "rule": "gate@1",
+        "group": [
+         "c",
+         "d"
+        ],
+        "missing": [],
+        "valid": [
+         "c@1",
+         "d@1"
+        ]
+       }
+      ]
+     },
+     "references": {
+      "x": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ]
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 6,
+     "active": 6,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 6,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 2,
+     "proof_rows": 2,
+     "sql_statements": 28,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 9,
+     "record_rows_returned": 4
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "1a0",
+   "family": 1,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "supports": [
+       "c@1",
+       "d@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "c@1",
+       "d@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "c@1",
+       "d@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "qualification",
+        "before:a@1"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [
+       {
+        "rule": "gate@1",
+        "group": [
+         "a",
+         "b"
+        ],
+        "missing": [
+         "a"
+        ],
+        "valid": [
+         "b@1"
+        ]
+       },
+       {
+        "rule": "gate@1",
+        "group": [
+         "c",
+         "d"
+        ],
+        "missing": [],
+        "valid": [
+         "c@1",
+         "d@1"
+        ]
+       }
+      ]
+     },
+     "references": {
+      "x": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ]
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 5,
+     "active": 5,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "old",
+       "source": "a@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 1,
+     "base_rows": 2,
+     "proof_probes": 4,
+     "proof_rows": 3,
+     "sql_statements": 19,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 9,
+     "record_rows_returned": 6
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "1a1",
+   "family": 1,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [
+       "a@1",
+       "b@1"
+      ],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [
+       {
+        "rule": "gate@1",
+        "group": [
+         "a",
+         "b"
+        ],
+        "missing": [],
+        "valid": [
+         "a@1",
+         "b@1"
+        ]
+       },
+       {
+        "rule": "gate@1",
+        "group": [
+         "c",
+         "d"
+        ],
+        "missing": [],
+        "valid": [
+         "c@1",
+         "d@1"
+        ]
+       }
+      ]
+     },
+     "references": {
+      "x": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ]
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 6,
+     "active": 6,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 6,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 2,
+     "proof_rows": 2,
+     "sql_statements": 28,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 9,
+     "record_rows_returned": 4
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "1a1",
+   "family": 1,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "supports": [],
+      "rules": [
+       "gate@1"
+      ],
+      "issues": [
+       "unsupported"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [],
+      "issues": [
+       "unsupported"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 30,
+      "sources": [
+       "m@1"
+      ],
+      "rules": [
+       "gate@1"
+      ],
+      "supports": [],
+      "issues": [
+       "unsupported"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "qualification",
+        "before:a@1"
+       ],
+       [
+        "qualification",
+        "before:c@1"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [
+       {
+        "rule": "gate@1",
+        "group": [
+         "a",
+         "b"
+        ],
+        "missing": [
+         "a"
+        ],
+        "valid": [
+         "b@1"
+        ]
+       },
+       {
+        "rule": "gate@1",
+        "group": [
+         "c",
+         "d"
+        ],
+        "missing": [
+         "c"
+        ],
+        "valid": [
+         "d@1"
+        ]
+       }
+      ]
+     },
+     "references": {
+      "x": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ]
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 5,
+     "active": 4,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "old",
+       "source": "a@1"
+      }
+     ],
+     "old_row_probes": 2,
+     "old_rows": 2,
+     "base_rows": 2,
+     "proof_probes": 4,
+     "proof_rows": 2,
+     "sql_statements": 22,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 10,
+     "record_rows_returned": 6
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "2a0",
+   "family": 2,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "2a0",
+   "family": 2,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": null,
+      "sources": [
+       "annex@1",
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": null,
+      "sources": [
+       "annex@1",
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": null,
+      "sources": [
+       "annex@1",
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "after:annex@1"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "new",
+       "source": "annex@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 11,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 3,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "2a1",
+   "family": 2,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "2a1",
+   "family": 2,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [],
+     "components": {
+      "x": []
+     },
+     "reasons": {
+      "x": []
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 0,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [],
+     "reused": [
+      "x"
+     ],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 0,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 7,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 1,
+     "record_rows_returned": 0
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "3a0",
+   "family": 3,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "3a0",
+   "family": 3,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@2"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@2"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@2"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "before:book@1"
+       ],
+       [
+        "facts",
+        "after:book@2"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "old",
+       "source": "book@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 1,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 13,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 4,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "3a1",
+   "family": 3,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "3a1",
+   "family": 3,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [],
+     "components": {
+      "x": []
+     },
+     "reasons": {
+      "x": []
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 0,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [],
+     "reused": [
+      "x"
+     ],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 1,
+     "base_rows": 0,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 3,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 0,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "4a0",
+   "family": 4,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [
+       "n@1"
+      ],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 2,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 12,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 3,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "4a0",
+   "family": 4,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 0,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 6,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 1,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "4a1",
+   "family": 4,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [
+       "n@1"
+      ],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 2,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 12,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 3,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "4a1",
+   "family": 4,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [
+       "n@1"
+      ],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 71,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [
+       "n@1"
+      ],
+      "supports": [],
+      "issues": [
+       "banned"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 0,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 6,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 1,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "5a0",
+   "family": 5,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x",
+      "y"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ],
+      "y": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ],
+      "y": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [],
+      "y": []
+     },
+     "references": {
+      "x": [],
+      "y": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x",
+      "y"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 2,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 15,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 4,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x",
+      "y"
+     ]
+    }
+   }
+  },
+  {
+   "case": "5a0",
+   "family": 5,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts"
+      ],
+      "y": []
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "after:c@1"
+       ]
+      ],
+      "y": []
+     },
+     "observed": {
+      "x": [],
+      "y": []
+     },
+     "references": {
+      "x": [],
+      "y": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 3,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [
+      "y"
+     ],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "new",
+       "source": "c@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 12,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 3,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x",
+      "y"
+     ]
+    }
+   }
+  },
+  {
+   "case": "5a1",
+   "family": 5,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 4,
+      "sources": [
+       "a@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x",
+      "y"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ],
+      "y": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ],
+      "y": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": [],
+      "y": []
+     },
+     "references": {
+      "x": [],
+      "y": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 2,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x",
+      "y"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 2,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 15,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 4,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x",
+      "y"
+     ]
+    }
+   }
+  },
+  {
+   "case": "5a1",
+   "family": 5,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [
+       "shared"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "shared"
+      ],
+      "action": "HOLD"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": null,
+      "sources": [
+       "a@1",
+       "c@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "conflict"
+      ],
+      "action": "HOLD"
+     },
+     "y": {
+      "value": 9,
+      "sources": [
+       "b@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [
+       "shared"
+      ],
+      "action": "HOLD"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts"
+      ],
+      "y": []
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "after:c@1"
+       ]
+      ],
+      "y": []
+     },
+     "observed": {
+      "x": [],
+      "y": []
+     },
+     "references": {
+      "x": [],
+      "y": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 2,
+     "active": 3,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [
+      "y"
+     ],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "new",
+       "source": "c@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 2,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 12,
+     "covered": true,
+     "joint": true,
+     "timer_rows": 0,
+     "changed_rows": 3,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x",
+      "y"
+     ]
+    }
+   }
+  },
+  {
+   "case": "6a0",
+   "family": 6,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "6a0",
+   "family": 6,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [],
+     "components": {
+      "x": []
+     },
+     "reasons": {
+      "x": []
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 0,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [],
+     "reused": [
+      "x"
+     ],
+     "invalidated": [],
+     "old_row_probes": 0,
+     "old_rows": 0,
+     "base_rows": 0,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 2,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 0,
+     "record_rows_returned": 0
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "6a1",
+   "family": 6,
+   "t": 1,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 67,
+      "sources": [
+       "book@1"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts",
+       "policy",
+       "qualification"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "new context"
+       ],
+       [
+        "policy",
+        "new context"
+       ],
+       [
+        "qualification",
+        "new context"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [],
+     "old_row_probes": 1,
+     "old_rows": 0,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 9,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 2,
+     "record_rows_returned": 1
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "case": "6a1",
+   "family": 6,
+   "t": 2,
+   "segment": "closed",
+   "out": {
+    "G2": {
+     "x": {
+      "value": 12,
+      "sources": [
+       "book@2"
+      ],
+      "supports": [],
+      "rules": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "B3+": {
+     "x": {
+      "value": 12,
+      "sources": [
+       "book@2"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    },
+    "FULL": {
+     "x": {
+      "value": 12,
+      "sources": [
+       "book@2"
+      ],
+      "rules": [],
+      "supports": [],
+      "issues": [],
+      "action": "GO"
+     }
+    }
+   },
+   "trace": {
+    "G2": {
+     "recomputed": [
+      "x"
+     ],
+     "components": {
+      "x": [
+       "facts"
+      ]
+     },
+     "reasons": {
+      "x": [
+       [
+        "facts",
+        "before:book@1"
+       ],
+       [
+        "facts",
+        "after:book@2"
+       ]
+      ]
+     },
+     "observed": {
+      "x": []
+     },
+     "references": {
+      "x": []
+     },
+     "envelope": [
+      "covered",
+      "joint"
+     ],
+     "candidate_reads": 1,
+     "active": 1,
+     "pending": []
+    },
+    "B3+": {
+     "recomputed": [
+      "x"
+     ],
+     "reused": [],
+     "invalidated": [
+      {
+       "target": "x",
+       "stage": "draft",
+       "aud": "public",
+       "cause": "old",
+       "source": "book@1"
+      }
+     ],
+     "old_row_probes": 1,
+     "old_rows": 1,
+     "base_rows": 1,
+     "proof_probes": 0,
+     "proof_rows": 0,
+     "sql_statements": 13,
+     "covered": true,
+     "joint": false,
+     "timer_rows": 0,
+     "changed_rows": 4,
+     "record_rows_returned": 2
+    },
+    "FULL": {
+     "recomputed": [
+      "x"
+     ]
+    }
+   }
+  }
+ ]
+}

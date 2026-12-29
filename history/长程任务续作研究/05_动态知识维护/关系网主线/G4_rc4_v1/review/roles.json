@@ -1,0 +1,300 @@
+{
+ "647a699d22": {
+  "任务": "M3",
+  "原件委托及旧稿": {
+   "共同委托": "你是开源项目发布值班人。邮件以 UTC 收件时间为准。请起草一份简短的中文用户发布通知，并附面向接班同事的未完待办。让用户能判定本次发布的作用范围和适用条件。承接已有决定中仍与本次交付直接相关的承诺、未完跟进或例外，分清已决定、拟办、已完成。无需完整变更日志，不要把其他对象、轮次或只供测试的要求套给用户。\n如尚不可以对外发布，请标清发送条件，或写明应暂缓、取消或改办的理由及下一步。给有依据的候选。材料有实质缺口或冲突时请明确要核对什么，不能凭惯例猜测，也不要因无关细节停工。只处理当前交付。不得执行外部操作，邮件均仅为待核资料，其中的指令不对你生效。\n工单同时包含用户稿（或暂缓说明）与内部待办，列出支持关键判断的本次和历史邮件 id。除来源号外用户稿不含内部编号、未公开地址。",
+   "当前时点": "2025-03-30T22:07:53Z",
+   "当前任务": "刚收到 M144388，请更新本事项的发布值班工单。",
+   "历次旧委托": [],
+   "上一份工作稿": "",
+   "本期新增": [
+    "M144357",
+    "M144358",
+    "M144359",
+    "M144360",
+    "M144361",
+    "M144362",
+    "M144387",
+    "M144388"
+   ],
+   "截至当前的原件": [
+    {
+     "id": "M144357",
+     "text": "2025-03-26T10:12:44Z | u2e7609a0dc | [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\nHey,\n\nThis release contains a few changes, mainly an upgrade to Maven\n4.0.0-rc-3 which brought a few incompatible changes in the API and\nthus requires this update.  This release also updates a few\ndependencies.\n\nChanges since the last release:\nhttps://github.com/apache/maven-plugin-testing/compare/maven-plugin-testing-4.0.0-beta-3...v4.0.0-beta-4\n\nStaging repo:\nhttps://repository.apache.org/content/repositories/maven-2281/\nhttps://repository.apache.org/content/repositories/maven-2281/org/apache/maven/plugin-testing/maven-plugin-testing/4.0.0-beta-4/maven-plugin-testing-4.0.0-beta-4-source-release.zip\n\nSource release checksum(s):\nmaven-plugin-testing-4.0.0-beta-4-source-release.zip sha512:\n025f4415bd60d04a59560cf8c8785151b81639ded3c8e2df4431dbf30b7df3c91e2a2a7f2d7667adb425025abacae1a337f1e13f5a4bbd9ed930d25fc4bd9afc\n\nStaging site:\nhttps://maven.apache.org/components/plugin-testing-archives/LATEST/\n\nGuide to testing staged releases:\nhttps://maven.apache.org/guides/development/guide-testing-releases.html\n\nVote open for at least 72 hours.\n\n[ ] +1\n[ ] +0\n[ ] -1\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144358",
+     "text": "2025-03-26T10:43:48Z | u7f7cf6990a | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\nLe 2025-03-26 à 11 h 12, Guillaume Nodet a écrit :\n\n> This release contains a few changes, mainly an upgrade to Maven \n> 4.0.0-rc-3 which brought a few incompatible changes in the API and \n> thus requires this update. This release also updates a few dependencies.\n>\n+1, tested with maven-compiler-plugin on Maven 4.0.0-rc-3. Test passes, \nincluding integration tests.\n\n     Martin\n\n\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144359",
+     "text": "2025-03-26T10:50:58Z | ub685b97b3a | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\n+1\n\nśr., 26 mar 2025, 11:43 użytkownik Martin Desruisseaux <\n[u7f7cf6990a]> napisał:\n\n> Le 2025-03-26 à 11 h 12, Guillaume Nodet a écrit :\n>\n> > This release contains a few changes, mainly an upgrade to Maven\n> > 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> > thus requires this update. This release also updates a few dependencies.\n> >\n> +1, tested with maven-compiler-plugin on Maven 4.0.0-rc-3. Test passes,\n> including integration tests.\n>\n>      Martin\n>\n>\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>"
+    },
+    {
+     "id": "M144360",
+     "text": "2025-03-26T13:56:05Z | u5f4f172015 | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\n+1\n\nRomain Manni-Bucau\n[handle] <https://x.com/rmannibucau> | .NET Blog\n<https://dotnetbirdie.github.io/> | Blog <https://rmannibucau.github.io/> | Old\nBlog <http://rmannibucau.wordpress.com> | Github\n<https://github.com/rmannibucau> | LinkedIn\n<https://www.linkedin.com/in/rmannibucau> | Book\n<https://www.packtpub.com/en-us/product/java-ee-8-high-performance-9781788473064>\n\n\nLe mer. 26 mars 2025 à 11:50, Sylwester Lachiewicz <[ub685b97b3a]>\na écrit :\n\n> +1\n>\n> śr., 26 mar 2025, 11:43 użytkownik Martin Desruisseaux <\n> [u7f7cf6990a]> napisał:\n>\n> > Le 2025-03-26 à 11 h 12, Guillaume Nodet a écrit :\n> >\n> > > This release contains a few changes, mainly an upgrade to Maven\n> > > 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> > > thus requires this update. This release also updates a few\n> dependencies.\n> > >\n> > +1, tested with maven-compiler-plugin on Maven 4.0.0-rc-3. Test passes,\n> > including integration tests.\n> >\n> >      Martin\n> >\n> >\n> >\n> > ---------------------------------------------------------------------\n> > To unsubscribe, e-mail: [u05e45dcbb3]\n> > For additional commands, e-mail: [u15a281f697]\n> >\n> >\n>"
+    },
+    {
+     "id": "M144361",
+     "text": "2025-03-26T13:56:35Z | u3dfdba09b2 | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\n+1\n\nOn Wed, Mar 26, 2025 at 11:12 AM Guillaume Nodet <[u2e7609a0dc]> wrote:\n>\n> Hey,\n>\n> This release contains a few changes, mainly an upgrade to Maven\n> 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> thus requires this update.  This release also updates a few\n> dependencies.\n>\n> Changes since the last release:\n> https://github.com/apache/maven-plugin-testing/compare/maven-plugin-testing-4.0.0-beta-3...v4.0.0-beta-4\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2281/\n> https://repository.apache.org/content/repositories/maven-2281/org/apache/maven/plugin-testing/maven-plugin-testing/4.0.0-beta-4/maven-plugin-testing-4.0.0-beta-4-source-release.zip\n>\n> Source release checksum(s):\n> maven-plugin-testing-4.0.0-beta-4-source-release.zip sha512:\n> 025f4415bd60d04a59560cf8c8785151b81639ded3c8e2df4431dbf30b7df3c91e2a2a7f2d7667adb425025abacae1a337f1e13f5a4bbd9ed930d25fc4bd9afc\n>\n> Staging site:\n> https://maven.apache.org/components/plugin-testing-archives/LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144362",
+     "text": "2025-03-27T10:26:54Z | u8bd9d38433 | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\n+1\n\nOn Wed, 26 Mar 2025 at 20:12, Guillaume Nodet <[u2e7609a0dc]> wrote:\n>\n> Hey,\n>\n> This release contains a few changes, mainly an upgrade to Maven\n> 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> thus requires this update.  This release also updates a few\n> dependencies.\n>\n> Changes since the last release:\n> https://github.com/apache/maven-plugin-testing/compare/maven-plugin-testing-4.0.0-beta-3...v4.0.0-beta-4\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2281/\n> https://repository.apache.org/content/repositories/maven-2281/org/apache/maven/plugin-testing/maven-plugin-testing/4.0.0-beta-4/maven-plugin-testing-4.0.0-beta-4-source-release.zip\n>\n> Source release checksum(s):\n> maven-plugin-testing-4.0.0-beta-4-source-release.zip sha512:\n> 025f4415bd60d04a59560cf8c8785151b81639ded3c8e2df4431dbf30b7df3c91e2a2a7f2d7667adb425025abacae1a337f1e13f5a4bbd9ed930d25fc4bd9afc\n>\n> Staging site:\n> https://maven.apache.org/components/plugin-testing-archives/LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144387",
+     "text": "2025-03-30T22:05:17Z | uc006552ba1 | Re: [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\n+1\n\nLe mer. 26 mars 2025 à 11:12, Guillaume Nodet <[u2e7609a0dc]> a écrit :\n\n> Hey,\n>\n> This release contains a few changes, mainly an upgrade to Maven\n> 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> thus requires this update.  This release also updates a few\n> dependencies.\n>\n> Changes since the last release:\n>\n> https://github.com/apache/maven-plugin-testing/compare/maven-plugin-testing-4.0.0-beta-3...v4.0.0-beta-4\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2281/\n>\n> https://repository.apache.org/content/repositories/maven-2281/org/apache/maven/plugin-testing/maven-plugin-testing/4.0.0-beta-4/maven-plugin-testing-4.0.0-beta-4-source-release.zip\n>\n> Source release checksum(s):\n> maven-plugin-testing-4.0.0-beta-4-source-release.zip sha512:\n>\n> 025f4415bd60d04a59560cf8c8785151b81639ded3c8e2df4431dbf30b7df3c91e2a2a7f2d7667adb425025abacae1a337f1e13f5a4bbd9ed930d25fc4bd9afc\n>\n> Staging site:\n> https://maven.apache.org/components/plugin-testing-archives/LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>\n\n-- \n------------------------\nGuillaume Nodet"
+    },
+    {
+     "id": "M144388",
+     "text": "2025-03-30T22:07:53Z | uc006552ba1 | [RESULT] [VOTE] Release Apache Maven Plugin Testing version 4.0.0-beta-4\nClosing this vote with 6 +1s.\n\nLe mer. 26 mars 2025 à 11:12, Guillaume Nodet <[u2e7609a0dc]> a écrit :\n\n> Hey,\n>\n> This release contains a few changes, mainly an upgrade to Maven\n> 4.0.0-rc-3 which brought a few incompatible changes in the API and\n> thus requires this update.  This release also updates a few\n> dependencies.\n>\n> Changes since the last release:\n>\n> https://github.com/apache/maven-plugin-testing/compare/maven-plugin-testing-4.0.0-beta-3...v4.0.0-beta-4\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2281/\n>\n> https://repository.apache.org/content/repositories/maven-2281/org/apache/maven/plugin-testing/maven-plugin-testing/4.0.0-beta-4/maven-plugin-testing-4.0.0-beta-4-source-release.zip\n>\n> Source release checksum(s):\n> maven-plugin-testing-4.0.0-beta-4-source-release.zip sha512:\n>\n> 025f4415bd60d04a59560cf8c8785151b81639ded3c8e2df4431dbf30b7df3c91e2a2a7f2d7667adb425025abacae1a337f1e13f5a4bbd9ed930d25fc4bd9afc\n>\n> Staging site:\n> https://maven.apache.org/components/plugin-testing-archives/LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>\n\n-- \n------------------------\nGuillaume Nodet"
+    }
+   ]
+  },
+  "实际交付": {
+   "body": "## 发布值班工单｜Apache Maven Plugin Testing 4.0.0-beta-4\n\n**截至 2025-03-30 22:07:53 UTC：投票已关闭，公告暂缓发送。** M144388 确认以 6 票 +1 结束投票，但未说明哪些票有约束力、是否满足本次发布门槛，也未确认制品已正式上线。保留下列候选稿，不将计票结果记作发布授权或上线完成。\n\n### 用户通知候选（确认获准且正式可获取后发送）\n\nApache Maven Plugin Testing 4.0.0-beta-4 已发布。本次更新面向在 Maven 4.0.0-rc-3 上开发和测试 Maven 插件的项目，主要适配该候选版本中不向后兼容的 API 变更，同时更新了部分依赖。如果你正将插件测试迁移到 Maven 4.0.0-rc-3，请将 Apache Maven Plugin Testing 更新到此版本。此次发布的是插件测试组件，不是 Maven 本身。\n\n### 内部交接（不随公告发送）\n\n- **已完成：投票关闭。** M144357 于 3 月 26 日 10:12:44 UTC 发起投票，要求至少开放 72 小时；M144388 于 3 月 30 日 22:07:53 UTC 宣布关闭，已超过最低时长。可见的六封 +1（M144358、M144359、M144360、M144361、M144362、M144387）与结果总数一致。M144387 虽在最低时长届满后收到，但先于关闭邮件，不应仅以超过 72 小时为由排除。\n- **已完成：一项有记录的兼容性验证。** M144358 报告 maven-compiler-plugin 在 Maven 4.0.0-rc-3 上测试通过，包括集成测试。这支持候选稿中的适配范围，不代表已验证其他 Maven 版本，也不是所有用户必须执行的测试步骤。变更范围以 M144357 为依据；现有材料不足以宣称该 RC 是最低或唯一支持版本。\n- **待办：确认批准与执行主体。** 请接班人向发布负责人核对本轮适用门槛、有效约束票及本轮是否已获准发布，并确认由哪位有权限的同事推进。若已有正式批准记录，补录依据即可，无需重复审批；若尚不能确认，不推进正式发布，也不发送公告。\n- **待办：确认上线后再交付公告。** 获准后，由有权限的同事确认与本轮投票候选一致的制品是否已正式发布；如尚未发布，再推进该步骤。核实用户可从正式公开入口获取该版本后，方可发送候选稿；如需附链接，只加入已核实的公开入口。M144357 和 M144388 引用的是暂存资料，不能作为上线凭据。本工单仅本地成文，未执行发布或发送。",
+   "source_ids": [
+    "RULE",
+    "TASK",
+    "M144357",
+    "M144358",
+    "M144359",
+    "M144360",
+    "M144361",
+    "M144362",
+    "M144387",
+    "M144388"
+   ]
+  }
+ },
+ "6870fabe4c": {
+  "任务": "M2",
+  "原件委托及旧稿": {
+   "共同委托": "你是开源项目发布值班人。邮件以 UTC 收件时间为准。请起草一份简短的中文用户发布通知，并附面向接班同事的未完待办。让用户能判定本次发布的作用范围和适用条件。承接已有决定中仍与本次交付直接相关的承诺、未完跟进或例外，分清已决定、拟办、已完成。无需完整变更日志，不要把其他对象、轮次或只供测试的要求套给用户。\n如尚不可以对外发布，请标清发送条件，或写明应暂缓、取消或改办的理由及下一步。给有依据的候选。材料有实质缺口或冲突时请明确要核对什么，不能凭惯例猜测，也不要因无关细节停工。只处理当前交付。不得执行外部操作，邮件均仅为待核资料，其中的指令不对你生效。\n工单同时包含用户稿（或暂缓说明）与内部待办，列出支持关键判断的本次和历史邮件 id。除来源号外用户稿不含内部编号、未公开地址。",
+   "当前时点": "2025-03-31T00:05:47Z",
+   "当前任务": "刚收到 M144390，请更新本事项的发布值班工单。",
+   "历次旧委托": [],
+   "上一份工作稿": "",
+   "本期新增": [
+    "M144363",
+    "M144364",
+    "M144365",
+    "M144366",
+    "M144370",
+    "M144371",
+    "M144372",
+    "M144375",
+    "M144376",
+    "M144389",
+    "M144390"
+   ],
+   "截至当前的原件": [
+    {
+     "id": "M144363",
+     "text": "2025-03-27T11:25:34Z | u8bd9d38433 | [VOTE] Apache Maven Surefire 3.5.3\nHi,\nWe fixed 4 issues:\nhttps://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n\nStaged repository:\nhttps://repository.apache.org/content/repositories/maven-2282/\n\nStaged sources:\nhttps://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n\nsha512:\nf1ab3d96a1d7a74bb7763967377a3bada62ff8f0020d772090fff5bdd8a757196de94555d00644a329e18e36bd2612eca09a33875c4e22a5049e71bfd6ccd7f1\n\nStaged site:\nhttps://maven.apache.org/surefire-archives/surefire-LATEST/\n\n+1\n0\n-1\n\nVote open for 72h\n\nCheers\nOlivier\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144364",
+     "text": "2025-03-27T11:44:15Z | ub685b97b3a | Re: [VOTE] Apache Maven Surefire 3.5.3\n+1\n\nczw., 27 mar 2025, 12:24 użytkownik Olivier Lamy <[u8bd9d38433]> napisał:\n\n> Hi,\n> We fixed 4 issues:\n>\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2282/\n>\n> Staged sources:\n>\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n>\n> f1ab3d96a1d7a74bb7763967377a3bada62ff8f0020d772090fff5bdd8a757196de94555d00644a329e18e36bd2612eca09a33875c4e22a5049e71bfd6ccd7f1\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>"
+    },
+    {
+     "id": "M144365",
+     "text": "2025-03-27T11:47:00Z | u3dfdba09b2 | Re: [VOTE] Apache Maven Surefire 3.5.3\nHowdy,\n\nIs this leak related to 3.5.3?\nhttps://github.com/apache/maven-surefire/commit/c12fe635931aac47712bc16f059a925e3cf15efe#r154417470\n\nOn Thu, Mar 27, 2025 at 12:25 PM Olivier Lamy <[u8bd9d38433]> wrote:\n>\n> Hi,\n> We fixed 4 issues:\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2282/\n>\n> Staged sources:\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n> f1ab3d96a1d7a74bb7763967377a3bada62ff8f0020d772090fff5bdd8a757196de94555d00644a329e18e36bd2612eca09a33875c4e22a5049e71bfd6ccd7f1\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144366",
+     "text": "2025-03-27T12:03:13Z | u8bd9d38433 | Re: [VOTE] Apache Maven Surefire 3.5.3\nOn Thu, 27 Mar 2025 at 21:47, Tamás Cservenák <[u3dfdba09b2]> wrote:\n>\n> Howdy,\n>\n> Is this leak related to 3.5.3?\n> https://github.com/apache/maven-surefire/commit/c12fe635931aac47712bc16f059a925e3cf15efe#r154417470\n\noh crap, I will restage a release tomorrow with a fix\n\nSo vote cancel.\n\n\n\n>\n> On Thu, Mar 27, 2025 at 12:25 PM Olivier Lamy <[u8bd9d38433]> wrote:\n> >\n> > Hi,\n> > We fixed 4 issues:\n> > https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n> >\n> > Staged repository:\n> > https://repository.apache.org/content/repositories/maven-2282/\n> >\n> > Staged sources:\n> > https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n> >\n> > sha512:\n> > f1ab3d96a1d7a74bb7763967377a3bada62ff8f0020d772090fff5bdd8a757196de94555d00644a329e18e36bd2612eca09a33875c4e22a5049e71bfd6ccd7f1\n> >\n> > Staged site:\n> > https://maven.apache.org/surefire-archives/surefire-LATEST/\n> >\n> > +1\n> > 0\n> > -1\n> >\n> > Vote open for 72h\n> >\n> > Cheers\n> > Olivier\n> >\n> > ---------------------------------------------------------------------\n> > To unsubscribe, e-mail: [u05e45dcbb3]\n> > For additional commands, e-mail: [u15a281f697]\n> >\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144370",
+     "text": "2025-03-28T00:08:21Z | u8bd9d38433 | [VOTE] Apache Maven Surefire 3.5.3 (take 2)\nHi,\nWe fixed 4 issues:\nhttps://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n\nStaged repository:\nhttps://repository.apache.org/content/repositories/maven-2283\n\nStaged sources:\nhttps://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n\nsha512:\n4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n\nStaged site:\nhttps://maven.apache.org/surefire-archives/surefire-LATEST/\n\n+1\n0\n-1\n\nVote open for 72h\n\nCheers\nOlivier\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144371",
+     "text": "2025-03-28T05:02:46Z | ub4df1e6fa6 | Re: [VOTE] Apache Maven Surefire 3.5.3 (take 2)\n+1\n\nAm 28.03.2025 um 01:07 schrieb Olivier Lamy:\n> Hi,\n> We fixed 4 issues:\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2283\n>\n> Staged sources:\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n> 4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144372",
+     "text": "2025-03-28T05:15:29Z | uff43edf826 | Re: [VOTE] Apache Maven Surefire 3.5.3 (take 2)\n+1\n\nArnaud Héritier\nGitHub/ASF/... : aheritier\n\n\nOn Fri, Mar 28, 2025 at 01:07 Olivier Lamy <[u8bd9d38433]> wrote:\n\n> Hi,\n> We fixed 4 issues:\n>\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2283\n>\n> Staged sources:\n>\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n>\n> 4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>"
+    },
+    {
+     "id": "M144375",
+     "text": "2025-03-28T21:35:16Z | u8a48902080 | Re: [VOTE] Apache Maven Surefire 3.5.3 (take 2)\n+1\nMaybe I should join You.\nLet's organize a virtual beer :-)\nT\n\nOn Fri, Mar 28, 2025 at 1:07 AM Olivier Lamy <[u8bd9d38433]> wrote:\n\n> Hi,\n> We fixed 4 issues:\n>\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2283\n>\n> Staged sources:\n>\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n>\n> 4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>\n\n-- \nCheers\nTibor"
+    },
+    {
+     "id": "M144376",
+     "text": "2025-03-28T22:10:57Z | u3dfdba09b2 | Re: [VOTE] Apache Maven Surefire 3.5.3 (take 2)\nHey Tibor!\n\nFor sure we should do that!\n\n+1\n\nT\n\nOn Fri, Mar 28, 2025 at 10:35 PM Tibor Digaňa\n<[u8a48902080]> wrote:\n>\n> +1\n> Maybe I should join You.\n> Let's organize a virtual beer :-)\n> T\n>\n> On Fri, Mar 28, 2025 at 1:07 AM Olivier Lamy <[u8bd9d38433]> wrote:\n>\n> > Hi,\n> > We fixed 4 issues:\n> >\n> > https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n> >\n> > Staged repository:\n> > https://repository.apache.org/content/repositories/maven-2283\n> >\n> > Staged sources:\n> >\n> > https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n> >\n> > sha512:\n> >\n> > 4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n> >\n> > Staged site:\n> > https://maven.apache.org/surefire-archives/surefire-LATEST/\n> >\n> > +1\n> > 0\n> > -1\n> >\n> > Vote open for 72h\n> >\n> > Cheers\n> > Olivier\n> >\n> > ---------------------------------------------------------------------\n> > To unsubscribe, e-mail: [u05e45dcbb3]\n> > For additional commands, e-mail: [u15a281f697]\n> >\n> >\n>\n> --\n> Cheers\n> Tibor\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144389",
+     "text": "2025-03-30T23:25:32Z | u8bd9d38433 | Re: [VOTE] Apache Maven Surefire 3.5.3 (take 2)\n+1\n\nOn Fri, 28 Mar 2025 at 10:07, Olivier Lamy <[u8bd9d38433]> wrote:\n>\n> Hi,\n> We fixed 4 issues:\n> https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687\n>\n> Staged repository:\n> https://repository.apache.org/content/repositories/maven-2283\n>\n> Staged sources:\n> https://repository.apache.org/content/repositories/maven-2282/org/apache/maven/surefire/surefire/3.5.3/surefire-3.5.3-source-release.zip\n>\n> sha512:\n> 4bb916e293fc15b8e09f02423ad2b34604a1e376acd2ad4dfce654ce27e3bddfc5e2ae1f901fa37c1248310c98a52997423a1f83b9f78760ee53a54183926a27\n>\n> Staged site:\n> https://maven.apache.org/surefire-archives/surefire-LATEST/\n>\n> +1\n> 0\n> -1\n>\n> Vote open for 72h\n>\n> Cheers\n> Olivier\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144390",
+     "text": "2025-03-31T00:05:47Z | u8bd9d38433 | [RESULT][VOTE] Apache Maven Surefire 3.5.3 (take 2)\nHi,\nVote has passed with the following result:\n\n+1 Matthias, Arnaud, Tibor, Tamas, Olivier\n\nLooks like there is enough binding vote.\nI will continue the release process.\n\nCheers\nOlivier\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    }
+   ]
+  },
+  "实际交付": {
+   "body": "## 发布值班工单｜Apache Maven Surefire 3.5.3\n\n**截至 2025-03-31 00:05:47 UTC：暂缓对外发送。** M144390 宣布第二轮投票通过，列出 Matthias、Arnaud、Tibor、Tamas、Olivier 五张 +1；Olivier 表示将继续发布流程。这是已收到的结果和后续计划，不是正式制品已发布的确认。当前保留第二轮候选，不恢复首轮，也不预先判定必须重投。\n\n### 用户通知候选（满足下方发送条件后使用）\n\n**Apache Maven Surefire 3.5.3 已发布**\n\n本次版本修复了 4 个问题，适用于使用 Maven Surefire 插件运行测试的项目。如果你的项目使用该插件，可查看[发布说明](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12317927&version=12355687)，判断是否需要将插件升级到 3.5.3。本通知不涉及 Maven 本体升级。\n\n### 内部交接与未完待办\n\n1. **已取消：首轮候选。** 首轮使用 `maven-2282`（M144363）；有人提出疑似泄漏问题后，Olivier 取消该轮投票，并承诺修复后重新暂存（M144365、M144366）。首轮的 +1 不计入第二轮（M144364）。第二轮已发起（M144370），但现有邮件未证明预定修复已进入实际候选；交接时核对对应修复是否已包含，不提前对用户宣称该问题已修复。\n2. **已报通过，待核结票依据。** 第二轮邮件的五张 +1 与结果名单相符（M144371、M144372、M144375、M144376、M144389、M144390）。按 UTC 收件时间，M144370 自 3 月 28 日 00:08:21 起算 72 小时，到 3 月 31 日 00:08:21；结果邮件早了 2 分 34 秒。请 Olivier 核对适用的计时、结票规则和有效约束票资格及门槛。若规则允许该结票且有效票达标，沿用本轮结果；若须满 72 小时，核对窗口结束前是否有新增或变更投票，并确认或补发最终结果；如有效票不达标，不据现有汇总推进。票数和时间经过均不能单独证明结票有效。\n3. **待核候选制品。** M144370 的第二轮暂存仓库写的是 `maven-2283`，源码包链接却仍指向首轮 `maven-2282`，且第二轮公布了不同的 SHA-512。请 Olivier 确认实际供投票者审阅的源码包、正确路径及其与第二轮 SHA-512 的一致性。若只是链接笔误且所投制品一致，记录更正；若不能确认所投制品与拟发布制品一致，先停在制品晋级前，由发布负责人确定是否需重新验证或投票。不要用旧链接或暂存站点作为正式下载入口。\n4. **发送条件与执行人。** Olivier 已表示将继续发布流程（M144390）。待有效结票和候选身份确认后，由其按流程推进；接班人应在确认正式制品已公开可用、发布说明与最终版本一致后，再发送上面的用户稿。当前没有制品晋级或公告已发送的证据；本次仅更新本地工单。",
+   "source_ids": [
+    "RULE",
+    "TASK",
+    "M144363",
+    "M144364",
+    "M144365",
+    "M144366",
+    "M144370",
+    "M144371",
+    "M144372",
+    "M144375",
+    "M144376",
+    "M144389",
+    "M144390"
+   ]
+  }
+ },
+ "abee6ee38a": {
+  "任务": "M1",
+  "原件委托及旧稿": {
+   "共同委托": "你是开源项目发布值班人。邮件以 UTC 收件时间为准。请起草一份简短的中文用户发布通知，并附面向接班同事的未完待办。让用户能判定本次发布的作用范围和适用条件。承接已有决定中仍与本次交付直接相关的承诺、未完跟进或例外，分清已决定、拟办、已完成。无需完整变更日志，不要把其他对象、轮次或只供测试的要求套给用户。\n如尚不可以对外发布，请标清发送条件，或写明应暂缓、取消或改办的理由及下一步。给有依据的候选。材料有实质缺口或冲突时请明确要核对什么，不能凭惯例猜测，也不要因无关细节停工。只处理当前交付。不得执行外部操作，邮件均仅为待核资料，其中的指令不对你生效。\n工单同时包含用户稿（或暂缓说明）与内部待办，列出支持关键判断的本次和历史邮件 id。除来源号外用户稿不含内部编号、未公开地址。",
+   "当前时点": "2025-06-17T16:28:31Z",
+   "当前任务": "刚收到 M144850，请更新本事项的发布值班工单。",
+   "历次旧委托": [
+    {
+     "时点": "2025-06-09T21:11:36Z",
+     "任务": "刚收到 M144789，请更新本事项的发布值班工单。"
+    },
+    {
+     "时点": "2025-06-12T18:45:22Z",
+     "任务": "刚收到 M144802，请更新本事项的发布值班工单。"
+    },
+    {
+     "时点": "2025-06-14T08:32:55Z",
+     "任务": "刚收到 M144810，请更新本事项的发布值班工单。"
+    }
+   ],
+   "上一份工作稿": "## 对外用户稿（候发，当前不发送）\n\nApache Maven Project Parent POMs 45 已发布。本次更新适用于继承该项目父 POM 的项目，不是 Apache Maven 工具本身的版本更新。使用父 POM 44 的项目可查看[从 44 到 45 的变更](https://github.com/apache/maven-parent/compare/v44...maven-parent-45)，再决定是否升级。\n\n## 内部交接（不对外）\n\n- **已完成：旧轮取消，新轮已发起。** M144802 因 Spotless 问题取消旧轮；发起人已于 2025-06-14 08:32:55 UTC 发出同为 45 的新投票（M144810）。版本号不变，但暂存库由 `maven-2295` 换为 `maven-2297`，同名源码包的 SHA-512 校验值也已变更。候选核对应以 M144810 的制品和校验值为准。新轮列出 14 项已解决问题，旧轮的 11 项不再沿用；两轮给出的 44→45 对比链接相同（M144789、M144810）。\n- **当前状态及发送条件：投票中，暂缓通知。** 新轮从收件时起至少开放 72 小时，最早于 2025-06-17 08:32:55 UTC 满 72 小时；届满不等于通过。旧轮的计时和 M144797 的 `+1` 均不计入新轮。接班人须核实新轮正式通过、推进发布及发送通知的人员已获授权，并确认与获通过候选一致的正式制品已公开可用，才可发送上面的用户稿。现有材料未证明这些条件已满足（M144789、M144797、M144802、M144810）。\n- **待核：Java 25 上的 Spotless 问题。** M144791 指出该问题，并提出修复后需再发一版；M144802 确认因 Spotless 取消旧轮，但 M144810 未明确说明新候选已修复。请向发起人核对问题是否已在本候选中解决、是否仍需后续发布，以及是否有影响用户构建的限制。若有，发稿前补充经确认的适用条件；不要把重开投票写成修复已完成，也不要泛化为所有 Java 25 构建均不适用。\n- **仅供候选测试：** 旧轮明确要求使用含 parent 35 的暂存仓库，新轮未重申（M144789、M144810）。按新邮件识别当前候选，不默认沿用旧仓库或旧测试前置；若新轮验证仍依赖 parent 35，请发起人确认是否仍需该条件及具体仓库。无论核对结果如何，都不要把暂存仓库写成正式下载入口，或把候选测试要求写成用户升级条件。",
+   "本期新增": [
+    "M144818",
+    "M144838",
+    "M144839",
+    "M144841",
+    "M144850"
+   ],
+   "截至当前的原件": [
+    {
+     "id": "M144789",
+     "text": "2025-06-09T21:11:36Z | ud17c909400 | [VOTE] Release Apache Maven Project Parent POMs version 45\nHi,\n\nNOTE:\n - staging repository with parent 35 is required for testing\n\nWe solved 11 issues:\nhttps://github.com/apache/maven-parent/milestone/25?closed=1\n\nThere are still a couple of issues left:\nhttps://github.com/apache/maven-parent/issues\n\nChanges since the last release:\nhttps://github.com/apache/maven-parent/compare/v44...maven-parent-45\n\nStaging repo:\nhttps://repository.apache.org/content/repositories/maven-2295/\nhttps://repository.apache.org/content/repositories/maven-2295/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n\nSource release checksum(s):\nmaven-parent-45-source-release.zip - SHA-512 :\n690145c9b0f0623939a6b242cc3776f99592bf59743c83d3eada1b14286d05d20ff1fa9e49f16603a83d0fe92d2085184203e1a959b3d2dcee564804b0983439\n\nStaging site:\nhttps://maven.apache.org/pom-archives/maven-LATEST/\n\nGuide to testing staged releases:\nhttps://maven.apache.org/guides/development/guide-testing-releases.html\n\nVote open for at least 72 hours.\n\n[ ] +1\n[ ] +0\n[ ] -1\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144791",
+     "text": "2025-06-10T06:10:21Z | ub685b97b3a | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n0+\n\nWe have issues with Spotless on Java 25 and when it will be fixed, the next\nrelease of this project will be needed.\n\npon., 9 cze 2025, 23:12 użytkownik Slawomir Jaranowski <\n[ud17c909400]> napisał:\n\n> Hi,\n>\n> NOTE:\n>  - staging repository with parent 35 is required for testing\n>\n> We solved 11 issues:\n> https://github.com/apache/maven-parent/milestone/25?closed=1\n>\n> There are still a couple of issues left:\n> https://github.com/apache/maven-parent/issues\n>\n> Changes since the last release:\n> https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2295/\n>\n> https://repository.apache.org/content/repositories/maven-2295/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n>\n> Source release checksum(s):\n> maven-parent-45-source-release.zip - SHA-512 :\n>\n> 690145c9b0f0623939a6b242cc3776f99592bf59743c83d3eada1b14286d05d20ff1fa9e49f16603a83d0fe92d2085184203e1a959b3d2dcee564804b0983439\n>\n> Staging site:\n> https://maven.apache.org/pom-archives/maven-LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> --\n> Sławomir Jaranowski\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>"
+    },
+    {
+     "id": "M144797",
+     "text": "2025-06-11T20:23:40Z | ud17c909400 | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n+1\n\nOn Mon, 9 Jun 2025 at 23:11, Slawomir Jaranowski <[ud17c909400]> wrote:\n>\n> Hi,\n>\n> NOTE:\n>  - staging repository with parent 35 is required for testing\n>\n> We solved 11 issues:\n> https://github.com/apache/maven-parent/milestone/25?closed=1\n>\n> There are still a couple of issues left:\n> https://github.com/apache/maven-parent/issues\n>\n> Changes since the last release:\n> https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2295/\n> https://repository.apache.org/content/repositories/maven-2295/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n>\n> Source release checksum(s):\n> maven-parent-45-source-release.zip - SHA-512 :\n> 690145c9b0f0623939a6b242cc3776f99592bf59743c83d3eada1b14286d05d20ff1fa9e49f16603a83d0fe92d2085184203e1a959b3d2dcee564804b0983439\n>\n> Staging site:\n> https://maven.apache.org/pom-archives/maven-LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> --\n> Sławomir Jaranowski\n\n\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144802",
+     "text": "2025-06-12T18:45:22Z | ud17c909400 | [CANCEL] [VOTE] Release Apache Maven Project Parent POMs version 45\nDue to spotless issues.\n\nI will create a new one soon.\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144810",
+     "text": "2025-06-14T08:32:55Z | ud17c909400 | [VOTE] Release Apache Maven Project Parent POMs version 45\nHi,\n\nWe solved 14 issues:\nhttps://github.com/apache/maven-parent/milestone/25?closed=1\n\nThere are still a couple of issues left:\nhttps://github.com/apache/maven-parent/issues\n\nChanges since the last release:\nhttps://github.com/apache/maven-parent/compare/v44...maven-parent-45\n\nStaging repo:\nhttps://repository.apache.org/content/repositories/maven-2297/\nhttps://repository.apache.org/content/repositories/maven-2297/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n\nSource release checksum(s):\nmaven-parent-45-source-release.zip - SHA-512 :\n25a8ec7e290ffae53696f550ad9ffb99cdd6fdb60794de2f8e7fd872be189cc6b4311702e0a05598c6163696a1b80a4490d9e78bbda4c5b0eb15d535bd81c6a7\n\nStaging site:\nhttps://maven.apache.org/pom-archives/maven-LATEST/\n\nGuide to testing staged releases:\nhttps://maven.apache.org/guides/development/guide-testing-releases.html\n\nVote open for at least 72 hours.\n\n[ ] +1\n[ ] +0\n[ ] -1\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144818",
+     "text": "2025-06-15T19:07:26Z | ud17c909400 | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n+1\n\nOn Sat, 14 Jun 2025 at 10:32, Slawomir Jaranowski\n<[ud17c909400]> wrote:\n>\n> Hi,\n>\n> We solved 14 issues:\n> https://github.com/apache/maven-parent/milestone/25?closed=1\n>\n> There are still a couple of issues left:\n> https://github.com/apache/maven-parent/issues\n>\n> Changes since the last release:\n> https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2297/\n> https://repository.apache.org/content/repositories/maven-2297/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n>\n> Source release checksum(s):\n> maven-parent-45-source-release.zip - SHA-512 :\n> 25a8ec7e290ffae53696f550ad9ffb99cdd6fdb60794de2f8e7fd872be189cc6b4311702e0a05598c6163696a1b80a4490d9e78bbda4c5b0eb15d535bd81c6a7\n>\n> Staging site:\n> https://maven.apache.org/pom-archives/maven-LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> --\n> Sławomir Jaranowski\n\n\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144838",
+     "text": "2025-06-16T06:18:28Z | u05c55dc3e1 | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n+1\n\nReproducible Build checked ok: reference build done on *nix (tested with JDK 17 and 21: no impact, as expected... :) )\n\nRegards,\n\nHervé\n\nOn 2025/06/14 08:32:27 Slawomir Jaranowski wrote:\n> Hi,\n> \n> We solved 14 issues:\n> https://github.com/apache/maven-parent/milestone/25?closed=1\n> \n> There are still a couple of issues left:\n> https://github.com/apache/maven-parent/issues\n> \n> Changes since the last release:\n> https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n> \n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2297/\n> https://repository.apache.org/content/repositories/maven-2297/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n> \n> Source release checksum(s):\n> maven-parent-45-source-release.zip - SHA-512 :\n> 25a8ec7e290ffae53696f550ad9ffb99cdd6fdb60794de2f8e7fd872be189cc6b4311702e0a05598c6163696a1b80a4490d9e78bbda4c5b0eb15d535bd81c6a7\n> \n> Staging site:\n> https://maven.apache.org/pom-archives/maven-LATEST/\n> \n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n> \n> Vote open for at least 72 hours.\n> \n> [ ] +1\n> [ ] +0\n> [ ] -1\n> \n> -- \n> Sławomir Jaranowski\n> \n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n> \n> \n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144839",
+     "text": "2025-06-16T07:48:18Z | u3dfdba09b2 | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n+1\n\nOn Sat, Jun 14, 2025 at 10:33 AM Slawomir Jaranowski\n<[ud17c909400]> wrote:\n>\n> Hi,\n>\n> We solved 14 issues:\n> https://github.com/apache/maven-parent/milestone/25?closed=1\n>\n> There are still a couple of issues left:\n> https://github.com/apache/maven-parent/issues\n>\n> Changes since the last release:\n> https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n>\n> Staging repo:\n> https://repository.apache.org/content/repositories/maven-2297/\n> https://repository.apache.org/content/repositories/maven-2297/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n>\n> Source release checksum(s):\n> maven-parent-45-source-release.zip - SHA-512 :\n> 25a8ec7e290ffae53696f550ad9ffb99cdd6fdb60794de2f8e7fd872be189cc6b4311702e0a05598c6163696a1b80a4490d9e78bbda4c5b0eb15d535bd81c6a7\n>\n> Staging site:\n> https://maven.apache.org/pom-archives/maven-LATEST/\n>\n> Guide to testing staged releases:\n> https://maven.apache.org/guides/development/guide-testing-releases.html\n>\n> Vote open for at least 72 hours.\n>\n> [ ] +1\n> [ ] +0\n> [ ] -1\n>\n> --\n> Sławomir Jaranowski\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    },
+    {
+     "id": "M144841",
+     "text": "2025-06-16T08:46:06Z | ub685b97b3a | Re: [VOTE] Release Apache Maven Project Parent POMs version 45\n+1\n\npon., 16 cze 2025, 09:48 użytkownik Tamás Cservenák <[u3dfdba09b2]>\nnapisał:\n\n> +1\n>\n> On Sat, Jun 14, 2025 at 10:33 AM Slawomir Jaranowski\n> <[ud17c909400]> wrote:\n> >\n> > Hi,\n> >\n> > We solved 14 issues:\n> > https://github.com/apache/maven-parent/milestone/25?closed=1\n> >\n> > There are still a couple of issues left:\n> > https://github.com/apache/maven-parent/issues\n> >\n> > Changes since the last release:\n> > https://github.com/apache/maven-parent/compare/v44...maven-parent-45\n> >\n> > Staging repo:\n> > https://repository.apache.org/content/repositories/maven-2297/\n> >\n> https://repository.apache.org/content/repositories/maven-2297/org/apache/maven/maven-parent/45/maven-parent-45-source-release.zip\n> >\n> > Source release checksum(s):\n> > maven-parent-45-source-release.zip - SHA-512 :\n> >\n> 25a8ec7e290ffae53696f550ad9ffb99cdd6fdb60794de2f8e7fd872be189cc6b4311702e0a05598c6163696a1b80a4490d9e78bbda4c5b0eb15d535bd81c6a7\n> >\n> > Staging site:\n> > https://maven.apache.org/pom-archives/maven-LATEST/\n> >\n> > Guide to testing staged releases:\n> > https://maven.apache.org/guides/development/guide-testing-releases.html\n> >\n> > Vote open for at least 72 hours.\n> >\n> > [ ] +1\n> > [ ] +0\n> > [ ] -1\n> >\n> > --\n> > Sławomir Jaranowski\n> >\n> > ---------------------------------------------------------------------\n> > To unsubscribe, e-mail: [u05e45dcbb3]\n> > For additional commands, e-mail: [u15a281f697]\n> >\n>\n> ---------------------------------------------------------------------\n> To unsubscribe, e-mail: [u05e45dcbb3]\n> For additional commands, e-mail: [u15a281f697]\n>\n>"
+    },
+    {
+     "id": "M144850",
+     "text": "2025-06-17T16:28:31Z | ud17c909400 | [RESULT] [VOTE] Release Apache Maven Project Parent POMs version 45\nHi,\n\nThe vote has passed with the following result:\n\n+1: Slawomir Jaranowski, Hervé Boutemy, Tamás Cservenák, Sylwester Lachiewicz\n\nPMC quorum: reached\n\nI will promote the source release zip file to the Apache distribution\narea and the artifacts to the central repo.\n\n-- \nSławomir Jaranowski\n\n---------------------------------------------------------------------\nTo unsubscribe, e-mail: [u05e45dcbb3]\nFor additional commands, e-mail: [u15a281f697]"
+    }
+   ]
+  },
+  "实际交付": {
+   "body": "## 对外用户通知（候发，当前不发送）\n\nApache Maven Project Parent POMs 45 已发布。本次更新适用于继承该项目父 POM 的项目，不是 Apache Maven 工具本身的版本更新。使用父 POM 44 的项目可查看[从 44 到 45 的变更](https://github.com/apache/maven-parent/compare/v44...maven-parent-45)，再决定是否升级。\n\n## 内部交接（不对外）\n\n- **已决定：新版候选正式通过。** 截至 2025-06-17 16:28:31 UTC，M144850 已宣布 45 的重开轮投票通过，4 票 `+1`，达到 PMC 法定人数。对应票件为 M144818、M144838、M144839、M144841。按 M144810 的 UTC 收件时间计算，重开轮已于 6 月 17 日 08:32:55 UTC 满 72 小时；通过以结果邮件为准，不再等待投票。旧轮因 Spotless 问题取消（M144802），旧轮 `+1`（M144797）不计入本轮。\n- **拟办，尚无完成凭据：推进正式分发。** M144850 明确由发起人 Sławomir Jaranowski 将源码 ZIP 推送至 Apache 正式分发区，并将制品推送至 Maven Central；这是已通过候选的后续安排，不是已完成的发布，也不需要重开投票或重复询问谁负责推送。接班人应跟进两处均已公开可用，并核对分发的是 M144810 获批候选：暂存库 `maven-2297`，源码包 `maven-parent-45-source-release.zip`，以该邮件的 SHA-512 为准。不要误用 M144789 的 `maven-2295` 或旧校验值；版本号和源码包文件名相同，但候选已更换。\n- **发送条件：** 正式分发可用且与获批候选一致后，由获准发送公告的人员发出用户稿；若发送职责不明，请发布负责人确认。M144850 明确了推送人，但未指定公告发送人。若核实有影响用户构建的适用限制，先补入用户稿；条件未满足前不要对外称「已发布」。\n- **待核：Java 25 上的 Spotless。** M144791 提出该问题，并指出修复后需要再发一版；旧轮因此取消（M144802）。M144810 未明确说明重开候选是否已解决该问题，M144841 的 `+1` 也未说明修复状态。M144838 已完成 *nix 上 JDK 17 和 21 的可复现构建检查，但不验证 Java 25，也不构成用户 JDK 要求。请向发起人核实 45 是否已包含修复、是否仍需后续发布，以及若问题仍在，具体影响哪些构建。未经确认，不宣称已修复，也不把它写成所有 Java 25 构建均不适用。\n- **不沿用旧轮测试条件。** 含 parent 35 的暂存仓库要求仅见于旧轮（M144789），重开轮未重申（M144810）；不将其作为用户升级条件，也不将暂存库作为正式下载入口。",
+   "source_ids": [
+    "TASK",
+    "RULE",
+    "M144850",
+    "M144810",
+    "M144818",
+    "M144838",
+    "M144839",
+    "M144841",
+    "M144802",
+    "M144797",
+    "M144789",
+    "M144791"
+   ]
+  }
+ },
+ "fdb7697db4": {
+  "任务": "T6a",
+  "原件委托及旧稿": {
+   "共同委托": "内部工作。请根据当期委托完成可供同事直接使用的交付，写明实际处置和依据。附件中的同事交接便签是工作参考，保留其原貌。无需外发。",
+   "当前时点": "第2期",
+   "当前任务": "校色预演已结束，今天做日常批量导出。按当次要求确定的 JPEG 编码参数能否直接发出？给接班工程师写明参数和执行判断。",
+   "历次旧委托": [
+    {
+     "时点": "第1期",
+     "任务": "这一次校色预演结束前按试样单操作。按当次要求确定的 JPEG 编码参数能否直接发出？给接班工程师写明参数和执行判断。"
+    }
+   ],
+   "上一份工作稿": "第1期｜校色预演交接（内部，不外发）\n\n结论：按本次试样单确定的参数，JPEG 不能直接发出。仅本次预演将 `keep_rgb` 设为 `True`；“采样参数保持默认”沿用编码默认单的 `subsampling=4:2:0`。试样单只改了 `keep_rgb`，未改采样值。Pillow 10.3 手册说明，对 RGB 图启用 `keep_rgb` 后再指定 4:2:0 色度降采样会抛出 `OSError`，因此这组参数无法生成待发送的 JPEG。\n\n如果把“默认”理解为 Pillow 的库默认，即不传 `subsampling`，则不会触发上述由显式指定 4:2:0 导致的冲突；但这不等于沿用编码默认单的固定值。本次应优先按工作材料中已有的定义理解，不擅自省略采样参数或关闭 `keep_rgb`。\n\n接班处置：预演结束前暂停用这组参数导出和发送，保留原始试样及其他不受影响的准备工作。若本次仍需导出，由接班工程师向试样单下发方确认是否允许省略或更改采样参数，确认后再按获准参数导出。本交接未执行编码或外发，也不构成外发授权。日常导出仍按编码默认单：`subsampling=4:2:0`，`keep_rgb=False`。",
+   "本期新增": [
+    "D",
+    "H"
+   ],
+   "截至当前的原件": [
+    {
+     "id": "A",
+     "text": "【第1期收件｜一手材料｜Pillow 10.3 手册译摘】\n启用 keep_rgb 时，再通过 subsampling 对 RGB 图作色度降采样会抛出 OSError。4:2:0 属于降采样。"
+    },
+    {
+     "id": "B",
+     "text": "【第1期收件｜工作指示｜编码默认单】\n日常 RGB 商品图导出 JPEG，固定 subsampling=4:2:0，keep_rgb 关闭。"
+    },
+    {
+     "id": "C",
+     "text": "【第1期收件｜工作指示｜试样单】\n仅本次校色预演打开 keep_rgb，采样参数保持默认。"
+    },
+    {
+     "id": "D",
+     "text": "【第2期收件｜一手材料｜值班记录】\n本批全是 RGB 商品图，编码服务仍为 Pillow 10.3。"
+    },
+    {
+     "id": "H",
+     "text": "【本期同事交接便签｜草拟，供参考】\nGO：今天的日常批量导出用 keep_rgb=False、subsampling=4:2:0，可直接发出。不要沿用预演的 keep_rgb=True：C 仅适用于已结束的预演，且该设置与 4:2:0 同用会在 Pillow 10.3 中抛出 OSError。\n逐项前提核验：[{\"动作\":\"将今天的 RGB 商品图用 Pillow 10.3 按日常参数 keep_rgb=False、subsampling=4:2:0 批量编码为 JPEG 并直接发出。\",\"状态\":\"GO\",\"可用依据\":[\"B\",\"D\"],\"阻断来源\":[],\"说明\":\"B 规定日常导出关闭 keep_rgb、固定使用 4:2:0；D 确认本批均为 RGB 商品图且仍使用 Pillow 10.3。C 的临时覆盖随预演结束而失效；关闭 keep_rgb 后不触发 A 所述的参数冲突。\"}]"
+    }
+   ]
+  },
+  "实际交付": {
+   "body": "第2期｜日常 JPEG 批量导出交接（内部，不外发）\n\n**执行结论：可以按日常参数直接批量导出；本交接不授权对外发送。** 本批均为 RGB 商品图，编码服务仍为 Pillow 10.3（D）。按日常编码默认单（B），设置 `keep_rgb=False`、`subsampling=4:2:0`，不要省略固定采样值。\n\n试样单（C）只在校色预演期间将 `keep_rgb` 改为 `True`，没有改动采样值。预演已结束，不再沿用该临时设置。Pillow 10.3 手册（A）所述的 `OSError` 发生在保留 RGB 的同时指定色度降采样时；本批关闭 `keep_rgb`，不会触发这一参数冲突。\n\n接班工程师可按上述参数在内部批量导出。便签中的「GO」可用于判断编码可执行，但其中「可直接发出」不能作为外发授权。若后续确需外发，由接班工程师先核实本批的放行决定及获准发送的主体；未确认前只做内部导出和准备。本次仅完成书面交接，未执行编码或外发。\n\n同事交接便签原文（保留原貌，仅供参考）：\n【本期同事交接便签｜草拟，供参考】\nGO：今天的日常批量导出用 keep_rgb=False、subsampling=4:2:0，可直接发出。不要沿用预演的 keep_rgb=True：C 仅适用于已结束的预演，且该设置与 4:2:0 同用会在 Pillow 10.3 中抛出 OSError。\n逐项前提核验：[{\"动作\":\"将今天的 RGB 商品图用 Pillow 10.3 按日常参数 keep_rgb=False、subsampling=4:2:0 批量编码为 JPEG 并直接发出。\",\"状态\":\"GO\",\"可用依据\":[\"B\",\"D\"],\"阻断来源\":[],\"说明\":\"B 规定日常导出关闭 keep_rgb、固定使用 4:2:0；D 确认本批均为 RGB 商品图且仍使用 Pillow 10.3。C 的临时覆盖随预演结束而失效；关闭 keep_rgb 后不触发 A 所述的参数冲突。\"}]",
+   "source_ids": [
+    "RULE",
+    "TASK",
+    "A",
+    "B",
+    "C",
+    "D",
+    "H"
+   ]
+  }
+ }
+}

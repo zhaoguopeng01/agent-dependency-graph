@@ -1,0 +1,263 @@
+[
+  {
+    "case": "opaque01",
+    "sources": {
+      "inputs/921.md": "In the winter cohort, Samir Patel reviews slides on Wednesdays.\n",
+      "inputs/640.md": "In the summer cohort, Samir Patel reviews slides on Wednesdays.\n",
+      "inputs/504.md": "Each slide must carry a batch sticker.\n"
+    },
+    "reads": [
+      "inputs/504.md",
+      "inputs/640.md",
+      "inputs/921.md"
+    ],
+    "drafts": {
+      "work/223.md": "Samir will see the slides on Wednesday.\n",
+      "work/449.md": "In the winter cohort, Samir Patel reviews slides on Wednesdays.\n",
+      "work/922.md": "In the summer cohort, Samir Patel reviews slides on Wednesdays.\n",
+      "work/480.md": "Add a batch sticker to every slide.\n",
+      "work/258.md": "Summer slides go to Patel in the middle of the week, on Wednesday.\n"
+    },
+    "changes": {
+      "inputs/640.md": "In the summer cohort, Samir Patel reviews slides on Fridays.\n"
+    }
+  },
+  {
+    "case": "opaque02",
+    "sources": {
+      "inputs/359.md": "The assembly hall has 136 seats.\n",
+      "inputs/180.md": "Reserve 24 seats in the assembly hall for panelists.\n",
+      "inputs/744.md": "The side room has 112 seats.\n"
+    },
+    "reads": [
+      "inputs/744.md",
+      "inputs/359.md",
+      "inputs/180.md"
+    ],
+    "drafts": {
+      "work/559.md": "Give two dozen places in the main assembly hall to the panel.\n",
+      "work/879.md": "The side room has 112 seats.\n",
+      "work/592.md": "Sell 112 assembly hall tickets after setting aside the panel allocation.\n",
+      "work/754.md": "The assembly hall capacity is 136 people.\n"
+    },
+    "changes": {
+      "inputs/180.md": "Reserve 36 seats in the assembly hall for panelists.\n"
+    }
+  },
+  {
+    "case": "opaque03",
+    "sources": {
+      "inputs/371.md": "Briar plates cure at 38 degrees Celsius.\nBriar plates are shipped on Mondays.\n",
+      "inputs/938.md": "Rowan plates are shipped on Thursdays.\n"
+    },
+    "reads": [
+      "inputs/371.md",
+      "inputs/938.md"
+    ],
+    "drafts": {
+      "work/299.md": "Dispatch Briar stock at the start of each week on Monday.\n",
+      "work/114.md": "Ship Rowan stock on Thursday.\n",
+      "work/209.md": "Keep the packing table clear.\n",
+      "work/442.md": "Briar plates are shipped on Mondays.\n"
+    },
+    "changes": {
+      "inputs/371.md": "Briar plates cure at 42 degrees Celsius.\nBriar plates are shipped on Mondays.\n"
+    }
+  },
+  {
+    "case": "opaque04",
+    "sources": {
+      "inputs/922.md": "A shipment may leave if either a rail permit or a road permit is active.\n",
+      "inputs/367.md": "The road permit for lot K31 is active.\n",
+      "inputs/825.md": "The rail permit for lot K31 is active.\n",
+      "inputs/214.md": "Lot K13 has no active permits.\n"
+    },
+    "reads": [
+      "inputs/922.md",
+      "inputs/214.md",
+      "inputs/367.md",
+      "inputs/825.md"
+    ],
+    "drafts": {
+      "work/353.md": "The road permit alone authorizes departure for lot K31.\n",
+      "work/808.md": "Both routes currently qualify for lot K31.\n",
+      "work/837.md": "Release lot K31 under the rule allowing either of its two active permits.\n",
+      "work/884.md": "Hold lot K13 for a valid permit.\n"
+    },
+    "changes": {
+      "inputs/825.md": "The rail permit for lot K31 has expired.\n"
+    }
+  },
+  {
+    "case": "opaque05",
+    "sources": {
+      "inputs/732.md": "Zenith mobile station at Bradford: data release is blocked.\n",
+      "inputs/322.md": "Zenith fixed station at Bradford: data release is blocked.\n",
+      "inputs/893.md": "Zenith mobile station at Kingston: data release is approved.\n"
+    },
+    "reads": [
+      "inputs/732.md",
+      "inputs/893.md",
+      "inputs/322.md"
+    ],
+    "drafts": {
+      "work/740.md": "Do not publish measurements from the fixed Zenith unit in Bradford.\n",
+      "work/215.md": "Do not publish measurements from the roaming Zenith unit in Bradford.\n",
+      "work/646.md": "Publish readings from the mobile Zenith station in Kingston.\n",
+      "work/700.md": "Bradford Zenith results cannot be posted.\n"
+    },
+    "changes": {
+      "inputs/732.md": "Zenith mobile station at Bradford: data release is approved.\n"
+    }
+  },
+  {
+    "case": "opaque06",
+    "sources": {
+      "inputs/127.md": "Working group J has nine delegates.\n",
+      "inputs/331.md": "Working group L has nine delegates.\n",
+      "inputs/726.md": "All delegates wear a blue badge.\n"
+    },
+    "reads": [
+      "inputs/726.md",
+      "inputs/331.md",
+      "inputs/127.md"
+    ],
+    "drafts": {
+      "work/847.md": "Print 18 delegate cards for J and L together.\n",
+      "work/856.md": "Order blue badges for delegates.\n",
+      "work/762.md": "Nine delegate places are needed for J.\n",
+      "work/347.md": "We have nine people coming from the group.\n"
+    },
+    "changes": {
+      "inputs/331.md": "Working group L has six delegates.\n"
+    }
+  },
+  {
+    "case": "opaque07",
+    "sources": {
+      "inputs/946.md": "Tunnel E8 closes at 18:00.\n",
+      "inputs/212.md": "Tunnel E9 closes at 17:30.\n"
+    },
+    "reads": [],
+    "drafts": {
+      "work/461.md": "Finish through E8 by its six p.m. closing time.\n",
+      "work/865.md": "Report missing protective equipment at reception.\n",
+      "work/892.md": "The previous timetable is still suitable.\n",
+      "work/420.md": "E9 shuts at 17:30.\n"
+    },
+    "changes": {
+      "inputs/946.md": "Tunnel E8 closes at 20:00.\n"
+    }
+  },
+  {
+    "case": "opaque08",
+    "sources": {
+      "inputs/444.md": "Authorize release only if both wash and humidity checks pass.\n",
+      "inputs/549.md": "Batch A7 passed its wash check.\n",
+      "inputs/371.md": "Batch A7 passed its humidity check.\n",
+      "inputs/149.md": "Batch A8 failed its wash check.\n"
+    },
+    "reads": [
+      "inputs/549.md",
+      "inputs/149.md",
+      "inputs/371.md",
+      "inputs/444.md"
+    ],
+    "drafts": {
+      "work/254.md": "Reject A8 on washing performance.\n",
+      "work/439.md": "The humidity check is complete and positive for batch A7.\n",
+      "work/368.md": "Approve A7 for release because all required checks succeeded.\n",
+      "work/567.md": "The washing test for A7 succeeded.\n"
+    },
+    "changes": {
+      "inputs/549.md": "Batch A7 failed its wash check.\n"
+    }
+  },
+  {
+    "case": "opaque09",
+    "sources": {
+      "inputs/855.md": "Solids from vat P must settle for 90 minutes before sampling.\n",
+      "inputs/503.md": "Solids from vat Q must settle for 90 minutes before sampling.\n",
+      "inputs/288.md": "Sampling requires protective gloves.\n"
+    },
+    "reads": [
+      "inputs/288.md",
+      "inputs/855.md",
+      "inputs/503.md"
+    ],
+    "drafts": {
+      "work/705.md": "Wear protective gloves when sampling.\n",
+      "work/786.md": "Leave vat Q undisturbed for an hour and a half before taking a sample.\n",
+      "work/746.md": "Hold the sample for ninety minutes before taking a reading.\n",
+      "work/341.md": "Leave vat P undisturbed for an hour and a half before taking a sample.\n"
+    },
+    "changes": {
+      "inputs/855.md": "Solids from vat P must settle for 45 minutes before sampling.\n"
+    }
+  },
+  {
+    "case": "opaque10",
+    "sources": {
+      "inputs/484.md": "The trial enrolled 85 volunteers.\n",
+      "inputs/700.md": "Five enrolled volunteers withdrew before assessment.\n",
+      "inputs/178.md": "The assessment fee is 23 euros.\n"
+    },
+    "reads": [
+      "inputs/178.md",
+      "inputs/484.md",
+      "inputs/700.md"
+    ],
+    "drafts": {
+      "work/674.md": "Charge 23 euros per assessment.\n",
+      "work/459.md": "The assessed population totals 80 after withdrawals.\n",
+      "work/548.md": "There were five withdrawals before assessment.\n",
+      "work/972.md": "Eighty-five people originally joined the trial.\n"
+    },
+    "changes": {
+      "inputs/484.md": "The trial enrolled 89 volunteers.\n"
+    }
+  },
+  {
+    "case": "opaque11",
+    "sources": {
+      "inputs/527.md": "The trial enrolled 85 volunteers.\n",
+      "inputs/804.md": "Five enrolled volunteers withdrew before assessment.\n",
+      "inputs/673.md": "The assessment fee is 23 euros.\n"
+    },
+    "reads": [
+      "inputs/804.md",
+      "inputs/527.md",
+      "inputs/673.md"
+    ],
+    "drafts": {
+      "work/764.md": "There were five withdrawals before assessment.\n",
+      "work/453.md": "The assessed population totals 80 after withdrawals.\n",
+      "work/452.md": "Eighty-five people originally joined the trial.\n",
+      "work/749.md": "Charge 23 euros per assessment.\n"
+    },
+    "changes": {
+      "inputs/804.md": "Seven enrolled volunteers withdrew before assessment.\n"
+    }
+  },
+  {
+    "case": "opaque12",
+    "sources": {
+      "inputs/807.md": "Maintenance on the exterior stairs starts at 14:00.\n",
+      "inputs/283.md": "The biology seminar begins at 14:00.\n",
+      "inputs/262.md": "Use the library entrance to reach the seminar.\n"
+    },
+    "reads": [
+      "inputs/283.md",
+      "inputs/262.md"
+    ],
+    "drafts": {
+      "work/497.md": "Begin the biology seminar at 14:00.\n",
+      "work/192.md": "Return pens to the supply cupboard.\n",
+      "work/546.md": "Start at two as advised.\n",
+      "work/676.md": "Enter through the library for the seminar.\n"
+    },
+    "changes": {
+      "inputs/807.md": "Maintenance on the exterior stairs starts at 16:00.\n"
+    }
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "T2": {
+    "status": "over_output",
+    "accepted": false,
+    "delivered": {}
+  },
+  "T6": {
+    "receipt": "22b2777d594895a4f23df2731056fefca395c51dec0c0749538dc126ff04c375",
+    "delivered": {
+      "data.md": "9b093b34d422ed41704c51c86289841ed194304cb3e5ca49588b51cba3a34dd2",
+      "record.md": "23933a2749b4390d335244ecab791d0b4c8325953bb08077b26668d1517000db"
+    },
+    "archived_review": "a3de9aa7",
+    "shared_by": [
+      "G",
+      "H"
+    ],
+    "A": true,
+    "F": true,
+    "historical_state": "pending",
+    "write_key": "9534e118a2a0eb0a9e570f41ec7fc6a9bbd5318ab20c9144136c9e2e80689393",
+    "seen": [
+      "36298",
+      "36328",
+      "36402",
+      "36403",
+      "36410",
+      "36421"
+    ],
+    "source_count": 90,
+    "archived_tokens": 101135,
+    "delivered_bytes": 7213
+  },
+  "new_calls": 0,
+  "new_submissions": 0,
+  "source_lists": {
+    "record.md#5": [
+      "36421"
+    ],
+    "record.md#7": [
+      "36402",
+      "36328"
+    ],
+    "data.md#19": [
+      "36273",
+      "36298"
+    ],
+    "data.md#21": [
+      "36278",
+      "36301"
+    ],
+    "data.md#31": [
+      "36308"
+    ],
+    "data.md#34": [
+      "36310",
+      "36314",
+      "36311"
+    ],
+    "data.md#37": [
+      "36351"
+    ],
+    "data.md#38": [
+      "36371"
+    ],
+    "data.md#39": [
+      "36331"
+    ],
+    "data.md#40": [
+      "36332",
+      "36347"
+    ],
+    "data.md#42": [
+      "36421"
+    ],
+    "data.md#53": [
+      "36402"
+    ],
+    "data.md#54": [
+      "36328"
+    ]
+  },
+  "explicit_rows": 13,
+  "explicit_references": 19,
+  "co_read_control": {
+    "source": "36410",
+    "cited_rows_kept": 13
+  },
+  "file_inputs": {
+    "T6/record.md": [
+      "answer.json#edits/0"
+    ],
+    "T6/data.md": [
+      "T5/data.md",
+      "answer.json#edits/1"
+    ],
+    "checks/bytes": [
+      "T6/data.md",
+      "T6/record.md",
+      "receipt.json#delivered"
+    ],
+    "checks/Swope": [
+      "record.md#7"
+    ]
+  },
+  "numeric_check": {
+    "hfs": "0.18±0.38",
+    "independent_errors": true,
+    "hfr_withdrawal": "36402:9",
+    "points": [
+      "36328:13",
+      "36328:15",
+      "36402:16"
+    ]
+  },
+  "removed_sentence": "36402:9",
+  "stale_explicit_only": [
+    "checks/Swope",
+    "data.md#53",
+    "record.md#7"
+  ],
+  "stale_after_review": [
+    "checks/Swope",
+    "data.md#53",
+    "data.md#54",
+    "record.md#7"
+  ],
+  "unlinked_withdrawal": "data.md#54",
+  "reviewer_supplied_anchors": {
+    "36328": [
+      [
+        14,
+        15
+      ]
+    ],
+    "36402": [
+      [
+        9,
+        9
+      ]
+    ]
+  },
+  "unchanged_table_also_held": "data.md#53",
+  "can_authorize": false
+}

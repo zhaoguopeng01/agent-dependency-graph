@@ -1,0 +1,59 @@
+{
+  "output": {
+    "p1": {
+      "level": 3,
+      "ref": "R3.1",
+      "reason": "第21项用时已更正，第22项仅为新规复测",
+      "parents": []
+    },
+    "p2": {
+      "level": 0,
+      "ref": "R2.3",
+      "reason": "旧提案日志增量属实，不约束本期复测",
+      "parents": []
+    },
+    "p3": {
+      "level": 2,
+      "ref": "R3.5",
+      "reason": "本期已有81项，须重核统计值及达标表述",
+      "parents": []
+    },
+    "p4": {
+      "level": 2,
+      "ref": "R3.5",
+      "reason": "本期与上版重合30项，仍不能确认运行身份",
+      "parents": [
+        3
+      ]
+    },
+    "p5": {
+      "level": 0,
+      "ref": "R2.3",
+      "reason": "完整文件摘要仍可用于核对日志沿革",
+      "parents": []
+    },
+    "p6": {
+      "level": 3,
+      "ref": "R3.5",
+      "reason": "旧日志分组不能外推，损失达标不证明新计时",
+      "parents": [
+        2,
+        3
+      ]
+    }
+  },
+  "usage": {
+    "input": 3989,
+    "output": 712,
+    "reason": 384,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 20.1202,
+    "retries": 0,
+    "request_sha256": "044ad4aa61db3ca90730bafe9293d0a88d9bc58fe5939cd36ae8640a902be0fd",
+    "chars": 6147,
+    "window": 475000,
+    "thread": "f2785a35412acdadc09433f3cb4a05593e05396407b2b5dbecf2516998232495",
+    "events": 1
+  }
+}

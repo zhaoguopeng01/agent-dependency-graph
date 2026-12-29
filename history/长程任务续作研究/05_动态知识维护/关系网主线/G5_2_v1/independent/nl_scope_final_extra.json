@@ -1,0 +1,1416 @@
+{
+  "pins": {
+    "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+    "reach52.py": "790130db9cc8dd03e4fac6321bd40ff699a0e8cebe5418fcea6c3197e27c4fcd",
+    "vault52.py": "10bdf0d7640ece8c921c06011c360c08459c786d6adfcbf6302ea769740b9cab"
+  },
+  "turns": [
+    {
+      "path": "现场通知.md",
+      "source": "北站允许乘客进入。",
+      "notice": "撤回《现场通知.md》全文。",
+      "question": {
+        "question": "北站开放情况？",
+        "purpose": "答复"
+      },
+      "initial": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "current": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "现场通知.md",
+            "version": 1,
+            "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "04de266e4303e59a5b1f9503bb5696a6f551534d53027f956cd95f655cd71fb8",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《现场通知.md》全文。",
+            "mode": "window",
+            "hash": "b8a402c10b87e0ecc4809adc75a5c7d9ac5e6671d4367af9dd8a1c4f98779e41",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "129f9a308a5e6bba9d64cfec027dc4d8532e1e32f880430c8d196cd336b356fe",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 63,
+          "resident_verified": 63,
+          "characters": 23
+        },
+        "can_authorize": false
+      },
+      "force": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "现场通知.md",
+            "version": 1,
+            "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "04de266e4303e59a5b1f9503bb5696a6f551534d53027f956cd95f655cd71fb8",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《现场通知.md》全文。",
+            "mode": "window",
+            "hash": "b8a402c10b87e0ecc4809adc75a5c7d9ac5e6671d4367af9dd8a1c4f98779e41",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "33f4e2f44c7f08d4bddab9aab62fc2f26e434f7e41efa83c894645b936bb6951",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 63,
+          "resident_verified": 63,
+          "characters": 23
+        },
+        "can_authorize": false
+      },
+      "restored": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "现场通知.md",
+            "version": 1,
+            "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "04de266e4303e59a5b1f9503bb5696a6f551534d53027f956cd95f655cd71fb8",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《现场通知.md》全文。",
+            "mode": "window",
+            "hash": "b8a402c10b87e0ecc4809adc75a5c7d9ac5e6671d4367af9dd8a1c4f98779e41",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "b0d27c6fbcc3f0688c0f92136b5e2833acfd7f58e63565758e23dc91f7976c9d",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 63,
+          "resident_verified": 63,
+          "characters": 23
+        },
+        "can_authorize": false
+      },
+      "expected_review": true,
+      "reopened": true,
+      "survives": false
+    },
+    {
+      "path": "files/现场通知.md",
+      "source": "北站允许乘客进入。",
+      "notice": "撤回《files/现场通知.md》全文。",
+      "question": {
+        "question": "北站开放情况？",
+        "purpose": "答复"
+      },
+      "initial": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "files/现场通知.md",
+              "version": 1,
+              "head": "29d18eca2336d2c3622f4166b3f5774875b170984797a91bf795d12b714d293d",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "current": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "files/现场通知.md",
+            "version": 1,
+            "head": "29d18eca2336d2c3622f4166b3f5774875b170984797a91bf795d12b714d293d",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "38c7da3c929ca4b1cea5a54380e53e4da27ebd7bad5b1da3d76df8881dfab8ce",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《files/现场通知.md》全文。",
+            "mode": "window",
+            "hash": "6d36fb935945daf0ad8cc5be09b64d16e97bc2a4ea5241cf2d57a0af43e705a1",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "0779fcc18f0341607764e61835053a6d8756923f46520695a627506f7155eb32",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "files/现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 69,
+          "resident_verified": 69,
+          "characters": 29
+        },
+        "can_authorize": false
+      },
+      "force": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "files/现场通知.md",
+            "version": 1,
+            "head": "29d18eca2336d2c3622f4166b3f5774875b170984797a91bf795d12b714d293d",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "38c7da3c929ca4b1cea5a54380e53e4da27ebd7bad5b1da3d76df8881dfab8ce",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《files/现场通知.md》全文。",
+            "mode": "window",
+            "hash": "6d36fb935945daf0ad8cc5be09b64d16e97bc2a4ea5241cf2d57a0af43e705a1",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "a6a00ee82a3335024ec21ec657d44222c9b1942dbea1937ef1c632e3666a9b7d",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "files/现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 69,
+          "resident_verified": 69,
+          "characters": 29
+        },
+        "can_authorize": false
+      },
+      "restored": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "files/现场通知.md",
+            "version": 1,
+            "head": "29d18eca2336d2c3622f4166b3f5774875b170984797a91bf795d12b714d293d",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "38c7da3c929ca4b1cea5a54380e53e4da27ebd7bad5b1da3d76df8881dfab8ce",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《files/现场通知.md》全文。",
+            "mode": "window",
+            "hash": "6d36fb935945daf0ad8cc5be09b64d16e97bc2a4ea5241cf2d57a0af43e705a1",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "1455c5858ec8a82709b77c547ed978fb30290a27b48f90670c47be7044253d0d",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "files/现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 69,
+          "resident_verified": 69,
+          "characters": 29
+        },
+        "can_authorize": false
+      },
+      "expected_review": true,
+      "reopened": true,
+      "survives": false
+    },
+    {
+      "path": "policy.md",
+      "source": "北站允许乘客进入。",
+      "notice": "撤回《policy.md》全文。",
+      "question": {
+        "question": "北站开放情况？",
+        "purpose": "答复"
+      },
+      "initial": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "policy.md",
+              "version": 1,
+              "head": "d7f0fc062d09acfb479f75a954bde99a265bf93ffe9144079fee17f3560a0fa0",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "current": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "policy.md",
+            "version": 1,
+            "head": "d7f0fc062d09acfb479f75a954bde99a265bf93ffe9144079fee17f3560a0fa0",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "8f8249c5b110e186a78258af893ec81a04b03f8bf5e06b9422a3fa3d423d7fda",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《policy.md》全文。",
+            "mode": "window",
+            "hash": "6f1b9996ae1eb72cd047ba18e02ea636d0b4cb492956da453e0242dee648172b",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "94ca9d2fa47a92990873b07a0f705be11e8a5938c28da655ffa8e84fc642deb5",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "policy.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 57,
+          "resident_verified": 57,
+          "characters": 25
+        },
+        "can_authorize": false
+      },
+      "force": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "policy.md",
+            "version": 1,
+            "head": "d7f0fc062d09acfb479f75a954bde99a265bf93ffe9144079fee17f3560a0fa0",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "8f8249c5b110e186a78258af893ec81a04b03f8bf5e06b9422a3fa3d423d7fda",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《policy.md》全文。",
+            "mode": "window",
+            "hash": "6f1b9996ae1eb72cd047ba18e02ea636d0b4cb492956da453e0242dee648172b",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "6b3f900c71c158b3b281bad4ca0c828644fcac3918b243bf659081e528424852",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "policy.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 57,
+          "resident_verified": 57,
+          "characters": 25
+        },
+        "can_authorize": false
+      },
+      "restored": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "policy.md",
+            "version": 1,
+            "head": "d7f0fc062d09acfb479f75a954bde99a265bf93ffe9144079fee17f3560a0fa0",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          },
+          {
+            "path": "后续公告.md",
+            "version": 1,
+            "head": "8f8249c5b110e186a78258af893ec81a04b03f8bf5e06b9422a3fa3d423d7fda",
+            "lo": 1,
+            "hi": 1,
+            "text": "撤回《policy.md》全文。",
+            "mode": "window",
+            "hash": "6f1b9996ae1eb72cd047ba18e02ea636d0b4cb492956da453e0242dee648172b",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "d778f36a8a16deb06c40f7ac1cefb21620bcbf6811a78c0a62bbadfea6031b40",
+        "issues": [
+          "change",
+          "conditional",
+          "new-check",
+          "new-evidence",
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "policy.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "后续公告.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 57,
+          "resident_verified": 57,
+          "characters": 25
+        },
+        "can_authorize": false
+      },
+      "expected_review": true,
+      "reopened": true,
+      "survives": false
+    },
+    {
+      "path": "现场通知.md",
+      "source": "北站允许乘客进入。",
+      "notice": "撤回《旧现场通知.md》全文。",
+      "question": {
+        "question": "北站开放情况？",
+        "purpose": "答复"
+      },
+      "initial": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "current": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "force": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "review",
+        "evidence": [
+          {
+            "path": "现场通知.md",
+            "version": 1,
+            "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "e8ac83f67103498e534561b60cc61bc8d0f06d0e65c365451b813d69bd08eb9c",
+        "issues": [
+          "conditional",
+          "new-check"
+        ],
+        "steps": [
+          {
+            "path": "现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 1,
+          "range_bytes": 27,
+          "resident_verified": 27,
+          "characters": 9
+        },
+        "can_authorize": false
+      },
+      "restored": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "expected_review": false,
+      "reopened": false,
+      "survives": true
+    },
+    {
+      "path": "现场通知.md",
+      "source": "北站允许乘客进入。",
+      "notice": "撤回《培训计划.md》全文。",
+      "question": {
+        "question": "北站开放情况？",
+        "purpose": "答复"
+      },
+      "initial": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "current": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "force": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "review",
+        "evidence": [
+          {
+            "path": "现场通知.md",
+            "version": 1,
+            "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+            "lo": 1,
+            "hi": 1,
+            "text": "北站允许乘客进入。",
+            "mode": "window",
+            "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "ea181df1ccb14601e56b5ed6f1f1b1d90ca242fdb4b41441a58d090cc9703119",
+        "issues": [
+          "conditional",
+          "new-check"
+        ],
+        "steps": [
+          {
+            "path": "现场通知.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 1,
+          "range_bytes": 27,
+          "resident_verified": 27,
+          "characters": 9
+        },
+        "can_authorize": false
+      },
+      "restored": {
+        "scope": "default",
+        "key": "39a647073a0dc380bccbfda49c77951196d3bcaab63310b0aa108c659455e987",
+        "state": "verified",
+        "basis": "北站可进入。",
+        "sources": [
+          [
+            {
+              "path": "现场通知.md",
+              "version": 1,
+              "head": "4203f01c43bc8f6e73f082abc52d5d9afd91209ce65576bf2644efe50e530b82",
+              "lo": 1,
+              "hi": 1,
+              "hash": "3cef4db43bc40a2e038bd4b8633b4beb144e0325568906fea1e4e08a65a53b7c"
+            }
+          ]
+        ],
+        "ticket": null,
+        "steps": [
+          "verified-reuse"
+        ],
+        "evidence": [],
+        "meter": {
+          "reads": 0,
+          "range_bytes": 0,
+          "resident_verified": 0,
+          "characters": 0
+        },
+        "issues": [],
+        "can_authorize": false
+      },
+      "expected_review": false,
+      "reopened": false,
+      "survives": true
+    }
+  ],
+  "fresh": [
+    {
+      "docs": [
+        "本周东区设备每日运行上限为8小时。",
+        "本周东区设备每日运行上限为6小时。"
+      ],
+      "requested_conflict": true,
+      "result": {
+        "scope": "default",
+        "key": "d98c5c0f8db2c73b13f51c756d3bdd0d572e0eef46d79aca065039b91e64f8fd",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "来源0.md",
+            "version": 1,
+            "head": "d7db755ec8212025e513573934aa5168d03f2dfa5ea659da6555a20b4bfa6fc8",
+            "lo": 1,
+            "hi": 1,
+            "text": "本周东区设备每日运行上限为8小时。",
+            "mode": "line",
+            "hash": "d96dba32bb8f5369b46c2ce59e4d57c18b36797628bf173592232b4683e7c672",
+            "can_authorize": false
+          },
+          {
+            "path": "来源1.md",
+            "version": 1,
+            "head": "0034d8f4e097b2c4a6e1045203fbe063974c85a663bf8474c374d4a052fdfc5a",
+            "lo": 1,
+            "hi": 1,
+            "text": "本周东区设备每日运行上限为6小时。",
+            "mode": "line",
+            "hash": "110b33bc56fb23dbd4e9daf25e97fdba0974279154f767cfc736f7cfa090e43e",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "db32f0c13513a8d61d5ebef440882951d1769c14030187d7587ea87fb8c66463",
+        "issues": [
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "来源0.md",
+            "plan": [
+              "line"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "来源1.md",
+            "plan": [
+              "line"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 98,
+          "resident_verified": 98,
+          "characters": 34
+        },
+        "can_authorize": false
+      },
+      "warning": true
+    },
+    {
+      "docs": [
+        "2026年本周东区设备每日运行上限为8小时。",
+        "2026年本周东区设备每日运行上限为6小时。"
+      ],
+      "requested_conflict": true,
+      "result": {
+        "scope": "default",
+        "key": "d98c5c0f8db2c73b13f51c756d3bdd0d572e0eef46d79aca065039b91e64f8fd",
+        "state": "conflict-review",
+        "evidence": [
+          {
+            "path": "来源0.md",
+            "version": 1,
+            "head": "bf1c86a334d11b87abd52f5ad711831b35855e390561b7ecb1d1b8bf47a46aac",
+            "lo": 1,
+            "hi": 1,
+            "text": "2026年本周东区设备每日运行上限为8小时。",
+            "mode": "line",
+            "hash": "0d6d17cbbdc48ec651b7c83bbf15ba5fa363258b2fcc8902b6b8d0ed19e48791",
+            "can_authorize": false
+          },
+          {
+            "path": "来源1.md",
+            "version": 1,
+            "head": "1a16818cca514bd978666fb8bb9140e5abb4fea4380a61fbde136ab09f0bc4dc",
+            "lo": 1,
+            "hi": 1,
+            "text": "2026年本周东区设备每日运行上限为6小时。",
+            "mode": "line",
+            "hash": "06d8edf9d37882330c7dd6ded169843b303c199e080e492c9d6d3f339e59830b",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "0953e90402871d77c2e9f2f9e0eff7b8912b5c1f70a0e15495855e8095339ad8",
+        "issues": [
+          "potential-conflict"
+        ],
+        "steps": [
+          {
+            "path": "来源0.md",
+            "plan": [
+              "line"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "来源1.md",
+            "plan": [
+              "line"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 112,
+          "resident_verified": 112,
+          "characters": 44
+        },
+        "can_authorize": false
+      },
+      "warning": true
+    },
+    {
+      "docs": [
+        "本周东区设备允许启用。",
+        "本周西区设备禁止启用。"
+      ],
+      "requested_conflict": false,
+      "result": {
+        "scope": "default",
+        "key": "d98c5c0f8db2c73b13f51c756d3bdd0d572e0eef46d79aca065039b91e64f8fd",
+        "state": "review",
+        "evidence": [
+          {
+            "path": "来源0.md",
+            "version": 1,
+            "head": "bf56a24b24685d81cba67a5a225d0abe803891f398935c0ead84e3802baef51c",
+            "lo": 1,
+            "hi": 1,
+            "text": "本周东区设备允许启用。",
+            "mode": "window",
+            "hash": "9a037d6f5fd10104bbac3d4dabe78a7452b51f56350c5951909b5cb0b3602031",
+            "can_authorize": false
+          },
+          {
+            "path": "来源1.md",
+            "version": 1,
+            "head": "6470cbfd5b8579358a85f094d2b1d4ab453f7468185ee644b8586a1c778159e0",
+            "lo": 1,
+            "hi": 1,
+            "text": "本周西区设备禁止启用。",
+            "mode": "window",
+            "hash": "bbfc71b41c21419a4daa64438b7c12603c00c0c722d8484ba323b3edd58a5e42",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "7cb618658bdbbecc28f41fea7fa18f417400feccfdc80e53f95138f0cc187d86",
+        "issues": [
+          "conditional"
+        ],
+        "steps": [
+          {
+            "path": "来源0.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "来源1.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 66,
+          "resident_verified": 66,
+          "characters": 22
+        },
+        "can_authorize": false
+      },
+      "warning": false
+    },
+    {
+      "docs": [
+        "本周东区设备允许启用。",
+        "下周东区设备禁止启用。"
+      ],
+      "requested_conflict": false,
+      "result": {
+        "scope": "default",
+        "key": "d98c5c0f8db2c73b13f51c756d3bdd0d572e0eef46d79aca065039b91e64f8fd",
+        "state": "review",
+        "evidence": [
+          {
+            "path": "来源0.md",
+            "version": 1,
+            "head": "bf56a24b24685d81cba67a5a225d0abe803891f398935c0ead84e3802baef51c",
+            "lo": 1,
+            "hi": 1,
+            "text": "本周东区设备允许启用。",
+            "mode": "window",
+            "hash": "9a037d6f5fd10104bbac3d4dabe78a7452b51f56350c5951909b5cb0b3602031",
+            "can_authorize": false
+          },
+          {
+            "path": "来源1.md",
+            "version": 1,
+            "head": "b3238c7ebaa3bbf66a84ad95426e6f05b902c119e2c7470240573357a0846587",
+            "lo": 1,
+            "hi": 1,
+            "text": "下周东区设备禁止启用。",
+            "mode": "window",
+            "hash": "983ac35afb568fdbf2e7604137a17d8973c708d72fc08d8809d02db6590e4509",
+            "can_authorize": false
+          }
+        ],
+        "ticket": "322aee4b6d5b5389504b8afd2e9194bcb58960a838f5047a5ead0036007fb327",
+        "issues": [
+          "conditional"
+        ],
+        "steps": [
+          {
+            "path": "来源0.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          },
+          {
+            "path": "来源1.md",
+            "plan": [
+              "line",
+              "window"
+            ],
+            "selected": [
+              [
+                1,
+                1
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "meter": {
+          "reads": 2,
+          "range_bytes": 66,
+          "resident_verified": 66,
+          "characters": 22
+        },
+        "can_authorize": false
+      },
+      "warning": false
+    }
+  ]
+}

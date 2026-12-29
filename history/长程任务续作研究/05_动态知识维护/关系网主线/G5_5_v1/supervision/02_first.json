@@ -1,0 +1,123 @@
+{
+  "hashes": {
+    "g55.py": "4c4692afe28a901a9ea36b22b70e9b971a43f78fbc6a1f04391712c6d2bad085",
+    "semantic55.py": "1dc60f721a4f862464ae2028d853d760b59819b4b3ca5fbefeb93a2eca3f3ee6",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 10,
+  "records": {
+    "bad_claims": {
+      "ok": true,
+      "result": {
+        "rejected": 7
+      }
+    },
+    "beyond_excerpt": {
+      "ok": true,
+      "result": {
+        "read_one_never_proves_other": true
+      }
+    },
+    "common_read": {
+      "ok": true,
+      "result": {
+        "approved": 0,
+        "declared": 1,
+        "read": 2
+      }
+    },
+    "delayed_support": {
+      "detail": "history backfilled",
+      "exception": "AssertionError",
+      "location": "probe55.py:11:if not cond: raise AssertionError(note)",
+      "ok": false
+    },
+    "frozen": {
+      "ok": true,
+      "result": {
+        "g54_files": 44,
+        "preregistered": true
+      }
+    },
+    "limited_rules": {
+      "ok": true,
+      "result": [
+        "deny",
+        "unknown",
+        "unknown",
+        "deny",
+        "unknown",
+        "unknown",
+        "deny",
+        "unknown"
+      ]
+    },
+    "never_demote": {
+      "ok": true,
+      "result": [
+        "deny",
+        "rejected",
+        "rejected"
+      ]
+    },
+    "rank_scope": {
+      "ok": true,
+      "result": [
+        "deny",
+        "unknown",
+        "allow",
+        "deny",
+        "conflict",
+        "allow",
+        "allow"
+      ]
+    },
+    "same_text_new_use": {
+      "ok": true,
+      "result": [
+        "内部",
+        "公开"
+      ]
+    },
+    "same_value_switch": {
+      "ok": true,
+      "result": [
+        [
+          1,
+          "inputs/a.csv",
+          "hold",
+          true
+        ],
+        [
+          2,
+          "inputs/b.csv",
+          "hold",
+          true
+        ],
+        [
+          3,
+          "inputs/b.csv",
+          "hold",
+          false
+        ],
+        [
+          4,
+          "inputs/b.csv",
+          "send",
+          true
+        ]
+      ]
+    },
+    "scoped_lift": {
+      "ok": true,
+      "result": [
+        "deny",
+        "deny",
+        "allow",
+        "deny"
+      ]
+    }
+  },
+  "total": 11,
+  "unchanged": true
+}

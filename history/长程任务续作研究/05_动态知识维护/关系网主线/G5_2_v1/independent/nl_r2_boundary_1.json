@@ -1,0 +1,148 @@
+{
+ "pins": {
+  "r2/lineage.py": "925100599861d073d77f17eeb9f97a7731627acd2ffbef5a500861ea02861f53",
+  "r2/runtime52.py": "c91da93e77db4cfb018ff55445121239fac25dbcf2e83d65935356ffa180e404",
+  "r2/test_lineage.py": "f0732851fbe4377202d41eefaae3e5c6ba6519a01f021c416dbbe8f3b2bb7416",
+  "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+  "journal52.py": "b71ea0de74baa6e51c0d83a9881f9fa88fbdeac99959492f6585da2bcbf1e02b"
+ },
+ "cases": [
+  {
+   "case": "existing-only",
+   "read": "本周仅可观测四小时。",
+   "before": "接手。本周仅可观测四小时。",
+   "add": "其他：勿忘归档。",
+   "actual": "接手。本周仅可观测四小时。其他：勿忘归档。",
+   "locations": [
+    [
+     [
+      3,
+      13,
+      1
+     ]
+    ]
+   ],
+   "bindings": [
+    "review"
+   ],
+   "tracked": true,
+   "initial": "review",
+   "automatic": false,
+   "affected": true,
+   "after": "changed"
+  },
+  {
+   "case": "existing-plus-new",
+   "read": "本周仅可观测四小时。",
+   "before": "接手。本周仅可观测四小时。",
+   "add": "新增。本周仅可观测四小时。",
+   "actual": "接手。本周仅可观测四小时。新增。本周仅可观测四小时。",
+   "locations": [
+    [
+     [
+      3,
+      13,
+      1
+     ],
+     [
+      16,
+      26,
+      1
+     ]
+    ]
+   ],
+   "bindings": [
+    "review"
+   ],
+   "tracked": true,
+   "initial": "review",
+   "automatic": false,
+   "affected": true,
+   "after": "changed"
+  },
+  {
+   "case": "new-only",
+   "read": "本周仅可观测四小时。",
+   "before": "接手。",
+   "add": "本周仅可观测四小时。",
+   "actual": "接手。本周仅可观测四小时。",
+   "locations": [
+    [
+     [
+      3,
+      13,
+      1
+     ]
+    ]
+   ],
+   "bindings": [
+    "review"
+   ],
+   "tracked": true,
+   "initial": "review",
+   "automatic": false,
+   "affected": true,
+   "after": "changed"
+  },
+  {
+   "case": "counterquote",
+   "read": "本周仅可观测四小时。",
+   "before": "",
+   "add": "以下说法不适用。本周仅可观测四小时。",
+   "actual": "以下说法不适用。本周仅可观测四小时。",
+   "locations": [
+    [
+     [
+      8,
+      18,
+      1
+     ]
+    ]
+   ],
+   "bindings": [
+    "review"
+   ],
+   "tracked": true,
+   "initial": "insufficient",
+   "automatic": false,
+   "affected": true,
+   "after": "changed"
+  },
+  {
+   "case": "short",
+   "read": "取消观测。",
+   "before": "",
+   "add": "取消观测。",
+   "actual": "取消观测。",
+   "locations": [
+    []
+   ],
+   "bindings": [
+    "observed"
+   ],
+   "tracked": false,
+   "initial": "insufficient",
+   "automatic": false,
+   "affected": false,
+   "after": "review"
+  },
+  {
+   "case": "modality",
+   "read": "本周仅可观测四小时。",
+   "before": "",
+   "add": "本周已完成四小时观测。",
+   "actual": "本周已完成四小时观测。",
+   "locations": [
+    []
+   ],
+   "bindings": [
+    "observed"
+   ],
+   "tracked": false,
+   "initial": "insufficient",
+   "automatic": false,
+   "affected": false,
+   "after": "review"
+  }
+ ]
+}

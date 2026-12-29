@@ -1,0 +1,207 @@
+{
+  "benchmark_cases": 0,
+  "concurrent_trials": 24,
+  "identity": {
+    "device": "cpu",
+    "dimensions": 384,
+    "interop": 1,
+    "max_length": 256,
+    "native_sha256": "16205ad279003cebd2760ebd7ff5fddc8d07363b1c0d3b3f69c93f57e6a96548",
+    "offline": true,
+    "ranker": "CUPMem TransformerRetriever",
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "requirements_sha256": "471ac3822d907efa5f527552fd10901a180e15a7447db2d08b2c475e499184cd",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "runtime": {
+      "certifi": "2026.11.20",
+      "charset_normalizer": "3.5.3",
+      "filelock": "4.7.0",
+      "fsspec": "2026.9.0",
+      "hf_xet": "1.8.2",
+      "huggingface_hub": "0.34.4",
+      "idna": "3.22",
+      "jinja2": "3.1.6",
+      "markupsafe": "3.0.4",
+      "mpmath": "1.3.0",
+      "networkx": "3.5",
+      "numpy": "2.2.6",
+      "packaging": "26.4",
+      "pyyaml": "6.0.2",
+      "regex": "2026.12.23",
+      "requests": "2.34.2",
+      "safetensors": "0.5.3",
+      "setuptools": "80.9.0",
+      "sympy": "1.14.0",
+      "tokenizers": "0.21.2",
+      "torch": "2.8.0",
+      "tqdm": "4.67.1",
+      "transformers": "4.53.2",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.1"
+    },
+    "sha256": {
+      "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "threads": 1,
+    "wrapper_sha256": "858b1b2f8f9c3fe92857dc0218f60d17b1145d841afd41a229173834a37e7f0c"
+  },
+  "load_order": [
+    "peers",
+    "provider",
+    "retrieval"
+  ],
+  "model_API_calls": 0,
+  "norms": [
+    0.9999998807907104,
+    1.0,
+    1.0
+  ],
+  "parallel_workers": 12,
+  "queries": [
+    "The kitten is napping on the couch.",
+    "What time does the bank close?",
+    "Where is the package I purchased?"
+  ],
+  "rankings": [
+    [
+      {
+        "item": "A cat is sleeping on a sofa.",
+        "score": 0.737487256526947
+      },
+      {
+        "item": "When is my order delivered?",
+        "score": 0.04512045904994011
+      }
+    ],
+    [
+      {
+        "item": "This bank closes at 4 pm.",
+        "score": 0.8706583380699158
+      },
+      {
+        "item": "When is my order delivered?",
+        "score": 0.3484015166759491
+      }
+    ],
+    [
+      {
+        "item": "When is my order delivered?",
+        "score": 0.48172271251678467
+      },
+      {
+        "item": "A cat is sleeping on a sofa.",
+        "score": 0.011953581124544144
+      }
+    ]
+  ],
+  "runtime_threads": 1,
+  "synthetic_cup_calls": 27,
+  "synthetic_native_rankings": [
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nproposed_value: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nsource_type: explicit",
+      "ranked": [
+        {
+          "score": 0.7948756814002991,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE"
+        }
+      ],
+      "top_k": 5
+    },
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE\nactive_strength: STRONG"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nproposed_value: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nsource_type: explicit\n\nchunk: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\n\ndirect_buckets: finance_and_resources",
+      "ranked": [
+        {
+          "score": 0.7748041152954102,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE\nactive_strength: STRONG"
+        }
+      ],
+      "top_k": 4
+    },
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_availability\nproposed_value: Orchid crate capacity has changed to 24 liters.\nsource_type: explicit",
+      "ranked": [
+        {
+          "score": 0.8648185729980469,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE"
+        }
+      ],
+      "top_k": 5
+    },
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nvalue: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nstatus: ACTIVE"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_availability\nproposed_value: Orchid crate capacity has changed to 24 liters.\nsource_type: explicit",
+      "ranked": [
+        {
+          "score": 0.7987459301948547,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nvalue: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nstatus: ACTIVE"
+        }
+      ],
+      "top_k": 5
+    },
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE\nactive_strength: STRONG",
+        "bucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nvalue: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nstatus: ACTIVE\nactive_strength: STRONG"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_availability\nproposed_value: Orchid crate capacity has changed to 24 liters.\nsource_type: explicit\n\nchunk: Orchid crate capacity has changed to 24 liters.\n\ndirect_buckets: finance_and_resources",
+      "ranked": [
+        {
+          "score": 0.833889365196228,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: ACTIVE\nactive_strength: STRONG"
+        },
+        {
+          "score": 0.8001072406768799,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_linked_adjustment\nvalue: Orchid crate half volume is 9 liters, calculated from Orchid crate capacity divided by 2.\nstatus: ACTIVE\nactive_strength: STRONG"
+        }
+      ],
+      "top_k": 4
+    },
+    {
+      "pool": [
+        "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: STALE"
+      ],
+      "query": "delta_kind: observed_state\nbucket: finance_and_resources\nlocal_track: resource_availability\nproposed_value: Orchid crate capacity has changed to 24 liters.\nsource_type: explicit",
+      "ranked": [
+        {
+          "score": 0.862856388092041,
+          "text": "bucket: finance_and_resources\nlocal_track: resource_availability\nvalue: Orchid crate capacity is 18 liters.\nstatus: STALE"
+        }
+      ],
+      "top_k": 4
+    }
+  ],
+  "synthetic_prediction": {
+    "alt_support": [],
+    "case_id": "LOCAL_VOLUME_FIXTURE",
+    "invalidated": [
+      "p_00001",
+      "p_00002"
+    ],
+    "observations": {
+      "p_00001": "initial",
+      "p_00002": "derived"
+    },
+    "run_id": "r1",
+    "statuses": {
+      "p_00001": "STALE",
+      "p_00002": "STALE"
+    }
+  }
+}

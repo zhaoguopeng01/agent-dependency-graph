@@ -1,0 +1,147 @@
+{
+  "adapter": {
+    "version": "53cfc0a7968a9ac3182cf348372c04bf031ec595920e6ec5948b23b4de5c0009",
+    "timeline": {
+      "ordinary": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "live": [
+        28,
+        27
+      ],
+      "past": [
+        28,
+        27,
+        26,
+        25,
+        24
+      ],
+      "states": {
+        "A": 2,
+        "S": 1,
+        "E": 23,
+        "R": 2
+      }
+    },
+    "deadlines": [
+      {
+        "text": "Gate: it is false that the gate is open until day 2.",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "Permit: access might be valid through day 2.",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "西门：通行证可能有效至第2天。",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "饮水：禁止声称有效至第2天。",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "Gate: waiver valid only for two days.",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "West: seats close at the start of day 3.",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "西门：窗口必须在第2天前关闭。",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "Gate: closes on day 3.",
+        "expiry": null,
+        "calls": 1,
+        "day2": 1,
+        "day30": 1,
+        "past": 1
+      },
+      {
+        "text": "Hall: open 有效至第2天",
+        "expiry": 2,
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "past": 0
+      },
+      {
+        "text": "Permit: the permit is valid through day 2.",
+        "expiry": 2,
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "past": 0
+      },
+      {
+        "text": "西门：有效至第2天。",
+        "expiry": 2,
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "past": 0
+      },
+      {
+        "text": "Lock: gray valid through day 2",
+        "expiry": 2,
+        "calls": 0,
+        "day2": 1,
+        "day30": 0,
+        "past": 0
+      }
+    ]
+  },
+  "mage": {
+    "reused_after_reload_blocked": 5,
+    "fresh": "e5",
+    "calls": [
+      "maintain",
+      "maintain",
+      "maintain",
+      "review",
+      "review"
+    ],
+    "old_window_blocked": true
+  },
+  "mage_hash": "6c82179f0c02c32b03f669a7fc524dfc5550ae2fb5aa51da2452c33248c30eea"
+}

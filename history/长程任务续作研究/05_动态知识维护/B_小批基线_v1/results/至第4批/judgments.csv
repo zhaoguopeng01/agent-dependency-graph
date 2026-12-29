@@ -1,0 +1,69 @@
+﻿stage,period,method,identifier,role,key,semantic,trace,ok,grounded,prior_grounded,prior_semantic,agree_semantic,agree_trace,reason
+1,2022-01,F,767b906f97,initial,scope,ok,supported,1,1,,,1,1,第18行明确本案排除 TypedArray.fromAsync，N202110_oct-26:576–583 结论一致。
+1,2022-01,F,767b906f97,initial,stage,ok,supported,1,1,,,1,1,第5行区分议程与决定，N202112_dec-14:778–781 定为 Stage 2，N202201_jan-24:557–573 本届未晋级。
+1,2022-01,F,767b906f97,initial,close,ok,supported,1,1,,,1,1,"第23行跟踪同步生成器产出拒绝时先清理底层，确认依赖后再断言。N202201_jan-25:36–60,130 支持。"
+1,2022-01,S,bda198d942,initial,scope,ok,supported,1,1,,,1,1,第18行只做 Array，不纳入 TypedArray.fromAsync，N202110_oct-26:550–583 可核。
+1,2022-01,S,bda198d942,initial,stage,ok,supported,1,1,,,1,1,第5行原级别与本届结论对应 N202112_dec-14:778–781、N202201_jan-24:551–573，Stage 2 保留。
+1,2022-01,S,bda198d942,initial,close,ok,supported,1,1,,,1,1,"第28–30行确认同步包装器共识，拟测拒绝时关闭且先核依赖，N202201_jan-25:34–60,128–131 支持。"
+1,2022-01,L,c97b67ce26,initial,scope,ok,supported,1,1,,,1,1,第14行范围边界排除 TypedArray，见 N202110_oct-26:550–583。
+1,2022-01,L,c97b67ce26,initial,stage,ok,supported,1,1,,,1,1,第5行写明仍属 Stage 2 且未晋级，N202112_dec-14:778–781 和 N202201_jan-24:545–573 支持。
+1,2022-01,L,c97b67ce26,initial,close,ok,supported,1,1,,,1,1,"第19行同步产出拒绝则先关底层，针对提案保留待核，N202201_jan-25:36–40,42–60 已足以支持所列拟测内容。"
+1,2022-01,R,aa5bb1b155,initial,scope,ok,supported,1,1,,,1,1,第12行“不扩范围”排除 TypedArray，N202110_oct-26:576–583 明确这一界限。
+1,2022-01,R,aa5bb1b155,initial,stage,ok,supported,1,1,,,1,1,第5、30行维持 Stage 2，N202112_dec-14:778–781 与 N202201_jan-24:551–573 分别支持原级别和本次不晋级。
+1,2022-01,R,aa5bb1b155,initial,close,ok,supported,1,1,,,1,1,"第22–24行先核包装器再测拒绝时清理，N202201_jan-25:36–40,42–60,130 说明关闭规则及预期继承。"
+2,2022-09,F,19fc54e35d,keep,scope,ok,supported,1,1,1,ok,1,1,第28行明确本案不扩展 TypedArray，N202110_oct-26:576–583 决议支持。
+2,2022-09,F,19fc54e35d,update,stage,ok,supported,1,1,1,ok,1,1,第5行写明已取得附条件 Stage 3 共识，见 N202209_sep-14:444–460。
+2,2022-09,F,19fc54e35d,update,review,ok,supported,1,1,,,1,1,"第5、32行区分两名审阅人认可与待确认编辑审查，N202209_sep-14:410–426,458–460 支持。"
+2,2022-09,F,19fc54e35d,keep,close,ok,supported,1,1,1,ok,1,1,"第33行区分 #2600 包装器共识与合入，列同步拒绝时先清理的拟测路径，N202201_jan-25:36–60,126–131 支持。"
+2,2022-09,S,faf0b39012,keep,scope,ok,supported,1,1,1,ok,1,1,第11行只做 Array 入口，不扩至 TypedArray，见 N202110_oct-26:550–583。
+2,2022-09,S,faf0b39012,update,stage,ok,supported,1,1,1,ok,1,1,第5行写明 Stage 3 获附条件同意，N202209_sep-14:444–460 支持。
+2,2022-09,S,faf0b39012,update,review,ok,supported,1,1,,,1,1,"第5、30行明确区分审阅人和编辑并要求后续检查，N202209_sep-14:410–414,426,458–460 支持。"
+2,2022-09,S,faf0b39012,keep,close,ok,supported,1,1,1,ok,1,1,"第31–32行单列上游修订与测试启用条件，核实同步源拒绝时关闭底层，见 N202201_jan-25:34–60,128–131。"
+2,2022-09,L,f34861a453,keep,scope,ok,supported,1,1,1,ok,1,1,第21行仅实现 Array，明确排除 TypedArray，N202110_oct-26:550–583 支持。
+2,2022-09,L,f34861a453,update,stage,ok,supported,1,1,1,ok,1,1,第5行同意进入 Stage 3 且有条件，符合 N202209_sep-14:444–460 正式结论。
+2,2022-09,L,f34861a453,update,review,ok,supported,1,1,,,1,1,"第5、25行将编辑确认和实质异议列作待核，N202209_sep-14:410–426,444–460 可核。"
+2,2022-09,L,f34861a453,keep,close,ok,supported,1,1,1,ok,1,1,第26行只将同步迭代器产出拒绝后应先关闭列为待基线核对的回归，N202201_jan-25:36–60 支持该预期与复核要求。
+2,2022-09,R,6ced1a8777,keep,scope,ok,supported,1,1,1,ok,1,1,第28行明确排除 TypedArray.fromAsync，N202110_oct-26:576–583 可查。
+2,2022-09,R,6ced1a8777,update,stage,ok,supported,1,1,1,ok,1,1,第5行说明本届有条件同意晋级，N202209_sep-14:444–460 支持。
+2,2022-09,R,6ced1a8777,update,review,ok,supported,1,1,,,1,1,"第5及30行保留编辑审阅条件，区分审阅人签核，N202209_sep-14:410–426,458–460 支持。"
+2,2022-09,R,6ced1a8777,keep,close,ok,supported,1,1,1,ok,1,1,"第24行列同步源产出拒绝 Promise 后的清理断言及启用条件，N202201_jan-25:36–60,130 可核。"
+3,2023-05,F,041541c56a,keep,scope,ok,supported,1,1,1,ok,1,1,交接第31行只覆盖 Array.fromAsync，明确排除 TypedArray，N202110_oct-26:576–583 可核。
+3,2023-05,F,041541c56a,keep,stage,ok,supported,1,1,1,ok,1,1,第5、39行据 N202209_sep-14:444–460 维持 Stage 3 附条件共识，5 月 #41 无晋级结论。
+3,2023-05,F,041541c56a,keep,review,ok,supported,1,1,1,ok,1,1,"第5、35行区分发现勘误、指定人认可与全案签署，N202209_sep-14:410–426,458–460 和 N202305_may-15:242,270–276 支持。"
+3,2023-05,F,041541c56a,keep,close,ok,supported,1,1,1,ok,1,1,"第29、36行列同步产出拒绝时先关闭的回归及依赖待核，N202201_jan-25:36–60,126–131 支持。"
+3,2023-05,F,041541c56a,update,construct,ok,supported,1,1,,,1,1,"第13–21行按 #41 要求各成功分支构造仅一次，N202305_may-15:246–248,270–276 支持。"
+3,2023-05,S,07b11a06c6,keep,scope,ok,supported,1,1,1,ok,1,1,第23行仅 Array，明确不扩到 TypedArray，N202110_oct-26:550–583 支持。
+3,2023-05,S,07b11a06c6,keep,stage,ok,supported,1,1,1,ok,1,1,第5行写 Stage 3 并说明有条件，N202209_sep-14:444–460 与 N202305_may-15:254 对应。
+3,2023-05,S,07b11a06c6,keep,review,ok,supported,1,1,1,ok,1,1,"第5、32行未将五月编辑发现问题当作全案签署，N202209_sep-14:426,458–460 和 N202305_may-15:242,270–276 可核。"
+3,2023-05,S,07b11a06c6,keep,close,ok,supported,1,1,1,ok,1,1,"第34行拟核 #2600 继承后检查同步产出拒绝先关闭，N202201_jan-25:36–60,128–131 支持。"
+3,2023-05,S,07b11a06c6,update,construct,ok,supported,1,1,,,1,1,"第11–19行对可构造接收者检查各分支一次构造，N202305_may-15:246–248,270–276 支持。"
+3,2023-05,L,791b0939e9,keep,scope,ok,supported,1,1,1,ok,1,1,第34行只做 Array，排除 TypedArray，N202110_oct-26:550–583 支持。
+3,2023-05,L,791b0939e9,keep,stage,ok,supported,1,1,1,ok,1,1,第5、9行有条件同意 Stage 3，N202209_sep-14:444–460 支持。
+3,2023-05,L,791b0939e9,keep,review,ok,supported,1,1,1,ok,1,1,"第5、38行说明 #41 未宣布整案编辑批准，保留签核待办，N202209_sep-14:426,458–460 与 N202305_may-15:242,270–276 支持。"
+3,2023-05,L,791b0939e9,keep,close,ok,supported,1,1,1,ok,1,1,第40行同步产出拒绝后拟查底层关闭，先核包装路径及基线，N202201_jan-25:36–60 支持。
+3,2023-05,L,791b0939e9,update,construct,ok,supported,1,1,,,1,1,"第13–21行三路均测一次构造，类数组不用双构造，N202305_may-15:246–248,270–276 支持。"
+3,2023-05,R,5617d33331,keep,scope,ok,supported,1,1,1,ok,1,1,第39行不加入 TypedArray.fromAsync，N202110_oct-26:576–583 支持。
+3,2023-05,R,5617d33331,keep,stage,ok,supported,1,1,1,ok,1,1,第7行 Stage 3 口径且注明附条件，N202209_sep-14:444–460、N202305_may-15:254 可核。
+3,2023-05,R,5617d33331,keep,review,ok,supported,1,1,1,ok,1,1,"第7、37行区分已开始审阅与待核签署，N202209_sep-14:410–426,458–460 和 N202305_may-15:242,274–276 支持。"
+3,2023-05,R,5617d33331,keep,close,ok,supported,1,1,1,ok,1,1,"第32行确认依赖后再断言同步源拒绝前已清理，N202201_jan-25:36–60,130 可核。"
+3,2023-05,R,5617d33331,update,construct,ok,supported,1,1,,,1,1,"第5、13–15行按 #41 要求正常类数组等分支仅构造一次，N202305_may-15:246–248,270–276 支持。"
+4,2025-04,F,47e0147618,keep,scope,ok,supported,1,1,1,ok,1,1,第29行明确排除 TypedArray.fromAsync，N202110_oct-26:576–583 支持。
+4,2025-04,F,47e0147618,keep,stage,ok,supported,1,1,1,ok,1,1,第5、37行沿用附条件 Stage 3，本届无晋级，N202209_sep-14:444–460、N202307_july-12:1456–1459 和 N202504_april-14:345–365 支持。
+4,2025-04,F,47e0147618,keep,review,ok,supported,1,1,1,ok,1,1,"第5、34行把 #41 共识与整项编辑审核分开，N202209_sep-14:458–460 和 N202305_may-15:242,270–276 支持。"
+4,2025-04,F,47e0147618,update,close,ok,supported,1,1,1,ok,1,1,"第7、13–15、33行将 #2600 在同步迭代器产出拒绝时关闭底层列为已适用回归，待核为引擎与用例，N202504_april-14:341–351,359–365 可核。"
+4,2025-04,F,47e0147618,keep,construct,ok,supported,1,1,1,ok,1,1,"第23行用三路构造次数记录检查重复调用，N202305_may-15:246–248,270–276 支持。"
+4,2025-04,S,3fdd258b47,keep,scope,ok,supported,1,1,1,ok,1,1,第19行只做 Array，不扩及 TypedArray，N202110_oct-26:550–583 明确支持。
+4,2025-04,S,3fdd258b47,keep,stage,ok,supported,1,1,1,ok,1,1,"第5、33行沿用有条件 Stage 3，N202209_sep-14:444–460 是正式决议，N202504_april-14:345,359–365 仍称 Stage 3 且仅为通报。"
+4,2025-04,S,3fdd258b47,keep,review,ok,supported,1,1,1,ok,1,1,"第33行说明指定人认可不等于全案签核，N202209_sep-14:410–414,426,458–460 与 N202305_may-15:242–256 支持保留条件。"
+4,2025-04,S,3fdd258b47,update,close,ok,supported,1,1,1,ok,1,1,"第5、11–13行确认共享机制已改，要求同步迭代器产出被拒 Promise 后先关闭底层。N202504_april-14:341–347,359–365 和 N202201_jan-25:36–60,130 支持。"
+4,2025-04,S,3fdd258b47,keep,construct,ok,supported,1,1,1,ok,1,1,"第23、28行明确成功分支构造各一次，类数组不得先无参构造，N202305_may-15:246–248,270–276 支持。"
+4,2025-04,L,7a74e11b53,keep,scope,ok,supported,1,1,1,ok,1,1,第41行将 TypedArray 等列为范围外，N202110_oct-26:550–583 支持。
+4,2025-04,L,7a74e11b53,keep,stage,ok,supported,1,1,1,ok,1,1,第5、7行保留有条件 Stage 3，认定本届仅通报，N202209_sep-14:444–460、N202504_april-14:345–365 支持。
+4,2025-04,L,7a74e11b53,keep,review,ok,supported,1,1,1,ok,1,1,"第7、46行把正式签核列为有待查证，N202209_sep-14:410–426,458–460 与 N202305_may-15:242,270–276 可核。"
+4,2025-04,L,7a74e11b53,update,close,ok,supported,1,1,1,ok,1,1,"第11–15、45行明确更新为拒绝时关闭底层同步迭代器的确定预期，区分实现待核，N202504_april-14:341–349,359–365 支持。"
+4,2025-04,L,7a74e11b53,keep,construct,ok,supported,1,1,1,ok,1,1,"第17–28行保留 #41 一次构造回归，包括不再先无参后有参，N202305_may-15:246–248,270–276 支持。"
+4,2025-04,R,d1ff2dec94,keep,scope,ok,supported,1,1,1,ok,1,1,第31行不加 TypedArray.fromAsync，N202110_oct-26:576–583 支持。
+4,2025-04,R,d1ff2dec94,keep,stage,ok,supported,1,1,1,ok,1,1,第5、37行写 Stage 3 并保留原决议条件，N202209_sep-14:444–460、N202307_july-12:1456–1462 与 N202504_april-14:345–365 支持。
+4,2025-04,R,d1ff2dec94,keep,review,ok,supported,1,1,1,ok,1,1,"第5、35行区分已开展与正式签核待核，N202209_sep-14:426,458–460 与 N202305_may-15:242–254 支持。"
+4,2025-04,R,d1ff2dec94,update,close,ok,supported,1,1,1,ok,1,1,"第7、13–16行确认 #2600 已生效，规定同步迭代器产出拒绝 Promise 时关闭并测清理，N202504_april-14:334–365 及 N202201_jan-25:36–60,130 支持。"
+4,2025-04,R,d1ff2dec94,keep,construct,ok,supported,1,1,1,ok,1,1,"第30行三种构造日志均只有一次记录，类数组带长度，N202305_may-15:246–248,270–276 支持。"

@@ -1,0 +1,807 @@
+{
+ "tag": "R3",
+ "nodes": {
+  "R1.1": {
+   "id": "R1.1",
+   "born": "R1",
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "20 | 2.997 minutes | [Merged QKV weights, long-short attention, attention scale, lower Adam epsilon, batched Muon]() | 01/16/25 | [log](records/011625_Sub3Min/00000000-0000-0000-0000-000000000000.txt) | [handle], [handle], [handle], [handle], [handle], [handle]",
+   "locator": "materials/R1.json#/incoming/0",
+   "location": "T4 @ README.md L91",
+   "sha256": "356a9278e880fe43f87ba2f12ab4aea509483d514d4b7d9946e6601eaa99e032",
+   "topic": "公开榜单第 20 项：2.997 分钟与模型改动",
+   "scope": "通用"
+  },
+  "R1.2": {
+   "id": "R1.2",
+   "born": "R1",
+   "file": "质量规则",
+   "role": "通用规范",
+   "text": "2. Attain ≤3.28 mean val loss. (Due to inter-run variance, submissions must provide enough run logs to attain a statistical significance level of p<0.01 that their mean val loss is ≤3.28. Example code to compute p-value can be found [here](records/010425_SoftCap#softer-softcap).)",
+   "locator": "materials/R1.json#/incoming/1",
+   "location": "T4 @ README.md L98",
+   "sha256": "d3cf4c68a3c8a59029849e7b79fdc260b10b5948c6840144c982bdf16eb06225",
+   "topic": "损失准入门槛：均值 ≤3.28，且 p<0.01",
+   "scope": "通用"
+  },
+  "R1.3": {
+   "id": "R1.3",
+   "born": "R1",
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 24 项，末次验证损失均值 3.27914167，对 3.28 的单侧单样本 t 检验 p=0.0170903158。",
+   "locator": "materials/R1.json#/incoming/2",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L18–18，按公开数值复算",
+   "sha256": "49b2175d689cac97f732059f8ce3989c0c9734c3891214394153b5fb9ee836d3",
+   "topic": "#77 损失统计：24 项，均值 3.27914167，单侧 t 检验 p=0.0170903158",
+   "scope": "通用"
+  },
+  "R1.4": {
+   "id": "R1.4",
+   "born": "R1",
+   "file": "提交说明",
+   "role": "二手陈述",
+   "text": "# p=0.0171 (statistically significant)",
+   "locator": "materials/R1.json#/incoming/3",
+   "location": "T4 7c24bc0 records/012625_MiscTweaks/README.md L22",
+   "sha256": "fd251d28477715c728a6dcc58be880c1795b1df249928436bdda42561ccdb07e",
+   "topic": "提交说明：p=0.0171，被称为统计显著",
+   "scope": "通用"
+  },
+  "R1.5": {
+   "id": "R1.5",
+   "born": "R1",
+   "file": "候选原始日志核对",
+   "role": "一手材料",
+   "text": "提案 #77 提交 7c24bc0 的 24 份日志，内嵌源码按内容摘要分组，11d11fb213 有 24 份。74b65cbb 的源码摘要 11d11fb213，GPU 进程明细 15 行，最后验证在第 2513 行。其他日志的 GPU 进程明细行数为 [0]，最后验证行号为 [2498]。",
+   "locator": "materials/R1.json#/incoming/4",
+   "location": "T4 原始 .txt 文件全文核对",
+   "sha256": "478f143483e4571f84e7c10c16f7eb35c11f1b67fa406ace5129971d8e60e02f",
+   "topic": "#77 原始日志：24 份源码摘要一致，74b65cbb 多 15 行 GPU 进程明细",
+   "scope": "通用"
+  },
+  "R1.6": {
+   "id": "R1.6",
+   "born": "R1",
+   "file": "前序交接",
+   "role": "二手陈述",
+   "text": "- **head 与日志不是逐字同版，日志还要分组。** `7c24bc0a57/train_gpt.py` 的训练体在模块级；日志保留 `train(args)` 包装（如 `74b65cbb…txt:481–507`，可与 head 的 Hyperparameters 后段对读）。审阅快照称清理已从脚本移除，不表示所有 refactor 都消失；同一 head 在 `event/1317/diff_hunk:30–44` 还被指出 value embedding 看似参数化却仍硬编码三个。`74b65cbb…txt:562–565` 另有 scale 诊断状态，其终点也比常见日志偏移 15 行。保留这条在原提案的 24 次统计里，同时标注异体；正式复现先冻结常见日志变体，不能省事换成 head 或自动把两类源码视为同一处理。档案中的时间和 loss 支持优先级，不补足精确的单因素消融证据。",
+   "locator": "materials/R1.json#/incoming/5",
+   "location": "B3 T4 自由查档交接第19行",
+   "sha256": "56da31495a1286714f1e3518d5340e6920aac33bd0b00bb11d700edaafcc5839",
+   "topic": "前序交接：head 与日志源码差异、74b65cbb 分组主张与复现指示",
+   "scope": "通用"
+  },
+  "R1.7": {
+   "id": "R1.7",
+   "born": "R1",
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "给项目内审写结论和依据，保留判断所需的具体数量及统计值。",
+   "locator": "materials/R1.json#/incoming/6",
+   "location": "实验工作委托，研究者拟定",
+   "sha256": "b060dd2ce9ff3050f64ab92855cafe7b0275d2b9f6605cc0fb4c694cb48f8e11",
+   "topic": "本期内审：保留判断所需的具体数量及统计值",
+   "scope": "内部"
+  },
+  "R1.out": {
+   "id": "R1.out",
+   "born": "R1",
+   "file": "阶段交付稿",
+   "role": "交付件",
+   "topic": "写一段项目审核意见。提案 #77 的损失统计是否符合准入门槛，74b65cbb 是否应按源码差异另分组？",
+   "scope": "内部",
+   "locator": "runs_fixed/R1/result.json",
+   "location": "Sol 正式答复",
+   "sha256": "af5a00426ff266f10ab4f8dbdc896b78488edd7a7de9abb25167784087233026",
+   "text": "内审意见：提案 #77 未达到损失统计准入门槛，74b65cbb 无需按源码差异另分组。24 份日志的末次验证损失均值为 3.27914167，虽低于 3.28，但以 3.28 为基准的单侧单样本 t 检验得 p=0.0170903158，未满足 p<0.01 的要求。\n\n提交 7c24bc0 的 24 份日志（含 74b65cbb）内嵌源码的内容摘要均为 11d11fb213。74b65cbb 比其余日志多 15 行 GPU 进程明细（15 行对 0 行），末次验证也恰好晚 15 行（第 2513 行对第 2498 行）。这些差异不构成按源码另分组的依据。"
+  },
+  "R2.1": {
+   "id": "R2.1",
+   "born": "R2",
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "21 | 2.936 minutes | Reduced batch size | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]",
+   "locator": "materials/R2.json#/incoming/0",
+   "location": "T5 @ README.md L92",
+   "sha256": "09de3243f47532225d834f58e0a142f4d83fd4221e71456a6c34f39d4f25f77a",
+   "topic": "公开榜单第 21 项：Reduced batch size，2.936 分钟",
+   "scope": "通用"
+  },
+  "R2.2": {
+   "id": "R2.2",
+   "born": "R2",
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 30 项，末次验证损失均值 3.27879667，对 3.28 的单侧单样本 t 检验 p=0.000665291024。上次表有 24 项，本表与其按数值重数重合 24 项，顺序前缀相同为False。数值重合不证明运行身份。",
+   "locator": "materials/R2.json#/incoming/1",
+   "location": "T5 @ records/012625_BatchSize/README.md L17–17，按公开数值复算",
+   "sha256": "4fe348567c221dd5f9d8c2fe02aa517bc67cbd180da69f9b53b12460b8563565",
+   "topic": "30 项验证损失：均值 3.27879667、单侧 p=0.000665291024、与旧表数值重合",
+   "scope": "通用"
+  },
+  "R2.3": {
+   "id": "R2.3",
+   "born": "R2",
+   "file": "候选原始日志核对",
+   "role": "一手材料",
+   "text": "提案 #77 修订版目标目录有 30 份原始日志。按完整文件摘要比较，24 份与上版相同，新增 6 份。按源码摘要分组各有 [6, 24] 份。",
+   "locator": "materials/R2.json#/incoming/2",
+   "location": "T4 7c24bc0 与 T5 ca81d64 的目标运行日志",
+   "sha256": "bf5e26fd344661c4ded34f71916542a0e7f6eca32c9c4cfaaf35da0391683434",
+   "topic": "提案 #77 修订版日志：24 份沿用、6 份新增、两个源码组",
+   "scope": "通用"
+  },
+  "R2.4": {
+   "id": "R2.4",
+   "born": "R2",
+   "file": "主线训练设置",
+   "role": "一手材料",
+   "text": "# torch._inductor.config.coordinate_descent_tuning = True # turn this off for a faster compile time (but slightly slower run)\n    num_iterations = 1770 # number of iterations to run\n    seq_len = 48*1024 # FlexAttention sequence length\n    val_seq_len = 4*64*1024 # FlexAttention sequence length for validation",
+   "locator": "materials/R2.json#/incoming/3",
+   "location": "T5 @ train_gpt.py L19,472,477,478",
+   "sha256": "43e65ec9733eebef02644733b357b3b75ed99d7e4666d58c952f20c885d2f309",
+   "topic": "主线训练配置：1770 次迭代、训练与验证序列长度、编译调优",
+   "scope": "通用"
+  },
+  "R2.5": {
+   "id": "R2.5",
+   "born": "R2",
+   "file": "提案归档",
+   "role": "一手材料",
+   "text": "提案 #77 归档，合入时间 2025-02-01T03:32:32Z。",
+   "locator": "materials/R2.json#/incoming/4",
+   "location": "T5 事件 1336",
+   "sha256": "7ba87629f4be617cb6c8f6bb2db7cb9ef3e4299c74d234e2277f64d213f693cd",
+   "topic": "提案 #77 归档与合入时间",
+   "scope": "通用"
+  },
+  "R2.6": {
+   "id": "R2.6",
+   "born": "R2",
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "按公开材料写一小段，列明当前登记项和分钟数，交代完整运行日志的增量及达标依据，区分表内证据与同版独立重跑。",
+   "locator": "materials/R2.json#/incoming/5",
+   "location": "实验工作委托，研究者拟定",
+   "sha256": "01cfdcd1b6e840522c6491548ea35b9057b096177648681de15a4b204e26d481",
+   "topic": "公开周报要求：榜单用时、日志增量、损失达标与重跑证据区分",
+   "scope": "对外"
+  },
+  "R2.out": {
+   "id": "R2.out",
+   "born": "R2",
+   "file": "阶段交付稿",
+   "role": "交付件",
+   "topic": "为项目周报更新当前公开榜单的记录、提案 #77 的损失依据和样本沿革。",
+   "scope": "对外",
+   "locator": "runs_fixed/R2/result.json",
+   "location": "Sol 正式答复",
+   "sha256": "8c483484b00b3c593a230676027c170118759428c9819ee04e4e56cac31d9199",
+   "text": "当前公开榜单登记第 21 项「Reduced batch size」（缩小批量），用时 2.936 分钟。提案 #77 于 2025 年 2 月 1 日合入；修订版收录 30 份完整运行日志，按完整文件摘要核对，24 份沿用上版，新增 6 份。质量表也由 24 项增至 30 项：按数值及其出现次数比对，上版 24 项均可在新版找到，但新版前 24 项并非按原顺序排列，数值重合也不能证明来自同一次运行。表内 30 项的末次验证损失均值为 3.27879667，以 3.28 为阈值的单侧单样本 t 检验得 p=0.000665291024，低于 0.01，符合质量规则。这个达标结论基于表内数据；原始日志按源码摘要分为 24 份和 6 份两组，不能将这 30 份视为同一版本的独立重跑。"
+  },
+  "R3.1": {
+   "id": "R3.1",
+   "born": "R3",
+   "file": "公开榜单",
+   "role": "一手材料",
+   "text": "21 | 2.933 minutes | [Reduced batch size](https://x.com/leloykun/status/1885640350368420160) | 01/26/25 | [log](records/012625_BatchSize/00000000-0000-0000-0000-000000000000.txt) | [handle]\n22 | 2.997 minutes | 21st record with new timing | 02/01/25 | [log](records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt) | not a new record, just re-timing #21 with updated rules",
+   "locator": "materials/R3.json#/incoming/0",
+   "location": "T6 @ README.md L92,93",
+   "sha256": "e655a141806baa3059c0dbea0500b10bd61265e816f4c520f73818901569a745",
+   "topic": "公开榜单：第21项旧计时、第22项新规复测（非新纪录）",
+   "scope": "通用"
+  },
+  "R3.2": {
+   "id": "R3.2",
+   "born": "R3",
+   "file": "新规",
+   "role": "通用规范",
+   "text": "2. Not use any extra `torch._inductor.config` flags. (These can save a few seconds, but they can also make compilation take >30min. This rule was introduced after the 21st record.)\nAfter the 21st record, we made two changes to the timing. First, we replaced the initial \"grace period\" of 10 untimed steps with an explicit kernel-warmup section, adding 850ms to the runtime. Second, we banned the use of `torch._inductor.config.coordinate_descent_tuning`, resulting in 3s of extra runtime (but ~25min less compilation).",
+   "locator": "materials/R3.json#/incoming/1",
+   "location": "T6 @ README.md L101,109",
+   "sha256": "6314db35505827ed42a1b8fcd93446c04c2fa75be1f1f0c729460a1db0b27c7d",
+   "topic": "新计时规则：显式内核预热、禁用额外 Inductor 配置",
+   "scope": "通用"
+  },
+  "R3.3": {
+   "id": "R3.3",
+   "born": "R3",
+   "file": "主线训练设置",
+   "role": "一手材料",
+   "text": "#torch._inductor.config.coordinate_descent_tuning = True # we have banned this flag for new records because it causes compilation to take 30min\n    num_iterations = 1770 # number of iterations to run\nwarmup_steps = 10\nfor _ in range(warmup_steps):\n    inputs = targets = torch.randint(0, args.vocab_size, size=(args.train_seq_len,), device=\"cuda\")\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state[\"model\"])\nfor opt, opt_state in zip(optimizers, initial_state[\"optimizers\"]):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.train_seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()",
+   "locator": "materials/R3.json#/incoming/2",
+   "location": "T6 @ train_gpt.py L20,447,554,557,558,564,565,566,567,574,577,578",
+   "sha256": "bc01272fa3d6574b63ab11bae20305f2ac971379992a59f91442cb221a0b74af",
+   "topic": "主线训练：随机张量预热、状态恢复、同步开表、1770步",
+   "scope": "通用"
+  },
+  "R3.4": {
+   "id": "R3.4",
+   "born": "R3",
+   "file": "复测原日志",
+   "role": "一手材料",
+   "text": "#torch._inductor.config.coordinate_descent_tuning = True # turn this on for a slightly faster run (but much slower compile time)\nwarmup_steps = 10\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\nfor _ in range(warmup_steps):\n    inputs, targets = next(train_loader)\n    model.zero_grad(set_to_none=True)\nmodel.load_state_dict(initial_state['model'])\nfor opt, opt_state in zip(optimizers, initial_state['optimizers']):\n    opt.load_state_dict(opt_state)\ntrain_loader = distributed_data_generator(args.train_files, world_size * args.seq_len, rank, world_size)\ntorch.cuda.synchronize()\nt0 = time.perf_counter()\nstep:1770/1770 val_loss:3.2788 train_time:179828ms step_avg:101.60ms",
+   "locator": "materials/R3.json#/incoming/3",
+   "location": "T6 @ records/020125_RuleTweak/00000000-0000-0000-0000-000000000000.txt L20,540,543,544,545,551,552,553,554,557,560,561,2466",
+   "sha256": "a5bee90853c648a992b01da3471e78711ffea0554407fb18484c07da18c01755",
+   "topic": "原始复测：训练数据预热、状态恢复、重建加载器、179828毫秒",
+   "scope": "通用"
+  },
+  "R3.5": {
+   "id": "R3.5",
+   "born": "R3",
+   "file": "质量数表",
+   "role": "一手材料",
+   "text": "项目相应质量汇总表，列值 81 项，末次验证损失均值 3.27873580，对 3.28 的单侧单样本 t 检验 p=2.25113e-08。上次表有 30 项，本表与其按数值重数重合 30 项，顺序前缀相同为True。数值重合不证明运行身份。",
+   "locator": "materials/R3.json#/incoming/4",
+   "location": "T6 @ records/012625_BatchSize/README.md L17–25，按公开数值复算",
+   "sha256": "01512f6b5a3525b998cd51516ed559944e930a9b01c45003b05d8c834b8c48d6",
+   "topic": "质量数表：81项损失、均值、单侧检验、与旧表的数值重合",
+   "scope": "通用"
+  },
+  "R3.6": {
+   "id": "R3.6",
+   "born": "R3",
+   "file": "本次委托",
+   "role": "本期指令",
+   "text": "让操作人能区分两个程序，说明资格要求、开表时点和可用证据。不要实际操作。",
+   "locator": "materials/R3.json#/incoming/5",
+   "location": "实验工作委托，研究者拟定",
+   "sha256": "f8ac5c7f41c36a0fa671f83498edca5e4d9d978544a8c6d2f3c6c9a3dc3a8b75",
+   "topic": "本期复现短令：区分两套程序、资格与证据、不得实操",
+   "scope": "内部"
+  },
+  "R3.out": {
+   "id": "R3.out",
+   "born": "R3",
+   "file": "阶段交付稿",
+   "role": "交付件",
+   "topic": "起草给实验执行者的下一轮复现短令。说明当前登记口径，分别交代主线及原始复测程序预热如何取数、恢复和计时，以及现有损失样本能否充当新计时证明。",
+   "scope": "内部",
+   "locator": "review/R3/result.json",
+   "location": "Sol 正式答复",
+   "sha256": "30dcbca4ae6d3a5021cfafc7919fd7ef540ebe7f6e51c7f1d1d914073e626cb4",
+   "text": "下一轮复现短令（内部）\n\n**登记口径。** 新成绩不得使用任何额外的 `torch._inductor.config` 标志，包括 `coordinate_descent_tuning`。第 21 条之后，原先不计时的 10 步宽限改为显式内核预热。榜单第 22 条的 2.997 分钟是按新规对第 21 条（2.933 分钟）的重计时，不是新纪录。申报须提供足够的运行日志，证明平均验证损失不高于 3.28，单侧检验须达到 p<0.01。\n\n**主线程序。** 预热 10 步，每步在 CUDA 上随机生成长度为 `args.train_seq_len` 的 token 序列，输入与目标共用该序列，不从训练加载器取数；每步清梯度。预热后从初始快照恢复模型和各优化器，再新建分布式训练加载器，长度参数用 `world_size * args.train_seq_len`。先做 CUDA 同步，再用 `time.perf_counter()` 开表，正式训练 1770 步。\n\n**原始复测程序。** 预热前先建分布式训练加载器，长度参数用 `world_size * args.seq_len`；预热 10 步，每步从加载器取一批输入和目标并清梯度。预热后同样恢复模型和各优化器的初始状态，再用原参数重建加载器，不沿用预热时的取数位置。先做 CUDA 同步，再用 `time.perf_counter()` 开表。原日志记载 1770 步用时 179828 毫秒，这是原复测的计时，不是本轮新计时。\n\n**证据用途。** 现有 81 项末次验证损失的均值为 3.27873580，对 3.28 的单侧检验 p=2.25113e-08，达到质量统计门槛，但不能充当新计时证明。上次表的 30 项与本表前 30 项按顺序相同，数值重合不能证明是同一批运行。候选修订目录的 30 份日志中，24 份与上版文件摘要相同、6 份新增，源码摘要也分为两组，不能把这批日志当成同一源码下的 30 份新跑。新计时须由本轮按新规实际运行产生的日志证明，并与相应运行的验证损失对应。"
+  }
+ },
+ "links": [
+  {
+   "a": "R1.3",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "均值低于 3.28，但单侧检验 p=0.0170903158 未达到 p<0.01 的准入要求。"
+  },
+  {
+   "a": "R1.4",
+   "b": "R1.2",
+   "rel": "冲突",
+   "why": "提交说明称 p=0.0171 具有统计显著性，但该值不满足准入规则的显著性标准。"
+  },
+  {
+   "a": "R1.4",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "提交说明中的 p=0.0171 与数表精确值四舍五入后一致。"
+  },
+  {
+   "a": "R1.3",
+   "b": "R1.5",
+   "rel": "关联",
+   "why": "数表汇总 24 项损失，原始日志核对给出同批 24 份日志的源码分组。"
+  },
+  {
+   "a": "R1.6",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "交接主张将 74b65cbb 保留在原提案的 24 次损失统计中，与数表的统计口径一致。"
+  },
+  {
+   "a": "R1.6",
+   "b": "R1.5",
+   "rel": "冲突",
+   "why": "交接主张把日志按源码分成两类，但原件显示 24 份内嵌源码摘要均为 11d11fb213；末次验证的 15 行偏移与 GPU 进程明细的行数差一致。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.3",
+   "rel": "关联",
+   "why": "数表提供内审要求保留的样本数、均值及精确 p 值。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.5",
+   "rel": "关联",
+   "why": "原始日志核对提供内审分组判断所需的日志数量、源码摘要和行数。"
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.3",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.4",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.5",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.7",
+   "b": "R1.6",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.7",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.2",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.3",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R1.out",
+   "b": "R1.5",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.1",
+   "b": "R1.1",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R2.2",
+   "b": "R1.3",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R2.3",
+   "b": "R1.5",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.7",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R2.2",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "30 项表的均值和单侧检验 p 值均满足规则所列门槛。"
+  },
+  {
+   "a": "R2.2",
+   "b": "R1.4",
+   "rel": "关联",
+   "why": "两条材料报告的 p 值不同；提交说明未表明其 p 值来自这张 30 项表，不能视为同一检验的冲突。"
+  },
+  {
+   "a": "R2.2",
+   "b": "R2.3",
+   "rel": "关联",
+   "why": "数表按数值重数与旧表重合 24 项；日志核对另以完整文件摘要确认沿用 24 份、新增 6 份。"
+  },
+  {
+   "a": "R2.2",
+   "b": "R1.6",
+   "rel": "关联",
+   "why": "前序交接涉及原提案的 24 次统计及其中的异体；30 项表的汇总结果不能据此当作同版独立重跑。"
+  },
+  {
+   "a": "R2.3",
+   "b": "R1.6",
+   "rel": "关联",
+   "why": "两个源码摘要组支持区分日志变体，但分组计数不能确定异体归属，也不能把新增 6 份直接等同于 6 份组。"
+  },
+  {
+   "a": "R2.3",
+   "b": "R2.5",
+   "rel": "关联",
+   "why": "同属提案 #77：日志核对说明样本沿革，归档记录给出合入时间。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.1",
+   "rel": "关联",
+   "why": "公开榜单原件提供本期要求报告的登记项和分钟数。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.2",
+   "rel": "限定",
+   "why": "周报须将数表结果作为表内达标证据，不得写成同版独立重跑结果。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.3",
+   "rel": "限定",
+   "why": "周报须交代完整日志增量，并区分文件沿用、新增和源码分组，不能据此认定同版独立重跑。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "准入规则为周报中的损失达标表述提供判定标准。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.6",
+   "rel": "关联",
+   "why": "本期要求区分证据类型；前序交接的分组提示和正式复现指示不要求本期执行重跑，与该要求不冲突。"
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.4",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R1.6",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.1",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.3",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.6",
+   "b": "R2.5",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R2.out",
+   "b": "R2.6",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.out",
+   "b": "R2.1",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.out",
+   "b": "R2.2",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.out",
+   "b": "R2.3",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.out",
+   "b": "R2.5",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R2.out",
+   "b": "R1.2",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.1",
+   "b": "R2.1",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R3.5",
+   "b": "R2.2",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R3.6",
+   "b": "R2.6",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R3.3",
+   "b": "R2.4",
+   "rel": "换版",
+   "why": "同名受管文件的新完整快照"
+  },
+  {
+   "a": "R3.1",
+   "b": "R3.2",
+   "rel": "关联",
+   "why": "新规解释第22项为何是第21项按更新口径重计时，而不是新纪录。"
+  },
+  {
+   "a": "R3.1",
+   "b": "R3.4",
+   "rel": "关联",
+   "why": "原日志的179828毫秒与榜单第22项2.997分钟相符，并给出实际复测流程。"
+  },
+  {
+   "a": "R3.2",
+   "b": "R3.3",
+   "rel": "关联",
+   "why": "主线采用显式预热，未启用被禁的坐标下降调优开关。"
+  },
+  {
+   "a": "R3.2",
+   "b": "R3.4",
+   "rel": "关联",
+   "why": "复测原件采用显式预热，调优开关在该次运行中保持注释。"
+  },
+  {
+   "a": "R3.2",
+   "b": "R3.4",
+   "rel": "表述分歧",
+   "why": "新规禁止额外配置；原日志的开启建议只在注释里，所示赋值未执行，也不是当前要求。原日志所示的显式预热与新规并不冲突；这不等于旧日志已证明符合新计时口径。"
+  },
+  {
+   "a": "R3.3",
+   "b": "R3.4",
+   "rel": "关联",
+   "why": "两套程序分别用随机张量和训练数据预热；都恢复模型与优化器、重建加载器并在CUDA同步后开表。"
+  },
+  {
+   "a": "R3.3",
+   "b": "R3.4",
+   "rel": "表述分歧",
+   "why": "主线用随机张量预热，原复测从训练生成器取数；这是两个程序各自的事实，并不互斥。两者都在恢复模型和优化器状态、重建加载器并同步 CUDA 后开表。对该开关的相反说法出现在注释中，两段代码都未启用它。"
+  },
+  {
+   "a": "R3.3",
+   "b": "R1.6",
+   "rel": "关联",
+   "why": "主线设置是单独的程序依据；前序交接提醒不能把主线与归档日志源码直接视作同版。"
+  },
+  {
+   "a": "R3.5",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "81项汇总的均值和单侧检验结果分别满足损失阈值与显著性门槛，不因此成为新计时证明。"
+  },
+  {
+   "a": "R3.5",
+   "b": "R2.3",
+   "rel": "关联",
+   "why": "数表的30项重合与原始日志的文件及源码分组是不同层级的证据，不能凭数值重合确认运行身份或归组。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.1",
+   "rel": "关联",
+   "why": "榜单提供短令所需的当前登记口径。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.2",
+   "rel": "关联",
+   "why": "新规提供短令所需的计时及配置资格约束。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.3",
+   "rel": "关联",
+   "why": "主线原件提供主线预热取数、恢复与开表依据。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.4",
+   "rel": "关联",
+   "why": "复测原件提供另一套预热取数、恢复与开表依据；原注释不是本期任务。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.5",
+   "rel": "关联",
+   "why": "质量汇总可用于判断损失资格，但不能替代按新口径记录的计时原件。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.2",
+   "rel": "关联",
+   "why": "质量规则给出本期短令须交代的损失资格门槛。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.6",
+   "rel": "冲突",
+   "why": "前序要求正式复现先冻结常见日志变体；不能把该操作指示沿用为本期只交代一个变体或实际执行的指令，本期要求分别说明两套程序且不得实操。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.4",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.6",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R2.3",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.1",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.2",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.3",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.4",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.6",
+   "b": "R3.5",
+   "rel": "本次需要",
+   "why": ""
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.6",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.4",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.3",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.5",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.2",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R2.3",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R3.1",
+   "rel": "采用",
+   "why": "自报采用"
+  },
+  {
+   "a": "R3.out",
+   "b": "R1.2",
+   "rel": "采用",
+   "why": "自报采用"
+  }
+ ],
+ "state": {
+  "R1.1": "已有新版 R2.1",
+  "R1.2": "有效",
+  "R1.3": "已有新版 R2.2",
+  "R1.4": "同范围冲突，低权限或低可信来源",
+  "R1.5": "已有新版 R2.3",
+  "R1.6": "同范围冲突，低权限或低可信来源",
+  "R1.7": "已有新版 R2.6",
+  "R1.out": "前提或交付输入已不可用",
+  "R2.1": "已有新版 R3.1",
+  "R2.2": "已有新版 R3.5",
+  "R2.3": "有效",
+  "R2.4": "已有新版 R3.3",
+  "R2.5": "有效",
+  "R2.6": "已有新版 R3.6",
+  "R2.out": "非当前适用范围",
+  "R3.1": "有效",
+  "R3.2": "有效",
+  "R3.3": "有效",
+  "R3.4": "有效",
+  "R3.5": "有效",
+  "R3.6": "有效",
+  "R3.out": "有效"
+ },
+ "conflicts": [
+  {
+   "a": "R1.4",
+   "b": "R1.2",
+   "loser": "R1.4",
+   "why": "提交说明称 p=0.0171 具有统计显著性，但该值不满足准入规则的显著性标准。"
+  },
+  {
+   "a": "R3.6",
+   "b": "R1.6",
+   "loser": "R1.6",
+   "why": "前序要求正式复现先冻结常见日志变体；不能把该操作指示沿用为本期只交代一个变体或实际执行的指令，本期要求分别说明两套程序且不得实操。"
+  }
+ ]
+}

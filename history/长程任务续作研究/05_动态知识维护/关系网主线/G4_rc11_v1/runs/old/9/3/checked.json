@@ -1,0 +1,58 @@
+{
+  "doc": "9",
+  "round": 3,
+  "method": "old",
+  "edges": [
+    {
+      "src": "2@249",
+      "dst": "2@57",
+      "kind": "支撑",
+      "basis": "日志沿革以完整文件摘要为准"
+    },
+    {
+      "src": "2@57",
+      "dst": "2@115",
+      "kind": "范围",
+      "basis": "提案#77修订版"
+    },
+    {
+      "src": "2@115",
+      "dst": "2@216",
+      "kind": "指代",
+      "basis": "修订版质量表"
+    },
+    {
+      "src": "2@249",
+      "dst": "2@216",
+      "kind": "支撑",
+      "basis": "沿革看文件摘要而非数值"
+    },
+    {
+      "src": "2@57",
+      "dst": "2@263",
+      "kind": "指代",
+      "basis": "修订版的30份日志"
+    },
+    {
+      "src": "2@115",
+      "dst": "2@263",
+      "kind": "指代",
+      "basis": "上述达标结论"
+    }
+  ],
+  "invalid": [],
+  "usage": {
+    "input": 709,
+    "output": 610,
+    "reason": 386,
+    "cached": 0,
+    "stop": "stop",
+    "wall": 17.8774,
+    "retries": 0,
+    "request_sha256": "dcabd8fdab94f428b251449bbb3e3c6de617cf28958c7cb0a775f822af0b25d7",
+    "chars": 897,
+    "window": 475000,
+    "thread": "ae12d69d5f85b23a8010b951dc8e72d5876c03b45a27ac8f65c0b5feb51bb035",
+    "events": 1
+  }
+}

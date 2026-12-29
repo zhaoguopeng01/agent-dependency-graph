@@ -1,0 +1,57 @@
+{
+  "study": "StateChangeBench-v5",
+  "paper": "https://arxiv.org/html/2611.02912v1",
+  "paper_gold_sha256": "77d9c6c90e01a5bc5c1838d64cf523bd828c9a88c6f13711586409b976f60725",
+  "sources": {
+    "freeze": [
+      "tz6g22/naacl_memagent",
+      "53f84ad0fac90e1c0644252dd1247d695c220a70"
+    ],
+    "paper_snapshot": [
+      "xiaoqi-7/naacl",
+      "0308907a4b208b05a652bb25ba09e26eeba71dee"
+    ],
+    "research_snapshot": [
+      "tz6g22/naacl_memagent",
+      "d052cac83ec3c36dd11de87f3e3f604fcd83c83d"
+    ],
+    "upstream": [
+      "tz6g22/stategraph_project",
+      "48fd5b1b6c4a0857ba4211e87d32a8d88efdef2f"
+    ]
+  },
+  "model_access": false,
+  "network": false,
+  "paper_reference_only": {
+    "backbone": "DeepSeek-v4-Flash",
+    "thinking": false,
+    "transport_attempts": 3,
+    "repair_attempts": 0,
+    "sdk_retries": 0,
+    "output_token_caps": {
+      "fact_proposal": 8192,
+      "semantic_validation": 2048,
+      "direct_revision": 2048,
+      "dependency_proposal": 2048,
+      "dependency_verification": 4096,
+      "answer": 512
+    },
+    "extraction_v3_caps_confirmed": false,
+    "proposal_pairs_per_response": 64,
+    "answer_max_items": 10,
+    "evidence_span_chars": 480,
+    "context_characters": 64000,
+    "declared_token_limit": 16000,
+    "token_limit_enforced_by_helper": false,
+    "repeat_count": null,
+    "temperature": null
+  },
+  "case_ids": "SCB_001..SCB_050",
+  "seen_development_case_ids": [
+    "SCB_006"
+  ],
+  "run_labels": {
+    "official_replication": false,
+    "offline_only": true
+  }
+}

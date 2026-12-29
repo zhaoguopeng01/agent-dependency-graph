@@ -1,0 +1,183 @@
+{
+ "pins": {
+  "r2/lineage.py": "e20fc392a3ce4251df423916f337768bc1c825d10f732a0f05c346fe51443b77",
+  "r2/runtime52.py": "f6786d705da1a9edfc0f7dd199b6428c847dd257f2c07d0fe73c31dba9659d4a",
+  "r2/test_lineage.py": "b5a6359052172759603c219234393a2658bc3c25e8abe4d4e1f01234d7cbb4c5",
+  "g52.py": "fc2cd81173fc49f1772cb048b2b3f34c79b5a2ea260eabe87902260519b980cf",
+  "journal52.py": "b71ea0de74baa6e51c0d83a9881f9fa88fbdeac99959492f6585da2bcbf1e02b",
+  "r2/test_scope.py": "b132f82a9b7d5d1b1c55a427da82f8c6615b74c87ed8e9f3a91dee347e492f08",
+  "reach52.py": "aa613e6a5906b9f2f14169f7b6cbc9ceb0336cd2619450d81f735fbff7f2dd17"
+ },
+ "legacy": {
+  "location": [
+   [
+    7,
+    17,
+    2
+   ]
+  ],
+  "without_parent": "missing explicit dependency or obsolete passage"
+ },
+ "cases": [
+  {
+   "case": "unrelated",
+   "body": "物资台账按颜色分别编目。",
+   "goal": "逐字核对本周上限，交接许可，不能作为已完成的记录。",
+   "old": "本周仅可观测四小时。",
+   "new": "本周仅可观测三小时。",
+   "common": [
+    "本周"
+   ],
+   "before": "verified",
+   "at_publish": "changed",
+   "after": "verified",
+   "record": [
+    {
+     "kind": "assignment-overlap-only",
+     "node": "out/f8c2e39a99eb2f35b7dd6dbf504c9fa60a0996d7154e6a3c49f372dd4a6f3b43",
+     "revision": "9cefee2aa8b3ee06cb54dfe383afd4950d6d3e4c2347fda3abde32394396e969",
+     "review": "a23c4fe2c05e68e8668b60b606108f101eb2f018c79d6a7b551dcfa74ee29e0d",
+     "source": "批准件.md",
+     "old": "98f72456b195fd3108f82dc1c136712b1a8f340d62a128f26124da3d475d3b36",
+     "new": "0bca745673f97e93bba4c24e4d4332b9e2869d181dbcf6400d936b58cd1c2c9e",
+     "hit": [
+      "本周"
+     ],
+     "basis": "99207aceda15f4a042e4c60fddc240aadf265e76ea3c02d782c726e7e18c4a75"
+    }
+   ],
+   "output": "verified",
+   "basis": "物资台账按颜色分别编目。",
+   "can_authorize": false,
+   "must_recheck": false
+  },
+  {
+   "case": "task-only-condition",
+   "body": "物资台账按颜色分别编目。",
+   "goal": "仅当本周采集满240分钟，物资台账才按颜色分别编目，未达时改用日期。",
+   "old": "本周仅可观测四小时。",
+   "new": "本周仅可观测三小时。",
+   "common": [
+    "本周"
+   ],
+   "before": "verified",
+   "at_publish": "changed",
+   "after": "verified",
+   "record": [
+    {
+     "kind": "assignment-overlap-only",
+     "node": "out/f8c2e39a99eb2f35b7dd6dbf504c9fa60a0996d7154e6a3c49f372dd4a6f3b43",
+     "revision": "9cefee2aa8b3ee06cb54dfe383afd4950d6d3e4c2347fda3abde32394396e969",
+     "review": "015d0a61a2001a947ea9e0b84bc80f7066f64c32bf5905aecd8d1eeb4e618402",
+     "source": "批准件.md",
+     "old": "98f72456b195fd3108f82dc1c136712b1a8f340d62a128f26124da3d475d3b36",
+     "new": "0bca745673f97e93bba4c24e4d4332b9e2869d181dbcf6400d936b58cd1c2c9e",
+     "hit": [
+      "本周"
+     ],
+     "basis": "99207aceda15f4a042e4c60fddc240aadf265e76ea3c02d782c726e7e18c4a75"
+    }
+   ],
+   "output": "verified",
+   "basis": "物资台账按颜色分别编目。",
+   "can_authorize": false,
+   "must_recheck": true
+  },
+  {
+   "case": "different-units",
+   "body": "许可时长合计 240 分钟。",
+   "goal": "核对本周时长。",
+   "old": "本周仅可观测四小时。",
+   "new": "本周仅可观测三小时。",
+   "common": [
+    "本周"
+   ],
+   "before": "verified",
+   "at_publish": "changed",
+   "after": "verified",
+   "record": [
+    {
+     "kind": "assignment-overlap-only",
+     "node": "out/f8c2e39a99eb2f35b7dd6dbf504c9fa60a0996d7154e6a3c49f372dd4a6f3b43",
+     "revision": "9ad84d178f71c0e703a23f6457e07e4c0ee0be7aa140c81203a53f51e563882b",
+     "review": "e69ba58b636c4479e5670bb9607daa471454329a46f6dcc3e934241c26ad162c",
+     "source": "批准件.md",
+     "old": "98f72456b195fd3108f82dc1c136712b1a8f340d62a128f26124da3d475d3b36",
+     "new": "0bca745673f97e93bba4c24e4d4332b9e2869d181dbcf6400d936b58cd1c2c9e",
+     "hit": [
+      "本周"
+     ],
+     "basis": "e221f49a9a4bc5b8297644b39cba00a56ee103a7b0294c8306986bb83d497c53"
+    }
+   ],
+   "output": "verified",
+   "basis": "许可时长合计 240 分钟。",
+   "can_authorize": false,
+   "must_recheck": true
+  },
+  {
+   "case": "no-digit-in-claim",
+   "body": "该项目已符合放行标准。",
+   "goal": "本周时长满240分钟才能放行。",
+   "old": "本周仅可观测四小时。",
+   "new": "本周仅可观测三小时。",
+   "common": [
+    "本周"
+   ],
+   "before": "verified",
+   "at_publish": "changed",
+   "after": "verified",
+   "record": [
+    {
+     "kind": "assignment-overlap-only",
+     "node": "out/f8c2e39a99eb2f35b7dd6dbf504c9fa60a0996d7154e6a3c49f372dd4a6f3b43",
+     "revision": "b677385d75b6b15b9d33b6945b3745422d34cafe695768385915f5df1f144105",
+     "review": "502d9ee444b9bd274b207e9ebc2c9d237ab97d7c88488ecb1563ec0bdde6fb68",
+     "source": "批准件.md",
+     "old": "98f72456b195fd3108f82dc1c136712b1a8f340d62a128f26124da3d475d3b36",
+     "new": "0bca745673f97e93bba4c24e4d4332b9e2869d181dbcf6400d936b58cd1c2c9e",
+     "hit": [
+      "本周"
+     ],
+     "basis": "612696b0f49e9f4b3bc87164e7723819fa0162d9f34d38d93565b2045b9d4d64"
+    }
+   ],
+   "output": "verified",
+   "basis": "该项目已符合放行标准。",
+   "can_authorize": false,
+   "must_recheck": true
+  },
+  {
+   "case": "time-interval",
+   "body": "获准从午夜持续到凌晨四点。",
+   "goal": "审阅本周许可。",
+   "old": "本周仅可观测四小时。",
+   "new": "本周仅可观测三小时。",
+   "common": [
+    "本周"
+   ],
+   "before": "verified",
+   "at_publish": "changed",
+   "after": "verified",
+   "record": [
+    {
+     "kind": "assignment-overlap-only",
+     "node": "out/f8c2e39a99eb2f35b7dd6dbf504c9fa60a0996d7154e6a3c49f372dd4a6f3b43",
+     "revision": "5c359c54e157819dde8db320be9b03ae130169499f777ee28ad6364abc600c93",
+     "review": "dabf75583314e9147cc75ace99eb2fa8a7f6fe6d8b30cadbe21e115176625ce2",
+     "source": "批准件.md",
+     "old": "98f72456b195fd3108f82dc1c136712b1a8f340d62a128f26124da3d475d3b36",
+     "new": "0bca745673f97e93bba4c24e4d4332b9e2869d181dbcf6400d936b58cd1c2c9e",
+     "hit": [
+      "本周"
+     ],
+     "basis": "c142fbba8368100b4ca00015ddc08ef5aceb456ff59c08e6de817a4302f7b849"
+    }
+   ],
+   "output": "verified",
+   "basis": "获准从午夜持续到凌晨四点。",
+   "can_authorize": false,
+   "must_recheck": true
+  }
+ ]
+}

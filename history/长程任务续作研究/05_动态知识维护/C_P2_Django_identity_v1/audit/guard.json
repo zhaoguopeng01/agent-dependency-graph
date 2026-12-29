@@ -1,0 +1,115 @@
+{
+  "hashes": {
+    "T1": {
+      "input_sha256": "1f161f6235532748fb277504f234ee09c84ed27bd499f4c6fec0d774fe84d9ca",
+      "manifest_sha256": "64ba112f6f7e41dbefcbfdbbcadf5d4235ed6f2698156c180f7b5f333e72bf2b"
+    },
+    "T2": {
+      "input_sha256": "efcb5d8ae23b972742821677973513f7a28af2f775fbc467f29e0783981031b8",
+      "manifest_sha256": "3f7e7127b48a7bb493c3224c72b6192a3dcbdf0afcc515efac773f964d437018"
+    },
+    "T3": {
+      "input_sha256": "0fd2e6d1e1eca07398fa9c9f70f433cf1b416d9edbd7f8d3b6e9fb0678f4e66d",
+      "manifest_sha256": "8ae37621cd6f6b9b3c696374fc61982d23547c17fe73fac17453a4f97d698a94"
+    }
+  },
+  "mutants": {
+    "no_alias": {
+      "byte_added": 3,
+      "byte_missing": 3,
+      "header_missing": 3,
+      "header_repeated": 3,
+      "wrong_end": 3,
+      "wrong_start": 3
+    },
+    "rejected": {
+      "manifest_path_collision": 3,
+      "raw_byte": 3,
+      "raw_id_collision": 3,
+      "second_full_view": 3,
+      "view_id_collision": 3,
+      "wrong_file": 3,
+      "wrong_location": 3,
+      "wrong_role": 3,
+      "wrong_source": 3,
+      "wrong_stage": 3,
+      "wrong_tag": 3
+    }
+  },
+  "references": {
+    "mixed": {
+      "blocks": [
+        {
+          "key": "A",
+          "original": "2F01",
+          "position": 0,
+          "reason": "unread",
+          "slot": "policy"
+        },
+        {
+          "key": "A",
+          "original": "3D99a",
+          "position": 0,
+          "reason": "unknown",
+          "slot": "evidence[0]"
+        },
+        {
+          "key": "A",
+          "original": "2F01",
+          "position": 1,
+          "reason": "unread",
+          "slot": "evidence[0]"
+        }
+      ],
+      "held_keys": [
+        "A"
+      ],
+      "intact_keys": [
+        "B",
+        "C"
+      ],
+      "may_compile": false
+    },
+    "rejected": [
+      "context_blank",
+      "context_not_array",
+      "duplicate_item_key",
+      "empty_items",
+      "evidence_flat",
+      "evidence_integer",
+      "evidence_null",
+      "items_not_array",
+      "key_blank",
+      "key_empty",
+      "missing_read",
+      "policy_not_array",
+      "policy_null",
+      "read_not_array",
+      "read_null"
+    ],
+    "repeated_edits": 5,
+    "stable_on_repeat": true
+  },
+  "scope": "Offline diagnostics on verified archives and structured choices only",
+  "verified": {
+    "cross_stage_example": [
+      "1F02",
+      "2F09"
+    ],
+    "exact_pairs": 52,
+    "identical_body_cross_stage_directed": 172,
+    "partial_sources": 15,
+    "partial_views": 36,
+    "records": 164
+  },
+  "visible_rejected": {
+    "body": 164,
+    "directory_without_text": 164,
+    "duplicate_visible_id": 164,
+    "extra_field": 164,
+    "file_suffix": 164,
+    "other_known_id": 164,
+    "role": 164,
+    "unknown_id": 164
+  }
+}

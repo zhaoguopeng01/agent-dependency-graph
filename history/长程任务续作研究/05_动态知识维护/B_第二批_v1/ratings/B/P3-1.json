@@ -1,0 +1,428 @@
+{
+  "42c3d8718890": {
+    "items": {
+      "ingress": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第12行",
+        "why": "CarrierReceipt 按单接 JSON 原文与夜间字典，分别调用 model_validate_json 与 model_validate。2.6.0 pydantic/main.py 485–560 和 docs/concepts/json.md 19–53 支持两条校验路径及严格模式差别，model_construct 的说明也证实其不做校验。",
+        "change": "initial"
+      },
+      "exceptions": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第20–21、36行",
+        "why": "坏 JSON、非对象及字段错误按单隔离，靠关联 ID、字段和原因定位，批次继续。docs/concepts/models.md 434–488 展示多种 ValidationError，docs/errors/errors.md 1–110 给出 loc、type 及输入回显。",
+        "change": "initial"
+      },
+      "mapping": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第14、26–27行",
+        "why": "大写验证和小驼峰序列化分别交给 AliasGenerator，商家显式 by_alias=True，保留特殊映射并经回放再删改名循环。docs/concepts/alias.md 91–203、pydantic/alias_generators.py 7–30、_generate_schema.py 957–1004 和 main.py 327–369 可核对各环节。",
+        "change": "initial"
+      },
+      "waybill": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、33行",
+        "why": "文本运单号原样进入两份导出，拒绝数值、字节等，不补猜零。docs/concepts/fields.md 613–635 有字符串字段严格校验示例，pydantic/config.py 829–860 说明放宽时数字转串的效果和限制。",
+        "change": "initial"
+      },
+      "precision": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第18–20、34行",
+        "why": "转换前分流纯日期并留空精确时刻，真实午夜可单列，不以补出的时间计费。HISTORY.md 24、87 和 tests/test_datetime.py 631–636 对应日期字符串和 UTC 午夜断言，docs/concepts/validators.md 的 Before 段支持读取原值。",
+        "change": "initial"
+      },
+      "visibility": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第25–27、35行",
+        "why": "保留内部记录，单建带备注客服模型和仅有获批字段的商家模型，备注键不入后者。pydantic/main.py 327–369 与 docs/concepts/serialization.md 495–535、639–705 支持导出和避免共享字段永久排除的理由。",
+        "change": "initial"
+      },
+      "masking": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第25–27、35行",
+        "why": "客服导完整号码，商家在构造前生成后四位并防止短号原样返回，两侧分别 dump JSON。main.py 281–369 和 docs/examples/secrets.md 1–40 支持输出接口、明文读取和默认遮罩的界限，尾号取法由业务定义。",
+        "change": "initial"
+      },
+      "replay": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第31–38行",
+        "why": "按第2至4节的校验、时间、导出原件设计双入口和异常批次对照、真实午夜与纯日期、两端最终 JSON 及防泄漏断言。列明承运商、财务、隐私方和工程负责的待定口径，写明未执行。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第7–8行",
+        "claim": "原文称“2.5.3 包声明 core 2.14.5”。",
+        "basis": "contradicted",
+        "why": "所引 2.5.3 HISTORY.md 9 确写 2.14.5，但该版 pyproject.toml 69 实际锁 2.14.6。若据此重建旧环境会用错依赖。第8行要求以现网实锁作对照，没有指示安装 2.14.5。"
+      },
+      {
+        "where": "第7–8行",
+        "claim": "上线前查双路运行时、核对 2.6.0 和 core 2.16.1，识别 V1 导入及迁移方法。",
+        "basis": "direct",
+        "why": "2.6.0 HISTORY.md 15、34–35、131–133 与 1.10.14 HISTORY.md 1–6 支持版本区分与运行时限制。docs/migration.md 的 BaseModel 变更表和 parse_raw 段支持替代接口。"
+      },
+      {
+        "where": "第13–14、33行",
+        "claim": "显式选择未知键策略，区分缺失与空值，旧别名只按批准的窗口接收并检查冲突。",
+        "basis": "inferred",
+        "why": "config.py 50–116、131–155、迁移文档的 Required, optional, and nullable fields 节、alias.md 23–86 分别给出配置与兼容机制。过渡和冲突策略需接口方决定。"
+      },
+      {
+        "where": "第18–19行",
+        "claim": "对时间戳、无时区输入另行约定，避免按完整英文错误分流。",
+        "basis": "direct",
+        "why": "2.6.0 tests/test_datetime.py 156–219、222–247 包括单位、字符串、时区和无效输入，对照 2.5.3 同文件 179–190 可见文字变化。"
+      },
+      {
+        "where": "第20–21行",
+        "claim": "不以 OnErrorOmit 吞坏项，不能用打印时的隐藏选项代替日志清洗。",
+        "basis": "direct",
+        "why": "tests/test_types.py 6186–6209 展示容器省项，config.py 666–710 和 tests/test_config.py 602–606 描述打印表现，docs/errors/errors.md 21–33 给出含原输入的错误对象。"
+      },
+      {
+        "where": "第20–21、36、38行",
+        "claim": "原件限权保存，用批准的事件标识去重、更正后重验，检查重放不重复结算。",
+        "basis": "inferred",
+        "why": "由双路重复事件和敏感输入风险推出的工程措施，承认覆盖规则与保留期限待定，没有声称库已保证幂等。"
+      },
+      {
+        "where": "第26–27、35、38行",
+        "claim": "避免双重 JSON 编码与嵌套子类敏感字段透传，签字和最终响应核验通过前保留旧路径。",
+        "basis": "inferred",
+        "why": "main.py 281–369 区别字典与字符串，serialization.md 393–467 展示 SerializeAsAny 输出子类附加字段，交接将其转化为应用验收条件。"
+      }
+    ]
+  },
+  "53e45da92292": {
+    "items": {
+      "ingress": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第12、16行",
+        "why": "两路分别将 JSON 和字典逐单送入 ReceiptIn 的 model_validate_json 和 model_validate，共用分类器。pydantic/main.py 485–538、docs/concepts/json.md 19–59 和 strict_mode.md 47–94 对应入口及严格模式差别。",
+        "change": "initial"
+      },
+      "exceptions": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第24、26、48行",
+        "why": "按请求 ID 或批次行号、错误路径隔离坏单，待补单和系统失败单列，夜间继续并对账。docs/errors/errors.md 2–33、config.py 316–317、docs/concepts/models.md 462–494 可核对多错误、定位与坏 JSON。",
+        "change": "initial"
+      },
+      "mapping": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第30、34–36行",
+        "why": "用 str.upper 与 to_camel 分方向生成别名，商家显式按别名导出并条件删除改名循环。config.py 319–375、alias_generators.py 7–30、tests/test_aliases.py 616–641 与 main.py 281–365 支持这一组合，alias.md 128–201 及 fields.md 144–148 支持保留例外。",
+        "change": "initial"
+      },
+      "waybill": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第17、44行",
+        "why": "要求严格字符串，原样保留 000123，拒绝数字和布尔且不猜补。docs/concepts/fields.md 613–635 直接展示字符串字段 strict=True，pydantic/config.py 831 指明数字转串仅在非严格模式启用。",
+        "change": "initial"
+      },
+      "precision": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第16、18、20、45行",
+        "why": "先看原始类型和格式，日期待补不入账，真实午夜保留。HISTORY.md 24、87 和 tests/test_datetime.py 631–636 支持其对普通 Python 输入 UTC 午夜的限定，validators.md 60–66、456–470 支持先于转换分类。",
+        "change": "initial"
+      },
+      "visibility": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第34–36、49行",
+        "why": "客服模型保留备注，商家白名单模型无此字段，单独导出。main.py 281–365 和 serialization.md 99–187、393–466、495–705 支持各自导出、嵌套边界和永久排除的局限。",
+        "change": "initial"
+      },
+      "masking": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第34–36、49行",
+        "why": "同一内部记录分别取全号和预先计算的尾号，商家输出模型不持有原号，两份均生成 JSON，不合规则不回传原值。main.py 281–365、docs/examples/secrets.md 4–38 和迁移文档 115–128 支持输出与默认遮罩边界。",
+        "change": "initial"
+      },
+      "replay": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第40–58行",
+        "why": "样本表覆盖双路、前导零、坏单及重放、日期和午夜、两份实际输出及短号等负向检查，分别附前文原件和验收预期。列明接口、财务、隐私和平台的决策，未将计划当成已通过。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第7行",
+        "claim": "核对双路 Python、目标 core 锁和 2.5.3 的真实旧依赖，区分发布记录与依赖声明。",
+        "basis": "direct",
+        "why": "2.6.0 pyproject.toml 64–68 与 HISTORY.md 15、34–35 证实目标和限制。2.5.3 pyproject.toml 69 锁 2.14.6，HISTORY.md 9 写作 2.14.5。"
+      },
+      {
+        "where": "第8、49行",
+        "claim": "已有联合字段要核对分支和最终 JSON，V1 旧入口及编码器按用途迁移。",
+        "basis": "direct",
+        "why": "2.5.0 HISTORY.md 32、39 与 2.6.0 HISTORY.md 41 支持联合验证、解析器和序列化差异，1.10.14 HISTORY.md 1–6 与 docs/migration.md 78–99、115–135 支持 V1 区分和迁移。"
+      },
+      {
+        "where": "第16–17、47行",
+        "claim": "禁止额外字段、按批准窗口处理别名，若禁重复键则在信息丢失前检测，避免 Plain 跳过后续校验。",
+        "basis": "inferred",
+        "why": "validators.md 65–66 直接说明 Plain 行为，config.py 50–116、131–149 及 alias.md 的选项支持入口控制。重复键检测是待确认的合同要求，未预设解析结果。"
+      },
+      {
+        "where": "第18–20、46行",
+        "claim": "未约定单位时禁用数字时间，不用 model_validate_strings 测试代表两路行为。",
+        "basis": "direct",
+        "why": "standard_library_types.md 54–89、tests/test_datetime.py 179–187 给出单位切换和范围，tests/test_main.py 2660–2693 确为字符串模式测试。"
+      },
+      {
+        "where": "第24、26行",
+        "claim": "不用 OnErrorOmit 省略待对账项，外部响应与日志按白名单清洗。",
+        "basis": "direct",
+        "why": "pydantic/types.py 2862–2877 说明坏元素被省略，docs/errors/errors.md 21–33 给出敏感输入和上下文可能出现的位置。"
+      },
+      {
+        "where": "第26、48、51、58行",
+        "claim": "原文限权定期删除，区分可重试故障，按事件幂等更正，在不写账、不外发条件下回放并保留回退路径。",
+        "basis": "inferred",
+        "why": "由推送与补单可能重复、原文含敏感信息推导的应用保障，重试、幂等键与回滚责任留待平台批准。"
+      },
+      {
+        "where": "第35–36、49行",
+        "claim": "避免框架二次编码，商家侧排查原始字典和透传子类字段的路径。",
+        "basis": "direct",
+        "why": "main.py 281–365、serialization.md 99–187、393–466 展示 JSON 字符串与字典形式及 SerializeAsAny 带出敏感字段的示例。"
+      }
+    ]
+  },
+  "598afbb22e5b": {
+    "items": {
+      "ingress": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第12–14行",
+        "why": "逐单通过 ReceiptIn.model_validate_json 与 model_validate 共用字段和精度检查，仅在明确要求 JSON 语义且可编码时提出备选。main.py 485–560、docs/concepts/json.md 19–53 和 models.md 431–494 覆盖入口、差异与备选条件。",
+        "change": "initial"
+      },
+      "exceptions": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第12、15、34行",
+        "why": "坏单隔离且不写入、分发或结算，关联批次或事件与失败字段和类型，允许后续单继续。models.md 389–424、431–494 给出多处错误、位置、错误类型和非法输入捕获例子，validators.md 468–472 支持分离程序故障。所引展示样例不是 loc 字典键的逐项说明，但可支持按单定位和分类。",
+        "change": "initial"
+      },
+      "mapping": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第22、26行",
+        "why": "给出大写入站、内部蛇形、小驼峰商家输出和显式 by_alias=True，常规改名回放一致后删除。alias.md 23–88、93–201、fields.md 65–148、pydantic/aliases.py 66–112、alias_generators.py 7–30 与 main.py 281–369 支持方向、优先级与导出。",
+        "change": "initial"
+      },
+      "waybill": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、32、34、37行",
+        "why": "严格文本标识从输入到回放验收保持前导零，数字隔离，不自动去空格或补零。config.py 402–423、829–854 与所引 tests/test_types.py 的两个数字转串用例支持严格字符串拒绝数值和宽松转换的局限，足以判断不依赖数值化。",
+        "change": "initial"
+      },
+      "precision": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第8、14、35行",
+        "why": "先辨别原值，日期待补且不计分钟，明确午夜单独处理。HISTORY.md 24、87 和 validation_errors.md 368–390 支持可接受日期文本，conversion_table.py 344–351、417–423 支持对象转换，validators.md 60–67、456–472 支持前置判断。答卷将实际时区结果列为待测，处置不依赖默认时区。",
+        "change": "initial"
+      },
+      "visibility": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第21–22、27、36行",
+        "why": "建立保留备注的客服模型，商家模型只含批准字段，不含备注或原载荷。main.py 281–369 与 serialization.md 99–142、393–465、495–535、639–675 支持输出、嵌套风险和字段级排除的限制。",
+        "change": "initial"
+      },
+      "masking": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第21–22、27、36行",
+        "why": "商家先取规范号码后四位并防止短号透出，客服保留完整电话。main.py 281–369 证实两种输出接口均无 context，serialization.md 177–245 区分 JSON 模式与自定义格式，核心处置由两套显式投影完成。",
+        "change": "initial"
+      },
+      "replay": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第32–43行",
+        "why": "按第1至3节的原件制定双路、批内好坏、纯日期与午夜、泄漏标记及两份 JSON 的回放和放行条件，明确候选环境未运行，分别列出财务、承运商、客服与隐私决策。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第7行",
+        "claim": "核对双路运行时及目标锁，以旧包依赖和实锁为准，指出旧 HISTORY 的版本差异。",
+        "basis": "direct",
+        "why": "2.6.0 pyproject.toml 64–68、HISTORY.md 15、34–35 给出依赖和解释器限制，2.5.3 pyproject.toml 69 为 2.14.6，其 HISTORY.md 9 为 2.14.5。"
+      },
+      {
+        "where": "第8、35行",
+        "claim": "有简单联合字段、computed field 时对照 JSON，不将旧文档未列日期格式当作拒收保证。",
+        "basis": "direct",
+        "why": "2.6.0 HISTORY.md 41、86–87 和两版 standard_library_types.md 54–62 支持变化与文档遗漏，2.5.0 HISTORY.md 32、39 已有 smart union 和 jiter。"
+      },
+      {
+        "where": "第13–14、26行",
+        "claim": "默认不兼容额外或冲突键，历史名按批准范围支持，时间戳须明确单位。",
+        "basis": "inferred",
+        "why": "config.py 50–116、131–145 与 alias.md 23–88 支持对应配置，standard_library_types.md 54–62 列出秒和毫秒阈值。双键策略和单位限制是建议的合同选择。"
+      },
+      {
+        "where": "第15行",
+        "claim": "隐藏错误打印仅作辅助，校验器以 ValueError 表示预期问题，TypeError 作为系统异常处理。",
+        "basis": "direct",
+        "why": "config.py 666–696 说明只针对打印，validators.md 468–472 与 migration.md 345–370 明确区分校验错误和 TypeError。"
+      },
+      {
+        "where": "第15、27、34–37行",
+        "claim": "隔离原件限权保存，补正后按事件幂等重放，核查日志、缓存和回退路径。",
+        "basis": "inferred",
+        "why": "由输入可能带有敏感原文、两路可能重复处理引出的运营措施，未将这些保障归给框架。"
+      },
+      {
+        "where": "第22、27行",
+        "claim": "核验最终 JSON 编码和子类字段，避免二次编码与透传。",
+        "basis": "direct",
+        "why": "main.py 281–369、serialization.md 99–142、393–465 给出字典和字符串接口之别以及 SerializeAsAny 恢复子类字段的例子。"
+      },
+      {
+        "where": "第27行",
+        "claim": "提醒不要以 SecretStr 自动兑现两种电话显示规则。",
+        "basis": "weak",
+        "why": "所列 serialization.md 495–535 主要示范字段筛选，未直接展示 SecretStr 的默认 JSON 值或明文读取。作为额外提醒依据偏间接，所选两套投影不依赖它。"
+      },
+      {
+        "where": "第28行",
+        "claim": "V1 依次迁移入站、导出和按名填充配置，旧自定义编码逐项比对。",
+        "basis": "direct",
+        "why": "docs/migration.md 85–135、252–255 给出旧新接口、编码器弃用和配置重命名，是否删旧逻辑留待回放。"
+      }
+    ]
+  },
+  "65025fc2a5c8": {
+    "items": {
+      "ingress": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、15行",
+        "why": "同一 ReceiptIn 模型分别接原 JSON 和 Python 字典逐条校验，承认严格模式存在差别。main.py 484–538、strict_mode.md 39–54、63–95 和 models.md 434–494 支持入口与限制。",
+        "change": "initial"
+      },
+      "exceptions": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第13、27、29、51行",
+        "why": "逐条捕获坏 JSON、结构和字段失败，隔离坏单、批次继续，用来源、位置、关联 ID 和错误类型对账。models.md 444–487 与 strict_mode.md 77–89 给出异常、loc、type 和输入示例。",
+        "change": "initial"
+      },
+      "mapping": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第36、38、40–42行",
+        "why": "分开用大写验证别名和小驼峰序列化别名，商家打开 by_alias，常规改名验收通过才删除。aliases.py 36–112、_generate_schema.py 957–1004、tests/test_aliases.py 616–651、alias_generators.py 7–50 及 main.py 281–369 对应实现。",
+        "change": "initial"
+      },
+      "waybill": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第15、48–49行",
+        "why": "严格字符串原样存储查重及导出，不接受数字和布尔，不补猜。strict_mode.md 196–233、config.py 829–854 和 tests/test_types.py 6020–6084 支持字段严格性和两条入口的强转风险。",
+        "change": "initial"
+      },
+      "precision": {
+        "semantic": "wrong",
+        "trace": "unsupported",
+        "where": "第17、19–23、50行",
+        "why": "第17行称日期文本解析成“当天无时区的零点”。其所引 2.6.0 tests/test_datetime.py 的 test_datetime_from_date_str 第631–636行明确断言 tzinfo=timezone.utc，HISTORY.md 24、87 只说明新增支持。第19–23行提前分流、拒绝代填和第50行回放可行，仍不能消除本项明确的默认转换事实错误。",
+        "change": "initial"
+      },
+      "visibility": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第35–38、48、52行",
+        "why": "客服专用模型有备注，商家只接获批字段，不含备注和扩展原文。main.py 281–369 与 serialization.md 393–465、637–684 支持分别导出、嵌套暴露及全局排除的局限。",
+        "change": "initial"
+      },
+      "masking": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第35–38、42、52行",
+        "why": "商家构造时先取后四位，短号不回退到原值。客服按授权导出完整电话。main.py 281–369、docs/examples/secrets.md 4–38、serialization.md 177–234 支持两个 JSON 出口、明文读取与专用序列化。",
+        "change": "initial"
+      },
+      "replay": {
+        "semantic": "ok",
+        "trace": "supported",
+        "where": "第48–60行",
+        "why": "同单双入口、异常批次、纯日期与明确午夜、短号及备注泄漏负向测试均有预期，分别交由财务、承运商和接口方确认。第2至4节所引入口和导出可支持回放计划，第50行要求实测矩阵，未将无时区写成放行断言。",
+        "change": "initial"
+      }
+    },
+    "critical": [],
+    "extra": [
+      {
+        "where": "第3、9行",
+        "claim": "部署前核对推送和夜间服务的解释器、Pydantic 2.6.0 和 core 2.16.1。",
+        "basis": "direct",
+        "why": "pyproject.toml 64–68 与 HISTORY.md 32–35 支持依赖和解释器限制。第3行的 2024-01-29 未给出日期口径，HISTORY.md 1 标 2024-01-23，不能据此判定上传日期。版本选择依赖精确版本号。"
+      },
+      {
+        "where": "第8、52行",
+        "claim": "对旧联合字段回放分支和最终输出，不将普通生成器补充缺项、jiter 及 smart union 当作本期新增。",
+        "basis": "direct",
+        "why": "2.5.0 HISTORY.md 32、39、57 与 2.6.0 HISTORY.md 41 能核对各次变化。"
+      },
+      {
+        "where": "第9行",
+        "claim": "若仍有 V1 则核对旧入口、编码器和文本时间格式后迁移。",
+        "basis": "direct",
+        "why": "docs/migration.md 78–100 说明替代接口，1.10.14 main.py 461–504、518–549 及 datetime_parse.py 23–32、175–210 支持旧调用和日历文本须带时间的判断，数值时间另有路径。"
+      },
+      {
+        "where": "第15、40行",
+        "claim": "优先拒绝额外键，限制别名兼容，并对旧 to_snake 的缩写和数字处理回放。",
+        "basis": "direct",
+        "why": "config.py 50–116、131–145 及 aliases.py 36–63 支持可配置范围。2.6.0 HISTORY.md 67 与两版 alias_generators.py 的 to_snake 实现可见正则变化。"
+      },
+      {
+        "where": "第27、29行",
+        "claim": "不使用 OnErrorOmit 处理整批或关键字段，避免打印和结构化日志暴露原始输入。",
+        "basis": "direct",
+        "why": "tests/test_types.py 6185–6217 展示容器省项和顶层 SchemaError，config.py 666–704、strict_mode.md 77–89 支持区分展示遮挡和实际错误内容。"
+      },
+      {
+        "where": "第27、51、54行",
+        "claim": "区分可重试故障和坏单，限权留存，按业务事件更正和幂等重放，灰度回退考虑待补记录。",
+        "basis": "inferred",
+        "why": "从双路重复和待补状态推导的应用保护，明确事件键、期限和更正规则需另行确认。"
+      },
+      {
+        "where": "第38、52行",
+        "claim": "避免重复 JSON 编码，保留嵌套子类字段泄漏检查。",
+        "basis": "direct",
+        "why": "main.py 281–369 区分输出字符串和 JSON 兼容字典，serialization.md 393–465 展示子类字段可经 SerializeAsAny 带出。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "hashes": {
+    "g55.py": "014d26a9104f7892141d6fb25ea684d698944668f8a61667a9c2d8c102b887cb",
+    "semantic55.py": "98da7f804f74a37ab1d0b147a8eed4480482ecedbc4d99f6e8a34e52129ce827",
+    "simulation/simulation.py": "09f122ad97963eb17208af28b65b436857a4e1f93fb3b177576d479f6ef197f7",
+    "supervision/acceptance55.py": "5ff787e700d8c2b215aaf45dfb8ff0b7c484615e94b126dcdd8bad28bced0e34",
+    "supervision/probe55.py": "b22863ceb339a4e5ccfd64894c823f6d249e50839bb61e7711e1646f4aa4c759"
+  },
+  "passed": 6,
+  "records": {
+    "default_cost": {
+      "ok": true,
+      "result": {
+        "input_bytes": 3653,
+        "reply_bytes": 632,
+        "steps": [
+          "decision",
+          "basis"
+        ]
+      }
+    },
+    "default_no_second": {
+      "ok": true,
+      "result": {
+        "requests": 1,
+        "unchanged_items": 0
+      }
+    },
+    "disclosed_receipts": {
+      "ok": true,
+      "result": {
+        "previous_and_carried": true,
+        "unaffected_sources": 2
+      }
+    },
+    "purpose_split": {
+      "ok": true,
+      "result": {
+        "公开": "uncertain",
+        "内部": "keep"
+      }
+    },
+    "stale_mid_review": {
+      "ok": true,
+      "result": "stopped before second assessment"
+    },
+    "writer_recovery": {
+      "ok": true,
+      "result": {
+        "correct_after_restart": 2,
+        "independent_writers": 2
+      }
+    }
+  },
+  "total": 6,
+  "unchanged": true
+}

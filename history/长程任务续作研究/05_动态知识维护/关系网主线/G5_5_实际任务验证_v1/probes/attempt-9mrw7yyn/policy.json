@@ -1,0 +1,147 @@
+{
+  "checks": [
+    {
+      "expected": [
+        "conflict",
+        [
+          "a",
+          "b"
+        ],
+        false
+      ],
+      "label": "下级撤回无效，同级相反保留冲突",
+      "observed": [
+        "conflict",
+        [
+          "a",
+          "b"
+        ],
+        false
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "action restricted",
+        [
+          "d1"
+        ],
+        0
+      ],
+      "label": "冲突拦截维持建议",
+      "observed": [
+        "action restricted",
+        [
+          "d1"
+        ],
+        0
+      ],
+      "passed": true
+    },
+    {
+      "expected": 1,
+      "label": "恢复至原期次",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "expected": [
+        "allow",
+        false,
+        "unknown"
+      ],
+      "label": "撤回一条后只保留独立允许，不能执行",
+      "observed": [
+        "allow",
+        false,
+        "unknown"
+      ],
+      "passed": true
+    },
+    {
+      "expected": "expired review",
+      "label": "跨期旧计划拒绝",
+      "observed": "expired review",
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "label": "恢复至原期次",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "expected": "deny",
+      "label": "明确替换为禁止",
+      "observed": "deny",
+      "passed": true
+    },
+    {
+      "expected": 3,
+      "label": "恢复至原期次",
+      "observed": 3,
+      "passed": true
+    },
+    {
+      "expected": "unknown",
+      "label": "撤回替换项不复活祖先",
+      "observed": "unknown",
+      "passed": true
+    },
+    {
+      "expected": 4,
+      "label": "恢复至原期次",
+      "observed": 4,
+      "passed": true
+    }
+  ],
+  "name": "policy",
+  "passed": true,
+  "runs": [],
+  "seals": [
+    {
+      "parent": {
+        "native": "da8d90494ed51fefe77f10d603f200cb139ee6f2ac511db9c14ffb5fafac0e9e",
+        "pin": "28c149a3a0768d21c008c0e65245bfb4fb429de721e6934669ed25faa00f3225",
+        "stage": 1,
+        "version": "G5.4"
+      },
+      "pin": "921aa2c4c210f3898202ac0dc130a4ab1e1f757a223bc4cd5205b0f8163b4139",
+      "stage": 1,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "87d11d3db622adb4c7ca6c31de083ffc771d24fa7e6f678b0883e400ccb04f26",
+        "pin": "11ed318ee216fa540c0e4fc86e38d543ff52c0c29ac59a41e28095d2e3f0a069",
+        "stage": 2,
+        "version": "G5.4"
+      },
+      "pin": "f918c64ae33904d7f5cd2d4784270c9ef44fe69d1365bb970c99b12dd3b3b73a",
+      "stage": 2,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "c2bcff59ed12466fb6950d1cdfe8f936ecc588300d3bdadd585a7c28c51a3ee0",
+        "pin": "f68ea05ef2da72eb4eb4cd16e83540ffe253112e005b9c475ac7dcee91f33f3e",
+        "stage": 3,
+        "version": "G5.4"
+      },
+      "pin": "cff5bfc696b570e82f432527d76bb768ed239272536141fd35cf1ac97a8ee0d3",
+      "stage": 3,
+      "version": "G5.5"
+    },
+    {
+      "parent": {
+        "native": "eda25ada2d395921280b43c7a7b475830563ac06b497ab218c495b4fe2a56db4",
+        "pin": "f9fba24352f3783d5c34cf9e3c752a45b597db8e3559c527696e7eaebbbc6331",
+        "stage": 4,
+        "version": "G5.4"
+      },
+      "pin": "5d2bb4a82bd8d84475b48d4db0e8c7d877019285eff14d2ec8f77e49c124550a",
+      "stage": 4,
+      "version": "G5.5"
+    }
+  ]
+}

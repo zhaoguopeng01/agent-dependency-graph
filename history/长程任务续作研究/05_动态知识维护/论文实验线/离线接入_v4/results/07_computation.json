@@ -1,0 +1,109 @@
+{
+ "arithmetic": {
+  "clean_environment": true,
+  "inputs": [
+   "CURRENT.md",
+   "archive",
+   "inputs",
+   "scratch",
+   "tools",
+   "work"
+  ],
+  "total": 20
+ },
+ "code_sha256": {
+  "checks/computation.py": "13972ad13d3a67b84ab6e693bf377c11fcba73239e7b81dfa625c41f8b8a40b6",
+  "common/compute.py": "1db27f904ea452f4cb337b208145d8c1353e88f8287051f412a84ad94826a4f3",
+  "common/local_compute.py": "2279cb163576eb572634e4231c504d110b2ec0a377503d6e8dfa6d9e62ea2108",
+  "common/runtime.sb": "c9ee0683ecde90e43aba899101a067c1089b003e03d8ee6339acd2256c2b5d6d"
+ },
+ "controls": {
+  "public_write_denied": 5,
+  "sibling_read_denied": 4
+ },
+ "file_checks": 6,
+ "fixture_sha256": "1ea1ca2fdffa07b1f40ba448aaf12203b570cb8f21640fe00199bd090d6a6235",
+ "generated_data_only": true,
+ "generative_api_calls": 0,
+ "inventory_counts": {
+  "north.scores.csv": [
+   8000,
+   32004000
+  ],
+  "west.scores.csv": [
+   8000,
+   32164000
+  ]
+ },
+ "network": "explicit OS deny and static policy assertion only, no connection attempted",
+ "operating_system": "Darwin, macOS process-local child sandbox",
+ "processes": {
+  "continue": {
+   "accounting": {
+    "committed": true,
+    "input_bytes": 164,
+    "output_bytes": 10,
+    "program_sha256": "b716c10e0101eb48569699d043ba5cc0310f6ef0e5725c02f5cf86d8ea6f6425",
+    "view_sha256": "242fa457610822d23661c618bea886eaa069b158c447bf61d259aa7ed0a6848d",
+    "working_copy_sha256": "0d6dfcb7e5e1c324ff8f5c7f4e870733842f9c737808222b86872676e5775e45"
+   },
+   "code": 0,
+   "stderr": "[omitted]",
+   "stdout": "[omitted]"
+  },
+  "count": {
+   "accounting": {
+    "committed": true,
+    "input_bytes": 159,
+    "output_bytes": 116,
+    "program_sha256": "1f595d32afb85d4ae81de0f060fb2ae24f5f9664f6c271d9d537196bde9fe40a",
+    "view_sha256": "1ea1ca2fdffa07b1f40ba448aaf12203b570cb8f21640fe00199bd090d6a6235",
+    "working_copy_sha256": "242fa457610822d23661c618bea886eaa069b158c447bf61d259aa7ed0a6848d"
+   },
+   "code": 0,
+   "stderr": "[omitted]",
+   "stdout": "[omitted]"
+  },
+  "interrupt": {
+   "accounting": {
+    "committed": false,
+    "input_bytes": 164,
+    "output_bytes": 12,
+    "program_sha256": "7c58fe777cea116f4174cfa836108eb340863885926de676fcd8b71441d7d257",
+    "view_sha256": "242fa457610822d23661c618bea886eaa069b158c447bf61d259aa7ed0a6848d",
+    "working_copy_sha256": "242fa457610822d23661c618bea886eaa069b158c447bf61d259aa7ed0a6848d"
+   },
+   "code": 4,
+   "stderr": "[omitted]",
+   "stdout": "[omitted]"
+  },
+  "inventory": {
+   "accounting": {
+    "committed": true,
+    "input_bytes": 235643,
+    "output_bytes": 6,
+    "program_sha256": "c07d2dbd113282edbafb97303b59945d5fb649e80641cebacf5b503aa29549d1",
+    "view_sha256": "f43b5974c7b787825e2fd5bd699b3c03948100af5e251db361c11aa3c86091d7",
+    "working_copy_sha256": "54bc9f1fd2c8433722b262beede61e45d7d4379c5284cf064b904ecc2f572ed2"
+   },
+   "code": 0,
+   "stderr": "[omitted]",
+   "stdout": "[omitted]"
+  },
+  "synthetic_controls": {
+   "accounting": {
+    "committed": true,
+    "input_bytes": 159,
+    "output_bytes": 53,
+    "program_sha256": "daebedc9ea17264deb97bad0a084b16c9c0dbc0a8628390fecd9a5aa1668908c",
+    "view_sha256": "1ea1ca2fdffa07b1f40ba448aaf12203b570cb8f21640fe00199bd090d6a6235",
+    "working_copy_sha256": "1ea1ca2fdffa07b1f40ba448aaf12203b570cb8f21640fe00199bd090d6a6235"
+   },
+   "code": 0,
+   "stderr": "[omitted]",
+   "stdout": "[omitted]"
+  }
+ },
+ "user_submission": "none",
+ "verdict": "pass"
+}

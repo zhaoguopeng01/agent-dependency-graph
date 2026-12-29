@@ -1,0 +1,13 @@
+{"case_id":"SCB_036","event":"start","method":"g60","replayed":0,"row":1,"seq":0}
+{"event":"observations","n_values":6,"row":2,"seq":1}
+{"call":1,"content_sha256":"a233270de91ebf5f4231740958f54611d726b4c714a96853440d9edc9d34c4de","event":"request","reserve_nusd":129445750,"row":3,"seq":2,"stage":"write"}
+{"call":1,"cost":{"cached_tokens":0,"input_tokens":1285,"list_nusd":3410750,"output_tokens":83,"reasoning_tokens":0},"event":"reuse","row":4,"seq":3}
+{"call":1,"content_sha256":"6fb5e89bff31818e291165833f9cb98c30f983e6c47f48a244dc724ae2f0f0e7","event":"decoded","row":5,"seq":4,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"UNCERTAIN","kind":"ACTION"}]}}
+{"call":2,"content_sha256":"ac4babf306c03c5203908086bb9bf9a58079f03126e193b06a81bbd44ba31dca","event":"request","reserve_nusd":130205250,"row":6,"seq":5,"stage":"write"}
+{"call":2,"cost":{"cached_tokens":0,"input_tokens":1393,"list_nusd":5349750,"output_tokens":208,"reasoning_tokens":0},"event":"reuse","row":7,"seq":6}
+{"call":2,"content_sha256":"fd66ec461aa3cfd6c6f5c41b8013fe4c372a70a5a695574088c8811a99e8167a","event":"decoded","row":8,"seq":7,"source":"matched","structure":{"archive":[],"bindings":[{"exhaustive":false,"routes":[[{"basis":"INFERRED","parent":"c1","relation":"AFFECTS_ACTION"}]],"target":"c2","weak":[]}],"claims":[{"id":"c2","initial":"CURRENT","kind":"ACTION"}]}}
+{"call":3,"content_sha256":"635a29a5fc8fe1092616311fd185a0a1f66d34b3ef82110b7fa66c46625c3ae3","event":"request","reserve_nusd":131881750,"row":9,"seq":8,"stage":"write"}
+{"call":3,"cost":{"cached_tokens":0,"input_tokens":1613,"list_nusd":5006750,"output_tokens":156,"reasoning_tokens":0},"event":"reuse","row":10,"seq":9}
+{"call":3,"content_sha256":"807f0fb2fee573db2954d952c80666302b4e5304a365f130f7347b99e5419957","event":"decoded","row":11,"seq":10,"source":"matched","structure":{"archive":[],"bindings":[],"claims":[{"id":"c1","initial":"CURRENT","kind":"VALUE"},{"id":"c2","initial":"CURRENT","kind":"FACT"}]}}
+{"code":"validation","error_type":"ValueError","event":"failure","row":12,"seq":11,"stage":"write"}
+{"event":"finish","row":13,"seq":12}
