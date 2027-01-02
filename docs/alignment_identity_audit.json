@@ -1,0 +1,105 @@
+{
+  "by_method": {
+    "cup_cascade": {
+      "attempts": 50,
+      "attempts_with_distinct_invalidation_flags": 0,
+      "duplicate_source_attempts": 0,
+      "duplicate_source_groups": 0,
+      "execution_stops": 38,
+      "frozen_source_aligned": 8,
+      "groups_with_distinct_invalidation_flags": 0,
+      "groups_with_distinct_statuses": 0,
+      "nodes_in_duplicate_groups": 0,
+      "nodes_with_full_identity_in_public_tsv": 0,
+      "other_projection_rejections": 4,
+      "returned": 12
+    },
+    "edge_cascade": {
+      "attempts": 50,
+      "attempts_with_distinct_invalidation_flags": 1,
+      "duplicate_source_attempts": 8,
+      "duplicate_source_groups": 11,
+      "execution_stops": 38,
+      "frozen_source_aligned": 4,
+      "groups_with_distinct_invalidation_flags": 1,
+      "groups_with_distinct_statuses": 3,
+      "nodes_in_duplicate_groups": 27,
+      "nodes_with_full_identity_in_public_tsv": 0,
+      "other_projection_rejections": 0,
+      "returned": 12
+    },
+    "full_context": {
+      "attempts": 50,
+      "attempts_with_distinct_invalidation_flags": 11,
+      "duplicate_source_attempts": 27,
+      "duplicate_source_groups": 42,
+      "execution_stops": 1,
+      "frozen_source_aligned": 21,
+      "groups_with_distinct_invalidation_flags": 13,
+      "groups_with_distinct_statuses": 19,
+      "nodes_in_duplicate_groups": 104,
+      "nodes_with_full_identity_in_public_tsv": 0,
+      "other_projection_rejections": 1,
+      "returned": 49
+    },
+    "g60": {
+      "attempts": 50,
+      "attempts_with_distinct_invalidation_flags": 1,
+      "duplicate_source_attempts": 8,
+      "duplicate_source_groups": 11,
+      "execution_stops": 38,
+      "frozen_source_aligned": 4,
+      "groups_with_distinct_invalidation_flags": 1,
+      "groups_with_distinct_statuses": 3,
+      "nodes_in_duplicate_groups": 27,
+      "nodes_with_full_identity_in_public_tsv": 0,
+      "other_projection_rejections": 0,
+      "returned": 12
+    },
+    "stategraph": {
+      "attempts": 50,
+      "attempts_with_distinct_invalidation_flags": 0,
+      "duplicate_source_attempts": 0,
+      "duplicate_source_groups": 0,
+      "execution_stops": 47,
+      "frozen_source_aligned": 3,
+      "groups_with_distinct_invalidation_flags": 0,
+      "groups_with_distinct_statuses": 0,
+      "nodes_in_duplicate_groups": 0,
+      "nodes_with_full_identity_in_public_tsv": 0,
+      "other_projection_rejections": 0,
+      "returned": 3
+    }
+  },
+  "identity_fields_available_in_tsv": [
+    "case",
+    "sources (one provenance ID)"
+  ],
+  "identity_fields_missing_in_tsv": [
+    "object_id",
+    "attribute_id",
+    "period_id",
+    "purpose_id"
+  ],
+  "input_sha256": {
+    "evidence/predictions.tsv": "69f8c2aaa758fea580f35806a81a901b57779d25d1c85e7f051d000d7075ef74",
+    "logic/05_实验记录/G60-SCB-FIVE-001/逐题核对.csv": "c0ce406a9bfeb50129fd501ff660e819ae339300aad101faeff552792a157391"
+  },
+  "interpretation": "A source match does not establish semantic identity; conflicting decisions demonstrate selection sensitivity, not errors against ground truth. Original scores remain unchanged.",
+  "nodes": 447,
+  "scope": "public archive only; no external reference, matching repair, rescoring, or model call",
+  "total": {
+    "attempts": 250,
+    "attempts_with_distinct_invalidation_flags": 13,
+    "duplicate_source_attempts": 43,
+    "duplicate_source_groups": 64,
+    "execution_stops": 162,
+    "frozen_source_aligned": 40,
+    "groups_with_distinct_invalidation_flags": 15,
+    "groups_with_distinct_statuses": 25,
+    "nodes_in_duplicate_groups": 158,
+    "nodes_with_full_identity_in_public_tsv": 0,
+    "other_projection_rejections": 5,
+    "returned": 88
+  }
+}
